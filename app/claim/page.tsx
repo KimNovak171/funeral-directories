@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ClaimForm } from "./ClaimForm";
 
 // Site-specific Stripe payment link for the one-time $19 add or edit listing service.
-const CLAIM_PAYMENT_URL = ""; // TODO: FuneralDirectories.com Stripe link (needs Kim's OK to create)
+const CLAIM_PAYMENT_URL = "https://buy.stripe.com/dRmbJ1eeC8HJ3FQ3jbfAc1j";
 
 export const metadata: Metadata = {
   title: { absolute: "Add or Edit Your Funeral Home Listing | FuneralDirectories.com" },
