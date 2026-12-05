@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FacilityCard } from "@/components/FacilityCard";
 import {
   getCanadaCityFacilities,
+  getCanadaDirectoryIndex,
   getOtherCitiesInProvince,
 } from "@/lib/canadaFacilities";
 import {
@@ -31,7 +32,7 @@ export async function generateMetadata({
     await getCanadaCityFacilities(safeProvince, safeCity);
   const count = Array.isArray(cityFacilities) ? cityFacilities.length : 0;
   const title = `Funeral Homes in ${cityName}, ${provinceName}, Canada | Funeral Home Directories`;
-  const description = `Find ${count.toLocaleString()} funeral homes in ${cityName}, ${provinceName}. Compare services and contact details. Verified listings with ratings and reviews.`;
+  const description = `Find ${count.toLocaleString()} funeral homes in ${cityName}, ${provinceName}. Compare services, contact details, ratings and reviews.`;
 
   return {
     title,
@@ -58,7 +59,10 @@ export async function generateMetadata({
 }
 
 export async function generateStaticParams() {
-  return [];
+  const directory = await getCanadaDirectoryIndex();
+  return directory.flatMap((province) =>
+    province.cities.map((city) => ({ provinceSlug: province.provinceSlug, citySlug: city.citySlug })),
+  );
 }
 
 export default async function CanadaCityPage({ params }: CanadaCityPageProps) {
@@ -164,7 +168,7 @@ export default async function CanadaCityPage({ params }: CanadaCityPageProps) {
           Funeral Homes in {cityName}, {provinceName}
         </h1>
         <p className="max-w-2xl text-sm text-slate-600">
-          {cityName} has {facilities.length.toLocaleString()} verified
+          {cityName} has {facilities.length.toLocaleString()}
           funeral home listings including {careTypesText}. Browse all options below,
           each with Google Maps profile links and ratings data where available.
         </p>

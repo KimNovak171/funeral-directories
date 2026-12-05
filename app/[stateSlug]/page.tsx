@@ -29,9 +29,9 @@ export async function generateMetadata({
 
   const { stateName, totalFacilities, cities } = await getStateSummary(safeSlug);
 
-  const title = `Funeral Homes in ${stateName} | ${totalFacilities.toLocaleString()} Verified Listings | FuneralDirectories.com`;
+  const title = `Funeral Homes in ${stateName} | ${totalFacilities.toLocaleString()} Listings | FuneralDirectories.com`;
 
-  const descriptor = `Browse ${totalFacilities.toLocaleString()} verified funeral homes across ${cities.length.toLocaleString()} ${stateName} cities. Compare mortuaries, crematories, and chapels — all rated 3 stars or higher on Google Maps.`;
+  const descriptor = `Browse ${totalFacilities.toLocaleString()} funeral homes across ${cities.length.toLocaleString()} ${stateName} cities. Compare mortuaries, crematories and chapels, with contact details and Google ratings.`;
 
   return {
     title,
@@ -119,7 +119,7 @@ export default async function StatePage({ params }: StatePageProps) {
         name: `How many funeral homes are in ${stateName}?`,
         acceptedAnswer: {
           "@type": "Answer",
-          text: `Our directory lists ${totalFacilities.toLocaleString()} verified facilities across ${cities.length.toLocaleString()} cities.`,
+          text: `Our directory lists ${totalFacilities.toLocaleString()} funeral homes across ${cities.length.toLocaleString()} cities.`,
         },
       },
       {
@@ -135,7 +135,7 @@ export default async function StatePage({ params }: StatePageProps) {
         name: "How are funeral homes selected for this directory?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "All listings are sourced from Google Maps, verified, and must have a minimum 3-star rating.",
+          text: "Listings come from public Google Maps business information. Always confirm details directly with the funeral home.",
         },
       },
     ],
@@ -257,7 +257,7 @@ export default async function StatePage({ params }: StatePageProps) {
               Top Picks in {stateName}
             </h2>
             <p className="text-sm text-slate-600">
-              Featured funeral homes in {stateName} — verified listings with priority placement.
+              Featured funeral homes in {stateName} — listings with priority placement.
             </p>
             <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {featuredFacilities.map((facility) => (

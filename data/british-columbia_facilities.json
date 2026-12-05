@@ -143,17 +143,6 @@
     "place_id": "ChIJ16bcDeJzhlQRKn4eEVVBP7E"
   },
   {
-    "name": "Casket Depot Vancouver | Open to the public | Caskets & Monuments",
-    "city": "Surrey",
-    "state": "British Columbia",
-    "address": "18860 24 Ave Unit 121, Surrey, BC V3Z 0Y8",
-    "phone": "+1 604-833-9193",
-    "website": "https://casketdepotvancouver.ca/",
-    "rating": 4.9,
-    "reviews": 228,
-    "place_id": "ChIJxZx1RiPFhVQRR4o-Eh5OlqY"
-  },
-  {
     "name": "Kearney Funeral Services Cloverdale",
     "city": "Surrey",
     "state": "British Columbia",
@@ -165,17 +154,6 @@
     "place_id": "ChIJdy07DgrQhVQR9pcOLXr1Jf0"
   },
   {
-    "name": "Gardens of Gethsemani Catholic Cemetery",
-    "city": "Surrey",
-    "state": "British Columbia",
-    "address": "15694 32 Ave, Surrey, BC V3Z 9V1",
-    "phone": "+1 604-531-2141",
-    "website": "http://rccav.org/",
-    "rating": 4.8,
-    "reviews": 140,
-    "place_id": "ChIJ10c_gMbEhVQRoJ9E7CC0zaw"
-  },
-  {
     "name": "Riverside Funeral Home & Crematorium",
     "city": "Delta",
     "state": "British Columbia",
@@ -185,17 +163,6 @@
     "rating": 3.7,
     "reviews": 58,
     "place_id": "ChIJqV3rGqzfhVQRHgHL0WcveD0"
-  },
-  {
-    "name": "Heritage Gardens Cemetery",
-    "city": "Surrey",
-    "state": "British Columbia",
-    "address": "19082 16 Ave, Surrey, BC V3Z 9V2",
-    "phone": "+1 604-538-0074",
-    "website": "http://www.heritagegardenscemetery.com/",
-    "rating": 5.0,
-    "reviews": 150,
-    "place_id": "ChIJ5-AZnPnFhVQRA11Vvz4Wc_I"
   },
   {
     "name": "Henderson's Langley Funeral Home",
@@ -352,17 +319,6 @@
     "place_id": "ChIJiaNUlLGMfVMR2hY6X-YZIT4"
   },
   {
-    "name": "Lakeview Memorial Gardens Cemetery",
-    "city": "Kelowna",
-    "state": "British Columbia",
-    "address": "2850 Dry Valley Rd, Kelowna, BC V1V 2K1",
-    "phone": "+1 250-765-2929",
-    "website": "https://www.dignitymemorial.com/en-ca/funeral-homes/british-columbia/kelowna/lakeview-memorial-gardens-cemetery/0837%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.1,
-    "reviews": 18,
-    "place_id": "ChIJM-a6zcbtfVMRGpzacDhp1o0"
-  },
-  {
     "name": "Cypress Funeral & Cremation Services",
     "city": "Lake Country",
     "state": "British Columbia",
@@ -385,28 +341,6 @@
     "place_id": "ChIJyUKl6wJlglQR-K7_bXROHRI"
   },
   {
-    "name": "Westbank Cemetery",
-    "city": "West Kelowna",
-    "state": "British Columbia",
-    "address": "3200 Elliott Rd, West Kelowna, BC V4T 1P2",
-    "phone": "+1 778-797-8875",
-    "website": "https://www.westkelownacity.ca/cemetery",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJQ91NO5kLglQRgvVjDVfr1v4"
-  },
-  {
-    "name": "Gellatly Heritage Cemetery",
-    "city": "West Kelowna",
-    "state": "British Columbia",
-    "address": "4261 Gellatly Rd S, West Kelowna, BC V4T 2K3",
-    "phone": "+1 604-219-1214",
-    "website": "https://gellatlyheritagecemetery.wordpress.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJB2Yptjh1glQRCSx562TluNs"
-  },
-  {
     "name": "Western Funeral Conslnts Ltd",
     "city": "Kelowna",
     "state": "British Columbia",
@@ -416,17 +350,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ0WpBWLeMfVMRQNBCux94KZY"
-  },
-  {
-    "name": "Okanagan Pet Cremation",
-    "city": "Lake Country",
-    "state": "British Columbia",
-    "address": "12824 Oyama Rd, Lake Country, BC V4V 2A7",
-    "phone": "+1 250-548-3351",
-    "website": "http://www.okanaganpetcremation.ca/%3FUTM_source%3DGBP_listing%26UTM_medium%3Dorganic",
-    "rating": 5.0,
-    "reviews": 87,
-    "place_id": "ChIJ53QQ4bbofVMRztGJLrqLT4U"
   },
   {
     "name": "Arbutus Funeral Service Inc",
@@ -627,28 +550,6 @@
     "place_id": "ChIJ926mjBd3hlQRR-m-E7GejNg"
   },
   {
-    "name": "Ocean View Cemetery",
-    "city": "Burnaby",
-    "state": "British Columbia",
-    "address": "3883 Rumble St, Burnaby, BC V5J 1Z5",
-    "phone": "+1 604-435-6688",
-    "website": "https://www.dignitymemorial.com/en-ca/funeral-homes/british-columbia/burnaby/ocean-view-funeral-home/3644",
-    "rating": 3.6,
-    "reviews": 5,
-    "place_id": "ChIJVV4YYoR3hlQRCQV7WyY3pMA"
-  },
-  {
-    "name": "Forest Lawn Memorial Park",
-    "city": "Burnaby",
-    "state": "British Columbia",
-    "address": "3789 Royal Oak Ave, Burnaby, BC V5G 4A9",
-    "phone": "+1 604-299-7711",
-    "website": "http://www.forestlawnmemorial-burnaby.com/",
-    "rating": 4.5,
-    "reviews": 147,
-    "place_id": "ChIJLYo1eht3hlQRgS9a4a7jzQE"
-  },
-  {
     "name": "Kearney Funeral Services",
     "city": "New Westminster",
     "state": "British Columbia",
@@ -726,17 +627,6 @@
     "place_id": "ChIJidbhxw14hlQRdrGuWOW61VI"
   },
   {
-    "name": "Vancouver Casket Ltd",
-    "city": "Burnaby",
-    "state": "British Columbia",
-    "address": "4036 McConnell Dr, Burnaby, BC V5A 3A8",
-    "phone": "+1 604-431-0893",
-    "website": "http://vancouvercasket.com/",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJR_xIO4N3hlQRQTBRQXuhk_4"
-  },
-  {
     "name": "Kearney Funeral Services",
     "city": "Vancouver",
     "state": "British Columbia",
@@ -757,28 +647,6 @@
     "rating": 4.8,
     "reviews": 433,
     "place_id": "ChIJQYhMonlxhlQRCzgQsCFjoKc"
-  },
-  {
-    "name": "Pacific Heritage Cemetery",
-    "city": "Burnaby",
-    "state": "British Columbia",
-    "address": "4305 Halifax St, Burnaby, BC V5C 3T8",
-    "phone": "+1 604-294-4143",
-    "website": "http://www.pacificheritagecemetery.com/",
-    "rating": 3.9,
-    "reviews": 10,
-    "place_id": "ChIJU8IC1C13hlQRpymY32QNZY4"
-  },
-  {
-    "name": "Classic Caskets Distributors",
-    "city": "Burnaby",
-    "state": "British Columbia",
-    "address": "5148 Still Creek Ave, Burnaby, BC V5C 4E4",
-    "phone": "+1 604-291-7676",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJlRYjRTx3hlQRhZObLROu8Ak"
   },
   {
     "name": "First Memorial Funeral Services & Boal Chapel and Memorial Gardens",
@@ -869,17 +737,6 @@
     "place_id": "ChIJL2b_z4fYfVMRL9m8x5VGqps"
   },
   {
-    "name": "Dignity Memorial Vernon BC",
-    "city": "Vernon",
-    "state": "British Columbia",
-    "address": "3007 28 St, Vernon, BC V1T 4Z7",
-    "phone": "+1 250-542-0155",
-    "website": "https://www.dignitymemorial.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJB2zKeOjYfVMRc8LayVU3al8"
-  },
-  {
     "name": "Sunset funeral home",
     "city": "Vernon",
     "state": "British Columbia",
@@ -889,17 +746,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJXWF0FADffVMRK4LxWegvRzU"
-  },
-  {
-    "name": "People's Memorial Society",
-    "city": "Vernon",
-    "state": "British Columbia",
-    "address": "2805 44 Ave, Vernon, BC V1T 7P4",
-    "phone": "+1 250-542-0155",
-    "website": "https://www.dignitymemorial.com/en-ca/funeral-homes/vernon-bc/peoples-memorial-society/3741%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJzzMPxJLYfVMRiIcsnzxdbSc"
   },
   {
     "name": "Providence Funeral Homes & Crematorium",
@@ -922,17 +768,6 @@
     "rating": 5.0,
     "reviews": 9,
     "place_id": "ChIJn2Hlkc6JglQRwqfL3q_nnxw"
-  },
-  {
-    "name": "Kettle Valley Memorial",
-    "city": "Penticton",
-    "state": "British Columbia",
-    "address": "1873 Main St #101, Penticton, BC V2A 5H2",
-    "phone": "+1 250-493-2929",
-    "website": "https://www.kettlevalleymemorial.ca/",
-    "rating": 5.0,
-    "reviews": 78,
-    "place_id": "ChIJT4_pLDaJglQRodFQHLTIuZs"
   },
   {
     "name": "Simple Cremation by Providence Funeral Homes",
@@ -1419,17 +1254,6 @@
     "place_id": "ChIJc5lJ9Hhoj1QRReC8pW7Au3M"
   },
   {
-    "name": "Royal Oak Burial Park",
-    "city": "Victoria",
-    "state": "British Columbia",
-    "address": "4673 Falaise Dr, Victoria, BC V8Y 1B4",
-    "phone": "+1 250-658-5621",
-    "website": "http://www.robp.ca/",
-    "rating": 4.5,
-    "reviews": 32,
-    "place_id": "ChIJQ-2JiBlyj1QR2L9-Mzq-xik"
-  },
-  {
     "name": "First Memorial Funeral Services",
     "city": "Duncan",
     "state": "British Columbia",
@@ -1496,28 +1320,6 @@
     "place_id": "ChIJH9XXqWgFj1QReb_8SbYfXpc"
   },
   {
-    "name": "Hatley Memorial Gardens",
-    "city": "Victoria",
-    "state": "British Columbia",
-    "address": "2050 Sooke Rd, Victoria, BC V9B 1W3",
-    "phone": "+1 250-478-1754",
-    "website": "https://www.arbormemorial.ca/en/hatley.html%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3D0651_hatley_google-my-business",
-    "rating": 4.4,
-    "reviews": 53,
-    "place_id": "ChIJ-R1X8d4Mj1QRMgpD7RPQobw"
-  },
-  {
-    "name": "Metchosin Cemetery",
-    "city": "Victoria",
-    "state": "British Columbia",
-    "address": "4354 Metchosin Rd, Victoria, BC V9C 3Z4",
-    "phone": "",
-    "website": "https://www.stmarysmetchosin.ca/about/cemetery-at-st-mary-the-virgin-church",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJvaulR1UJj1QRczQEqj7Qsyw"
-  },
-  {
     "name": "Telford's Burial & Cremation Centre",
     "city": "Ladysmith",
     "state": "British Columbia",
@@ -1560,17 +1362,6 @@
     "rating": 5.0,
     "reviews": 22,
     "place_id": "ChIJI4u9_u0TiFQRMCc_X7vuBX8"
-  },
-  {
-    "name": "Dignity Memorial",
-    "city": "Courtenay",
-    "state": "British Columbia",
-    "address": "440 England Ave, Courtenay, BC V9N 2N1",
-    "phone": "+1 250-334-4464",
-    "website": "https://www.dignitymemorial.com/en-ca/funeral-homes/british-columbia/courtenay/piercys-mt-washington-funeral-home/3732",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJzZyQU3UUiFQRfVUZM3gSpT8"
   },
   {
     "name": "Qualicum Beach Memorial Services Ltd.",
@@ -1683,17 +1474,6 @@
     "place_id": "ChIJUYy7sfOYf1MRD59S-vpOKK0"
   },
   {
-    "name": "Old Mens Provincial Cemetery",
-    "city": "Kamloops",
-    "state": "British Columbia",
-    "address": "1000 6 Ave, Kamloops, BC V2C 3S1",
-    "phone": "+1 250-828-3311",
-    "website": "https://maps.kamloops.ca/Heritage/Photos/1000%25206TH%2520AVE.html",
-    "rating": 4.8,
-    "reviews": 4,
-    "place_id": "ChIJg4bGRE0sflMRVQuewuGthWU"
-  },
-  {
     "name": "Devlin Funeral Home",
     "city": "Gibsons",
     "state": "British Columbia",
@@ -1758,39 +1538,6 @@
     "rating": 4.0,
     "reviews": 4,
     "place_id": "ChIJxSauOkeZkVMRXGkX-xXCC34"
-  },
-  {
-    "name": "Robinson Memorial Park Cemetery",
-    "city": "Coquitlam",
-    "state": "British Columbia",
-    "address": "621 Robinson St, Coquitlam, BC V3J 0A6",
-    "phone": "+1 604-927-6020",
-    "website": "https://coquitlam.ca/791/Cemetery-Services",
-    "rating": 4.0,
-    "reviews": 30,
-    "place_id": "ChIJw5Tb7Yp4hlQR0ifLeTNx7fg"
-  },
-  {
-    "name": "Port Coquitlam Cemetery",
-    "city": "Coquitlam",
-    "state": "British Columbia",
-    "address": "4150 Oxford St, Coquitlam, BC V3B 2T3",
-    "phone": "+1 604-927-5251",
-    "website": "https://www.portcoquitlam.ca/recreation/parks-sports-fields-trails/cemetery-services/",
-    "rating": 4.4,
-    "reviews": 10,
-    "place_id": "ChIJi5KbqQDWhVQRO1lJapv8K9w"
-  },
-  {
-    "name": "Schara Tzedeck Cemetery",
-    "city": "New Westminster",
-    "state": "British Columbia",
-    "address": "2345 Marine Dr, New Westminster, BC V3M 2V1",
-    "phone": "+1 604-733-2277",
-    "website": "http://www.cemeteryboard.com/",
-    "rating": 4.3,
-    "reviews": 6,
-    "place_id": "ChIJC4Yw0oLYhVQRRQDZsf3oJhY"
   },
   {
     "name": "Richmond Funeral Home Cremation & Reception Centre",
@@ -1859,28 +1606,6 @@
     "place_id": "ChIJNY1e6E5xhlQRNrI40rwH-1U"
   },
   {
-    "name": "Memorial Society of British Columbia",
-    "city": "Vancouver",
-    "state": "British Columbia",
-    "address": "949 W 49th Ave, Vancouver, BC V5Z 2T1",
-    "phone": "+1 604-733-7705",
-    "website": "https://memorialsocietybc.org/",
-    "rating": 4.0,
-    "reviews": 0,
-    "place_id": "ChIJPxGZOt1zhlQRK9s2WjOXskU"
-  },
-  {
-    "name": "Canadian Memorial United Church",
-    "city": "Vancouver",
-    "state": "British Columbia",
-    "address": "1825 W 16th Ave, Vancouver, BC V6J 2M3",
-    "phone": "+1 604-731-3101",
-    "website": "https://www.canadianmemorial.org/",
-    "rating": 4.6,
-    "reviews": 92,
-    "place_id": "ChIJ0zzPfLxzhlQRGo6-GyqAzcQ"
-  },
-  {
     "name": "Simpler Cremations",
     "city": "West Vancouver",
     "state": "British Columbia",
@@ -1925,61 +1650,6 @@
     "place_id": "ChIJI3Hcu9vhhVQRIPQzgVdxX1Q"
   },
   {
-    "name": "Yeartown Monument",
-    "city": "Richmond",
-    "state": "British Columbia",
-    "address": "5751 Cedarbridge Way Unit 135, Richmond, BC V6X 2A8",
-    "phone": "+1 604-270-1219",
-    "website": "http://yeartownmonument.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJZ5a-PrgLhlQRDXngDFerjtg"
-  },
-  {
-    "name": "St. Peter's Roman Catholic Cemetery",
-    "city": "New Westminster",
-    "state": "British Columbia",
-    "address": "150 Richmond St, New Westminster, BC V3L 4E4",
-    "phone": "+1 604-531-2141",
-    "website": "https://stpeterscemetery.ca/",
-    "rating": 4.7,
-    "reviews": 6,
-    "place_id": "ChIJaTJNb_x3hlQRYbrEczPeFZM"
-  },
-  {
-    "name": "Century Monuments Inc",
-    "city": "North Vancouver",
-    "state": "British Columbia",
-    "address": "281 Lynn Ave, North Vancouver, BC V7J 2C3",
-    "phone": "+1 778-340-5025",
-    "website": "http://www.centurymonuments.com/",
-    "rating": 4.0,
-    "reviews": 20,
-    "place_id": "ChIJfy4lK4twhlQR3FhpxkITRaM"
-  },
-  {
-    "name": "Raincoast Memorials",
-    "city": "Vancouver",
-    "state": "British Columbia",
-    "address": "618 E Kent Avenue S #116, Vancouver, BC V5X 0B2",
-    "phone": "+1 604-323-9979",
-    "website": "http://www.raincoastmemorials.com/",
-    "rating": 4.9,
-    "reviews": 21,
-    "place_id": "ChIJp9bVK7jEhVQRol5eco6ed60"
-  },
-  {
-    "name": "Capilano View Cemetery | West Vancouver",
-    "city": "West Vancouver",
-    "state": "British Columbia",
-    "address": "1490 3rd St, West Vancouver, BC V7T 1L5",
-    "phone": "+1 604-925-7007",
-    "website": "https://westvancouver.ca/services/cemetery",
-    "rating": 4.3,
-    "reviews": 12,
-    "place_id": "ChIJ8Sk9yC1uhlQRN9kTN659NRI"
-  },
-  {
     "name": "Canadian Memorial Centre for Peace",
     "city": "Vancouver",
     "state": "British Columbia",
@@ -2011,17 +1681,6 @@
     "rating": 5.0,
     "reviews": 85,
     "place_id": "ChIJQ1VVuSzOhVQRb7SgHHhCIu0"
-  },
-  {
-    "name": "Bakerview Memorial Cemetery",
-    "city": "Langley Twp",
-    "state": "British Columbia",
-    "address": "920 272 St, Langley Twp, BC V4W 2P8",
-    "phone": "+1 604-670-2616",
-    "website": "http://www.bakerviewmemorial.ca/%3Futm_campaign%3Dgmb",
-    "rating": 5.0,
-    "reviews": 34,
-    "place_id": "ChIJ6WXN7DjJhVQRj6HXGJFdQbc"
   },
   {
     "name": "La Prairie's Alternate Funeral Services",
@@ -2145,17 +1804,6 @@
     "place_id": "ChIJRbstOSOvYlQRlivfpafCYlc"
   },
   {
-    "name": "Cedar Valley Memorial Gardens",
-    "city": "Nanaimo",
-    "state": "British Columbia",
-    "address": "2347 Cedar Rd, Nanaimo, BC V9X 1J7",
-    "phone": "+1 250-722-2244",
-    "website": "https://www.arbormemorial.ca/en/cedarvalley.html%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3D0661_cedar-valley_google-my-business",
-    "rating": 4.9,
-    "reviews": 28,
-    "place_id": "ChIJ9QfM1filiFQR3BU_Y-UuBAg"
-  },
-  {
     "name": "Chapel of Memories Funeral Directors",
     "city": "Port Alberni",
     "state": "British Columbia",
@@ -2176,39 +1824,6 @@
     "rating": 4.6,
     "reviews": 11,
     "place_id": "ChIJb1SVIR33iFQR8nGvTHQEFF8"
-  },
-  {
-    "name": "Mountain View Cemetery - City of Vancouver",
-    "city": "Vancouver",
-    "state": "British Columbia",
-    "address": "5455 Fraser St, Vancouver, BC V5W 2Z3",
-    "phone": "+1 604-325-2646",
-    "website": "http://vancouver.ca/mountainview",
-    "rating": 4.4,
-    "reviews": 102,
-    "place_id": "ChIJkb0Pcg50hlQRIr-K-VlhenU"
-  },
-  {
-    "name": "Chown Memorial & Chinese United Church",
-    "city": "Vancouver",
-    "state": "British Columbia",
-    "address": "3519 Cambie St., Vancouver, BC V5Z 2W9",
-    "phone": "+1 604-876-7104",
-    "website": "https://www.cmcuc.com/",
-    "rating": 4.5,
-    "reviews": 10,
-    "place_id": "ChIJ_-I_iu5zhlQRRfsfAFb8sf4"
-  },
-  {
-    "name": "Gateway Pet Memorial",
-    "city": "Victoria",
-    "state": "British Columbia",
-    "address": "587A Bay St, Victoria, BC V8T 1P5",
-    "phone": "+1 250-590-0995",
-    "website": "http://gatewaypetmemorial.com/",
-    "rating": 4.7,
-    "reviews": 43,
-    "place_id": "ChIJg2pxdn5zj1QReHdg8QNO9b0"
   },
   {
     "name": "Stubberfield Funeral Home Ltd",
@@ -2233,17 +1848,6 @@
     "place_id": "ChIJMwPx6-6ZdFQRGM8_RibKtUs"
   },
   {
-    "name": "Prince Rupert Cemetery",
-    "city": "Prince Rupert",
-    "state": "British Columbia",
-    "address": "Fairview Ave, Prince Rupert, BC V8J 4B1",
-    "phone": "+1 250-624-6031",
-    "website": "https://cemeterylink.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJb0xNnP7UclQRB2Pol3iHBrA"
-  },
-  {
     "name": "Hayward's Funeral",
     "city": "Salt Spring Island",
     "state": "British Columbia",
@@ -2253,17 +1857,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJN7d6Gj9Xj1QRhqTKryRJSMQ"
-  },
-  {
-    "name": "Gateway Pet Memorial",
-    "city": "Surrey",
-    "state": "British Columbia",
-    "address": "9346 193 St, Surrey, BC V4N 4E8",
-    "phone": "+1 604-924-1160",
-    "website": "http://gatewaypetmemorial.com/",
-    "rating": 4.7,
-    "reviews": 85,
-    "place_id": "ChIJ0UK6OLfKhVQRWCGrIojr-jU"
   },
   {
     "name": "MFAS - MUSLIM FUNERAL AID SERVICES",
@@ -2277,39 +1870,6 @@
     "place_id": "ChIJfeDWQcjXhVQR8QufPEQU0DI"
   },
   {
-    "name": "Schara Tzedeck Cemetery Board",
-    "city": "Surrey",
-    "state": "British Columbia",
-    "address": "16656 60 Ave, Surrey, BC V3S 3V4",
-    "phone": "+1 604-733-2277",
-    "website": "https://www.cemeteryboard.com/",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJPbpHeJrahVQR_Vrq4EjgZc8"
-  },
-  {
-    "name": "Surrey Centre Cemetery",
-    "city": "Surrey",
-    "state": "British Columbia",
-    "address": "16670 60 Ave, Surrey, BC V3S 1S9",
-    "phone": "+1 604-598-5770",
-    "website": "https://www.surrey.ca/services-payments/cemeteries/cemeteries-in-surrey",
-    "rating": 4.1,
-    "reviews": 12,
-    "place_id": "ChIJwdPNTJfahVQRYr2jz5WBt4Q"
-  },
-  {
-    "name": "JB Newall Memorials Ltd.",
-    "city": "Vancouver",
-    "state": "British Columbia",
-    "address": "5096 Fraser St, Vancouver, BC V5W 2Y8",
-    "phone": "+1 604-327-1312",
-    "website": "https://www.jbnewall.com/",
-    "rating": 3.6,
-    "reviews": 14,
-    "place_id": "ChIJ0QLTug90hlQRVNbQlVmJCKU"
-  },
-  {
     "name": "100 Mile Funeral Service",
     "city": "100 Mile House",
     "state": "British Columbia",
@@ -2319,16 +1879,5 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJfYX15wJsgFMRA8KM8MDsbIE"
-  },
-  {
-    "name": "Harrison Memorial Hall",
-    "city": "Harrison Hot Springs",
-    "state": "British Columbia",
-    "address": "290 Esplanade Ave, Harrison Hot Springs, BC V0M 1K0",
-    "phone": "+1 604-796-2171",
-    "website": "http://www.harrisonhotsprings.ca/",
-    "rating": 4.5,
-    "reviews": 200,
-    "place_id": "ChIJ5SBa8YURhFQRCngI6eTwTY0"
   }
 ]

@@ -308,17 +308,6 @@
     "place_id": "ChIJN31vT49RQ1MRr7UpVk6_6UU"
   },
   {
-    "name": "406 Pet Crematory",
-    "city": "Helena",
-    "state": "Montana",
-    "address": "2807 Bozeman Ave, Helena, MT 59601",
-    "phone": "+1 406-582-0705",
-    "website": "https://www.406petcrematory.com/",
-    "rating": 4.8,
-    "reviews": 33,
-    "place_id": "ChIJVVVFRbZVQ1MRLTWKgbO5lyk"
-  },
-  {
     "name": "Stevenson & Sons Funeral Homes",
     "city": "Broadus",
     "state": "Montana",
@@ -372,17 +361,6 @@
     "rating": 4.0,
     "reviews": 8,
     "place_id": "ChIJ1Y85iDcnJVMR-S4Hsx7G43k"
-  },
-  {
-    "name": "Glendive Monument & Granite",
-    "city": "Glendive",
-    "state": "Montana",
-    "address": "221 N Meade Ave, Glendive, MT 59330",
-    "phone": "+1 406-377-2622",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJkQQmiDcnJVMRjUI_qAYS1F8"
   },
   {
     "name": "Stevenson Funeral Home",
@@ -594,17 +572,6 @@
     "place_id": "ChIJHy7ngs_dN1MRC_Hwzg5sYBc"
   },
   {
-    "name": "Clayton-Stevenson Memorial",
-    "city": "Wolf Point",
-    "state": "Montana",
-    "address": "102 Custer St, Wolf Point, MT 59201",
-    "phone": "+1 406-653-2600",
-    "website": "https://claytonstevensonchapel.com/wolf-point/",
-    "rating": 4.8,
-    "reviews": 5,
-    "place_id": "ChIJ201SgVLMPFMRIiSYJKtQmsw"
-  },
-  {
     "name": "Smith Funeral Chapels",
     "city": "Columbus",
     "state": "Montana",
@@ -814,17 +781,6 @@
     "place_id": "ChIJu3pO3RWXIlMReUZJYipFofM"
   },
   {
-    "name": "Hillview Cemetery",
-    "city": "Hinsdale",
-    "state": "Montana",
-    "address": "69 S Bench Rd, Hinsdale, MT 59241",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqpru_PVMRrKug6sEjVeY"
-  },
-  {
     "name": "Sunset Hills Funeral Homes",
     "city": "Plains",
     "state": "Montana",
@@ -845,28 +801,6 @@
     "rating": 4.7,
     "reviews": 52,
     "place_id": "ChIJo--KIZE3QlMRYxAXLfhOE7A"
-  },
-  {
-    "name": "Sheridan Memorial Hospital Association",
-    "city": "Plentywood",
-    "state": "Montana",
-    "address": "440 W Laurel Ave, Plentywood, MT 59254",
-    "phone": "+1 406-765-3700",
-    "website": "http://www.sheridanmemorial.net/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJ-fMwUUQVIlMRLfndc9S28ss"
-  },
-  {
-    "name": "Daniels Memorial Hospital",
-    "city": "Scobey",
-    "state": "Montana",
-    "address": "105 5th Ave, Scobey, MT 59263",
-    "phone": "+1 406-487-2296",
-    "website": "http://danielsmemorialhealthcare.org/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJwVUmqReXIlMRRSyLp_c2f_0"
   },
   {
     "name": "Garden City Funeral Home",
@@ -900,17 +834,6 @@
     "rating": 5.0,
     "reviews": 7,
     "place_id": "ChIJaSZHZPzNXVMRMfriyaf6Q90"
-  },
-  {
-    "name": "Five Valleys Memorial Society",
-    "city": "Missoula",
-    "state": "Montana",
-    "address": "1730 Josephine Ave, Missoula, MT 59808",
-    "phone": "+1 406-728-2648",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJR9DQBtfRXVMRhKSxYSb0B8Q"
   },
   {
     "name": "Daly-Leach Chapel",
@@ -1056,17 +979,6 @@
     "place_id": "ChIJv8Mqj0KOSFMRV4b16_bNeEk"
   },
   {
-    "name": "Faith Chapel",
-    "city": "Seeley Lake",
-    "state": "Montana",
-    "address": "3260 MT-83, Seeley Lake, MT 59868",
-    "phone": "+1 406-677-2220",
-    "website": "http://www.faithchapelseeleylake.org/",
-    "rating": 5.0,
-    "reviews": 10,
-    "place_id": "ChIJAQCwV6ELXVMRDM09pVgytoM"
-  },
-  {
     "name": "O'Connor Funeral Home & Crematory",
     "city": "Great Falls",
     "state": "Montana",
@@ -1131,17 +1043,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJD80-8WezalMRNBgoLA8I90o"
-  },
-  {
-    "name": "BK Laser Designs Monument",
-    "city": "Reed Point",
-    "state": "Montana",
-    "address": "206 Central Ave, Reed Point, MT 59069",
-    "phone": "+1 406-326-2357",
-    "website": "https://www.bklaserdesigns.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJ9ynrhO1VT1MRfTepLunN7bI"
   },
   {
     "name": "Holland & Bonine Funeral Home",
@@ -1243,61 +1144,6 @@
     "place_id": "ChIJR0BePADBWlMRZTgYbeZK23k"
   },
   {
-    "name": "Lodge Grass Cemetery",
-    "city": "Lodge Grass",
-    "state": "Montana",
-    "address": "Lodge Grass, MT 59050",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJJ7AUTQUmNlMRmwzESCDmKLE"
-  },
-  {
-    "name": "406 Pet Crematory",
-    "city": "Bozeman",
-    "state": "Montana",
-    "address": "81590 Gallatin Rd, Bozeman, MT 59718",
-    "phone": "+1 406-582-0705",
-    "website": "http://www.406petcrematory.com/",
-    "rating": 4.9,
-    "reviews": 35,
-    "place_id": "ChIJ7XBS3_FNRVMRPZDLAAIWA98"
-  },
-  {
-    "name": "Goose Ridge Monuments",
-    "city": "Bozeman",
-    "state": "Montana",
-    "address": "2212 Lea Ave, Bozeman, MT 59715",
-    "phone": "+1 406-580-9765",
-    "website": "http://www.gooseridgemonuments.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJsRz3uWFERVMRuLM-VvMUO9o"
-  },
-  {
-    "name": "Meadowview Cemetery",
-    "city": "Manhattan",
-    "state": "Montana",
-    "address": "7101 Meadow View Rd, Manhattan, MT 59741",
-    "phone": "",
-    "website": "https://sites.google.com/view/meadowviewmt/home",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAADTYxRVMR8kZr7kd4Ryo"
-  },
-  {
-    "name": "Pompeys Pillar National Monument",
-    "city": "Pompeys Pillar",
-    "state": "Montana",
-    "address": "3039 Hwy 312, Pompeys Pillar, MT 59064",
-    "phone": "+1 406-875-2400",
-    "website": "https://www.blm.gov/visit/pompeys-pillar-national-monument",
-    "rating": 4.7,
-    "reviews": 585,
-    "place_id": "ChIJV_9NS7YASFMRQxb5-YQeCOo"
-  },
-  {
     "name": "College Homes Funeral Center",
     "city": "Browning",
     "state": "Montana",
@@ -1329,17 +1175,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJ_ShLg02dWlMRISEO1Asu30M"
-  },
-  {
-    "name": "Wing Cemetery",
-    "city": "Hogeland",
-    "state": "Montana",
-    "address": "1850 Hawk Rd, Hogeland, MT 59529",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____So2XFVMRIe7R7liIQ_0"
   },
   {
     "name": "Montana Funeral Directors Association",
@@ -1375,28 +1210,6 @@
     "place_id": "ChIJudWJwAP_TlMR_rllHRgH1J0"
   },
   {
-    "name": "Montana State Veterans Cemetery - Fort Harrison",
-    "city": "FORT HARRISON",
-    "state": "Montana",
-    "address": "3550 Heroes Rd, FORT HARRISON, MT 59636",
-    "phone": "+1 406-324-4793",
-    "website": "https://dma.mt.gov/MVAD/MSVC",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJmV1MWk2rXFMRdH4GCUMWcIM"
-  },
-  {
-    "name": "Dearborn Cemetery",
-    "city": "Wolf Creek",
-    "state": "Montana",
-    "address": "5400 State Hwy 434, Wolf Creek, MT 59648",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJVVVVcH8nQ1MRQ1e8t1MjPzQ"
-  },
-  {
     "name": "Hungry Horse Chapel",
     "city": "Hungry Horse",
     "state": "Montana",
@@ -1406,17 +1219,6 @@
     "rating": 4.8,
     "reviews": 18,
     "place_id": "ChIJRSv6HRE_ZlMRKGc0cTZr448"
-  },
-  {
-    "name": "Glacier Memorial Gardens",
-    "city": "Kalispell",
-    "state": "Montana",
-    "address": "2659 US-93, Kalispell, MT 59901",
-    "phone": "+1 406-752-2832",
-    "website": "https://www.glaciermemorial.com/",
-    "rating": 4.3,
-    "reviews": 6,
-    "place_id": "ChIJr7KROFhaZlMRZIb1-nz-nUo"
   },
   {
     "name": "Lakeside Community Chapel",
@@ -1430,39 +1232,6 @@
     "place_id": "ChIJ-0UDhKSrZ1MR5GxuFZNaMIA"
   },
   {
-    "name": "Mountain View Pet Crematory",
-    "city": "Kalispell",
-    "state": "Montana",
-    "address": "3247 U.S. 93 S, Kalispell, MT 59901",
-    "phone": "+1 406-752-2175",
-    "website": "http://www.mountainviewpetcrematory.net/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJjy2mnSFRZlMRlaNGExWuzvQ"
-  },
-  {
-    "name": "Glacier Monuments, Inc.",
-    "city": "Kalispell",
-    "state": "Montana",
-    "address": "248 2nd Ave W, Kalispell, MT 59901",
-    "phone": "+1 406-257-9371",
-    "website": "http://www.glaciermonuments.com/",
-    "rating": 3.8,
-    "reviews": 14,
-    "place_id": "ChIJV6J3-MBQZlMRgj2fd9NoPyA"
-  },
-  {
-    "name": "Boothill Cemetery",
-    "city": "Powderville",
-    "state": "Montana",
-    "address": "Powderville, MT 59345",
-    "phone": "",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 1,
-    "place_id": "ChIJq6oaSUeqMVMRM7Sp2NMFOB0"
-  },
-  {
     "name": "Brothers Crematory",
     "city": "Missoula",
     "state": "Montana",
@@ -1474,83 +1243,6 @@
     "place_id": "ChIJRV-9sNjNXVMRebiHuRWDHnw"
   },
   {
-    "name": "Brothers Pet Crematory",
-    "city": "Hamilton",
-    "state": "Montana",
-    "address": "1206 S 2nd St, Hamilton, MT 59840",
-    "phone": "+1 406-363-1111",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ9SU8SfG3XlMRgKFHeRKcoKA"
-  },
-  {
-    "name": "Grantsdale Cemetery",
-    "city": "Hamilton",
-    "state": "Montana",
-    "address": "Hamilton, MT 59840",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____gtO1XlMRXg2NkicmEEk"
-  },
-  {
-    "name": "Garden City Monument Services",
-    "city": "Missoula",
-    "state": "Montana",
-    "address": "1035 Ronan St, Missoula, MT 59801",
-    "phone": "+1 406-542-1344",
-    "website": "http://www.gcmonument.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJnQb_Qd3NXVMRYxPhTTGFy98"
-  },
-  {
-    "name": "Noxon Cemetery",
-    "city": "Noxon",
-    "state": "Montana",
-    "address": "Noxon, MT 59853",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____sMU-YVMR7tS__euM4v0"
-  },
-  {
-    "name": "Boothill Cemetery",
-    "city": "Virginia City",
-    "state": "Montana",
-    "address": "Virginia City, MT 59755",
-    "phone": "",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 6,
-    "place_id": "ChIJG88aJIp_UFMRJcgEPX6xnBQ"
-  },
-  {
-    "name": "Fir Ridge Cemetery",
-    "city": "West Yellowstone",
-    "state": "Montana",
-    "address": "West Yellowstone, MT 59758",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJAQAA32PKUVMRzGnxIMUbXwc"
-  },
-  {
-    "name": "East Glacier Park Cemetery",
-    "city": "East Glacier Park",
-    "state": "Montana",
-    "address": "East Glacier Park, MT 59434",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVWVFAuSaFMRLg275cTVmD0"
-  },
-  {
     "name": "Soldiers Chapel",
     "city": "Gallatin Gateway",
     "state": "Montana",
@@ -1560,39 +1252,6 @@
     "rating": 4.7,
     "reviews": 40,
     "place_id": "ChIJkY7zPacaUFMRlukba1um4EQ"
-  },
-  {
-    "name": "Soldiers Chapel Cemetery",
-    "city": "Gallatin Gateway",
-    "state": "Montana",
-    "address": "47905 Gallatin Rd, Gallatin Gateway, MT 59730",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVV1AkQUFMR1TBHQXBA0oA"
-  },
-  {
-    "name": "Gallatin Gateway Cemetery",
-    "city": "Bozeman",
-    "state": "Montana",
-    "address": "Bozeman, MT 59718",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAze9NRVMR6N_uLOicO2s"
-  },
-  {
-    "name": "At Home On the Range Pet Crematory & Cemetery",
-    "city": "Manhattan",
-    "state": "Montana",
-    "address": "8400 Amsterdam Rd, Manhattan, MT 59741",
-    "phone": "+1 406-282-7378",
-    "website": "http://www.athomeontherange.net/",
-    "rating": 5.0,
-    "reviews": 21,
-    "place_id": "ChIJ9y9Jwwg1RVMR7ju84aX-QbQ"
   },
   {
     "name": "Fulkerson Funeral Home of Plentywood",
@@ -1626,17 +1285,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJ5R_6zZxxJFMRJWkDqbILRx8"
-  },
-  {
-    "name": "Glendive Monument & Granite",
-    "city": "Glendive",
-    "state": "Montana",
-    "address": "221 N Meade Ave, Glendive, MT 59330",
-    "phone": "+1 406-377-2622",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJkQQmiDcnJVMRjUI_qAYS1F8"
   },
   {
     "name": "Silha Funeral Homes",
@@ -1903,28 +1551,6 @@
     "place_id": "ChIJQdyw5Hx7SFMR5Gglc4-8Ocg"
   },
   {
-    "name": "Medallion Vault & Casket",
-    "city": "Billings",
-    "state": "Montana",
-    "address": "1240 Weil St, Billings, MT 59101",
-    "phone": "+1 406-652-6605",
-    "website": "https://medallioncasket.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJjfyErGpjSFMRl33Lnt312zU"
-  },
-  {
-    "name": "Billings Monument Co",
-    "city": "Billings",
-    "state": "Montana",
-    "address": "3823 Montana Ave, Billings, MT 59101",
-    "phone": "+1 406-245-3391",
-    "website": "https://www.billingsmonument.net/",
-    "rating": 3.0,
-    "reviews": 12,
-    "place_id": "ChIJDQ-pB017SFMR3WmIk1ZMkQ8"
-  },
-  {
     "name": "Stevenson & Sons Funeral Homes",
     "city": "Broadus",
     "state": "Montana",
@@ -1945,17 +1571,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJU1SytxoqT1MRnq4-vxVOMkQ"
-  },
-  {
-    "name": "Yellowstone Valley Memorial Park",
-    "city": "Billings",
-    "state": "Montana",
-    "address": "3605 Grand Ave, Billings, MT 59102",
-    "phone": "+1 406-656-2088",
-    "website": "https://www.yvmp.info/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJJzK20xx9SFMRBx5_qjon6-E"
   },
   {
     "name": "Stevenson Funeral Home",

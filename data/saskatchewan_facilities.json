@@ -429,17 +429,6 @@
     "place_id": "ChIJIQHTw0keHVMRIQf7rUFk9bg"
   },
   {
-    "name": "Windsor Chapel",
-    "city": "Saskatoon",
-    "state": "Saskatchewan",
-    "address": "704 Windsor St, Saskatoon, SK S7K 0Y9",
-    "phone": "+1 306-664-9336",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 18,
-    "place_id": "ChIJVS3sWOv2BFMRdmXxxkADPqk"
-  },
-  {
     "name": "Barron's Funeral Chapel & Crematorium",
     "city": "Tisdale",
     "state": "Saskatchewan",
@@ -715,17 +704,6 @@
     "place_id": "ChIJkbwsxIV6AVMRmA5BSfifABQ"
   },
   {
-    "name": "Prince Albert Memorial Gardens",
-    "city": "Prince Albert",
-    "state": "Saskatchewan",
-    "address": "RR 2 Stn Mpp Site 4 Comp. 94, Prince Albert, SK S6V 5P9",
-    "phone": "+1 306-764-4824",
-    "website": "https://www.arbormemorial.ca/en/princealbert.html%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3D0411_prince-albert_google-my-business",
-    "rating": 4.8,
-    "reviews": 10,
-    "place_id": "ChIJ-1ohriN7AVMRNdJ1tdSyj1o"
-  },
-  {
     "name": "Prairie Memorial Crematorium Services",
     "city": "Moose Jaw",
     "state": "Saskatchewan",
@@ -999,28 +977,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJk__EDFPTA1MRZe41tQb5bfM"
-  },
-  {
-    "name": "Frontier Monuments",
-    "city": "Regina",
-    "state": "Saskatchewan",
-    "address": "234 11 Ave E Unit 6, Regina, SK S4N 6G8",
-    "phone": "+1 306-580-3977",
-    "website": "https://www.frontiermonuments.com/",
-    "rating": 5.0,
-    "reviews": 31,
-    "place_id": "ChIJYRd-w52gHlMRYFQvK7xlrr0"
-  },
-  {
-    "name": "Imperial Casket (1984) Ltd",
-    "city": "Regina",
-    "state": "Saskatchewan",
-    "address": "615 Park St, Regina, SK S4N 5B2",
-    "phone": "+1 306-352-9555",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVVQwfHFMR1n6F5LXUm30"
   },
   {
     "name": "Outlook Funeral Chapel",

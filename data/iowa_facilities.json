@@ -781,17 +781,6 @@
     "place_id": "ChIJj95-xfYxjYcRNnXZvoYCuHs"
   },
   {
-    "name": "Welsh Pioneer Cemetery",
-    "city": "Linn Grove",
-    "state": "Iowa",
-    "address": "1727 500th St, Linn Grove, IA 51033",
-    "phone": "",
-    "website": "https://iagenweb.org/clay/cem/cemwelshpioneer.html",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVy-sCgAljYcR0nQQzh83IZU"
-  },
-  {
     "name": "Jensen Funeral Home",
     "city": "Correctionville",
     "state": "Iowa",
@@ -922,17 +911,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ0fSqqAzzjYcRkSV_l69w4F8"
-  },
-  {
-    "name": "Larkin Chapel",
-    "city": "Moville",
-    "state": "Iowa",
-    "address": "429 South St, Moville, IA 51039",
-    "phone": "+1 712-239-9918",
-    "website": "http://www.christysmith.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJOUohB0vzjYcRIsPtGBY4lr8"
   },
   {
     "name": "Goslar Funeral Home and Monuments",
@@ -1210,28 +1188,6 @@
     "place_id": "ChIJx4S9si3E8ocRf5_FVlxGiLY"
   },
   {
-    "name": "McQueen Monument",
-    "city": "Pierson",
-    "state": "Iowa",
-    "address": "21 Elm St, Pierson, IA 51048",
-    "phone": "+1 712-375-5414",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJF1IPSTuFjYcRsICMEm0p4Wc"
-  },
-  {
-    "name": "Laven's N.W. Monuments Inc",
-    "city": "Storm Lake",
-    "state": "Iowa",
-    "address": "1701 E Lakeshore Dr, Storm Lake, IA 50588",
-    "phone": "+1 712-732-1886",
-    "website": "https://lavensmonuments.com/",
-    "rating": 3.0,
-    "reviews": 5,
-    "place_id": "ChIJDeimHJgSjYcROyEHDN5blBQ"
-  },
-  {
     "name": "Greenwood-Schubert Funeral Home",
     "city": "Cherokee",
     "state": "Iowa",
@@ -1362,17 +1318,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJi-80sTSVkocRBv4z7txmx3s"
-  },
-  {
-    "name": "Welte Vault Co.",
-    "city": "Danbury",
-    "state": "Iowa",
-    "address": "102 IA-175, Danbury, IA 51019",
-    "phone": "+1 712-883-2256",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJXb-VlBiIkocRfAaHrqrikqk"
   },
   {
     "name": "Christy-Smith Funeral Homes - Morningside Chapel",
@@ -1881,17 +1826,6 @@
     "place_id": "ChIJVdbhcSp38IcRT7aenklGXwI"
   },
   {
-    "name": "Hugeback-Johnson Monument Company",
-    "city": "New Hampton",
-    "state": "Iowa",
-    "address": "13 N Walnut Ave, New Hampton, IA 50659",
-    "phone": "+1 641-394-4334",
-    "website": "http://hugebackfuneralhome.com/",
-    "rating": 4.7,
-    "reviews": 27,
-    "place_id": "ChIJQ-GDpe6F-ocRF2SP1M9BEak"
-  },
-  {
     "name": "Schmelzer Funeral Home",
     "city": "Lime Springs",
     "state": "Iowa",
@@ -2088,17 +2022,6 @@
     "rating": 4.0,
     "reviews": 4,
     "place_id": "ChIJYy45xblo8ocRrg60yk1Pn_U"
-  },
-  {
-    "name": "Gerdes Schoon Memorial Community Center",
-    "city": "Clare",
-    "state": "Iowa",
-    "address": "511 E Front St, Clare, IA 50524",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJYYv5YwB98ocR4nhKTYF7Yxk"
   },
   {
     "name": "Oakcrest Funeral Services - Lu Verne",
@@ -2662,17 +2585,6 @@
     "place_id": "ChIJrwXp78FV7YcR2gINVmgV968"
   },
   {
-    "name": "Dakota City Memorial Park & Campground",
-    "city": "Humboldt",
-    "state": "Iowa",
-    "address": "811 1st Ave N, Humboldt, IA 50548",
-    "phone": "+1 515-332-3083",
-    "website": "http://www.dakotacityiowa.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJLQy7lyBp8ocRpjnqDIb8AmU"
-  },
-  {
     "name": "Linn's Funeral Home & Monument Sales",
     "city": "Iowa Falls",
     "state": "Iowa",
@@ -3168,17 +3080,6 @@
     "place_id": "ChIJkU0ENpcg7IcRiLzbOlTbirc"
   },
   {
-    "name": "Wilbert Vault-Des Moines",
-    "city": "Des Moines",
-    "state": "Iowa",
-    "address": "3420 SW 9th St, Des Moines, IA 50315",
-    "phone": "+1 515-244-7563",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ2WQNF4aY7ocRoOO8xr8gV8U"
-  },
-  {
     "name": "Ankeny Funeral Home & Crematory",
     "city": "Ankeny",
     "state": "Iowa",
@@ -3256,28 +3157,6 @@
     "place_id": "ChIJbXYh4H8j7IcRziZ_VbzEAP0"
   },
   {
-    "name": "Dyamond Memorial",
-    "city": "Ankeny",
-    "state": "Iowa",
-    "address": "121 SW 3rd St, Ankeny, IA 50023",
-    "phone": "+1 515-964-7543",
-    "website": "http://dyamondmemorial.com/",
-    "rating": 4.9,
-    "reviews": 34,
-    "place_id": "ChIJbx77qmyF7ocRCYj3JPoMst0"
-  },
-  {
-    "name": "Des Moines Wilbert Vault",
-    "city": "Des Moines",
-    "state": "Iowa",
-    "address": "3420 SW 9th St, Des Moines, IA 50315",
-    "phone": "+1 515-348-6533",
-    "website": "http://www.wilbert.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJ2WQNF4aY7ocR0EobdoMKrjs"
-  },
-  {
     "name": "Overton Funeral Home",
     "city": "Indianola",
     "state": "Iowa",
@@ -3287,39 +3166,6 @@
     "rating": 4.8,
     "reviews": 28,
     "place_id": "ChIJ_6Yl9juw7ocRQHOFQL13jlM"
-  },
-  {
-    "name": "McCall Monument",
-    "city": "Des Moines",
-    "state": "Iowa",
-    "address": "2025 E University Ave, Des Moines, IA 50317",
-    "phone": "+1 515-270-1917",
-    "website": "http://www.mccallmonument.com/",
-    "rating": 4.4,
-    "reviews": 10,
-    "place_id": "ChIJveVEAWKX7ocRWXWJA-x2Tjo"
-  },
-  {
-    "name": "Glendale Cemetery",
-    "city": "Des Moines",
-    "state": "Iowa",
-    "address": "4909 University Ave, Des Moines, IA 50311",
-    "phone": "+1 515-248-6320",
-    "website": "http://www.dmgov.org/Departments/Parks/Pages/cemeteries.aspx",
-    "rating": 4.5,
-    "reviews": 33,
-    "place_id": "ChIJCfk-7ZOe7ocReJ5-KneaXgE"
-  },
-  {
-    "name": "Pet Cremation Des Moines Funeral Home & Cremation Care",
-    "city": "West Des Moines",
-    "state": "Iowa",
-    "address": "1200 Valley W Dr #206-24, West Des Moines, IA 50266",
-    "phone": "+1 515-689-5522",
-    "website": "https://www.petcremationiowa.com/services/pricing",
-    "rating": 4.6,
-    "reviews": 19,
-    "place_id": "ChIJYyjOTIUg7IcRiLHhPneEFjM"
   },
   {
     "name": "Efuneral",
@@ -3366,17 +3212,6 @@
     "place_id": "ChIJEZpcXz-X7ocRgXYrQ2P_DjY"
   },
   {
-    "name": "Des Moines Winterset Memorials",
-    "city": "Des Moines",
-    "state": "Iowa",
-    "address": "4819 University Ave, Des Moines, IA 50311",
-    "phone": "+1 515-277-4433",
-    "website": "http://www.dmwmemorials.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Ddesmoines",
-    "rating": 4.7,
-    "reviews": 26,
-    "place_id": "ChIJu935veqe7ocRTv8HRmZ9nxY"
-  },
-  {
     "name": "Rasmusson-Ryan Funeral Home & Crematory",
     "city": "Nevada",
     "state": "Iowa",
@@ -3386,17 +3221,6 @@
     "rating": 4.8,
     "reviews": 13,
     "place_id": "ChIJfbci8Oln7ocRFdbuLtYZe2k"
-  },
-  {
-    "name": "Des Moines Masonic Cemetery",
-    "city": "Des Moines",
-    "state": "Iowa",
-    "address": "1550 48th St, Des Moines, IA 50311",
-    "phone": "+1 515-248-6320",
-    "website": "https://www.dsm.city/departments/parks_recreation/cemeteries/index.php",
-    "rating": 2.7,
-    "reviews": 6,
-    "place_id": "ChIJV1DOAZae7ocRr1ePFzMxNIY"
   },
   {
     "name": "Stevens Memorial Chapel",
@@ -3454,17 +3278,6 @@
     "place_id": "ChIJW_-5JITf7ocRtEVuuNM3a8g"
   },
   {
-    "name": "Luther Memorial Church",
-    "city": "Des Moines",
-    "state": "Iowa",
-    "address": "1201 Grandview Ave, Des Moines, IA 50316",
-    "phone": "+1 515-262-1392",
-    "website": "https://luthermemorialdsm.org/",
-    "rating": 4.9,
-    "reviews": 15,
-    "place_id": "ChIJ62qyd4uZ7ocRysAtR79yBqA"
-  },
-  {
     "name": "Pierschbacher Funeral Home",
     "city": "Chariton",
     "state": "Iowa",
@@ -3485,17 +3298,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ6TfeSg-e7ocRAruKF3ht4Bw"
-  },
-  {
-    "name": "Woodland Cemetery",
-    "city": "Des Moines",
-    "state": "Iowa",
-    "address": "2019 Woodland Ave, Des Moines, IA 50312",
-    "phone": "+1 515-283-4500",
-    "website": "http://www.dmgov.org/Departments/Parks/Pages/Cemeteries.aspx",
-    "rating": 4.5,
-    "reviews": 22,
-    "place_id": "ChIJu0UpeCSZ7ocRwXqsZta_Wrg"
   },
   {
     "name": "Ankeny Cremation & Funeral Care",
@@ -3586,39 +3388,6 @@
     "place_id": "ChIJLRwD_nlw7ocRlXolzdP-0MM"
   },
   {
-    "name": "Artco Casket Co",
-    "city": "Urbandale",
-    "state": "Iowa",
-    "address": "4281 109th St, Urbandale, IA 50322",
-    "phone": "+1 515-262-5334",
-    "website": "https://artcocasket.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJuXEs4jkn7IcRzim8JAcUYEU"
-  },
-  {
-    "name": "Williams Wilbert Vault",
-    "city": "Urbandale",
-    "state": "Iowa",
-    "address": "11324 NW Aurora Ave., Urbandale, IA 50322",
-    "phone": "+1 515-244-0110",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJmRhIRj0n7IcR1e6zovoNk4g"
-  },
-  {
-    "name": "Batesville Casket Co",
-    "city": "Urbandale",
-    "state": "Iowa",
-    "address": "4161 120th St, Urbandale, IA 50323",
-    "phone": "+1 515-270-1800",
-    "website": "https://www.batesville.com/",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJh0w6YCEn7IcRbDAPXGqVgwk"
-  },
-  {
     "name": "Iowa Cremation - Waukee",
     "city": "Waukee",
     "state": "Iowa",
@@ -3628,28 +3397,6 @@
     "rating": 3.0,
     "reviews": 2,
     "place_id": "ChIJ1yhmt44j7IcReyGM6VDd0M4"
-  },
-  {
-    "name": "Zenith Casket Co",
-    "city": "Waukee",
-    "state": "Iowa",
-    "address": "125 NE Venture Dr # N, Waukee, IA 50263",
-    "phone": "+1 515-987-9540",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJbXwalYEk7IcRkE1TDB67Z5w"
-  },
-  {
-    "name": "Watts Vault & Monument Co",
-    "city": "Des Moines",
-    "state": "Iowa",
-    "address": "4920 NE Hubbell Ave, Des Moines, IA 50317",
-    "phone": "+1 515-261-0825",
-    "website": "https://www.wattsvault.com/",
-    "rating": 4.5,
-    "reviews": 16,
-    "place_id": "ChIJNQSr6ECR7ocR8f5e7hw_k-s"
   },
   {
     "name": "Fredregill Funeral Home",
@@ -3705,17 +3452,6 @@
     "rating": 4.7,
     "reviews": 50,
     "place_id": "ChIJYdGkGzYI8YcRE7bx0mKe1S0"
-  },
-  {
-    "name": "Country Memorials",
-    "city": "Mason City",
-    "state": "Iowa",
-    "address": "19615 Spruce Ave, Mason City, IA 50401",
-    "phone": "+1 641-430-5456",
-    "website": "https://www.countrymemorialsia.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJk1xySlwB8YcRaW8DjHJ7H8E"
   },
   {
     "name": "Sietsema Funeral Home & Cremation Services",
@@ -4345,17 +4081,6 @@
     "place_id": "ChIJ626nd0gjk4cR9ns2QQnI1vg"
   },
   {
-    "name": "Kallin-Johnson Monument Company",
-    "city": "Fort Dodge",
-    "state": "Iowa",
-    "address": "1914 N 15th St, Fort Dodge, IA 50501",
-    "phone": "+1 515-576-7233",
-    "website": "http://www.kjgems.com/",
-    "rating": 4.0,
-    "reviews": 8,
-    "place_id": "ChIJdxrzaO528ocRP0zXIqTQoDY"
-  },
-  {
     "name": "Kramer-Morris Funeral Home",
     "city": "Holy Cross",
     "state": "Iowa",
@@ -4365,17 +4090,6 @@
     "rating": 3.3,
     "reviews": 4,
     "place_id": "ChIJy6CHYJGz_IcR_zc8zX_ijwA"
-  },
-  {
-    "name": "Ashes To Ashes Pet Cremation Service",
-    "city": "Pomeroy",
-    "state": "Iowa",
-    "address": "22331 590th St, Pomeroy, IA 50575",
-    "phone": "+1 712-358-2600",
-    "website": "https://www.iowapetcremation.com/",
-    "rating": 5.0,
-    "reviews": 28,
-    "place_id": "ChIJt_meV22X8ocRbQ3lEgM2kXs"
   },
   {
     "name": "Anderson Funeral Homes",
@@ -4466,17 +4180,6 @@
     "place_id": "ChIJz72GAsBV7YcReMJrxVKKkP0"
   },
   {
-    "name": "Williams Wilbert Vault",
-    "city": "Sioux Rapids",
-    "state": "Iowa",
-    "address": "208 1st St, Sioux Rapids, IA 50585",
-    "phone": "+1 712-283-2113",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJFwm5XPAxjYcRiCoqJHdj308"
-  },
-  {
     "name": "Kramer-Morris Funeral Home",
     "city": "Dyersville",
     "state": "Iowa",
@@ -4521,17 +4224,6 @@
     "place_id": "ChIJpVLnvTGQ64cRm0h4EeWQV7o"
   },
   {
-    "name": "Jefferson Monument Works",
-    "city": "Jefferson",
-    "state": "Iowa",
-    "address": "1016 E Lincoln Way, Jefferson, IA 50129",
-    "phone": "+1 515-386-2652",
-    "website": "https://jeffersonmonumentworks.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJG5N5Hban7YcRbwonuFwH6IM"
-  },
-  {
     "name": "Sinnott Funeral Home, formerly Robertson Jay Funeral Home",
     "city": "Ottumwa",
     "state": "Iowa",
@@ -4543,17 +4235,6 @@
     "place_id": "ChIJ3dYx-yUc5ocRvzMhePlsMNY"
   },
   {
-    "name": "Reiff Memorials",
-    "city": "Cascade",
-    "state": "Iowa",
-    "address": "205 Hayes St SW, Cascade, IA 52033",
-    "phone": "+1 563-852-3130",
-    "website": "http://www.reifffuneralhomeinc.com/",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJYRXoKZxD44cRbU3UhdXGQu4"
-  },
-  {
     "name": "Morris Funeral Home-Garnavillo",
     "city": "Garnavillo",
     "state": "Iowa",
@@ -4563,17 +4244,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJq_VIIDJh-4cRt0XsycqS5Rs"
-  },
-  {
-    "name": "Boyce Monumental Sales",
-    "city": "Carroll",
-    "state": "Iowa",
-    "address": "Carroll, IA 51401",
-    "phone": "+1 712-792-9383",
-    "website": "http://www.boycemonumental.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJIUgpKMQ57YcRVwMJDe4AOIs"
   },
   {
     "name": "Elliott Chapel",
@@ -4618,17 +4288,6 @@
     "rating": 2.7,
     "reviews": 3,
     "place_id": "ChIJV4NS6Rln5IcRS_6_fuKz5EQ"
-  },
-  {
-    "name": "Eagle Monument Company",
-    "city": "Eagle Grove",
-    "state": "Iowa",
-    "address": "1310 SW 1st St, Eagle Grove, IA 50533",
-    "phone": "+1 515-851-0061",
-    "website": "http://eaglemonumentcompany.com/",
-    "rating": 4.8,
-    "reviews": 11,
-    "place_id": "ChIJqV8ZqW0Q8ocRZdujnvwMpxM"
   },
   {
     "name": "Pearson Family Funeral Service & Cremation Center",
@@ -4783,17 +4442,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJ4_VSbhZS7ocRiDoAF58Aqrg"
-  },
-  {
-    "name": "Community Memorial Health Center",
-    "city": "Hartley",
-    "state": "Iowa",
-    "address": "231 N 8th Ave W, Hartley, IA 51346",
-    "phone": "+1 712-728-2428",
-    "website": "https://communitymemorialhc.com/",
-    "rating": 3.3,
-    "reviews": 0,
-    "place_id": "ChIJIVbg3eXljIcRutnX8ntYHuk"
   },
   {
     "name": "Law-Jones Funeral Home",
@@ -5027,28 +4675,6 @@
     "place_id": "ChIJ7Ypg-V--7IcRUyw3hZcJd-w"
   },
   {
-    "name": "Center At Ankeny Memorial",
-    "city": "Ankeny",
-    "state": "Iowa",
-    "address": "4208 N Ankeny Blvd, Ankeny, IA 50023",
-    "phone": "+1 515-963-0245",
-    "website": "http://www.memorialservicesofiowa.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJaeiBbJ-F7ocRyVCRfuxs1ew"
-  },
-  {
-    "name": "Wittenbeck Memorial Co",
-    "city": "Ankeny",
-    "state": "Iowa",
-    "address": "7242 NE 14th St, Ankeny, IA 50023",
-    "phone": "+1 515-289-2343",
-    "website": "https://www.wittenbeckmemorial.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJnXAWdria7ocRDckqPm4RMmI"
-  },
-  {
     "name": "Hockenberry Family Care Funeral Home",
     "city": "Atlantic",
     "state": "Iowa",
@@ -5102,17 +4728,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJJxWVKnL67IcRJq8dVh7y2CI"
-  },
-  {
-    "name": "Pet Cremation Iowa Funeral Home & Cremation Care",
-    "city": "Baxter",
-    "state": "Iowa",
-    "address": "107 E Fox Ave, Baxter, IA 50028",
-    "phone": "+1 515-494-5574",
-    "website": "http://www.petcremationiowa.com/",
-    "rating": 5.0,
-    "reviews": 14,
-    "place_id": "ChIJWWykFu_-7ocR9otuY8ku9kk"
   },
   {
     "name": "Ohde Funeral Home",
@@ -5179,17 +4794,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJg7OBJWn65YcRSUKjY6pZp9U"
-  },
-  {
-    "name": "Pet Cremation Iowa Funeral Home & Cremation Care",
-    "city": "Zearing",
-    "state": "Iowa",
-    "address": "310 N Center St, Zearing, IA 50278",
-    "phone": "+1 515-494-5574",
-    "website": "https://www.petcremationiowa.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJa1Y8M6dH7ocRhS6JBBozbCs"
   },
   {
     "name": "Holland-Coble Funeral Home",
@@ -5291,17 +4895,6 @@
     "place_id": "ChIJrWFp9-AD44cRQwKHKOSza0c"
   },
   {
-    "name": "Damon Adams Monument",
-    "city": "Iowa Falls",
-    "state": "Iowa",
-    "address": "25631 County Hwy D35, Iowa Falls, IA 50126",
-    "phone": "+1 641-648-9000",
-    "website": "http://www.damonadamsmonument.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJ0430IybY8YcRSTuYxY0FpaA"
-  },
-  {
     "name": "Coburn Funeral Homes",
     "city": "Prairie City",
     "state": "Iowa",
@@ -5311,17 +4904,6 @@
     "rating": 5.0,
     "reviews": 5,
     "place_id": "ChIJ54RoGUvm7ocRUb_dXmgl5H4"
-  },
-  {
-    "name": "Hastings Memorials",
-    "city": "Jefferson",
-    "state": "Iowa",
-    "address": "403 N Elm St, Jefferson, IA 50129",
-    "phone": "+1 515-386-8181",
-    "website": "https://www.hastingsfuneralhomes.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJhc6GjJWn7YcR-E9qJIlTN2I"
   },
   {
     "name": "Gilbert Funeral Homes",
@@ -5355,17 +4937,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJj93_RfbP7ocRiO_PUc3N1OI"
-  },
-  {
-    "name": "Cambridge Memorial Library",
-    "city": "Cambridge",
-    "state": "Iowa",
-    "address": "225 Water St, Cambridge, IA 50046",
-    "phone": "+1 515-220-4542",
-    "website": "http://www.cambridge.lib.ia.us/",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJWd6Tf09i7ocR3ij3b1WaHUE"
   },
   {
     "name": "Bybee & Davis Funeral Home",
@@ -5566,28 +5137,6 @@
     "place_id": "ChIJOXIuW0D35IcRwBdkwrZ-DTE"
   },
   {
-    "name": "Buena Vista Memorial Park Cemetery",
-    "city": "Storm Lake",
-    "state": "Iowa",
-    "address": "875 IA-7, Storm Lake, IA 50588",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJJyWvfQBFjYcR--5x8qKqAEg"
-  },
-  {
-    "name": "Artco Casket Co",
-    "city": "Dubuque",
-    "state": "Iowa",
-    "address": "2554 Rockdale Rd, Dubuque, IA 52003",
-    "phone": "+1 563-582-7255",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJq5p3tEwp44cRQBk41S_NKJM"
-  },
-  {
     "name": "Powell Funeral Home",
     "city": "North English",
     "state": "Iowa",
@@ -5608,17 +5157,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJe8qmLtbs44cRtEdbZd34gQg"
-  },
-  {
-    "name": "S & S Pet Cremation",
-    "city": "Peosta",
-    "state": "Iowa",
-    "address": "1st St, Peosta, IA 52068",
-    "phone": "+1 563-583-6891",
-    "website": "http://sandspetcremation.com/",
-    "rating": 5.0,
-    "reviews": 14,
-    "place_id": "ChIJ59KYswc044cR4zfBYXRNbkw"
   },
   {
     "name": "Behner Funeral Home & Crematory",
@@ -5696,17 +5234,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJdWoWcxdx44cRBMvLLPeHLfc"
-  },
-  {
-    "name": "Saint Donatus Pieta Chapel",
-    "city": "Bellevue",
-    "state": "Iowa",
-    "address": "Bellevue, IA 52031",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJacLS4pDZ4ocRhzstOhGxumo"
   },
   {
     "name": "Dawson Funeral Services",
@@ -5907,17 +5434,6 @@
     "place_id": "ChIJWT0CqpZe-ocRLVuiKio7tnk"
   },
   {
-    "name": "Decorah Memorial Company",
-    "city": "Decorah",
-    "state": "Iowa",
-    "address": "213 Washington St, Decorah, IA 52101",
-    "phone": "+1 563-382-2294",
-    "website": "https://decorahmemorial.com/",
-    "rating": 3.5,
-    "reviews": 0,
-    "place_id": "ChIJe4W8sJut-4cRkbHpbkXl_Aw"
-  },
-  {
     "name": "Riverside Cemetery & Chapel",
     "city": "Charles City",
     "state": "Iowa",
@@ -5940,17 +5456,6 @@
     "place_id": "ChIJIxGxLSKgjocRZpcj2a92NWc"
   },
   {
-    "name": "Veterans Memorial Hospital Community And Home Care",
-    "city": "Waukon",
-    "state": "Iowa",
-    "address": "40 1st St SE, Waukon, IA 52172",
-    "phone": "+1 563-568-5660",
-    "website": "https://www.veteransmemorialhospital.com/service/community-and-home-care/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJnZEQchqZ-4cRQmIZqswtyA8"
-  },
-  {
     "name": "Hugeback - Johnson Funeral Home & Crematory",
     "city": "Lawler",
     "state": "Iowa",
@@ -5971,28 +5476,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJxRVhbemF-ocRq07Y840HFEs"
-  },
-  {
-    "name": "Reicks Monument & Stone",
-    "city": "Lawler",
-    "state": "Iowa",
-    "address": "1575 Windsor Ave, Lawler, IA 52154",
-    "phone": "+1 563-569-8447",
-    "website": "https://reicksmonument.com/",
-    "rating": 5.0,
-    "reviews": 13,
-    "place_id": "ChIJzZLum6b1-ocR652ZGWQOBdE"
-  },
-  {
-    "name": "Lawler Area Veterans Monument",
-    "city": "Lawler",
-    "state": "Iowa",
-    "address": "Lawler, IA 52154",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJyT7zi62M-ocRBO_rLBxEpuE"
   },
   {
     "name": "Cranston Family Funeral Home",
@@ -6292,17 +5775,6 @@
     "place_id": "ChIJ1ycI1qH644cRESnM2uTZrbw"
   },
   {
-    "name": "Ottumwa Wilbert Vault Co",
-    "city": "Ottumwa",
-    "state": "Iowa",
-    "address": "401 S Forrest Ave, Ottumwa, IA 52501",
-    "phone": "+1 641-684-4558",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJPWz7-JUd5ocRVooly-VEsBM"
-  },
-  {
     "name": "Powell Funeral Homes",
     "city": "Keota",
     "state": "Iowa",
@@ -6314,28 +5786,6 @@
     "place_id": "ChIJWVbSut_Q5YcRZS6tpcC7uOo"
   },
   {
-    "name": "New Sweden Chapel",
-    "city": "Lockridge",
-    "state": "Iowa",
-    "address": "East of Fairfield off U.S. Route 34, Lockridge, IA 52635",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJCwQr7NiL5ocRIxrudI439VY"
-  },
-  {
-    "name": "Leyda, Burrus & Metz Monuments",
-    "city": "Burlington",
-    "state": "Iowa",
-    "address": "1500 Osborn St, Burlington, IA 52601",
-    "phone": "+1 319-752-4654",
-    "website": "http://lbmmonuments.com/",
-    "rating": 4.5,
-    "reviews": 18,
-    "place_id": "ChIJs0YiE6Mx4YcRqgU6NVX4SbI"
-  },
-  {
     "name": "Sinnott Funeral Home, Gilbert Chapel",
     "city": "Lovilia",
     "state": "Iowa",
@@ -6345,17 +5795,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJz6eCK0XO6IcRE9VE8krUEbE"
-  },
-  {
-    "name": "Sloan-Mohr Monument Co",
-    "city": "Sigourney",
-    "state": "Iowa",
-    "address": "411 W Jackson St, Sigourney, IA 52591",
-    "phone": "+1 641-622-3121",
-    "website": "https://www.sloanmohr.com/",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJE6xNd0zh5YcR9-UVq1zJjlk"
   },
   {
     "name": "La Porte City Funeral Home (Locke in LaPorte City)",
@@ -6378,17 +5817,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJWaqQae-ok4cRZx2K0Tmn8hI"
-  },
-  {
-    "name": "Iowa Memorial Granite Company - Burlington Office",
-    "city": "Burlington",
-    "state": "Iowa",
-    "address": "2115 N Roosevelt Ave, Burlington, IA 52601",
-    "phone": "+1 319-206-9393",
-    "website": "https://www.iowamemorialgranite.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJHxUhJYAz4YcRwcpmdS_FIi4"
   },
   {
     "name": "Anderson Funeral Homes",
@@ -6435,28 +5863,6 @@
     "place_id": "ChIJ-yfb-_uv64cRvAxYHqE26Ic"
   },
   {
-    "name": "Montrose Memorial Library",
-    "city": "Montrose",
-    "state": "Iowa",
-    "address": "200 Main St, Montrose, IA 52639",
-    "phone": "+1 319-463-5532",
-    "website": "https://www.montrose.lib.ia.us/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJ2597Xjok54cR8Z54P6ZWG8A"
-  },
-  {
-    "name": "Aspen Grove Cemetery Sales Office",
-    "city": "Burlington",
-    "state": "Iowa",
-    "address": "2043 Sunnyside Ave, Burlington, IA 52601",
-    "phone": "+1 319-752-3619",
-    "website": "http://www.aspengrovecemetery.com/",
-    "rating": 4.3,
-    "reviews": 18,
-    "place_id": "ChIJT2Ib0J4x4YcRbi8w2ydAToI"
-  },
-  {
     "name": "Lensing Funeral & Cremation Service",
     "city": "Coralville",
     "state": "Iowa",
@@ -6477,17 +5883,6 @@
     "rating": 4.8,
     "reviews": 32,
     "place_id": "ChIJrVx1JZ9N74cR257-5Qudmjk"
-  },
-  {
-    "name": "Salem Veteran's Memorial",
-    "city": "Salem",
-    "state": "Iowa",
-    "address": "100-198 E Oak St, Salem, IA 52649",
-    "phone": "",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJv95i4Zbu5ocRhWL2M-u2vns"
   },
   {
     "name": "Celebrate Life Iowa Cremation Services",
@@ -6523,39 +5918,6 @@
     "place_id": "ChIJL3eSXYGD74cR4dtKnBRc5Is"
   },
   {
-    "name": "Roy Dixon The Monument Artist",
-    "city": "Burlington",
-    "state": "Iowa",
-    "address": "1500 Osborn St, Burlington, IA 52601",
-    "phone": "+1 319-750-2667",
-    "website": "http://www.themonumentartist.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJud_TbKMx4YcRWy91rcjDaPs"
-  },
-  {
-    "name": "Whitney Monument Works - Mt. Pleasant",
-    "city": "Mt Pleasant",
-    "state": "Iowa",
-    "address": "212 N Main St, Mt Pleasant, IA 52641",
-    "phone": "+1 319-385-8421",
-    "website": "http://www.whitneymonument.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJyc70byKV5ocRz6pCWFfaRyI"
-  },
-  {
-    "name": "Whitney Monument Works",
-    "city": "Fairfield",
-    "state": "Iowa",
-    "address": "601 W Depot Ave, Fairfield, IA 52556",
-    "phone": "+1 641-472-4104",
-    "website": "https://whitneymonument.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJL1U78hJm5ocRFj8QBOxTaSQ"
-  },
-  {
     "name": "Burmeister Johannsen Funeral",
     "city": "Shelby",
     "state": "Iowa",
@@ -6576,50 +5938,6 @@
     "rating": 4.5,
     "reviews": 12,
     "place_id": "ChIJfwTChcBN74cRFMTdzkpUsiQ"
-  },
-  {
-    "name": "Elm Grove Cemetery",
-    "city": "Washington",
-    "state": "Iowa",
-    "address": "1101 S Ave E, Washington, IA 52353",
-    "phone": "+1 319-653-3927",
-    "website": "https://washingtoniowa.gov/city-government/cemetery/",
-    "rating": 4.3,
-    "reviews": 3,
-    "place_id": "ChIJXaNJKT8o5IcREI67cHGfcSs"
-  },
-  {
-    "name": "Fuller Monument",
-    "city": "Ottumwa",
-    "state": "Iowa",
-    "address": "708 Church St, Ottumwa, IA 52501",
-    "phone": "+1 641-682-2976",
-    "website": "https://www.fuller-monument.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJ40kLjH0e5ocRr3dIoUv3l_M"
-  },
-  {
-    "name": "Memorial Lawn Cemetery",
-    "city": "Ottumwa",
-    "state": "Iowa",
-    "address": "3002 N Ct St, Ottumwa, IA 52501",
-    "phone": "+1 641-682-3814",
-    "website": "https://memorialparkservices.com/",
-    "rating": 3.7,
-    "reviews": 22,
-    "place_id": "ChIJU1TFXPAc5ocR6ZTlQeBcCvc"
-  },
-  {
-    "name": "Batesville Casket Co",
-    "city": "Davenport",
-    "state": "Iowa",
-    "address": "5105 Tremont Ave Unit A, Davenport, IA 52807",
-    "phone": "+1 563-388-5102",
-    "website": "http://www.batesville.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJvUYx-6Y14ocR__3xmyUHea8"
   },
   {
     "name": "Snyder & Hollenbaugh Funeral & Cremation Services",
@@ -6644,17 +5962,6 @@
     "place_id": "ChIJgzZMAkTl44cRsbzjHkbHNBM"
   },
   {
-    "name": "Leyda, Burrus, & Metz Monuments Muscatine",
-    "city": "Muscatine",
-    "state": "Iowa",
-    "address": "1814 Lucas St, Muscatine, IA 52761",
-    "phone": "+1 563-272-0190",
-    "website": "https://www.lbmmonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJvwHxhwQv2SgRojqFBQ92h04"
-  },
-  {
     "name": "Simpson Memorial Home Inc",
     "city": "West Liberty",
     "state": "Iowa",
@@ -6664,17 +5971,6 @@
     "rating": 4.4,
     "reviews": 43,
     "place_id": "ChIJbXgKmSML5IcRaFMalygHPNw"
-  },
-  {
-    "name": "Iowa Memorial Granite Company",
-    "city": "Muscatine",
-    "state": "Iowa",
-    "address": "2016 Cedar Plaza Dr Ste 11, Muscatine, IA 52761",
-    "phone": "+1 563-263-5484",
-    "website": "http://www.iowamemorialgranite.com/",
-    "rating": 4.8,
-    "reviews": 25,
-    "place_id": "ChIJ55iXI7T644cRMSAaykCes-0"
   },
   {
     "name": "Stewart Baxter Funeral & Memorial Services",
@@ -6741,17 +6037,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJh1pTON1z74cRdUsWiGosh24"
-  },
-  {
-    "name": "Blue Grass Cemetery",
-    "city": "Blue Grass",
-    "state": "Iowa",
-    "address": "1025 Burnside Ln, Blue Grass, IA 52726",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJERsIBwDF44cR6Vq6YOJBMpk"
   },
   {
     "name": "Orr's Mortuary",
@@ -6930,50 +6215,6 @@
     "place_id": "ChIJSSR7JKK_84cRg4vbnuRQnuA"
   },
   {
-    "name": "Visitation Cemetery",
-    "city": "Stacyville",
-    "state": "Iowa",
-    "address": "Stacyville, IA 50476",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJs96ALUbr8IcRjmsKL9OFynU"
-  },
-  {
-    "name": "Sietsema Family Monument Sales",
-    "city": "Hampton",
-    "state": "Iowa",
-    "address": "1309 4th St NE, Hampton, IA 50441",
-    "phone": "+1 641-456-9177",
-    "website": "https://www.sietsemamonuments.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ_644oTTJ8YcRgIk3U05NshI"
-  },
-  {
-    "name": "Chickasaw-Floyd Monuments, LLC",
-    "city": "Charles City",
-    "state": "Iowa",
-    "address": "2216 S Grand Ave, Charles City, IA 50616",
-    "phone": "+1 641-228-3311",
-    "website": "https://www.facebook.com/chickasawmonumentsllc",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJbwF0uP1l8IcRekg8BhdjmqM"
-  },
-  {
-    "name": "Southside Monument Company",
-    "city": "Charles City",
-    "state": "Iowa",
-    "address": "1209 S Main St, Charles City, IA 50616",
-    "phone": "+1 641-257-7095",
-    "website": "http://www.smcgranite.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJYeATVXBl8IcRmPo7o1ppQb4"
-  },
-  {
     "name": "Nodaway Valley Funeral Home",
     "city": "Clarinda",
     "state": "Iowa",
@@ -6983,17 +6224,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJUcVEBZcz64cRt2au03UdbMA"
-  },
-  {
-    "name": "Indianola Memorial Works",
-    "city": "Indianola",
-    "state": "Iowa",
-    "address": "706 S Jefferson Way, Indianola, IA 50125",
-    "phone": "+1 515-961-3103",
-    "website": "http://www.indianolamemorials.com/",
-    "rating": 3.6,
-    "reviews": 0,
-    "place_id": "ChIJeWfj7kiw7ocRSW5R2BYAJVI"
   },
   {
     "name": "Roberson Funeral Home",
@@ -7029,61 +6259,6 @@
     "place_id": "ChIJ7yGxVEot6YcRR_J__82s19I"
   },
   {
-    "name": "Fredricksen Memorials",
-    "city": "Creston",
-    "state": "Iowa",
-    "address": "1205 N Elm St, Creston, IA 50801",
-    "phone": "+1 641-202-0191",
-    "website": "http://www.fredmem.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ4UZz6O2C64cRK1_B5ZtkwJw"
-  },
-  {
-    "name": "Clinton L Allen Monuments Inc",
-    "city": "Clarinda",
-    "state": "Iowa",
-    "address": "214 N 16th St, Clarinda, IA 51632",
-    "phone": "+1 712-542-2424",
-    "website": "http://www.clintonlallen.com/products.htm",
-    "rating": 3.0,
-    "reviews": 0,
-    "place_id": "ChIJP4owxxcz64cRrvRW2xOcfI8"
-  },
-  {
-    "name": "Hull Monument Service",
-    "city": "Afton",
-    "state": "Iowa",
-    "address": "101 W Kansas St, Afton, IA 50830",
-    "phone": "+1 641-203-2439",
-    "website": "https://www.hullmonumentservice.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ_WQStm2F64cRd5IawdkrHoU"
-  },
-  {
-    "name": "Eighmy Friedrich Monument Co",
-    "city": "Mt Ayr",
-    "state": "Iowa",
-    "address": "404 S Lincoln St, Mt Ayr, IA 50854",
-    "phone": "+1 641-464-3110",
-    "website": "http://www.eighmymonument.com/",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJdeps9QKw64cRXP5kYrs3_JM"
-  },
-  {
-    "name": "Chariton Monument Co",
-    "city": "Chariton",
-    "state": "Iowa",
-    "address": "916 S Main St, Chariton, IA 50049",
-    "phone": "+1 641-774-2511",
-    "website": "http://www.charitonmonument.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJMwHgzK876YcR2yP_ktYMqMk"
-  },
-  {
     "name": "Overton Funeral Homes",
     "city": "Traer",
     "state": "Iowa",
@@ -7104,17 +6279,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJGaxwrRRj5YcRv8taMIivv1g"
-  },
-  {
-    "name": "Smith Monument",
-    "city": "Grinnell",
-    "state": "Iowa",
-    "address": "1103 Broad St, Grinnell, IA 50112",
-    "phone": "+1 641-990-1107",
-    "website": "https://www.smithfh.com/monuments/monuments",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJcVUxgk1z74cRWILhoSpltW0"
   },
   {
     "name": "Iowa Funeral Museum and Education Center",
@@ -7249,17 +6413,6 @@
     "place_id": "ChIJ7_f6rCB26YcRvBKFmL55Ibo"
   },
   {
-    "name": "McCall Monument",
-    "city": "Marshalltown",
-    "state": "Iowa",
-    "address": "1008 Iowa Ave W, Marshalltown, IA 50158",
-    "phone": "+1 641-753-9595",
-    "website": "http://www.mccallmonument.com/",
-    "rating": 4.8,
-    "reviews": 5,
-    "place_id": "ChIJaaMhNnyl74cRSEG1zgkbyR8"
-  },
-  {
     "name": "Van Steenhuyse-Russell Funeral Home",
     "city": "Vinton",
     "state": "Iowa",
@@ -7293,171 +6446,6 @@
     "place_id": "ChIJ7cxAUHzH6IcR5cNGCTsmjYc"
   },
   {
-    "name": "Welcome Home Soldier Monument",
-    "city": "Albia",
-    "state": "Iowa",
-    "address": "6451 US-34, Albia, IA 52531",
-    "phone": "",
-    "website": "https://www.welcomehomesoldiermonument.com/",
-    "rating": 4.9,
-    "reviews": 248,
-    "place_id": "ChIJiUw4x9nG6IcRI3lrOVs-iF4"
-  },
-  {
-    "name": "Garrison Rock Cemetery",
-    "city": "Ottumwa",
-    "state": "Iowa",
-    "address": "6951 Cliffland Rd, Ottumwa, IA 52501",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJtx_72Rwb5ocR08TxqhQsPDE"
-  },
-  {
-    "name": "Centerville Monument Co",
-    "city": "Centerville",
-    "state": "Iowa",
-    "address": "1215 E Maple St, Centerville, IA 52544",
-    "phone": "+1 641-856-2565",
-    "website": "http://centervillemonument.com/",
-    "rating": 5.0,
-    "reviews": 9,
-    "place_id": "ChIJrUIKE4_x6IcR1RdeHqaPVGM"
-  },
-  {
-    "name": "Shaul Cemetery",
-    "city": "Ottumwa",
-    "state": "Iowa",
-    "address": "1339 Bluegrass Rd, Ottumwa, IA 52501",
-    "phone": "+1 641-684-5553",
-    "website": "",
-    "rating": 3.2,
-    "reviews": 5,
-    "place_id": "ChIJKR90Chce5ocRFzLbAiRJZ00"
-  },
-  {
-    "name": "Ottumwa Cemetery",
-    "city": "Ottumwa",
-    "state": "Iowa",
-    "address": "1950, 1302 N Court St, Ottumwa, IA 52501",
-    "phone": "+1 641-683-0687",
-    "website": "https://www.ottumwa.us/departments/cemetery/index.php",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJoRFepkAc5ocRYMAcE9EX_io"
-  },
-  {
-    "name": "Calvary Cemetery",
-    "city": "Ottumwa",
-    "state": "Iowa",
-    "address": "1000 E Pennsylvania Ave, Ottumwa, IA 52501",
-    "phone": "+1 641-683-0687",
-    "website": "http://www.cityofottumwa.com/departments/cemetery",
-    "rating": 4.0,
-    "reviews": 2,
-    "place_id": "ChIJc8PmlA8c5ocRhax2UMezYCY"
-  },
-  {
-    "name": "Karl Miles Lecompte Memorial Library",
-    "city": "Corydon",
-    "state": "Iowa",
-    "address": "110 S Franklin St, Corydon, IA 50060",
-    "phone": "+1 641-872-1621",
-    "website": "https://www.corydon.lib.ia.us/",
-    "rating": 4.2,
-    "reviews": 0,
-    "place_id": "ChIJ0c9QiOcR6YcRVTO2Mjtxlms"
-  },
-  {
-    "name": "Stephen Memorial Animal Shelter",
-    "city": "Oskaloosa",
-    "state": "Iowa",
-    "address": "1716 Pella Ave, Oskaloosa, IA 52577",
-    "phone": "+1 641-673-3991",
-    "website": "http://www.stephenmemorial.org/",
-    "rating": 4.3,
-    "reviews": 88,
-    "place_id": "ChIJw8vpLvVN74cR7iiprsLml9M"
-  },
-  {
-    "name": "Watts Family Monuments",
-    "city": "Montezuma",
-    "state": "Iowa",
-    "address": "606 S Front St, Montezuma, IA 50171",
-    "phone": "+1 641-623-1100",
-    "website": "http://wattsmonuments.net/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJq33BrKVg74cR--6Kh1V5K5U"
-  },
-  {
-    "name": "McCall Monument",
-    "city": "Pella",
-    "state": "Iowa",
-    "address": "2111 Old Hwy 163, Pella, IA 50219",
-    "phone": "+1 641-628-1344",
-    "website": "http://www.mccallmonument.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJQVmykUQl74cRPFtICPh8hY8"
-  },
-  {
-    "name": "Watts Vault & Monument Co",
-    "city": "Montezuma",
-    "state": "Iowa",
-    "address": "406 N Front St, Montezuma, IA 50171",
-    "phone": "+1 641-623-2158",
-    "website": "https://www.wattsvault.com/",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJ4ydUKLpg74cRN1kcC_mv0NQ"
-  },
-  {
-    "name": "Bokhoven Monument, Custom Monument & Memorial Company Located In Pella, IA - Bokhoven Monument",
-    "city": "Pella",
-    "state": "Iowa",
-    "address": "511 E Oskaloosa St, Pella, IA 50219",
-    "phone": "+1 641-629-6654",
-    "website": "https://bokhovenmonument.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ9Re54-Qx74cRO2Qka5qcDlA"
-  },
-  {
-    "name": "Rose Hill Memorial Gardens",
-    "city": "Missouri Valley",
-    "state": "Iowa",
-    "address": "Missouri Valley, IA 51555",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJj3ZvFQClk4cR6kvb9OVWekQ"
-  },
-  {
-    "name": "Rose Hill Cemetery",
-    "city": "Manson",
-    "state": "Iowa",
-    "address": "GFFG+J3, Manson, IA 50563",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJr8LhVgCD8ocR5PvuostrufM"
-  },
-  {
-    "name": "Pella Memorial Building",
-    "city": "Pella",
-    "state": "Iowa",
-    "address": "829 Broadway St, Pella, IA 50219",
-    "phone": "+1 641-628-4571",
-    "website": "https://www.facebook.com/pages/Pella-Memorial-Building/119925951351678",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJt7EaxaE674cR_DRlkzOrYck"
-  },
-  {
     "name": "Thomas Funeral Home",
     "city": "Seymour",
     "state": "Iowa",
@@ -7478,28 +6466,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJIx7r2JFB5IcR_ZIc8zbWimk"
-  },
-  {
-    "name": "Watts Vault & Monument Co",
-    "city": "Iowa City",
-    "state": "Iowa",
-    "address": "4165 Naples Ave SW, Iowa City, IA 52240",
-    "phone": "+1 319-337-4136",
-    "website": "http://www.wattsvault.com/",
-    "rating": 2.8,
-    "reviews": 5,
-    "place_id": "ChIJv-XwZh1B5IcRz04Z7rfaiZs"
-  },
-  {
-    "name": "Oakland Cemetery",
-    "city": "Iowa City",
-    "state": "Iowa",
-    "address": "1000 Brown St, Iowa City, IA 52245",
-    "phone": "+1 319-356-5105",
-    "website": "https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/oakland-cemetery",
-    "rating": 4.9,
-    "reviews": 18,
-    "place_id": "ChIJLxYY7P9B5IcRkNDzo-cbILI"
   },
   {
     "name": "Phillips Funeral Home",
@@ -7524,28 +6490,6 @@
     "place_id": "ChIJyfz_q-8r5YcR4L91n4CJLjU"
   },
   {
-    "name": "Luhring Monuments",
-    "city": "Parkersburg",
-    "state": "Iowa",
-    "address": "504 IA-57, Parkersburg, IA 50665",
-    "phone": "+1 319-346-1445",
-    "website": "http://www.luhringmonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJrUzLtsQh8IcR5gcweRVSXkU"
-  },
-  {
-    "name": "McCall Monument",
-    "city": "Knoxville",
-    "state": "Iowa",
-    "address": "2106 N Lincoln St, Knoxville, IA 50138",
-    "phone": "+1 641-842-2011",
-    "website": "http://www.mccallmonument.com/",
-    "rating": 4.6,
-    "reviews": 8,
-    "place_id": "ChIJEQuZEBfW7ocRInRnxr5eD8I"
-  },
-  {
     "name": "Murdock Funeral Home",
     "city": "Perry",
     "state": "Iowa",
@@ -7555,17 +6499,6 @@
     "rating": 3.4,
     "reviews": 5,
     "place_id": "ChIJD3wEyNFK7IcR9g37NxfzX5U"
-  },
-  {
-    "name": "Polk City Cemetery",
-    "city": "Polk City",
-    "state": "Iowa",
-    "address": "E Northside Dr, Polk City, IA 50226",
-    "phone": "",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJN_6HTQCD7ocRsMTN7btfSak"
   },
   {
     "name": "Rohde Funeral Home",
@@ -7579,17 +6512,6 @@
     "place_id": "ChIJ5Z04vRuRjYcRTyUMSQREdvE"
   },
   {
-    "name": "Clinton L Allen Monuments Inc",
-    "city": "Red Oak",
-    "state": "Iowa",
-    "address": "413 E Reed St, Red Oak, IA 51566",
-    "phone": "+1 712-623-3877",
-    "website": "https://www.clintonlallen.com/",
-    "rating": 3.5,
-    "reviews": 2,
-    "place_id": "ChIJY_EYyVellIcR9SIcHeUSPS4"
-  },
-  {
     "name": "Kirsch Funeral Home In Shenandoah Ia",
     "city": "Shenandoah",
     "state": "Iowa",
@@ -7599,61 +6521,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJ15QyWpLBlIcRMWRAr2H38lI"
-  },
-  {
-    "name": "Thurman Cemetery",
-    "city": "Thurman",
-    "state": "Iowa",
-    "address": "Thurman, IA 51654",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJE6kFMwBhlIcRQ0sTOVVRmpo"
-  },
-  {
-    "name": "Mt Calvary Cemetery",
-    "city": "Dubuque",
-    "state": "Iowa",
-    "address": "1111 Davis St, Dubuque, IA 52001",
-    "phone": "+1 563-583-4329",
-    "website": "http://needgod.net/",
-    "rating": 3.6,
-    "reviews": 13,
-    "place_id": "ChIJ5di1vkEr44cREW7SdyTe-fo"
-  },
-  {
-    "name": "Lenz Monument Company",
-    "city": "Dubuque",
-    "state": "Iowa",
-    "address": "1672 Central Ave, Dubuque, IA 52001",
-    "phone": "+1 563-582-1350",
-    "website": "https://www.lenzmonument.com/",
-    "rating": 4.4,
-    "reviews": 19,
-    "place_id": "ChIJnWCXuIIr44cRwQAjViI7jXo"
-  },
-  {
-    "name": "Brannon Monument Co",
-    "city": "Dubuque",
-    "state": "Iowa",
-    "address": "2100 Stone Hill Dr, Dubuque, IA 52003",
-    "phone": "+1 563-583-6318",
-    "website": "http://www.brannonmonument.com/",
-    "rating": 4.1,
-    "reviews": 9,
-    "place_id": "ChIJI9Iy7Zwr44cRRhHVn7IaWiA"
-  },
-  {
-    "name": "Linwood Cemetery",
-    "city": "Dubuque",
-    "state": "Iowa",
-    "address": "2736 Windsor Ave, Dubuque, IA 52001",
-    "phone": "+1 563-582-1289",
-    "website": "http://www.linwoodcemetery.us/",
-    "rating": 3.6,
-    "reviews": 21,
-    "place_id": "ChIJQwzTF2kr44cRaOvQkHfqZB8"
   },
   {
     "name": "Garden View Chapel (Locke Garden View Chapel)",
@@ -7678,28 +6545,6 @@
     "place_id": "ChIJgfmTfN5S5YcRCHms-lgfP7Q"
   },
   {
-    "name": "Saint Albert Cemetery",
-    "city": "Dundee",
-    "state": "Iowa",
-    "address": "Dundee, IA 52038",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJuWFSFwA1-4cR13Bs0IiUxZ0"
-  },
-  {
-    "name": "Cedar Memorial",
-    "city": "Cedar Rapids",
-    "state": "Iowa",
-    "address": "4200 1st Ave NE, Cedar Rapids, IA 52402",
-    "phone": "+1 319-393-8000",
-    "website": "http://www.cedarmemorial.com/",
-    "rating": 4.0,
-    "reviews": 41,
-    "place_id": "ChIJqRcAmwbx5IcRg-er6dZYWuY"
-  },
-  {
     "name": "Iowa Cremation",
     "city": "Cedar Rapids",
     "state": "Iowa",
@@ -7709,61 +6554,6 @@
     "rating": 5.0,
     "reviews": 6,
     "place_id": "ChIJqRcAmwbx5IcRXkmtS1wvgn4"
-  },
-  {
-    "name": "Kregel Monument Co",
-    "city": "Guttenberg",
-    "state": "Iowa",
-    "address": "27641 US-52, Guttenberg, IA 52052",
-    "phone": "+1 563-252-2959",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJqQzuzSyi_IcRyESE436D7Z4"
-  },
-  {
-    "name": "Quad Cities Pet Cremation",
-    "city": "Bettendorf",
-    "state": "Iowa",
-    "address": "3204 Bear Tooth Ct, Bettendorf, IA 52722",
-    "phone": "+1 563-424-7060",
-    "website": "http://www.qcpetcremation.com/",
-    "rating": 5.0,
-    "reviews": 62,
-    "place_id": "ChIJT_ZQ0dY54ocRnEIXqZMRDRs"
-  },
-  {
-    "name": "Long Grove Christian Church Cemetery",
-    "city": "Long Grove",
-    "state": "Iowa",
-    "address": "202 S 1st St, Long Grove, IA 52756",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJeSNLEr5M4ocRrfNs98lBgd8"
-  },
-  {
-    "name": "Clinton Lawn Cemetery",
-    "city": "Clinton",
-    "state": "Iowa",
-    "address": "2610 Manufacturing Dr, Clinton, IA 52732",
-    "phone": "+1 563-242-0853",
-    "website": "https://www.lemkefuneralhomes.com/clinton-lawn-cemetery",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJbwdapupm4ocR677_nNl6zj0"
-  },
-  {
-    "name": "Teeds Grove Cemetery",
-    "city": "US",
-    "state": "Iowa",
-    "address": "Iowa 52732",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJe3o9VgCN4ocRgui15D0AVt0"
   },
   {
     "name": "Lahey Funeral & Cremation Services",
@@ -7777,50 +6567,6 @@
     "place_id": "ChIJcbK-qnEJ44cRagrRAdzt2kI"
   },
   {
-    "name": "Davenport Memorial Park",
-    "city": "Davenport",
-    "state": "Iowa",
-    "address": "1022 E 39th St, Davenport, IA 52807",
-    "phone": "+1 563-391-4612",
-    "website": "https://www.dignitymemorial.com/funeral-homes/iowa/davenport/davenport-memorial-park/0367%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.2,
-    "reviews": 43,
-    "place_id": "ChIJQ-Y57as14ocR_Onz01o-hnE"
-  },
-  {
-    "name": "Oakdale Memorial Gardens",
-    "city": "Davenport",
-    "state": "Iowa",
-    "address": "2501 Eastern Ave, Davenport, IA 52803",
-    "phone": "+1 563-324-5121",
-    "website": "http://oakdalememorialgardens.org/",
-    "rating": 4.3,
-    "reviews": 9,
-    "place_id": "ChIJRUH98UY04ocRy4mdfDqAEDI"
-  },
-  {
-    "name": "Mt Calvary Cemetery",
-    "city": "Davenport",
-    "state": "Iowa",
-    "address": "804 E 39th St, Davenport, IA 52807",
-    "phone": "+1 563-391-3550",
-    "website": "",
-    "rating": 2.9,
-    "reviews": 7,
-    "place_id": "ChIJqWNMqqo14ocRNRq4K6KrOlo"
-  },
-  {
-    "name": "Pine Hill Cemetery Association",
-    "city": "Davenport",
-    "state": "Iowa",
-    "address": "1530 E 39th St, Davenport, IA 52807",
-    "phone": "+1 563-391-5130",
-    "website": "http://www.pinehillcemeterydavenport.com/",
-    "rating": 4.9,
-    "reviews": 7,
-    "place_id": "ChIJZT6oc6014ocRPMQsr_MiUa0"
-  },
-  {
     "name": "Hagarty-Waychoff-Grarup Funeral Service",
     "city": "Waterloo",
     "state": "Iowa",
@@ -7830,39 +6576,6 @@
     "rating": 3.5,
     "reviews": 8,
     "place_id": "ChIJG2FH6ANT5YcRvZTTJMEKojo"
-  },
-  {
-    "name": "Willow Lawn Cemetery",
-    "city": "Plainfield",
-    "state": "Iowa",
-    "address": "RFV6+72, Plainfield, IA 50666",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ_2X2HQBz8IcRDU8peEYM4J0"
-  },
-  {
-    "name": "Fairview Cemetery",
-    "city": "Cedar Falls",
-    "state": "Iowa",
-    "address": "1350 W 12th St, Cedar Falls, IA 50613",
-    "phone": "+1 319-273-8628",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJueOZXSYA8IcRhfLsIWNlbEE"
-  },
-  {
-    "name": "Tucker Monument",
-    "city": "Denver",
-    "state": "Iowa",
-    "address": "820 Highlands Ave, Denver, IA 50622",
-    "phone": "+1 319-269-0665",
-    "website": "http://facebook.com/tuckermonument",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ0ehbcpuv-ocRItTU2FlWf0A"
   },
   {
     "name": "Locke Funeral Home",
@@ -7876,28 +6589,6 @@
     "place_id": "ChIJr39UKgBV5YcRtl0E9XeXyfY"
   },
   {
-    "name": "Lenox Monument",
-    "city": "Lenox",
-    "state": "Iowa",
-    "address": "609 S Brooks St, Lenox, IA 50851",
-    "phone": "+1 641-202-6881",
-    "website": "http://lenoxmonument.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJs0exgKZy64cRzEM8eBGtKAw"
-  },
-  {
-    "name": "Maplewood Cemetery",
-    "city": "Vinton",
-    "state": "Iowa",
-    "address": "S R Ave, Vinton, IA 52349",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJx4C-dQAX5YcRf9oYNN70m84"
-  },
-  {
     "name": "Steen Funeral Home",
     "city": "Fontanelle",
     "state": "Iowa",
@@ -7907,17 +6598,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJN-78wbSE7IcRCb7sZZ4z4Uw"
-  },
-  {
-    "name": "Candle Lit Way Wedding Chapel",
-    "city": "Dallas Center",
-    "state": "Iowa",
-    "address": "507 Hatton Ave, Dallas Center, IA 50063",
-    "phone": "",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 19,
-    "place_id": "ChIJgV3naHI67IcRRD2vawc7E8g"
   },
   {
     "name": "Dugger Funeral Home",
@@ -7931,17 +6611,6 @@
     "place_id": "ChIJxwIYEFTv8YcRVBh_NsCD5W8"
   },
   {
-    "name": "Fur-Ever Friends Pet Crematory",
-    "city": "Council Bluffs",
-    "state": "Iowa",
-    "address": "1414 W Broadway, Council Bluffs, IA 51501",
-    "phone": "+1 712-314-2363",
-    "website": "https://www.petsfurever.net/",
-    "rating": 5.0,
-    "reviews": 16,
-    "place_id": "ChIJw9_flxGFk4cRSuhkO8mPoA0"
-  },
-  {
     "name": "Overton Family Funeral Homes",
     "city": "Garwin",
     "state": "Iowa",
@@ -7951,28 +6620,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJKwp1NBeR74cRETkxYN8F27A"
-  },
-  {
-    "name": "BLENCOE GRACELAND CEMETERY",
-    "city": "Blencoe",
-    "state": "Iowa",
-    "address": "29812 Hemlock Ave, Blencoe, IA 51523",
-    "phone": "+1 712-420-2348",
-    "website": "http://blencoecemetery.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJldgk_S84kocRcdQm0ueN67A"
-  },
-  {
-    "name": "Walnut Hill Cemetery",
-    "city": "Council Bluffs",
-    "state": "Iowa",
-    "address": "1350 E Pierce St, Council Bluffs, IA 51503",
-    "phone": "+1 712-328-1579",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 13,
-    "place_id": "ChIJF5aUSJiEk4cRV3PwH9gVqdc"
   },
   {
     "name": "Horn Memorial Home Health",
@@ -8008,17 +6655,6 @@
     "place_id": "ChIJAe70OAIq74cRqzJqj7AN-V0"
   },
   {
-    "name": "Laurel Hill Cemetery",
-    "city": "Des Moines",
-    "state": "Iowa",
-    "address": "3601 E Court Ave, Des Moines, IA 50317",
-    "phone": "+1 515-248-6320",
-    "website": "http://www.dmgov.org/Departments/Parks/Pages/DSMMunicipalCemeteries.aspx",
-    "rating": 4.7,
-    "reviews": 19,
-    "place_id": "ChIJYVDOFACX7ocRT_0SdC6cNjM"
-  },
-  {
     "name": "Stewart Baxter Funeral & Memorial Services",
     "city": "Cedar Rapids",
     "state": "Iowa",
@@ -8041,17 +6677,6 @@
     "place_id": "ChIJjwHS0Nfw5IcRSBdKEPbFbsY"
   },
   {
-    "name": "Roland-Wilbert Vault Co Inc",
-    "city": "Marion",
-    "state": "Iowa",
-    "address": "1210 Blairs Ferry Rd, Marion, IA 52302",
-    "phone": "+1 319-377-4834",
-    "website": "",
-    "rating": 4.1,
-    "reviews": 0,
-    "place_id": "ChIJUTuUMKTx5IcR8VPW8e-PxtM"
-  },
-  {
     "name": "Lahey Funeral & Cremation Services",
     "city": "Lost Nation",
     "state": "Iowa",
@@ -8061,17 +6686,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ066iCBAJ44cRZUsikpaoQP0"
-  },
-  {
-    "name": "Cedar Memorial State Room",
-    "city": "Cedar Rapids",
-    "state": "Iowa",
-    "address": "4200 1st Ave NE, Cedar Rapids, IA 52402",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ3QszKQDx5IcRaunIsaOtA5M"
   },
   {
     "name": "Cremation Simplicity",
@@ -8118,61 +6732,6 @@
     "place_id": "ChIJj0uvcitb5IcRL1EpgIJyfhY"
   },
   {
-    "name": "Murdoch-Linwood Cemetery",
-    "city": "Cedar Rapids",
-    "state": "Iowa",
-    "address": "520 Wilson Ave SW, Cedar Rapids, IA 52404",
-    "phone": "+1 319-362-6761",
-    "website": "http://www.murdochfuneralhome.com/",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJ-7Jd8GL35IcRP5HdjJoCVAM"
-  },
-  {
-    "name": "Faithful Companions Pet Cremation Service",
-    "city": "Coralville",
-    "state": "Iowa",
-    "address": "210 Holiday Rd, Coralville, IA 52241",
-    "phone": "+1 319-594-9259",
-    "website": "http://www.faithfulcompanionsia.com/",
-    "rating": 5.0,
-    "reviews": 20,
-    "place_id": "ChIJQV6QgbdD5IcR8HhK3I6WKl8"
-  },
-  {
-    "name": "Eastern Iowa Monument",
-    "city": "Marion",
-    "state": "Iowa",
-    "address": "3664 Industrial Ave, Marion, IA 52302",
-    "phone": "+1 319-373-0417",
-    "website": "https://easterniowamonument.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJS1Zq4bLz5IcR8iMCHSghn8M"
-  },
-  {
-    "name": "Memorials By Michel",
-    "city": "Solon",
-    "state": "Iowa",
-    "address": "202 Windflower Ln, Solon, IA 52333",
-    "phone": "+1 319-624-9090",
-    "website": "http://www.memorialsbymichel.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJr_z2mQRn5IcR6p-Uznt8pLo"
-  },
-  {
-    "name": "Memorials4u",
-    "city": "North Liberty",
-    "state": "Iowa",
-    "address": "955 236th St Ste 3, North Liberty, IA 52317",
-    "phone": "+1 888-386-1112",
-    "website": "https://www.memorials4u.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJG2D2eU1D5IcRoJGqfqFsb4M"
-  },
-  {
     "name": "Cedar Rapids Cremation Society",
     "city": "Cedar Rapids",
     "state": "Iowa",
@@ -8195,72 +6754,6 @@
     "place_id": "ChIJt7ulwmX35IcR6GXW_kXO1W8"
   },
   {
-    "name": "Marengo Monument Co.",
-    "city": "Marengo",
-    "state": "Iowa",
-    "address": "1512, 420 Marengo Ave, Marengo, IA 52301",
-    "phone": "+1 319-642-3222",
-    "website": "http://www.marengomonument.com/",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJ4xuNnImj5YcRHu-xHh03eJA"
-  },
-  {
-    "name": "Marengo Memorial Hospital",
-    "city": "Marengo",
-    "state": "Iowa",
-    "address": "300 W May St Ste A, Marengo, IA 52301",
-    "phone": "+1 319-642-5543",
-    "website": "https://www.compassmemorial.org/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ0XzZLvOj5YcRfsxwEe5lxAo"
-  },
-  {
-    "name": "Compass Memorial Healthcare",
-    "city": "Marengo",
-    "state": "Iowa",
-    "address": "300 W May St, Marengo, IA 52301",
-    "phone": "+1 319-642-5543",
-    "website": "http://www.compassmemorial.org/",
-    "rating": 3.5,
-    "reviews": 0,
-    "place_id": "ChIJwRJXTfOj5YcRqLb4k0I8byY"
-  },
-  {
-    "name": "Hansen Monuments & Rock Division",
-    "city": "DeWitt",
-    "state": "Iowa",
-    "address": "1109 11th St, DeWitt, IA 52742",
-    "phone": "+1 563-659-5006",
-    "website": "http://www.hansenmonuments.com/",
-    "rating": 4.8,
-    "reviews": 22,
-    "place_id": "ChIJxVjPGpNT4ocRwLj-WrBHvwk"
-  },
-  {
-    "name": "Breakenridge Memorials",
-    "city": "Buckingham",
-    "state": "Iowa",
-    "address": "1106 US-63, Buckingham, IA 50612",
-    "phone": "+1 319-988-4051",
-    "website": "http://breakenridgememorials.com/",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJpWuuRq9Y5YcRP3ON_K8iq44"
-  },
-  {
-    "name": "Waterloo Wilbert Vault Co",
-    "city": "Waterloo",
-    "state": "Iowa",
-    "address": "3200 Marnie Ave, Waterloo, IA 50701",
-    "phone": "+1 319-233-4161",
-    "website": "http://www.wilbert.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ40hnRhNU5YcREdRWvdu8CoQ"
-  },
-  {
     "name": "Roberson Funeral Home",
     "city": "Strawberry Point",
     "state": "Iowa",
@@ -8272,50 +6765,6 @@
     "place_id": "ChIJoWsVse43-4cRzqAktow8mjY"
   },
   {
-    "name": "Shellsburg Cemetery",
-    "city": "Shellsburg",
-    "state": "Iowa",
-    "address": "Shellsburg, IA 52332",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAA8_Qc5YcRlCtUT8idiJo"
-  },
-  {
-    "name": "Memorial Park",
-    "city": "Shellsburg",
-    "state": "Iowa",
-    "address": "205 Sells St, Shellsburg, IA 52332",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ-dxqXAAd5YcRtIdIjwyHD4s"
-  },
-  {
-    "name": "Monuments By Winona",
-    "city": "Vinton",
-    "state": "Iowa",
-    "address": "306 2nd Ave, Vinton, IA 52349",
-    "phone": "+1 319-361-6098",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjZpCdfIZ5YcRSvq0sfZ5yRA"
-  },
-  {
-    "name": "Iowa Valley Monument",
-    "city": "Cedar Rapids",
-    "state": "Iowa",
-    "address": "2604 Williams Blvd SW, Cedar Rapids, IA 52404",
-    "phone": "+1 319-362-9911",
-    "website": "https://sites.google.com/view/iowavalleymonumentcedarrapids/home",
-    "rating": 3.8,
-    "reviews": 0,
-    "place_id": "ChIJfaDY8aL55IcRzBiFmU-ou18"
-  },
-  {
     "name": "Stewart Baxter Funeral & Memorial Services",
     "city": "Marion",
     "state": "Iowa",
@@ -8325,83 +6774,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJHWt0iijy5IcRAPYKgP4TimI"
-  },
-  {
-    "name": "Day Cemetery",
-    "city": "Chelsea",
-    "state": "Iowa",
-    "address": "2785 370th St, Chelsea, IA 52215",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjRS-MwB_5YcRufYsfCT65hU"
-  },
-  {
-    "name": "LaPorte Road Memorial",
-    "city": "Waterloo",
-    "state": "Iowa",
-    "address": "4859 Texas St, Waterloo, IA 50702",
-    "phone": "+1 319-296-2106",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 12,
-    "place_id": "ChIJJ-dTbwFO5YcRavP2qvDsV2I"
-  },
-  {
-    "name": "Iowa Memorial Union",
-    "city": "Iowa City",
-    "state": "Iowa",
-    "address": "125 N Madison St, Iowa City, IA 52245",
-    "phone": "+1 319-353-4468",
-    "website": "https://imu.uiowa.edu/",
-    "rating": 4.6,
-    "reviews": 164,
-    "place_id": "ChIJFaxh-vJB5IcRaBhvbUEREOE"
-  },
-  {
-    "name": "Danforth Chapel",
-    "city": "Iowa City",
-    "state": "Iowa",
-    "address": "125 N Madison St, Iowa City, IA 52245",
-    "phone": "",
-    "website": "https://imu.uiowa.edu/banquet-and-ballroom-spaces/danforth-chapel",
-    "rating": 4.6,
-    "reviews": 9,
-    "place_id": "ChIJP4fHxvJB5IcRdAcNeE91uvo"
-  },
-  {
-    "name": "Memory Gardens Cemetery",
-    "city": "Iowa City",
-    "state": "Iowa",
-    "address": "2600 Muscatine Ave, Iowa City, IA 52240",
-    "phone": "+1 319-338-0231",
-    "website": "https://memorialparkservices.com/",
-    "rating": 4.8,
-    "reviews": 5,
-    "place_id": "ChIJ_0AfgUBq5IcRVSusCWckxAs"
-  },
-  {
-    "name": "Troy Mills Cemetery",
-    "city": "Walker",
-    "state": "Iowa",
-    "address": "Troy Mills Cemetery, Walker, IA 52352",
-    "phone": "",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 3,
-    "place_id": "ChIJ86aZXJXc5IcR3xXBZ2vjWa0"
-  },
-  {
-    "name": "Novak & Brannon Monument",
-    "city": "Marion",
-    "state": "Iowa",
-    "address": "200 7th Ave, Marion, IA 52302",
-    "phone": "+1 319-373-0090",
-    "website": "http://www.brannonmonument.com/novak.cfm",
-    "rating": 4.2,
-    "reviews": 5,
-    "place_id": "ChIJ1a4GQZvx5IcRrQX9Vugj2TY"
   },
   {
     "name": "Murdoch Funeral Homes",
@@ -8426,17 +6798,6 @@
     "place_id": "ChIJdbtqe-kU5ocRalD7EHu772E"
   },
   {
-    "name": "Blakesburg cemetery",
-    "city": "Blakesburg",
-    "state": "Iowa",
-    "address": "105 N Main St, Blakesburg, IA 52536",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJyRv9UQC96IcRAT5uTSk_pfk"
-  },
-  {
     "name": "Gould's Funeral Home",
     "city": "Brighton",
     "state": "Iowa",
@@ -8448,39 +6809,6 @@
     "place_id": "ChIJlWB7QlqH5ocRhBsJhBymhiQ"
   },
   {
-    "name": "Black Hawk Memorial Company",
-    "city": "Cedar Falls",
-    "state": "Iowa",
-    "address": "5325 University Ave, Cedar Falls, IA 50613",
-    "phone": "+1 319-266-0282",
-    "website": "https://blackhawkmemorial.com/",
-    "rating": 3.4,
-    "reviews": 16,
-    "place_id": "ChIJy0S-xiBV5YcRG-9n0wTgfpg"
-  },
-  {
-    "name": "Mehmen Monument Sales",
-    "city": "Waverly",
-    "state": "Iowa",
-    "address": "101 W Bremer Ave suite a, Waverly, IA 50677",
-    "phone": "+1 319-352-0008",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJVVXpes4J8IcRM_vAzIcsm74"
-  },
-  {
-    "name": "St. Paul's Lutheran Church Cemetery",
-    "city": "Wellsburg",
-    "state": "Iowa",
-    "address": "16553 H Ave, Wellsburg, IA 50680",
-    "phone": "",
-    "website": "https://iowagravestones.org/cemetery_list.php%3FCID%3D38%26cName%3DSt.%2BPaul%2527s%2BEvangelical%2BLutheran%2BChurch",
-    "rating": 5.0,
-    "reviews": 11,
-    "place_id": "ChIJg08jxRHZ74cRf6jtBPsbUVY"
-  },
-  {
     "name": "Ionia Funeral Home",
     "city": "Ionia",
     "state": "Iowa",
@@ -8490,61 +6818,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ7w4ucH-C-ocRapUmCIZoCh4"
-  },
-  {
-    "name": "Fountainbleau Cemetery",
-    "city": "Little Sioux",
-    "state": "Iowa",
-    "address": "1627-1607 124th Trail, Little Sioux, IA 51545",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJJwlkBwBLkocRXpSHkK-YJUo"
-  },
-  {
-    "name": "Little Sioux Cemetery",
-    "city": "US",
-    "state": "Iowa",
-    "address": "Iowa 51545",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJv7VmTgBLkocRwGAX1448qkI"
-  },
-  {
-    "name": "Loess Hills Memorials",
-    "city": "Missouri Valley",
-    "state": "Iowa",
-    "address": "204 E Erie St, Missouri Valley, IA 51555",
-    "phone": "+1 712-600-6204",
-    "website": "http://www.loesshillsmemorials.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJmf52Squlk4cRU9fG9s5j-rk"
-  },
-  {
-    "name": "Sondag Monument LLC",
-    "city": "Harlan",
-    "state": "Iowa",
-    "address": "510 Hill St, Harlan, IA 51537",
-    "phone": "+1 712-733-9741",
-    "website": "http://www.sondag-monument.com/",
-    "rating": 4.8,
-    "reviews": 16,
-    "place_id": "ChIJlaIXfmgjk4cR4bxvhzQ3HjE"
-  },
-  {
-    "name": "Cass Township Cemetery",
-    "city": "Portsmouth",
-    "state": "Iowa",
-    "address": "411 880th St, Portsmouth, IA 51565",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqBqEQk4cRs7oqPNYYLkU"
   },
   {
     "name": "Ritchie Funeral Homes",
@@ -9064,17 +7337,6 @@
     "place_id": "ChIJVYr5GTR78YcR7TqCdy6RIwo"
   },
   {
-    "name": "Dean Cemetery Care",
-    "city": "Lake Mills",
-    "state": "Iowa",
-    "address": "101 N Park St, Lake Mills, IA 50450",
-    "phone": "+1 641-494-7497",
-    "website": "https://deancemeterycare.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJqc-0emdp8YcRTj7-3OGFeH8"
-  },
-  {
     "name": "Oakcrest Funeral Services - Lu Verne",
     "city": "Lu Verne",
     "state": "Iowa",
@@ -9491,17 +7753,6 @@
     "rating": 5.0,
     "reviews": 5,
     "place_id": "ChIJ654PhfuF-ocROU-Cj_-Hm8M"
-  },
-  {
-    "name": "Hugeback-Johnson Monument Company",
-    "city": "New Hampton",
-    "state": "Iowa",
-    "address": "13 N Walnut Ave, New Hampton, IA 50659",
-    "phone": "+1 641-394-4334",
-    "website": "http://hugebackfuneralhome.com/",
-    "rating": 4.7,
-    "reviews": 27,
-    "place_id": "ChIJQ-GDpe6F-ocRF2SP1M9BEak"
   },
   {
     "name": "Sietsema-Atkinson Funeral Home",
@@ -10318,28 +8569,6 @@
     "place_id": "ChIJF54BrRc_kocRYKNWvwx56Us"
   },
   {
-    "name": "Memorial Park Cemetery",
-    "city": "Sioux City",
-    "state": "Iowa",
-    "address": "6605 Morningside Ave, Sioux City, IA 51106",
-    "phone": "+1 712-717-5720",
-    "website": "https://www.mempark-cem.com/",
-    "rating": 2.6,
-    "reviews": 56,
-    "place_id": "ChIJwfmSSqr-jYcR-k-f_ZYb-Gk"
-  },
-  {
-    "name": "Sioux City Memorials - A Sunburst Memorials Store",
-    "city": "Sioux City",
-    "state": "Iowa",
-    "address": "1315 Zenith Dr, Sioux City, IA 51103",
-    "phone": "+1 712-252-2772",
-    "website": "https://www.sunburstmemorials.com/locations/sioux-city-memorials/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJL0nryZ4HjocRGIyuWAS4OFk"
-  },
-  {
     "name": "Mauer-Johnson Funeral Home",
     "city": "Le Mars",
     "state": "Iowa",
@@ -10525,17 +8754,6 @@
     "rating": 4.8,
     "reviews": 13,
     "place_id": "ChIJfbci8Oln7ocRFdbuLtYZe2k"
-  },
-  {
-    "name": "Dyamond Memorial",
-    "city": "Ankeny",
-    "state": "Iowa",
-    "address": "121 SW 3rd St, Ankeny, IA 50023",
-    "phone": "+1 515-964-7543",
-    "website": "http://dyamondmemorial.com/",
-    "rating": 4.9,
-    "reviews": 34,
-    "place_id": "ChIJbx77qmyF7ocRCYj3JPoMst0"
   },
   {
     "name": "Holland Coble Funeral Home",
@@ -11011,28 +9229,6 @@
     "place_id": "ChIJK1P1Xeqr5IcR-nqiy3FZFug"
   },
   {
-    "name": "Artco Casket Co",
-    "city": "Dubuque",
-    "state": "Iowa",
-    "address": "2554 Rockdale Rd, Dubuque, IA 52003",
-    "phone": "+1 563-582-7255",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJq5p3tEwp44cRQBk41S_NKJM"
-  },
-  {
-    "name": "Reiff Memorials",
-    "city": "Cascade",
-    "state": "Iowa",
-    "address": "205 Hayes St SW, Cascade, IA 52033",
-    "phone": "+1 563-852-3130",
-    "website": "http://www.reifffuneralhomeinc.com/",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJYRXoKZxD44cRbU3UhdXGQu4"
-  },
-  {
     "name": "Morris Funeral Home-Garnavillo",
     "city": "Garnavillo",
     "state": "Iowa",
@@ -11088,17 +9284,6 @@
     "place_id": "ChIJCaydOhuZ-4cRGfzoVyCCm_4"
   },
   {
-    "name": "Mt Calvary Cemetery",
-    "city": "Dubuque",
-    "state": "Iowa",
-    "address": "1111 Davis St, Dubuque, IA 52001",
-    "phone": "+1 563-583-4329",
-    "website": "http://needgod.net/",
-    "rating": 3.6,
-    "reviews": 13,
-    "place_id": "ChIJ5di1vkEr44cREW7SdyTe-fo"
-  },
-  {
     "name": "Helms Funeral Home",
     "city": "Decorah",
     "state": "Iowa",
@@ -11119,17 +9304,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJPf-xebkA-4cR3LAa7dob5ak"
-  },
-  {
-    "name": "Bahr Memorials",
-    "city": "Waukon",
-    "state": "Iowa",
-    "address": "611 IA-9, Waukon, IA 52172",
-    "phone": "+1 563-568-7401",
-    "website": "https://m.facebook.com/BahrMemorials/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJgzYiDC2f-4cRZ842E9gk6TU"
   },
   {
     "name": "Heartland Funeral & Cremation Services",

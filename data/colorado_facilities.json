@@ -55,17 +55,6 @@
     "place_id": "ChIJdQGhrh-Ea4cR8ZSQ0y2eEHw"
   },
   {
-    "name": "Rosebud Cemetery",
-    "city": "Glenwood Springs",
-    "state": "Colorado",
-    "address": "3420 Grand Ave, Glenwood Springs, CO 81601",
-    "phone": "+1 970-384-6369",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 6,
-    "place_id": "ChIJS8GdBEYIQYcRg5HLdBkDQgw"
-  },
-  {
     "name": "Holt Family Funeral Home",
     "city": "Cañon City",
     "state": "Colorado",
@@ -559,17 +548,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJuy-xsaKWQIcRL6OK-Pq-8b8"
-  },
-  {
-    "name": "Colorado Casket Company",
-    "city": "Colorado Springs",
-    "state": "Colorado",
-    "address": "3107 N Stone Ave, Colorado Springs, CO 80907",
-    "phone": "+1 719-471-9851",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6raDY5PE4cRvQcXqdiDHMQ"
   },
   {
     "name": "Rundus Funeral Home & Crematory",
@@ -869,17 +847,6 @@
     "place_id": "ChIJ-eCGz6iFa4cRJjZrqpY8Y8s"
   },
   {
-    "name": "Arvada Cemetery",
-    "city": "Arvada",
-    "state": "Colorado",
-    "address": "5581 Independence St, Arvada, CO 80002",
-    "phone": "+1 303-422-5424",
-    "website": "https://cemeterylink.com/",
-    "rating": 4.3,
-    "reviews": 16,
-    "place_id": "ChIJqaA68RuGa4cR64SJWcLTQiY"
-  },
-  {
     "name": "All-States Cremation",
     "city": "Westminster",
     "state": "Colorado",
@@ -1111,17 +1078,6 @@
     "place_id": "ChIJ6-Ri73h-bIcR1wM6shz4POA"
   },
   {
-    "name": "Mount Olivet Catholic Cemetery",
-    "city": "Wheat Ridge",
-    "state": "Colorado",
-    "address": "12801 W 44th Ave, Wheat Ridge, CO 80033",
-    "phone": "+1 720-943-6973",
-    "website": "https://www.cfcscolorado.org/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-wheat-ridge%26utm_id%3Dlocal%26utm_content%3Dwheat-ridge",
-    "rating": 3.9,
-    "reviews": 244,
-    "place_id": "ChIJWWRnUeuFa4cRG7V1ppmd_b4"
-  },
-  {
     "name": "Tabor Funeral And Cremation Services",
     "city": "Lafayette",
     "state": "Colorado",
@@ -1318,28 +1274,6 @@
     "rating": 5.0,
     "reviews": 106,
     "place_id": "ChIJd2PFKT59bIcRqoP9GJW5cjU"
-  },
-  {
-    "name": "Olinger Eastlawn Cemetery",
-    "city": "Aurora",
-    "state": "Colorado",
-    "address": "19600 E Smith Rd, Aurora, CO 80011",
-    "phone": "+1 303-771-4636",
-    "website": "https://www.dignitymemorial.com/funeral-homes/colorado/aurora/olinger-eastlawn-cemetery/0776%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.4,
-    "reviews": 35,
-    "place_id": "ChIJl81eh19hbIcRpW2njIuqM4o"
-  },
-  {
-    "name": "Saint Simeon Catholic Cemetery",
-    "city": "Aurora",
-    "state": "Colorado",
-    "address": "22001 CO-30, Aurora, CO 80018",
-    "phone": "+1 720-943-6976",
-    "website": "https://www.cfcscolorado.org/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-aurora%26utm_id%3Dlocal%26utm_content%3Daurora",
-    "rating": 4.5,
-    "reviews": 39,
-    "place_id": "ChIJMeUiaephbIcRuVGfVE4Lnro"
   },
   {
     "name": "Fairmount Funeral Home, Cemetery & Crematory",
@@ -1551,17 +1485,6 @@
     "place_id": "ChIJA2LwcQmJa4cRKH2KGudXspk"
   },
   {
-    "name": "Olinger's Evergreen Cemetery",
-    "city": "Broomfield",
-    "state": "Colorado",
-    "address": "200 E 168th Ave, Broomfield, CO 80023",
-    "phone": "+1 720-973-4657",
-    "website": "https://www.olingersevergreencemetery.com/",
-    "rating": 2.3,
-    "reviews": 7,
-    "place_id": "ChIJd_OEmZUeR4cRJs8e_6-ZTdk"
-  },
-  {
     "name": "McCoy Family Funeral and Cremation Services",
     "city": "Frederick",
     "state": "Colorado",
@@ -1571,17 +1494,6 @@
     "rating": 4.6,
     "reviews": 20,
     "place_id": "ChIJ8147xk2ubocRvlB3KAL88_U"
-  },
-  {
-    "name": "Nature's Memorial",
-    "city": "Denver",
-    "state": "Colorado",
-    "address": "7245 Gilpin Way Suite 260, Denver, CO 80229",
-    "phone": "",
-    "website": "https://www.naturesmemorial.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJu9NgsCN3bIcR5k-ZYQCuzgg"
   },
   {
     "name": "Crist Mortuary & Cremation and Mountain View Memorial Park",
@@ -1793,17 +1705,6 @@
     "place_id": "ChIJTdhDUGx3bIcRliOkqIBnYMI"
   },
   {
-    "name": "Eaton Cemetery",
-    "city": "Eaton",
-    "state": "Colorado",
-    "address": "Christensen Ave, Eaton, CO 80615",
-    "phone": "+1 970-454-3338",
-    "website": "https://www.eatonco.org/cemetery",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJeUdK2eS8bocRMj2eSfdM6ag"
-  },
-  {
     "name": "Adamson Funeral & Cremation",
     "city": "Windsor",
     "state": "Colorado",
@@ -1859,28 +1760,6 @@
     "place_id": "ChIJnVgloG5LaYcR1sq4t5A-QHw"
   },
   {
-    "name": "Sunset Memorial Gardens",
-    "city": "Greeley",
-    "state": "Colorado",
-    "address": "3400 W 28th St, Greeley, CO 80634",
-    "phone": "+1 970-330-5590",
-    "website": "https://www.dignitymemorial.com/funeral-homes/colorado/greeley/stoddard-funeral-home/4184%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 2.7,
-    "reviews": 50,
-    "place_id": "ChIJ2Vux_D6hbocRDgBxMA8niFo"
-  },
-  {
-    "name": "Precious Memories Pet Cemetery And Crematory Inc",
-    "city": "Fort Collins",
-    "state": "Colorado",
-    "address": "5815 CO-14, Fort Collins, CO 80524",
-    "phone": "+1 970-482-7557",
-    "website": "http://www.preciousmemoriespetcemetery.com/",
-    "rating": 4.9,
-    "reviews": 122,
-    "place_id": "ChIJuRY6Wku0bocRJB4HC6mCzs4"
-  },
-  {
     "name": "Allnutt Funeral Service",
     "city": "Greeley",
     "state": "Colorado",
@@ -1890,17 +1769,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJP2QZ6ImhbocR5jjYmPynH8U"
-  },
-  {
-    "name": "Lasting Paws Pet Memorial Services",
-    "city": "Henderson",
-    "state": "Colorado",
-    "address": "9731 E Hanover Ct, Henderson, CO 80640",
-    "phone": "+1 720-237-3060",
-    "website": "https://www.lastingpawspetmemorial.com/",
-    "rating": 4.3,
-    "reviews": 93,
-    "place_id": "ChIJyy7FWjVwbIcR62p-XDdrfmA"
   },
   {
     "name": "Colorado Mortuary Services",
@@ -1958,17 +1826,6 @@
     "place_id": "ChIJ6Ubi1BT5a4cRHWe_h2y3oBM"
   },
   {
-    "name": "Norman's Memorials",
-    "city": "Brighton",
-    "state": "Colorado",
-    "address": "106 S Main St, Brighton, CO 80601",
-    "phone": "+1 303-659-4446",
-    "website": "https://www.normansmemorialsinc.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ41AQXz9tbIcRkFLKllyTOhs"
-  },
-  {
     "name": "Funeral Industry Containers",
     "city": "Lochbuie",
     "state": "Colorado",
@@ -2011,28 +1868,6 @@
     "rating": 4.8,
     "reviews": 102,
     "place_id": "ChIJtT87rEdTaYcRpv-MFHTadk4"
-  },
-  {
-    "name": "UCI caskets",
-    "city": "Commerce City",
-    "state": "Colorado",
-    "address": "11015 Ursula St., Commerce City, CO 80022",
-    "phone": "+1 323-317-7305",
-    "website": "http://ucicaskets.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJsx6OKGpvbIcRqD92yfm8mWI"
-  },
-  {
-    "name": "Denver Pet Cremation & Cemetery",
-    "city": "Commerce City",
-    "state": "Colorado",
-    "address": "5721 E 72nd Ave, Commerce City, CO 80022",
-    "phone": "+1 303-288-0177",
-    "website": "https://www.denverpetcemetery.com/",
-    "rating": 4.7,
-    "reviews": 230,
-    "place_id": "ChIJ1RwBpqBwbIcRduyyfxTv9SQ"
   },
   {
     "name": "Shalom Funeral Service",
@@ -2145,17 +1980,6 @@
     "place_id": "ChIJ0T7VlZKAa4cRHWGtNBax8dg"
   },
   {
-    "name": "Circle of Life Pet Cremation Services",
-    "city": "Frederick",
-    "state": "Colorado",
-    "address": "8116 Indian Peaks Ave # 1, Frederick, CO 80516",
-    "phone": "+1 720-507-8323",
-    "website": "http://www.circleoflifepc.com/",
-    "rating": 5.0,
-    "reviews": 103,
-    "place_id": "ChIJuVIuV_QIbIcR85DsqxsnIcQ"
-  },
-  {
     "name": "City-Wide Protection, Inc. Funeral Escorts",
     "city": "Denver",
     "state": "Colorado",
@@ -2178,17 +2002,6 @@
     "place_id": "ChIJ41jpwM05cYcRLtpUGMJmR-s"
   },
   {
-    "name": "Norman's Memorials",
-    "city": "Greeley",
-    "state": "Colorado",
-    "address": "1703 Cedar Ave, Greeley, CO 80631",
-    "phone": "+1 970-353-8234",
-    "website": "https://www.normansmemorialsinc.com/",
-    "rating": 4.8,
-    "reviews": 12,
-    "place_id": "ChIJwURO0fyhbocR5Uzj-RG_zro"
-  },
-  {
     "name": "The Natural Funeral",
     "city": "Loveland",
     "state": "Colorado",
@@ -2198,17 +2011,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJvWm_69V_bIcRAtSF0ENMvPM"
-  },
-  {
-    "name": "Mountain View Cemetery",
-    "city": "Nunn",
-    "state": "Colorado",
-    "address": "49254 Co Rd 102, Nunn, CO 80648",
-    "phone": "+1 970-897-2385",
-    "website": "https://townofnunn.colorado.gov/community-resources/mountain-view-cemetery",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ40PJKwDHbocRUms6AlpGIgQ"
   },
   {
     "name": "Allnutt Funeral Service – Estes Park Chapel",
@@ -2275,17 +2077,6 @@
     "rating": 5.0,
     "reviews": 13,
     "place_id": "ChIJv1ixtXLzcYcRaHIUql1voyA"
-  },
-  {
-    "name": "Platteville Colorado Veteran's Memorial",
-    "city": "Platteville",
-    "state": "Colorado",
-    "address": "12837 Co Rd 32, Platteville, CO 80651",
-    "phone": "+1 720-280-5011",
-    "website": "http://plattevillecoveteransmemorial.com/",
-    "rating": 4.6,
-    "reviews": 24,
-    "place_id": "ChIJKQ9rFnAbbIcRe8ppPR5dXzM"
   },
   {
     "name": "The Springs Funeral Services - Platte",
@@ -2541,39 +2332,6 @@
     "place_id": "ChIJjzwwM4RPE4cRsEnskWwpyak"
   },
   {
-    "name": "Evergreen Cemetery",
-    "city": "Colorado Springs",
-    "state": "Colorado",
-    "address": "1005 Hancock Expy, Colorado Springs, CO 80903",
-    "phone": "+1 719-385-6251",
-    "website": "https://coloradosprings.gov/cemeteries",
-    "rating": 4.1,
-    "reviews": 87,
-    "place_id": "ChIJXyuDdlhEE4cRBsqmgNnFh_o"
-  },
-  {
-    "name": "Lasting Paws Pet Memorial Services",
-    "city": "Colorado Springs",
-    "state": "Colorado",
-    "address": "318 Karen Ln, Colorado Springs, CO 80907",
-    "phone": "+1 719-636-1036",
-    "website": "https://www.lastingpawspetmemorial.com/",
-    "rating": 4.6,
-    "reviews": 141,
-    "place_id": "ChIJXf0heqVFE4cRH8e9UZjPj-o"
-  },
-  {
-    "name": "Colorado Casket Company",
-    "city": "Colorado Springs",
-    "state": "Colorado",
-    "address": "3107 N Stone Ave, Colorado Springs, CO 80907",
-    "phone": "+1 719-471-9851",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6raDY5PE4cRvQcXqdiDHMQ"
-  },
-  {
     "name": "Cappadona Funeral Home",
     "city": "Colorado Springs",
     "state": "Colorado",
@@ -2583,50 +2341,6 @@
     "rating": 3.0,
     "reviews": 2,
     "place_id": "ChIJq2f00ZBPE4cR0UcbALfaX0o"
-  },
-  {
-    "name": "Fairview Cemetery",
-    "city": "Colorado Springs",
-    "state": "Colorado",
-    "address": "1000 26th St, Colorado Springs, CO 80904",
-    "phone": "+1 719-385-6251",
-    "website": "https://coloradosprings.gov/evergreen-and-fairview-cemeteries",
-    "rating": 4.4,
-    "reviews": 14,
-    "place_id": "ChIJ--hh4pRaE4cRSQvtV1pocjk"
-  },
-  {
-    "name": "Shove Memorial Chapel",
-    "city": "Colorado Springs",
-    "state": "Colorado",
-    "address": "1010 N Nevada Ave, Colorado Springs, CO 80903",
-    "phone": "+1 719-389-6638",
-    "website": "https://www.coloradocollege.edu/basics/campus/tour/historic/shove.html",
-    "rating": 4.7,
-    "reviews": 103,
-    "place_id": "ChIJS6rwj2pFE4cRCp-eu1NcHfc"
-  },
-  {
-    "name": "Rocky Mountain Memorials",
-    "city": "Colorado Springs",
-    "state": "Colorado",
-    "address": "830 S Hancock Ave, Colorado Springs, CO 80903",
-    "phone": "+1 719-473-2737",
-    "website": "http://www.rockymtnmemorial.com/",
-    "rating": 4.0,
-    "reviews": 34,
-    "place_id": "ChIJS8RNX_lEE4cROf8QDmnIoRo"
-  },
-  {
-    "name": "Wilhelm Monument Company",
-    "city": "Colorado Springs",
-    "state": "Colorado",
-    "address": "806 S Hancock Ave, Colorado Springs, CO 80903",
-    "phone": "+1 719-633-8681",
-    "website": "https://wilhelmmonumentco.com/",
-    "rating": 4.1,
-    "reviews": 50,
-    "place_id": "ChIJ-ZUY_vtEE4cRF_JL7SfBg3I"
   },
   {
     "name": "T.G. McCarthy Funeral Home",
@@ -2739,17 +2453,6 @@
     "place_id": "ChIJ1zQtxIyXE4cRLm-7Yce6myc"
   },
   {
-    "name": "Roselawn Cemetery",
-    "city": "Pueblo",
-    "state": "Colorado",
-    "address": "1706 Roselawn Rd, Pueblo, CO 81006",
-    "phone": "+1 719-542-2934",
-    "website": "http://www.roselawnpueblo.org/",
-    "rating": 3.8,
-    "reviews": 58,
-    "place_id": "ChIJSbd6zlKjE4cRkB_UCidq0O8"
-  },
-  {
     "name": "Romero Family Funeral Home",
     "city": "Pueblo",
     "state": "Colorado",
@@ -2761,28 +2464,6 @@
     "place_id": "ChIJm7t7VfOXE4cRGv-lQqYHdw0"
   },
   {
-    "name": "Pueblo Memorial Hall",
-    "city": "Pueblo",
-    "state": "Colorado",
-    "address": "1 City Hall Place, Pueblo, CO 81003",
-    "phone": "",
-    "website": "http://pueblomemorialhall.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJQacTRB2jE4cRBvMEDZlG1FQ"
-  },
-  {
-    "name": "Green Acres Pet Cemetery",
-    "city": "Pueblo",
-    "state": "Colorado",
-    "address": "5450 CO-78, Pueblo, CO 81005",
-    "phone": "+1 719-564-3131",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ1zQtxIyXE4cRjTw2t_q5WWk"
-  },
-  {
     "name": "Bellwood Ustick Funeral Home",
     "city": "Rocky Ford",
     "state": "Colorado",
@@ -2792,17 +2473,6 @@
     "rating": 4.6,
     "reviews": 11,
     "place_id": "ChIJC9r3ySwOEocRsOFzoFVAVGc"
-  },
-  {
-    "name": "Mountain View Cemetery",
-    "city": "Pueblo",
-    "state": "Colorado",
-    "address": "1315 Acero Ave, Pueblo, CO 81004",
-    "phone": "+1 719-564-6023",
-    "website": "https://www.montgomerysteward.com/why-choose-us/mountain-view-cemetery/",
-    "rating": 3.9,
-    "reviews": 7,
-    "place_id": "ChIJa9fFHbiiE4cR05iRAG-_afM"
   },
   {
     "name": "Romero Funeral Home",
@@ -2825,17 +2495,6 @@
     "rating": 3.0,
     "reviews": 6,
     "place_id": "ChIJoXWHhtxbEYcR7gOGi6yVLcs"
-  },
-  {
-    "name": "Memorial Week! Breckinridge condo, pet friendly! All the comforts of home!",
-    "city": "Breckenridge",
-    "state": "Colorado",
-    "address": "Breckenridge, CO 80424",
-    "phone": "",
-    "website": "https://br.bluepillow.com/search/67a4aedf064d51dcdc8ad24f%3Fdest%3Dbpex%26cat%3DHouse%26lat%3D39.48621%26lng%3D-106.0672%26language%3Dpt",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJrw6R4N71aocRsyUPGNySWyU"
   },
   {
     "name": "Grant Mortuary & Crematory - Craig",
@@ -2937,17 +2596,6 @@
     "place_id": "ChIJB-lg2XcdR4cRXilu_0LbGT4"
   },
   {
-    "name": "Five Light's Pet Crematory LLC",
-    "city": "Grand Junction",
-    "state": "Colorado",
-    "address": "1072 21 1/2 Rd, Grand Junction, CO 81505",
-    "phone": "+1 970-858-9062",
-    "website": "http://fivelightspetcrematory.com/",
-    "rating": 4.9,
-    "reviews": 41,
-    "place_id": "ChIJgUsKOPv8RocRT1n5eR9ebSA"
-  },
-  {
     "name": "Farnum Holt Funeral Home",
     "city": "Glenwood Springs",
     "state": "Colorado",
@@ -2957,17 +2605,6 @@
     "rating": 3.3,
     "reviews": 12,
     "place_id": "ChIJn0n67pgJQYcRvx7OVXxj5qA"
-  },
-  {
-    "name": "Morris Monument",
-    "city": "Delta",
-    "state": "Colorado",
-    "address": "1630 S Main St, Delta, CO 81416",
-    "phone": "+1 970-323-6658",
-    "website": "http://morrismonument.com/",
-    "rating": 4.7,
-    "reviews": 26,
-    "place_id": "ChIJw66yQx2qQIcRWVtaQIvX9BA"
   },
   {
     "name": "Palisade Funeral Home",
@@ -3091,28 +2728,6 @@
     "place_id": "ChIJoVQHi0IcR4cRpHkoam7uKU8"
   },
   {
-    "name": "Affordable Memorial Care",
-    "city": "Clifton",
-    "state": "Colorado",
-    "address": "3210 I-70BL l, Clifton, CO 81520",
-    "phone": "+1 970-628-1458",
-    "website": "http://www.cliftonfuneralhome.net/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJx40iRfEfR4cRRVjmlQ-68ms"
-  },
-  {
-    "name": "Mesa View Cemetery",
-    "city": "Delta",
-    "state": "Colorado",
-    "address": "660 1725 Rd, Delta, CO 81416",
-    "phone": "+1 970-874-8633",
-    "website": "http://www.taylorfuneralservice.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJi4V8OcmyQIcRH1c9hSY0df8"
-  },
-  {
     "name": "Taylor Funeral Service",
     "city": "Cedaredge",
     "state": "Colorado",
@@ -3135,17 +2750,6 @@
     "place_id": "ChIJwd8FL6k5QYcRcvE0Jv8AWlA"
   },
   {
-    "name": "Cedar Hill Cemetery",
-    "city": "Gypsum",
-    "state": "Colorado",
-    "address": "Gypsum, CO 81637",
-    "phone": "",
-    "website": "https://cemeterylink.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAxeG-QYcRbj9ztSPkhKA"
-  },
-  {
     "name": "Yampa Valley Funeral Home",
     "city": "Steamboat Springs",
     "state": "Colorado",
@@ -3155,50 +2759,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJnzOWJIJoQocR6N4lHrla8Eo"
-  },
-  {
-    "name": "Final Paws Pet Cemetery",
-    "city": "Grand Junction",
-    "state": "Colorado",
-    "address": "2317 H Rd, Grand Junction, CO 81505",
-    "phone": "+1 970-242-7417",
-    "website": "",
-    "rating": 4.1,
-    "reviews": 0,
-    "place_id": "ChIJI-SNP1b9RocRQv_cRwzYcus"
-  },
-  {
-    "name": "Carlson Memorials, Inc.",
-    "city": "Grand Junction",
-    "state": "Colorado",
-    "address": "237 South Ave, Grand Junction, CO 81501",
-    "phone": "+1 970-242-7264",
-    "website": "https://carlsonmemorials.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-listing",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJMUdZk2EcR4cRTm7tXAEutW0"
-  },
-  {
-    "name": "River View Cemetery",
-    "city": "Minturn",
-    "state": "Colorado",
-    "address": "Minturn, CO 81645",
-    "phone": "+1 970-827-4160",
-    "website": "https://www.minturncemetery.org/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJo_3cJzV6aocRPvbGAemfhiw"
-  },
-  {
-    "name": "Minturn Cemetery District",
-    "city": "Minturn",
-    "state": "Colorado",
-    "address": "820 Ed6, Minturn, CO 81645",
-    "phone": "+1 970-827-4160",
-    "website": "https://minturncemetery.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJXYe2zcp7aocRN3w7NWWRgig"
   },
   {
     "name": "COLORADO FUNERAL HOMES",
@@ -3300,17 +2860,6 @@
     "place_id": "ChIJjRJwB56PFIcRhQqnXG1sTd0"
   },
   {
-    "name": "Linwood Cemetery",
-    "city": "Glenwood Springs",
-    "state": "Colorado",
-    "address": "1310 Bennett Ave, Glenwood Springs, CO 81601",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 28,
-    "place_id": "ChIJ6ZT1vhkJQYcRQ90ljohk4s8"
-  },
-  {
     "name": "Peacock-Larsen Funeral Home",
     "city": "La Junta",
     "state": "Colorado",
@@ -3320,17 +2869,6 @@
     "rating": 3.6,
     "reviews": 14,
     "place_id": "ChIJxTyDWYL4DYcROlNLj28kGRs"
-  },
-  {
-    "name": "Rosebud Cemetery",
-    "city": "Glenwood Springs",
-    "state": "Colorado",
-    "address": "3420 Grand Ave, Glenwood Springs, CO 81601",
-    "phone": "+1 970-384-6369",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 6,
-    "place_id": "ChIJS8GdBEYIQYcRg5HLdBkDQgw"
   },
   {
     "name": "Horber Funeral Chapel",
@@ -3366,17 +2904,6 @@
     "place_id": "ChIJzRQfEed4a4cRnDZvpr8TvzI"
   },
   {
-    "name": "Evergreen Cemetery",
-    "city": "Leadville",
-    "state": "Colorado",
-    "address": "Leadville, CO 80461",
-    "phone": "",
-    "website": "https://cemeterylink.com/",
-    "rating": 4.5,
-    "reviews": 36,
-    "place_id": "ChIJpQ12nvGRaocRRZDC21TjbPs"
-  },
-  {
     "name": "Wilson Funeral Home",
     "city": "Cañon City",
     "state": "Colorado",
@@ -3408,17 +2935,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJZwCBTqjjc4cRyDOiyeeTCCg"
-  },
-  {
-    "name": "Vail Interfaith Chapel",
-    "city": "Vail",
-    "state": "Colorado",
-    "address": "19 Vail Rd, Vail, CO 81657",
-    "phone": "+1 970-476-3347",
-    "website": "http://www.vailchapel.com/",
-    "rating": 4.8,
-    "reviews": 82,
-    "place_id": "ChIJzeIvJGxwaocRmyDURnr9lC8"
   },
   {
     "name": "COLORADO FUNERAL HOMES",
@@ -3476,17 +2992,6 @@
     "place_id": "ChIJcaMkSrCHbIcRHsXzM5W9b8c"
   },
   {
-    "name": "Feldman Memorial",
-    "city": "Denver",
-    "state": "Colorado",
-    "address": "1655 York St, Denver, CO 80206",
-    "phone": "+1 303-322-7764",
-    "website": "https://www.feldmanmemorial.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJl6hYfRt5bIcRaeUQFF6GBO4"
-  },
-  {
     "name": "Denver Funeral Services",
     "city": "Denver",
     "state": "Colorado",
@@ -3542,17 +3047,6 @@
     "place_id": "ChIJU_YtEgB9bIcRrnGD4WfffNM"
   },
   {
-    "name": "Erickson Monuments",
-    "city": "Denver",
-    "state": "Colorado",
-    "address": "745 Vallejo St, Denver, CO 80204",
-    "phone": "+1 303-571-5151",
-    "website": "http://www.ericksonmonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ24R2usp4bIcRVWH61MpgrWs"
-  },
-  {
     "name": "Two Rivers Cremation",
     "city": "Denver",
     "state": "Colorado",
@@ -3584,50 +3078,6 @@
     "rating": 4.7,
     "reviews": 72,
     "place_id": "ChIJYW4Nw0KBbIcRk5DuvsjkfGk"
-  },
-  {
-    "name": "Batesville Casket Co",
-    "city": "Denver",
-    "state": "Colorado",
-    "address": "13100 Albrook Dr # 500, Denver, CO 80239",
-    "phone": "+1 303-371-5130",
-    "website": "https://www.batesville.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJSbs_7rVkbIcRdCbsR82GDzY"
-  },
-  {
-    "name": "Mountain View Memorial Park",
-    "city": "Boulder",
-    "state": "Colorado",
-    "address": "3016 Kalmia Ave, Boulder, CO 80301",
-    "phone": "+1 303-442-4448",
-    "website": "https://www.dignitymemorial.com/funeral-homes/colorado/boulder/crist-mortuary/2558%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.6,
-    "reviews": 23,
-    "place_id": "ChIJR_6SuG7ua4cRZTLNO439bXs"
-  },
-  {
-    "name": "Green Mountain Cemetery",
-    "city": "Boulder",
-    "state": "Colorado",
-    "address": "290 20th St, Boulder, CO 80302",
-    "phone": "+1 303-444-5695",
-    "website": "http://darrellhowemortuary.com/green-mountain-cemetery",
-    "rating": 3.7,
-    "reviews": 18,
-    "place_id": "ChIJz7n-PU3sa4cRN9lQ8hyGyyY"
-  },
-  {
-    "name": "Dignity Memorial",
-    "city": "Boulder",
-    "state": "Colorado",
-    "address": "3395 Penrose Pl, Boulder, CO 80301",
-    "phone": "+1 303-442-4411",
-    "website": "https://www.dignitymemorial.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJC5xyYW7ua4cRVyuUjjKPXVI"
   },
   {
     "name": "Harwood Cremation and Funeral Service",
@@ -3707,17 +3157,6 @@
     "place_id": "ChIJtyXfXwDDDYcR7CDAQz6E1TE"
   },
   {
-    "name": "Ark Valley Memorial Co",
-    "city": "Rocky Ford",
-    "state": "Colorado",
-    "address": "1001 Elm Ave, Rocky Ford, CO 81067",
-    "phone": "+1 719-254-3342",
-    "website": "http://arkvalleymemorial.com/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJEwA1mdIPEocRLo5iOL5oMv4"
-  },
-  {
     "name": "Johnson-Romero Funeral Home",
     "city": "La Junta",
     "state": "Colorado",
@@ -3793,28 +3232,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJUXHaDgCDbIcRue7zH_i1QVg"
-  },
-  {
-    "name": "Mile High Memorials",
-    "city": "Littleton",
-    "state": "Colorado",
-    "address": "5612 S Nevada St, Littleton, CO 80120",
-    "phone": "+1 303-794-3443",
-    "website": "https://milehighmemorials.com/",
-    "rating": 4.3,
-    "reviews": 21,
-    "place_id": "ChIJFdeJEDOAbIcRnFe4bTjAG_E"
-  },
-  {
-    "name": "Bear Cañon Cemetery",
-    "city": "Sedalia",
-    "state": "Colorado",
-    "address": "397 N Perry Park Rd, Sedalia, CO 80135",
-    "phone": "",
-    "website": "https://bearcanoncemetery.org/",
-    "rating": 4.5,
-    "reviews": 4,
-    "place_id": "ChIJ70v2o_ufbIcRLjVTOeUxjBA"
   },
   {
     "name": "Romero Funeral Home",
@@ -3905,17 +3322,6 @@
     "place_id": "ChIJuzv0fCreFYcRHqx7c_SMkWY"
   },
   {
-    "name": "Conour Animal Crematory",
-    "city": "Monte Vista",
-    "state": "Colorado",
-    "address": "2825 Sherman Ave, Monte Vista, CO 81144",
-    "phone": "+1 719-852-3047",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJPb-F3qvfFYcRDAvKwW93aXc"
-  },
-  {
     "name": "Rogers Family Mortuary",
     "city": "Manassa",
     "state": "Colorado",
@@ -3928,7 +3334,7 @@
   },
   {
     "name": "Thompson funeral home",
-    "city": "US",
+    "city": "Almont",
     "state": "Colorado",
     "address": "Colorado 81210",
     "phone": "",
@@ -3947,39 +3353,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJxxeGIDGBFIcRcO5it80So-4"
-  },
-  {
-    "name": "Valley Monument Company",
-    "city": "Monte Vista",
-    "state": "Colorado",
-    "address": "843 US Hwy 285, Monte Vista, CO 81144",
-    "phone": "+1 719-852-2252",
-    "website": "https://valleymonumentcolorado.com/",
-    "rating": 3.2,
-    "reviews": 0,
-    "place_id": "ChIJH62wpSXeFYcRtQsJ4a2Z2dg"
-  },
-  {
-    "name": "Martinez Monuments",
-    "city": "Alamosa",
-    "state": "Colorado",
-    "address": "808 8th St, Alamosa, CO 81101",
-    "phone": "+1 719-589-8600",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJQUb3lnN8FocRX1tpvpN2u44"
-  },
-  {
-    "name": "Sowards Monument Co",
-    "city": "Manassa",
-    "state": "Colorado",
-    "address": "315 N 5th St, Manassa, CO 81141",
-    "phone": "+1 719-843-0707",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJK2nGe-VcFocResHlcX5nfFc"
   },
   {
     "name": "Chapel of the South Fork",
@@ -4004,17 +3377,6 @@
     "place_id": "ChIJpcBK6sSSP4cR7y8YU3bzF-g"
   },
   {
-    "name": "Mount Olivet Cemetery",
-    "city": "Buena Vista",
-    "state": "Colorado",
-    "address": "257 Co Rd 321, Buena Vista, CO 81211",
-    "phone": "+1 719-395-8643",
-    "website": "https://www.buenavistaco.gov/2184/Cemetery",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJu8RCo0Q1FYcRUTmX2sq7SOQ"
-  },
-  {
     "name": "Western State Funeral Supply",
     "city": "Florence",
     "state": "Colorado",
@@ -4037,39 +3399,6 @@
     "place_id": "ChIJ7YrFRbbZDocR-g8Y-sTJh5M"
   },
   {
-    "name": "Lakeside Cemetery",
-    "city": "Cañon City",
-    "state": "Colorado",
-    "address": "1008 Elm Ave, Cañon City, CO 81212",
-    "phone": "+1 719-269-9024",
-    "website": "https://www.canoncity.org/345/Cemetery-Division",
-    "rating": 4.0,
-    "reviews": 9,
-    "place_id": "ChIJSxpbf12PFIcRQGuh6sgR-jM"
-  },
-  {
-    "name": "Mountain Wilderness Memorial Park",
-    "city": "Woodland Park",
-    "state": "Colorado",
-    "address": "118 Arapahoe St, Woodland Park, CO 80863",
-    "phone": "+1 719-687-0333",
-    "website": "http://www.mountainmemorialfh.com/",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJsUXx1JyrFIcRam6x6W2VP0Y"
-  },
-  {
-    "name": "William H. May Memorial Park",
-    "city": "Rockvale",
-    "state": "Colorado",
-    "address": "202 Knob Ave, Rockvale, CO 81244",
-    "phone": "",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJ4ZN6hQKHFIcRUY6oCTo_VfQ"
-  },
-  {
     "name": "Brown Funeral Home",
     "city": "Cheyenne Wells",
     "state": "Colorado",
@@ -4079,17 +3408,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJ1Z3FjQeODIcR4KdT991uzSo"
-  },
-  {
-    "name": "Crested Butte Cemetery",
-    "city": "Crested Butte",
-    "state": "Colorado",
-    "address": "450 Country Clb Dr, Crested Butte, CO 81224",
-    "phone": "",
-    "website": "https://townofcrestedbutte.colorado.gov/community-services/crested-butte-cemetery",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJz-FDZwBzQIcRYpBv2RUB-RA"
   },
   {
     "name": "Evergreen Mortuary & Crematory",
@@ -4114,17 +3432,6 @@
     "place_id": "ChIJX9ZTU_-Da4cRklK77wWxqpY"
   },
   {
-    "name": "Angel Memorial Pet Cremation",
-    "city": "Lakewood",
-    "state": "Colorado",
-    "address": "480 S Allison Pkwy floor 3, Lakewood, CO 80226",
-    "phone": "+1 720-637-2626",
-    "website": "http://angelmemorialpetcremation.pro/",
-    "rating": 5.0,
-    "reviews": 9,
-    "place_id": "ChIJuQ5oyeKBa4cRaF2Gs-ZyxeA"
-  },
-  {
     "name": "Eisenhower Chapel",
     "city": "Denver",
     "state": "Colorado",
@@ -4147,17 +3454,6 @@
     "place_id": "ChIJGZmMKx6Aa4cRscRsRYKUCuA"
   },
   {
-    "name": "Olinger Mount Lindo Cemetery",
-    "city": "Morrison",
-    "state": "Colorado",
-    "address": "5928 S Turkey Creek Rd, Morrison, CO 80465",
-    "phone": "+1 303-771-3960",
-    "website": "https://www.dignitymemorial.com/funeral-homes/colorado/morrison/olinger-mount-lindo-cemetery/0778%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 47,
-    "place_id": "ChIJoVfOR_J3a4cRxO2xmOR7Org"
-  },
-  {
     "name": "A.B.T. Cremation Care Center, LLC",
     "city": "Denver",
     "state": "Colorado",
@@ -4167,39 +3463,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJd9mp_YZ_bIcRJVsYphEgLGA"
-  },
-  {
-    "name": "Fort Logan National Cemetery",
-    "city": "Denver",
-    "state": "Colorado",
-    "address": "4400 W Kenyon Ave, Denver, CO 80236",
-    "phone": "+1 303-761-0117",
-    "website": "http://www.cem.va.gov/cems/nchp/ftlogan.asp",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJUSkYQvh_a4cRSQvGbVX3oeE"
-  },
-  {
-    "name": "Lasting Paws Pet Memorial Services",
-    "city": "Centennial",
-    "state": "Colorado",
-    "address": "6259 S Troy Cir, Centennial, CO 80111",
-    "phone": "+1 720-303-5361",
-    "website": "https://www.lastingpawspetmemorial.com/",
-    "rating": 3.8,
-    "reviews": 48,
-    "place_id": "ChIJXf7YXjWJbIcRpBusfmRHQaY"
-  },
-  {
-    "name": "Denver Monuments LLC",
-    "city": "Aurora",
-    "state": "Colorado",
-    "address": "2851 S Parker Rd Ste 710, Aurora, CO 80014",
-    "phone": "+1 720-705-7207",
-    "website": "https://www.denvermonuments.co/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJyXE8bkeHbIcRTS_mC3HwQHw"
   },
   {
     "name": "Evans Memorial Chapel",
@@ -4224,28 +3487,6 @@
     "place_id": "ChIJcWcj_-Z4a4cRLqw4041aIcs"
   },
   {
-    "name": "Littleton Cemetery Association",
-    "city": "Littleton",
-    "state": "Colorado",
-    "address": "6155 S Prince St, Littleton, CO 80120",
-    "phone": "+1 303-794-0373",
-    "website": "http://www.littletongov.org/my-littleton/littleton-history/other-topics/littleton-cemetery",
-    "rating": 4.3,
-    "reviews": 20,
-    "place_id": "ChIJPcNEp8-BbIcRlj46kX2aLyE"
-  },
-  {
-    "name": "Littleton Cemetery Association",
-    "city": "Littleton",
-    "state": "Colorado",
-    "address": "2552 W Ridge Ct, Littleton, CO 80120",
-    "phone": "+1 303-794-0373",
-    "website": "https://www.museum.littletonco.gov/Research/Littleton-History/Other-Topics/Littleton-Cemetery",
-    "rating": 3.0,
-    "reviews": 0,
-    "place_id": "ChIJJU3tDsWBbIcR9Kl4cJbpeb8"
-  },
-  {
     "name": "All Beliefs Funeral & Crmtn",
     "city": "Wheat Ridge",
     "state": "Colorado",
@@ -4255,17 +3496,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJGXkvQv6Ga4cR9bnE3bcIMsM"
-  },
-  {
-    "name": "Colorado Wilbert Vault Co",
-    "city": "Commerce City",
-    "state": "Colorado",
-    "address": "4985 Locust St, Commerce City, CO 80022",
-    "phone": "+1 303-289-2771",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 19,
-    "place_id": "ChIJqSmYZ7V7bIcRQZ_uSjkRP6U"
   },
   {
     "name": "All-States Cremation",
@@ -4323,61 +3553,6 @@
     "place_id": "ChIJ__97I5GyDIcRiRW2HBoc5uI"
   },
   {
-    "name": "Memorial Park, Manitou Springs, CO",
-    "city": "Manitou Springs",
-    "state": "Colorado",
-    "address": "502 Manitou Ave, Manitou Springs, CO 80829",
-    "phone": "+1 719-685-5481",
-    "website": "http://www.manitouspringsgov.com/",
-    "rating": 4.6,
-    "reviews": 246,
-    "place_id": "ChIJucVZ7Z5QE4cR1EUgatuSRNI"
-  },
-  {
-    "name": "Crystal Valley Cemetery",
-    "city": "Manitou Springs",
-    "state": "Colorado",
-    "address": "502 Plainview Pl, Manitou Springs, CO 80829",
-    "phone": "+1 719-368-0428",
-    "website": "https://www.manitouspringsgov.com/594/Crystal-Valley-Cemetery",
-    "rating": 4.8,
-    "reviews": 16,
-    "place_id": "ChIJIyNMYndaE4cR-T0m9jh4Duk"
-  },
-  {
-    "name": "Pikes Peak National Cemetery",
-    "city": "Colorado Springs",
-    "state": "Colorado",
-    "address": "10545 Drennan Road, Colorado Springs, CO 80925",
-    "phone": "+1 719-391-6920",
-    "website": "https://www.cem.va.gov/cems/nchp/PikesPeak.asp",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJfVny2ZNAE4cRrcRSlPKvwvs"
-  },
-  {
-    "name": "Colorado Springs Getaway with Patio by Memorial Park - Holiday Home",
-    "city": "Colorado Springs",
-    "state": "Colorado",
-    "address": "Colorado Springs, CO 80910",
-    "phone": "",
-    "website": "https://br.bluepillow.com/search/5f087d2ee24da40d2075faa4%3Fdest%3Dbkng%26cat%3DHouse%26lat%3D38.82322%26lng%3D-104.79363%26language%3Dpt",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ3XDxr1ZEE4cRb5rgQba9ASc"
-  },
-  {
-    "name": "Woodmen Valley Chapel - Stone Chapel",
-    "city": "Colorado Springs",
-    "state": "Colorado",
-    "address": "280 E Woodmen Rd, Colorado Springs, CO 80919",
-    "phone": "+1 719-388-5000",
-    "website": "https://woodmenvalley.org/",
-    "rating": 2.3,
-    "reviews": 3,
-    "place_id": "ChIJ52q72tpPE4cRpjvviC6jnYg"
-  },
-  {
     "name": "Brown Funeral Home",
     "city": "Burlington",
     "state": "Colorado",
@@ -4411,17 +3586,6 @@
     "place_id": "ChIJrbIHpohcaocR1fFePi0YK2Q"
   },
   {
-    "name": "Idalia Homestead Memorial Building",
-    "city": "Idalia",
-    "state": "Colorado",
-    "address": "Idalia, CO 80735",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJE2iT2eRoc4cR-tKzBJIJynA"
-  },
-  {
     "name": "Baucke Funeral Home",
     "city": "Yuma",
     "state": "Colorado",
@@ -4431,28 +3595,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJhVasITCyc4cRt95OpDvTNg8"
-  },
-  {
-    "name": "Kit Carson County Memorial Hospital",
-    "city": "Burlington",
-    "state": "Colorado",
-    "address": "286 16th St, Burlington, CO 80807",
-    "phone": "+1 719-346-5311",
-    "website": "https://www.kcchsd.org/",
-    "rating": 3.0,
-    "reviews": 0,
-    "place_id": "ChIJ2_5wp5GyDIcRcdsnbI6qJWg"
-  },
-  {
-    "name": "Keefe Memorial Hospital",
-    "city": "Cheyenne Wells",
-    "state": "Colorado",
-    "address": "602 N 6th St W, Cheyenne Wells, CO 80810",
-    "phone": "+1 719-767-5661",
-    "website": "https://keefemh.org/",
-    "rating": 3.7,
-    "reviews": 7,
-    "place_id": "ChIJwej-B_mNDIcRzlaujOP_ZMc"
   },
   {
     "name": "Jones Family Funeral Home",
@@ -4466,50 +3608,6 @@
     "place_id": "ChIJeYikaADvbYcRLU8tfVO3h60"
   },
   {
-    "name": "Keefe Memorial Hospital: Emergency Room",
-    "city": "Cheyenne Wells",
-    "state": "Colorado",
-    "address": "602 N 6th St W, Cheyenne Wells, CO 80810",
-    "phone": "+1 719-767-5661",
-    "website": "https://keefemh.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ4UIUpfmNDIcRlAXDOw0n63o"
-  },
-  {
-    "name": "Woodland Park Cemetery",
-    "city": "Woodland Park",
-    "state": "Colorado",
-    "address": "Short Ave, Woodland Park, CO 80863",
-    "phone": "+1 719-687-2138",
-    "website": "https://woodlandpark.gov/165/Cemetery",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJvxA-TACrFIcRmEN8BNUN4tI"
-  },
-  {
-    "name": "Memorial Park",
-    "city": "Woodland Park",
-    "state": "Colorado",
-    "address": "200 N Park St, Woodland Park, CO 80863",
-    "phone": "+1 719-687-9246",
-    "website": "https://woodlandpark.gov/204/Parks-Trails-Facilities",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJQ69mvLWqFIcRRZKRCR16HXI"
-  },
-  {
-    "name": "Evergreen Memorial Park",
-    "city": "Evergreen",
-    "state": "Colorado",
-    "address": "26624 N Turkey Creek Rd, Evergreen, CO 80439",
-    "phone": "+1 303-674-7750",
-    "website": "http://www.evergreenmemorialpark.com/",
-    "rating": 4.9,
-    "reviews": 32,
-    "place_id": "ChIJ96-_InB2a4cRVJaW503Xp2U"
-  },
-  {
     "name": "Colorado Mountain Cremation",
     "city": "Kittredge",
     "state": "Colorado",
@@ -4519,28 +3617,6 @@
     "rating": 4.0,
     "reviews": 4,
     "place_id": "ChIJtcJfD66da4cRiUxsaE_6gBI"
-  },
-  {
-    "name": "Oak Creek Cemetery",
-    "city": "Oak Creek",
-    "state": "Colorado",
-    "address": "25698 County Rd 50x, Oak Creek, CO 80467",
-    "phone": "+1 970-736-7848",
-    "website": "https://oak-creek-cemetery-aftercare.allfuneral.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJl-ik_Mk_QocR8mQGHk5Q9Tc"
-  },
-  {
-    "name": "Griffin Monument",
-    "city": "Silver Plume",
-    "state": "Colorado",
-    "address": "Silver Plume, CO 80476",
-    "phone": "",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 22,
-    "place_id": "ChIJbYerBXSta4cR-NxJe8Iyf1w"
   },
   {
     "name": "Cranmer Memorial Chapel",
@@ -4554,28 +3630,6 @@
     "place_id": "ChIJy0kBW8w0aocR-sIxAJMBPOo"
   },
   {
-    "name": "Saint Catherine's Chapel on the Rock",
-    "city": "Allenspark",
-    "state": "Colorado",
-    "address": "10758 CO-7, Allenspark, CO 80510",
-    "phone": "",
-    "website": "http://campstmalo.org/",
-    "rating": 4.8,
-    "reviews": 1293,
-    "place_id": "ChIJcXi9skJiaYcRDeoH1H0_Awk"
-  },
-  {
-    "name": "Amare Pet Cremation",
-    "city": "Berthoud",
-    "state": "Colorado",
-    "address": "502 N 2nd St Unit 2, Berthoud, CO 80513",
-    "phone": "+1 720-213-8778",
-    "website": "https://amare.pet/",
-    "rating": 4.5,
-    "reviews": 17,
-    "place_id": "ChIJ871fb6pVaYcR41xQO13GqYc"
-  },
-  {
     "name": "Wright Funeral & Cremation Services",
     "city": "Loveland",
     "state": "Colorado",
@@ -4585,105 +3639,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJMXeFDKtTaYcRYGwjibncp6w"
-  },
-  {
-    "name": "Landmark Monuments",
-    "city": "Longmont",
-    "state": "Colorado",
-    "address": "1045 Coffman St, Longmont, CO 80501",
-    "phone": "+1 303-515-7403",
-    "website": "http://www.landmarkmonumentslongmont.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJuQoOqBL5a4cR9dqw05wf1mk"
-  },
-  {
-    "name": "Grandview Cemetery",
-    "city": "Fort Collins",
-    "state": "Colorado",
-    "address": "1900 W Mountain Ave, Fort Collins, CO 80521",
-    "phone": "+1 970-221-6810",
-    "website": "https://www.fcgov.com/cemeteries/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJw0E-1MBLaYcRG2jgZxhjZp4"
-  },
-  {
-    "name": "Grandview Cemetery Office",
-    "city": "Fort Collins",
-    "state": "Colorado",
-    "address": "413 S Bryan Ave, Fort Collins, CO 80521",
-    "phone": "+1 970-221-6810",
-    "website": "http://www.fcgov.com/cemeteries/",
-    "rating": 4.4,
-    "reviews": 12,
-    "place_id": "ChIJV9HJNRdKaYcR6kSNIzUo7EY"
-  },
-  {
-    "name": "Roselawn Cemetery",
-    "city": "Fort Collins",
-    "state": "Colorado",
-    "address": "2718 E Mulberry St, Fort Collins, CO 80524",
-    "phone": "+1 970-221-6810",
-    "website": "http://www.fcgov.com/Cemeteries",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJiU5K1S21bocRXFO06AtQ-MQ"
-  },
-  {
-    "name": "Fort Collins Cemetery Office",
-    "city": "Fort Collins",
-    "state": "Colorado",
-    "address": "413 S Bryan Ave, Fort Collins, CO 80521",
-    "phone": "+1 970-221-6810",
-    "website": "https://www.fcgov.com/cemeteries/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJZ3_JzhZKaYcRhTQ937Q15R4"
-  },
-  {
-    "name": "Grand Junction Memorial Gardens",
-    "city": "Grand Junction",
-    "state": "Colorado",
-    "address": "2970 North Ave, Grand Junction, CO 81504",
-    "phone": "+1 970-829-5364",
-    "website": "https://www.grandjunctionmemorialgardens.com/",
-    "rating": 4.2,
-    "reviews": 48,
-    "place_id": "ChIJd_OEmZUeR4cRUVxO9pCnpJM"
-  },
-  {
-    "name": "Veterans Memorial Cemetery of Western Colorado",
-    "city": "Grand Junction",
-    "state": "Colorado",
-    "address": "2830 Riverside Pkwy, Grand Junction, CO 81501",
-    "phone": "+1 970-263-8986",
-    "website": "https://dmva.colorado.gov/veterans/veterans-memorial-cemetery",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJw9_b1hwcR4cRptPC91L4iDg"
-  },
-  {
-    "name": "Elmwood Cemetery",
-    "city": "Fruita",
-    "state": "Colorado",
-    "address": "1175 17 1/4 Rd, Fruita, CO 81521",
-    "phone": "+1 970-858-7219",
-    "website": "https://www.newelmwoodcemetery.org/",
-    "rating": 4.6,
-    "reviews": 5,
-    "place_id": "ChIJ46MISrb-RocRrnk1Mh3jCRs"
-  },
-  {
-    "name": "Calvary Chapel of Fruita",
-    "city": "Fruita",
-    "state": "Colorado",
-    "address": "324 N Coulson St, Fruita, CO 81521",
-    "phone": "+1 970-433-5009",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJ-6ZJz5X-RocRfyymchYuRj8"
   },
   {
     "name": "Aspen Chapel",
@@ -4708,17 +3663,6 @@
     "place_id": "ChIJOQr6nWVRP4cRyWdtKIArLUU"
   },
   {
-    "name": "Grand View Cemetery",
-    "city": "Montrose",
-    "state": "Colorado",
-    "address": "16300 6450 Ct, Montrose, CO 81403",
-    "phone": "+1 970-249-2121",
-    "website": "https://crippinfuneralhome.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJFR4pQJBQP4cRjbLjirXajDI"
-  },
-  {
     "name": "Taylor Funeral Services Inc: Lucy Kevin",
     "city": "Delta",
     "state": "Colorado",
@@ -4728,17 +3672,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJvXXYRMmyQIcRdU_LBGvH3KE"
-  },
-  {
-    "name": "Delta County Memorial Hospital",
-    "city": "Delta",
-    "state": "Colorado",
-    "address": "70 Stafford Ln Unit A, Delta, CO 81416",
-    "phone": "+1 970-874-7681",
-    "website": "http://www.deltahospital.org/",
-    "rating": 2.8,
-    "reviews": 21,
-    "place_id": "ChIJU1WlsUpNR4cRxwlXsMnrjJc"
   },
   {
     "name": "Ertel Funeral Home & Crematory",
@@ -4761,28 +3694,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJd6zQPL5vOYcR1kBjfC-c-ZA"
-  },
-  {
-    "name": "Nucla-Naturita Cedar Ridge Cemetery",
-    "city": "Nucla",
-    "state": "Colorado",
-    "address": "27691 BB Rd, Nucla, CO 81424",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ74pfDleROIcRizl9hyf71zo"
-  },
-  {
-    "name": "Silverton Memorial Park",
-    "city": "Silverton",
-    "state": "Colorado",
-    "address": "1800-1874 Greene St, Silverton, CO 81433",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 88,
-    "place_id": "ChIJ0cO_XIfnPocRXMyJvybi1_8"
   },
   {
     "name": "Legacy Funeral Home",
@@ -4818,83 +3729,6 @@
     "place_id": "ChIJhUWJTqACPIcRbhbLpyA2iYY"
   },
   {
-    "name": "Wilson Monument",
-    "city": "Cortez",
-    "state": "Colorado",
-    "address": "15 N Park St, Cortez, CO 81321",
-    "phone": "+1 970-564-0469",
-    "website": "http://wilsonmonument.org/",
-    "rating": 4.1,
-    "reviews": 0,
-    "place_id": "ChIJB3AXxJ5vOYcR43yvRkssSTs"
-  },
-  {
-    "name": "Landmark Monuments",
-    "city": "Loveland",
-    "state": "Colorado",
-    "address": "506 W 66th St, Loveland, CO 80538",
-    "phone": "+1 970-663-0025",
-    "website": "https://landmarkmonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ6eQ1eZxNaYcRyv2qQaNSKRY"
-  },
-  {
-    "name": "Lasting Paws Pet Memorial",
-    "city": "Loveland",
-    "state": "Colorado",
-    "address": "1122 N Denver Ave, Loveland, CO 80537",
-    "phone": "+1 970-962-9200",
-    "website": "http://lastingpawspetmemorial.com/",
-    "rating": 5.0,
-    "reviews": 46,
-    "place_id": "ChIJrXE-WzCsbocR3wUJjoreYu8"
-  },
-  {
-    "name": "Lakeside Cemetery",
-    "city": "Loveland",
-    "state": "Colorado",
-    "address": "1702 N Lincoln Ave, Loveland, CO 80538",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 5,
-    "place_id": "ChIJd3qlOfxSaYcRbKZYpvGBmQw"
-  },
-  {
-    "name": "City of Loveland Burial Park",
-    "city": "Loveland",
-    "state": "Colorado",
-    "address": "Colorado Highway 287 1702, Cleveland Ave, Loveland, CO 80538",
-    "phone": "+1 970-962-2430",
-    "website": "https://www.lovgov.org/services/parks-recreation/burial-park-cemetery",
-    "rating": 4.1,
-    "reviews": 9,
-    "place_id": "ChIJV1BSff5SaYcRrt4Tb1nipxg"
-  },
-  {
-    "name": "Bingham Hill Cemetery",
-    "city": "Fort Collins",
-    "state": "Colorado",
-    "address": "Fort Collins, CO 80521",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 14,
-    "place_id": "ChIJaeQ5cWs2aYcRwYr7ycwWiw0"
-  },
-  {
-    "name": "Mt Pisgah Cemetery",
-    "city": "Cripple Creek",
-    "state": "Colorado",
-    "address": "997 Teller County Rd 1, Cripple Creek, CO 80813",
-    "phone": "+1 719-689-2502",
-    "website": "http://cityofcripplecreek.com/",
-    "rating": 4.7,
-    "reviews": 9,
-    "place_id": "ChIJ95AvXC-lFIcRJU8uYZ2tIeY"
-  },
-  {
     "name": "Rocky Mountain Chapel",
     "city": "Cripple Creek",
     "state": "Colorado",
@@ -4906,61 +3740,6 @@
     "place_id": "ChIJtQuGTTulFIcR0ActKjACR0Y"
   },
   {
-    "name": "Franklin Ferguson Memorial Library",
-    "city": "Cripple Creek",
-    "state": "Colorado",
-    "address": "410 N B St, Cripple Creek, CO 80813",
-    "phone": "+1 719-689-2800",
-    "website": "https://steller.colibraries.org/",
-    "rating": 4.2,
-    "reviews": 0,
-    "place_id": "ChIJ3XAUIY6kFIcRIMkQyVFwLMA"
-  },
-  {
-    "name": "Pikes Peak Region’s Memorial Wall",
-    "city": "Cripple Creek",
-    "state": "Colorado",
-    "address": "1073 Teller County Rd 1, Cripple Creek, CO 80813",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ-WTDxLClFIcR8ZDZha0JbBg"
-  },
-  {
-    "name": "Woolsey Cemetery",
-    "city": "Byers",
-    "state": "Colorado",
-    "address": "Byers, CO 80103",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ09EXoX-mbYcREjc_cgLAKvM"
-  },
-  {
-    "name": "Cedar Hill Cemetery",
-    "city": "Castle Rock",
-    "state": "Colorado",
-    "address": "880 E Wolfensberger Rd, Castle Rock, CO 80109",
-    "phone": "+1 303-688-8265",
-    "website": "http://www.castlerockcedarhillcemetery.org/",
-    "rating": 4.9,
-    "reviews": 9,
-    "place_id": "ChIJa-3VmkiYbIcRaVsZiTadBv4"
-  },
-  {
-    "name": "Avida Pet Cremation",
-    "city": "Centennial",
-    "state": "Colorado",
-    "address": "12200 E Briarwood Ave, Centennial, CO 80112",
-    "phone": "+1 719-212-4374",
-    "website": "https://avidapetcremation.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ2RW8t2aFbIcRTUL2nevY_5c"
-  },
-  {
     "name": "The Cremation Gardens",
     "city": "Centennial",
     "state": "Colorado",
@@ -4970,17 +3749,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJQ26Bte2FbIcR_Yjw2W7qF8Y"
-  },
-  {
-    "name": "Fairview Cemetery",
-    "city": "La Junta",
-    "state": "Colorado",
-    "address": "402 Potter Dr, La Junta, CO 81050",
-    "phone": "+1 719-384-4241",
-    "website": "",
-    "rating": 3.6,
-    "reviews": 8,
-    "place_id": "ChIJtbqICXQHEocRyNyCBBZR8Dw"
   },
   {
     "name": "Mountain View Funeral & Cremation",
@@ -5113,17 +3881,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJZwCBTqjjc4cRyDOiyeeTCCg"
-  },
-  {
-    "name": "Jacob J & Anne B Walter Memorial",
-    "city": "Julesburg",
-    "state": "Colorado",
-    "address": "900 Pine St, Julesburg, CO 80737",
-    "phone": "+1 970-474-3323",
-    "website": "https://schealth.org/sedgwick-county-nursing-home/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJW_yfGs85cYcRqH0-t7RXCtY"
   },
   {
     "name": "Tennant Funeral Home & Crematory",
@@ -5267,17 +4024,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJn8JIQ05FFocRKhSz1QDRt3A"
-  },
-  {
-    "name": "Sowards Monument Co",
-    "city": "Manassa",
-    "state": "Colorado",
-    "address": "315 N 5th St, Manassa, CO 81141",
-    "phone": "+1 719-843-0707",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJK2nGe-VcFocResHlcX5nfFc"
   },
   {
     "name": "Grand Valley Funeral Homes",

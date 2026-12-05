@@ -374,17 +374,6 @@
     "place_id": "ChIJta4Pd-u4t4kRb8f25ouej78"
   },
   {
-    "name": "Johnson Casket Co",
-    "city": "Washington",
-    "state": "District Of Columbia",
-    "address": "4908 Georgia Ave NW, Washington, DC 20011",
-    "phone": "+1 202-723-4747",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJh4u0dGzIt4kRzSXOpY09RxA"
-  },
-  {
     "name": "Future Home Of The Funeral Palour",
     "city": "Washington",
     "state": "District Of Columbia",
@@ -418,17 +407,6 @@
     "place_id": "ChIJdyaq2Qm6t4kRgDy4qQotR2o"
   },
   {
-    "name": "Congressional Cemetery",
-    "city": "Washington",
-    "state": "District Of Columbia",
-    "address": "1801 E St SE, Washington, DC 20003",
-    "phone": "+1 202-543-0539",
-    "website": "https://www.congressionalcemetery.org/",
-    "rating": 4.7,
-    "reviews": 97,
-    "place_id": "ChIJpWYGbU24t4kRbOzR8Hg39Us"
-  },
-  {
     "name": "Calloway Mortuary Services",
     "city": "Washington",
     "state": "District Of Columbia",
@@ -438,17 +416,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJVVWwILW4t4kRGuipJJ0wR48"
-  },
-  {
-    "name": "Naval District Washington Chapel",
-    "city": "Washington",
-    "state": "District Of Columbia",
-    "address": "Sicard St SE, Washington, DC 20374",
-    "phone": "+1 202-433-2058",
-    "website": "https://ndw.cnic.navy.mil/Installations/NSA-Washington/About/Installation-Guide/Religious-Programs/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJ9-Bur8-5t4kRHqKGymtG75U"
   },
   {
     "name": "Riverdale Park Crematory",
@@ -471,17 +438,6 @@
     "rating": 5.0,
     "reviews": 10,
     "place_id": "ChIJZ-b5Ex23t4kRgBh_LjgqU_o"
-  },
-  {
-    "name": "Andrew Rankin Memorial Chapel",
-    "city": "Washington",
-    "state": "District Of Columbia",
-    "address": "6th St NW & Howard Pl NW, Washington, DC 20059",
-    "phone": "+1 202-806-7280",
-    "website": "https://chapel.howard.edu/",
-    "rating": 4.9,
-    "reviews": 18,
-    "place_id": "ChIJx7i4J_23t4kRQqGO6wM8CyY"
   },
   {
     "name": "Snead Funeral Home & Cremation",
@@ -913,39 +869,6 @@
     "place_id": "ChIJoSXNJTu2t4kRI0cxdOvTHgE"
   },
   {
-    "name": "Johnson Casket Co",
-    "city": "Washington",
-    "state": "District Of Columbia",
-    "address": "4908 Georgia Ave NW, Washington, DC 20011",
-    "phone": "+1 202-723-4747",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJh4u0dGzIt4kRzSXOpY09RxA"
-  },
-  {
-    "name": "Johns Hopkins at Sibley Memorial Hospital",
-    "city": "Washington",
-    "state": "District Of Columbia",
-    "address": "5201 Loughboro Rd NW, Washington, DC 20016",
-    "phone": "",
-    "website": "https://www.hopkinsmedicine.org/sibley-memorial-hospital",
-    "rating": 3.2,
-    "reviews": 10,
-    "place_id": "ChIJSdFOOgfKt4kRdDqcaPCeU70"
-  },
-  {
-    "name": "Sibley Memorial Hospital",
-    "city": "Washington",
-    "state": "District Of Columbia",
-    "address": "5255 Loughboro Rd NW NW, Washington, DC 20016",
-    "phone": "+1 202-537-4000",
-    "website": "https://www.hopkinsmedicine.org/sibley-memorial-hospital/%3Futm_source%3DGoogle%26utm_medium%3DOrganic%26utm_campaign%3DYext%26utm_content%3DFAD%26utm_keyword%3DSMH",
-    "rating": 3.3,
-    "reviews": 508,
-    "place_id": "ChIJVUsEMwfKt4kRqFIyH1DZOA4"
-  },
-  {
     "name": "Ridley Funeral Estab.Inc",
     "city": "Washington",
     "state": "District Of Columbia",
@@ -966,17 +889,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJdyaq2Qm6t4kRgDy4qQotR2o"
-  },
-  {
-    "name": "Prospect Hill Cemetery",
-    "city": "Washington",
-    "state": "District Of Columbia",
-    "address": "2201 North Capitol St NE, Washington, DC 20002",
-    "phone": "+1 202-667-0676",
-    "website": "https://www.prospecthillcemetery.org/",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJN6hingG4t4kR13svBBEzl2A"
   },
   {
     "name": "DeVol Funeral Home",

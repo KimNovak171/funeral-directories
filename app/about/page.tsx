@@ -36,7 +36,7 @@ export default function AboutPage() {
 
       <div className="mt-10 max-w-3xl space-y-6 text-sm text-slate-700">
         <p>
-          We list verified funeral homes — so you can explore options by state and city, compare contact details and ratings, and make informed decisions. Our listings are sourced from public information and verified where possible; we encourage you to confirm licenses and credentials with your state or provincial funeral regulatory authority where applicable and to contact providers directly when planning services.
+          We list funeral homes so you can explore options by state and city, compare contact details and ratings, and make informed decisions. Our listings are sourced from public business information; we encourage you to confirm licenses and credentials with your state or provincial funeral regulatory authority where applicable and to contact providers directly when planning services.
         </p>
         <p>
           This site is for informational purposes only. We do not endorse any specific funeral home. Always verify licensing, inspections, and accreditation with the appropriate regulatory body in your area.

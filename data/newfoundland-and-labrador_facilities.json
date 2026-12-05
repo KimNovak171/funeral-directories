@@ -572,17 +572,6 @@
     "place_id": "ChIJT_Hxqu6QcUsRRMJv4YTAJac"
   },
   {
-    "name": "Fillatre Memorials",
-    "city": "Corner Brook",
-    "state": "Newfoundland and Labrador",
-    "address": "1 St Marks Ave, Corner Brook, NL A2H 6N5",
-    "phone": "+1 709-634-1529",
-    "website": "http://www.fillatre.ca/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJJ79gIfWxe0sR3b-O8KO0OIQ"
-  },
-  {
     "name": "Parsons Funeral home Ltd & Parsons Floral",
     "city": "Deer Lake",
     "state": "Newfoundland and Labrador",
@@ -647,28 +636,6 @@
     "rating": 4.0,
     "reviews": 5,
     "place_id": "ChIJT_TTTyoje0sRUrvxpyzMOA0"
-  },
-  {
-    "name": "Island Monuments",
-    "city": "Lewisporte",
-    "state": "Newfoundland and Labrador",
-    "address": "464 Main St, Lewisporte, NL A0G 3A0",
-    "phone": "+1 709-571-9114",
-    "website": "https://www.island-monuments.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJCzMSl-MGd0sRCpV-jYQOLkg"
-  },
-  {
-    "name": "Grand Falls-Windsor Interfaith Cemetery",
-    "city": "Grand Falls-Windsor",
-    "state": "Newfoundland and Labrador",
-    "address": "164 Goodyear Ave, Grand Falls-Windsor, NL A2A 1M4",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ270ZA7E7d0sR7tnq9eSENwo"
   },
   {
     "name": "Hickey's Funeral Home",
@@ -867,17 +834,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJbY3dtklxDUsRLGtRqsUgxJw"
-  },
-  {
-    "name": "Wester Point Cemetery",
-    "city": "Portugal Cove-St. Philip's",
-    "state": "Newfoundland and Labrador",
-    "address": "W Point Rd, Portugal Cove-St. Philip's, NL A1M 2G8",
-    "phone": "",
-    "website": "http://www.historicplaces.ca/en/rep-reg/place-lieu.aspx%3Fid%3D12064",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJRTBx4W6vDEsRlZcKeinO0so"
   },
   {
     "name": "Hopkins Funeral Home",

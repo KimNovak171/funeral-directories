@@ -396,17 +396,6 @@
     "place_id": "ChIJKRC28o_pxVIR-_GLMEQjMO4"
   },
   {
-    "name": "Batesville Casket Co",
-    "city": "Bismarck",
-    "state": "North Dakota",
-    "address": "1700 Revere Dr, Bismarck, ND 58501",
-    "phone": "+1 701-258-1825",
-    "website": "https://www.batesville.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJd4HrjYaC11IRmHx9aUVHMtM"
-  },
-  {
     "name": "Lindsey-Carlson Funeral Home",
     "city": "Page",
     "state": "North Dakota",
@@ -493,17 +482,6 @@
     "rating": 4.4,
     "reviews": 17,
     "place_id": "ChIJD2hTzl9bIVMRTxCECoguzTI"
-  },
-  {
-    "name": "Precious Paws Cremation Services",
-    "city": "Williston",
-    "state": "North Dakota",
-    "address": "3423 W Front St, Williston, ND 58801",
-    "phone": "+1 701-609-5204",
-    "website": "https://www.willistonpreciouspaws.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJO2SdeeNbIVMRDC4OgBkyfHA"
   },
   {
     "name": "Thompson Funeral Home",
@@ -614,17 +592,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJlXMTcRXlIFMRTzn-hBv6gUc"
-  },
-  {
-    "name": "Precious Paws Cremation Services",
-    "city": "Williston",
-    "state": "North Dakota",
-    "address": "3423 W Front St, Williston, ND 58801",
-    "phone": "+1 701-609-5204",
-    "website": "https://www.willistonpreciouspaws.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJO2SdeeNbIVMRDC4OgBkyfHA"
   },
   {
     "name": "Barbot Funeral Homes",
@@ -1232,17 +1199,6 @@
     "place_id": "ChIJg6Ud2s2hJVMRyb3S5Id40Uw"
   },
   {
-    "name": "Glendive Monument & Granite",
-    "city": "Beach",
-    "state": "North Dakota",
-    "address": "53 1st Ave SE, Beach, ND 58621",
-    "phone": "+1 406-377-2622",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJT_lNzCuhJVMRdncANZ810Fk"
-  },
-  {
     "name": "Krebsbach Funeral Services",
     "city": "Bowman",
     "state": "North Dakota",
@@ -1518,17 +1474,6 @@
     "place_id": "ChIJiRxjJItz3FIRpeXKcbzqsOI"
   },
   {
-    "name": "Edmore Memorial Rest Home",
-    "city": "Edmore",
-    "state": "North Dakota",
-    "address": "301 4th Ave, Edmore, ND 58330",
-    "phone": "+1 701-644-2202",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJTTpZuQNgw1IRugxJz86cGKk"
-  },
-  {
     "name": "Tollefson Funeral Home",
     "city": "Edinburg",
     "state": "North Dakota",
@@ -1593,39 +1538,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJFVJBfBcq31IRleMfPQgF7JY"
-  },
-  {
-    "name": "Sunset Memorial Gardens and Pet Crematory",
-    "city": "Minot",
-    "state": "North Dakota",
-    "address": "210 62nd Ave NW, Minot, ND 58703",
-    "phone": "+1 701-838-1741",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJ7z3yriAo31IRbmeWTcSvjns"
-  },
-  {
-    "name": "North Plains Chapel",
-    "city": "Minot Air Force Base",
-    "state": "North Dakota",
-    "address": "290 Peacekeeper Pl, Minot Air Force Base, ND 58704",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJSxoyCszf3lIRvtEDVyaemC4"
-  },
-  {
-    "name": "Northern Lights Chapel",
-    "city": "Minot Air Force Base",
-    "state": "North Dakota",
-    "address": "230 Missile Ave, Minot Air Force Base, ND 58704",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJqaRwDDrf3lIRtm9QjUSCpj4"
   },
   {
     "name": "Barbot Funeral Home",
@@ -1738,28 +1650,6 @@
     "place_id": "ChIJ8TrNZiPk1lIRxBNffUbQxQk"
   },
   {
-    "name": "Mandaree Field Clinic - Elbowoods Memorial Health Center",
-    "city": "Mandaree",
-    "state": "North Dakota",
-    "address": "109 5th Ave NE, Mandaree, ND 58757",
-    "phone": "+1 701-759-3422",
-    "website": "https://www.elbowoodshealth.com/",
-    "rating": 4.0,
-    "reviews": 0,
-    "place_id": "ChIJGSg9iKMhJ1MRVcoh5ES61_I"
-  },
-  {
-    "name": "White Shield Medical Clinic - Elbowoods Memorial Health Center",
-    "city": "Roseglen",
-    "state": "North Dakota",
-    "address": "345 Sahnish Ave, Roseglen, ND 58775",
-    "phone": "+1 701-627-7940",
-    "website": "https://www.elbowoodshealth.com/hospital-clinic/whiteshield-field-clinic/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJOaVM6QKd2FIRDV1c1Y0CVL0"
-  },
-  {
     "name": "Bismarck Funeral Home & Crematory",
     "city": "Bismarck",
     "state": "North Dakota",
@@ -1782,50 +1672,6 @@
     "place_id": "ChIJL8hL0o6D11IRXPIdDOQJLXE"
   },
   {
-    "name": "Bismarck Memorial",
-    "city": "Bismarck",
-    "state": "North Dakota",
-    "address": "733 Memorial Hwy, Bismarck, ND 58504",
-    "phone": "+1 701-223-1757",
-    "website": "http://www.bismarckmemorial.com/",
-    "rating": 4.2,
-    "reviews": 19,
-    "place_id": "ChIJyfX_AWaD11IRxt7mSmd7l-0"
-  },
-  {
-    "name": "Batesville Casket Co",
-    "city": "Bismarck",
-    "state": "North Dakota",
-    "address": "1700 Revere Dr, Bismarck, ND 58501",
-    "phone": "+1 701-258-1825",
-    "website": "https://www.batesville.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJd4HrjYaC11IRmHx9aUVHMtM"
-  },
-  {
-    "name": "Mandan Memorial",
-    "city": "Mandan",
-    "state": "North Dakota",
-    "address": "502 W Main St, Mandan, ND 58554",
-    "phone": "+1 701-751-3293",
-    "website": "http://www.mandanmemorial.com/",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJPStG0LuF11IRUUhkdt3VLjs"
-  },
-  {
-    "name": "Western Wilbert Vault Co",
-    "city": "Mandan",
-    "state": "North Dakota",
-    "address": "300 Mandan Ave, Mandan, ND 58554",
-    "phone": "+1 701-663-6481",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjWjrtEuE11IRW__3Q4dL8Cs"
-  },
-  {
     "name": "Boulger Funeral Home",
     "city": "Fargo",
     "state": "North Dakota",
@@ -1835,28 +1681,6 @@
     "rating": 4.8,
     "reviews": 98,
     "place_id": "ChIJFfgrx-HLyFIRAFkSN6oBhsc"
-  },
-  {
-    "name": "Memorial Hall-New England",
-    "city": "New England",
-    "state": "North Dakota",
-    "address": "925 Main St, New England, ND 58646",
-    "phone": "",
-    "website": "https://ndnewengland.com/memorial-hall/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJM_da5kOwKFMRLVgSekCVB0M"
-  },
-  {
-    "name": "Badlands Pet Crematory",
-    "city": "Dickinson",
-    "state": "North Dakota",
-    "address": "2547 E Villard St, Dickinson, ND 58601",
-    "phone": "+1 701-483-7952",
-    "website": "https://www.badlandspetcrematory.com/",
-    "rating": 4.5,
-    "reviews": 6,
-    "place_id": "ChIJjVdoVcIiJlMRTyhu-Qd31c0"
   },
   {
     "name": "Adamson-Austin Funeral Home",
@@ -1870,39 +1694,6 @@
     "place_id": "ChIJZ6qGXcBTwVIRF7wFoOJ6zG0"
   },
   {
-    "name": "Riverside Memorial",
-    "city": "Park River",
-    "state": "North Dakota",
-    "address": "Hwy 17 E, 707 Park St E, Park River, ND 58270",
-    "phone": "+1 701-360-2171",
-    "website": "https://www.riversidememorialnd.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ7TvYlmp0xFIRSZfaNrY-DNQ"
-  },
-  {
-    "name": "Lakeview Cemetery",
-    "city": "Marion",
-    "state": "North Dakota",
-    "address": "JM64+CF, Marion, ND 58466",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJNwFhLQAp0FIROom8YNnev8Q"
-  },
-  {
-    "name": "Jamestown Monument",
-    "city": "Jamestown",
-    "state": "North Dakota",
-    "address": "2509 3rd Ave SW, Jamestown, ND 58401",
-    "phone": "+1 701-252-3866",
-    "website": "http://www.jamestownmonument.com/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJm0mggeET0FIRArpXXus69bA"
-  },
-  {
     "name": "Eastgate Steele Memorial Chapel",
     "city": "Steele",
     "state": "North Dakota",
@@ -1914,72 +1705,6 @@
     "place_id": "ChIJ841JdJ-y0FIRbPLAm1gdScg"
   },
   {
-    "name": "Allied Monument Co",
-    "city": "Dickinson",
-    "state": "North Dakota",
-    "address": "4661 105th Ave SW, Dickinson, ND 58601",
-    "phone": "+1 701-690-9667",
-    "website": "http://www.alliedmonument.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ-x52qC2eKFMR4ab82nnvWR8"
-  },
-  {
-    "name": "Cannonball Monument",
-    "city": "Cannon Ball",
-    "state": "North Dakota",
-    "address": "71st St, Cannon Ball, ND 58528",
-    "phone": "",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 0,
-    "place_id": "ChIJp_m5DIur11IRI701u5sySfY"
-  },
-  {
-    "name": "Sitting Bull Burial Site and Memorial",
-    "city": "Fort Yates",
-    "state": "North Dakota",
-    "address": "Dike Rd, Fort Yates, ND 58538",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 23,
-    "place_id": "ChIJBytLQEpd1lIRzRmFCG7VPdc"
-  },
-  {
-    "name": "Garrison Memorial Hospital & Nursing Facility",
-    "city": "Garrison",
-    "state": "North Dakota",
-    "address": "407 3rd Ave SE, Garrison, ND 58540",
-    "phone": "+1 701-463-2275",
-    "website": "https://www.chistalexiushealth.org/locations/garrison",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJW3yKEPPy2FIRhqGVUvoMJ0c"
-  },
-  {
-    "name": "Grand Forks AFB Prairie Rose Chapel",
-    "city": "Grand Forks AFB",
-    "state": "North Dakota",
-    "address": "345 Tuskegee Airmen Blvd, Grand Forks AFB, ND 58205",
-    "phone": "+1 701-747-5673",
-    "website": "http://www.grandforks.af.mil/About-Us/Chapel-Services/",
-    "rating": 3.0,
-    "reviews": 1,
-    "place_id": "ChIJI9sVQroxxFIRo02kF2hzKu4"
-  },
-  {
-    "name": "Northern Vault GF",
-    "city": "Grand Forks",
-    "state": "North Dakota",
-    "address": "5000 Demers Ave, Grand Forks, ND 58201",
-    "phone": "+1 701-738-8825",
-    "website": "https://www.northernvaultgfinc.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJa8sUvcjkF0wRdp25w8klSUM"
-  },
-  {
     "name": "North Valley Crematory",
     "city": "Grand Forks",
     "state": "North Dakota",
@@ -1989,105 +1714,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJOXsC9YyBxlIRQBflEzGXF8k"
-  },
-  {
-    "name": "Riverside Cemetery Mausoleum",
-    "city": "Fargo",
-    "state": "North Dakota",
-    "address": "2102 5th St S, Fargo, ND 58103",
-    "phone": "+1 701-235-2671",
-    "website": "https://www.fargoriverside.com/_files/ugd/75214b_6435bb28975e48f7ab022d32362c91e4.pdf",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJlyx1dADPyFIRFcRSJ2o_zug"
-  },
-  {
-    "name": "Fargo National Cemetery",
-    "city": "Harwood",
-    "state": "North Dakota",
-    "address": "8709 40th Avenue North, Co Rd 20, Harwood, ND 58042",
-    "phone": "+1 701-451-4650",
-    "website": "https://www.cem.va.gov/cems/nchp/Fargo.asp",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJxbgSTXtLz1IRi5JmTI2qyPs"
-  },
-  {
-    "name": "Memorial Diner",
-    "city": "Granville",
-    "state": "North Dakota",
-    "address": "213 Main St S, Granville, ND 58741",
-    "phone": "+1 701-728-9511",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 78,
-    "place_id": "ChIJly5H0Oq13lIR5pPqitU15uM"
-  },
-  {
-    "name": "Grano Cemetery",
-    "city": "Lansford",
-    "state": "North Dakota",
-    "address": "Lansford, ND 58750",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____Zswa31IRTObQ8bTJrQk"
-  },
-  {
-    "name": "Craig Monuments",
-    "city": "Velva",
-    "state": "North Dakota",
-    "address": "505 US-52, Velva, ND 58790",
-    "phone": "+1 701-338-2463",
-    "website": "http://craigmonuments.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJR_bB64ow2VIRUHqPcviSB3Q"
-  },
-  {
-    "name": "Jack Monument Company",
-    "city": "Minot",
-    "state": "North Dakota",
-    "address": "321 11th Ave SE, Minot, ND 58701",
-    "phone": "+1 701-839-1463",
-    "website": "https://www.jackmonument.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJv6xTYRMq31IRcHfFlkYA3kI"
-  },
-  {
-    "name": "Stiklestad Memorial Park",
-    "city": "Fort Ransom",
-    "state": "North Dakota",
-    "address": "Fort Ransom, ND 58033",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ85ILegA1zlIRJv2arJixJuw"
-  },
-  {
-    "name": "New Salem Memorial Monuments",
-    "city": "New Salem",
-    "state": "North Dakota",
-    "address": "5077 40th St, New Salem, ND 58563",
-    "phone": "+1 701-843-8502",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJob1eM8L211IRdGjuaZcUuA0"
-  },
-  {
-    "name": "Community Memorial Hospital: Emergency Room",
-    "city": "Turtle Lake",
-    "state": "North Dakota",
-    "address": "220 5th Ave, Turtle Lake, ND 58575",
-    "phone": "+1 701-448-2331",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVUV7NOr2VIRHEcVzEbL0vY"
   },
   {
     "name": "Hoven Funeral Chapel",
@@ -2286,17 +1912,6 @@
     "rating": 4.5,
     "reviews": 31,
     "place_id": "ChIJCyU9Q76F11IREJ9UKbVqRY8"
-  },
-  {
-    "name": "Western Wilbert Vault Co",
-    "city": "Mandan",
-    "state": "North Dakota",
-    "address": "300 Mandan Ave, Mandan, ND 58554",
-    "phone": "+1 701-663-6481",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjWjrtEuE11IRW__3Q4dL8Cs"
   },
   {
     "name": "DaWise-Perry Funeral Services and Mandan Crematory",

@@ -297,17 +297,6 @@
     "place_id": "ChIJr4UuA0Mf0YcR9IuDqF1WIzQ"
   },
   {
-    "name": "Robinson Memorials Inc",
-    "city": "Thayer",
-    "state": "Missouri",
-    "address": "420 Monroe St, Thayer, MO 65791",
-    "phone": "+1 417-264-3214",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 7,
-    "place_id": "ChIJBwddAk8f0YcRsoJiC-XdsUI"
-  },
-  {
     "name": "Carter Funeral Home Inc",
     "city": "West Plains",
     "state": "Missouri",
@@ -570,17 +559,6 @@
     "rating": 4.4,
     "reviews": 8,
     "place_id": "ChIJd6Z3CcCw14cRDV3XBpm43TQ"
-  },
-  {
-    "name": "Naylor Memorial Cemetery",
-    "city": "Neelyville",
-    "state": "Missouri",
-    "address": "Ripley County B-3A, Neelyville, MO 63954",
-    "phone": "",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 4,
-    "place_id": "ChIJKVMj-BpV1ocRC6FM9qFEyX4"
   },
   {
     "name": "Yarber Mortuary",
@@ -1430,17 +1408,6 @@
     "place_id": "ChIJ5diCkTQ-6ocRQygfp91iVyw"
   },
   {
-    "name": "Otterbein Chapel",
-    "city": "Princeton",
-    "state": "Missouri",
-    "address": "Princeton, MO 64673",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJje3C53CX6YcRbX1qI51V6Wk"
-  },
-  {
     "name": "Swanson-Price Funeral Home",
     "city": "Hopkins",
     "state": "Missouri",
@@ -1527,17 +1494,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJda96wn1R6IcRI2xtCPTQDuk"
-  },
-  {
-    "name": "Chariton River Monuments",
-    "city": "Kirksville",
-    "state": "Missouri",
-    "address": "22795 U.S. HWY 63, Kirksville, MO 63501",
-    "phone": "+1 660-341-0367",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJdXcUNg0P6IcRW2jjbRwI18k"
   },
   {
     "name": "Playle-Rimer-Millard Family Funeral Chapel",
@@ -1648,17 +1604,6 @@
     "rating": 5.0,
     "reviews": 6,
     "place_id": "ChIJCU8IzhTF6ocRl4Tse7OIqc8"
-  },
-  {
-    "name": "bethany Memorial Monument",
-    "city": "Bethany",
-    "state": "Missouri",
-    "address": "1000 N 25th St, Bethany, MO 64424",
-    "phone": "+1 660-425-2297",
-    "website": "http://www.bethanymemorialchapel.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJtTBTG1U-6ocRmjiS2bd3_y8"
   },
   {
     "name": "Breit-Hawkins Funeral Home",
@@ -2068,17 +2013,6 @@
     "place_id": "ChIJibL5bqr6wIcRwfWd62W8nko"
   },
   {
-    "name": "Watkins Heritage Chapel",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "4000 Emanuel Cleaver II Blvd., Kansas City, MO 64130",
-    "phone": "+1 816-861-3030",
-    "website": "https://www.watkinsheritage.com/",
-    "rating": 4.1,
-    "reviews": 32,
-    "place_id": "ChIJ3694vRPlwIcRozdBnWn5JDo"
-  },
-  {
     "name": "Eley & Sons Funeral Chapel Inc",
     "city": "Kansas City",
     "state": "Missouri",
@@ -2475,17 +2409,6 @@
     "place_id": "ChIJJwk7GX1t6ocRyvPq74JWLuc"
   },
   {
-    "name": "Armstrong Cemetery",
-    "city": "Rushville",
-    "state": "Missouri",
-    "address": "8338 SW Old North Rd, Rushville, MO 64484",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJcdx3MAALwIcR4um4oMvdpsc"
-  },
-  {
     "name": "Clarke and Sons Funeral Home, LLC",
     "city": "Independence",
     "state": "Missouri",
@@ -2497,61 +2420,6 @@
     "place_id": "ChIJM41uNjblwIcR31TF7kwZxGU"
   },
   {
-    "name": "Ashland Cemetery",
-    "city": "St Joseph",
-    "state": "Missouri",
-    "address": "2324 Ashland Ave, St Joseph, MO 64506",
-    "phone": "+1 816-364-2301",
-    "website": "",
-    "rating": 2.4,
-    "reviews": 17,
-    "place_id": "ChIJC47zXu4bwIcRyJblx0C7Tn4"
-  },
-  {
-    "name": "St Joseph Memorial Park Cemetery",
-    "city": "St Joseph",
-    "state": "Missouri",
-    "address": "5005 Frederick Ave Suite B, St Joseph, MO 64506",
-    "phone": "+1 816-233-2526",
-    "website": "http://www.stjoememorialpark.com/",
-    "rating": 4.0,
-    "reviews": 15,
-    "place_id": "ChIJyewtiSIZwIcRj8B5u6_kml0"
-  },
-  {
-    "name": "Van Vickle Monuments Inc",
-    "city": "St Joseph",
-    "state": "Missouri",
-    "address": "1717 Frederick Ave, St Joseph, MO 64501",
-    "phone": "+1 816-232-5882",
-    "website": "https://www.vanvicklemonuments.com/",
-    "rating": 4.6,
-    "reviews": 25,
-    "place_id": "ChIJ7YP_hLwbwIcR1MFzVR3gvbs"
-  },
-  {
-    "name": "Pony Express Memorial",
-    "city": "St Joseph",
-    "state": "Missouri",
-    "address": "910 Frederick Ave, St Joseph, MO 64501",
-    "phone": "+1 816-271-5500",
-    "website": "https://www.theclio.com/tour/2609/5",
-    "rating": 4.7,
-    "reviews": 19,
-    "place_id": "ChIJLSCBI6YbwIcRk1_hl23-cWA"
-  },
-  {
-    "name": "Mt Olivet Cemetery",
-    "city": "St Joseph",
-    "state": "Missouri",
-    "address": "2600 Lovers Ln, St Joseph, MO 64506",
-    "phone": "+1 816-279-5005",
-    "website": "http://cemeterieskcsj.org/",
-    "rating": 4.0,
-    "reviews": 8,
-    "place_id": "ChIJR9lIyYobwIcRASWt32zj5Xo"
-  },
-  {
     "name": "McQueen Funeral Home",
     "city": "Wheaton",
     "state": "Missouri",
@@ -2561,28 +2429,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJsUPtPHnCyIcRj3Fr0sIOjWQ"
-  },
-  {
-    "name": "King Hill Cemetery",
-    "city": "St Joseph",
-    "state": "Missouri",
-    "address": "P43V+75, St Joseph, MO 64504",
-    "phone": "",
-    "website": "",
-    "rating": 2.0,
-    "reviews": 2,
-    "place_id": "ChIJiQNECwARwIcR7zL8rn5RmwE"
-  },
-  {
-    "name": "Kerlin Cemetery",
-    "city": "De Kalb",
-    "state": "Missouri",
-    "address": "J2FM+X9, De Kalb, MO 64504",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJWwWvSwANwIcRtoud_qqKYqw"
   },
   {
     "name": "Baue Funeral Home Cave Springs",
@@ -2816,28 +2662,6 @@
     "place_id": "ChIJKcMUUlX5wIcR1a3rNDkPXI4"
   },
   {
-    "name": "Dignity Memorial",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "3325 NE Vivion Rd, Kansas City, MO 64119",
-    "phone": "+1 816-453-7700",
-    "website": "https://www.dignitymemorial.com/funeral-homes/kansas-city-mo",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJv7tfk7X5wIcRBAO4wtCukbk"
-  },
-  {
-    "name": "Forest Hill & Calvary Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "6901 Troost Ave, Kansas City, MO 64131",
-    "phone": "+1 816-523-2114",
-    "website": "http://fhccemetery.com/",
-    "rating": 3.2,
-    "reviews": 105,
-    "place_id": "ChIJ9Qt1eV3vwIcROWk21x46BUU"
-  },
-  {
     "name": "Speaks Suburban Chapel",
     "city": "Independence",
     "state": "Missouri",
@@ -2858,17 +2682,6 @@
     "rating": 4.7,
     "reviews": 72,
     "place_id": "ChIJ4yHfRCH9wIcRipDm5vwatdk"
-  },
-  {
-    "name": "Mount Moriah Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "10507 Holmes Rd, Kansas City, MO 64131",
-    "phone": "",
-    "website": "https://www.dignitymemorial.com/funeral-homes/missouri/kansas-city/mt-moriah-newcomer-and-freeman-funeral-home/2373",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJVVVVlWPowIcR-8AR1MPkyWM"
   },
   {
     "name": "Langsford Funeral Home",
@@ -2990,17 +2803,6 @@
     "rating": 4.7,
     "reviews": 15,
     "place_id": "ChIJCdxApl1CyIcRc5HRscInFhs"
-  },
-  {
-    "name": "Chappel Casket",
-    "city": "Webb City",
-    "state": "Missouri",
-    "address": "506 Ware St, Webb City, MO 64870",
-    "phone": "+1 417-673-7020",
-    "website": "http://chappelcasket.com/contact/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ80dwgJh-yIcR7oMucN8pjsc"
   },
   {
     "name": "Thornhill-Dillon Mortuary",
@@ -3892,17 +3694,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJp8aQaOte24cRVQnJz9vo3A8"
-  },
-  {
-    "name": "Millard Family Chapels",
-    "city": "Chamois",
-    "state": "Missouri",
-    "address": "102 S Market St, Chamois, MO 65024",
-    "phone": "+1 573-763-5658",
-    "website": "https://www.millardfamilychapels.com/facilities/millard-family-chapels",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJqy3auyN_3IcRY0m2QEw7Qrw"
   },
   {
     "name": "Phillips Funeral Home",
@@ -5742,17 +5533,6 @@
     "place_id": "ChIJI2XGLXRKwIcRX93Q0Z8M5L8"
   },
   {
-    "name": "Callaway Memorial Gardens",
-    "city": "Fulton",
-    "state": "Missouri",
-    "address": "1700 US Business Highway 54 South, Fulton, MO 65251",
-    "phone": "+1 573-642-2211",
-    "website": "https://www.dignitymemorial.com/funeral-homes/missouri/fulton/callaway-memorial-gardens/6738%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.4,
-    "reviews": 9,
-    "place_id": "ChIJJZ02_L-P3IcRJGGv0hANQVE"
-  },
-  {
     "name": "Roberson Funeral Homes",
     "city": "Gilman City",
     "state": "Missouri",
@@ -5795,17 +5575,6 @@
     "rating": 4.7,
     "reviews": 3,
     "place_id": "ChIJM6Zp3aNR2IcRZzKKvahaAwU"
-  },
-  {
-    "name": "Capitol Monuments Inc",
-    "city": "Jefferson City",
-    "state": "Missouri",
-    "address": "5104 Bus 50 W, Jefferson City, MO 65109",
-    "phone": "+1 573-893-8402",
-    "website": "http://www.capitolmonuments.com/",
-    "rating": 4.4,
-    "reviews": 0,
-    "place_id": "ChIJ8VjGr85Z24cRRfD-9OrCIBM"
   },
   {
     "name": "Stith Funeral Home & Crematory",
@@ -5929,17 +5698,6 @@
     "place_id": "ChIJfQZi0n3O24cR905kg0KKm0E"
   },
   {
-    "name": "Iberia Chapel",
-    "city": "Iberia",
-    "state": "Missouri",
-    "address": "Iberia, MO 65486",
-    "phone": "+1 573-793-2211",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ9ya4d3ol24cR2E31w20tjQ4"
-  },
-  {
     "name": "Toedtmann-Grosse Funeral Homes",
     "city": "New Haven",
     "state": "Missouri",
@@ -6017,17 +5775,6 @@
     "place_id": "ChIJccTULeqpyIcRjkhVSs89C_8"
   },
   {
-    "name": "Bruns-Doric Vault Co.",
-    "city": "Cuba",
-    "state": "Missouri",
-    "address": "584 State Hwy P, Cuba, MO 65453",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJYd4mwF3O24cRT8daiFeQwsA"
-  },
-  {
     "name": "Yarber Mortuary",
     "city": "Mountain View",
     "state": "Missouri",
@@ -6072,17 +5819,6 @@
     "place_id": "ChIJRTFpLHF3eIgRShV_Cf1Vq2s"
   },
   {
-    "name": "Precious Pals Pet Cremation",
-    "city": "Sullivan",
-    "state": "Missouri",
-    "address": "338 N Clark St, Sullivan, MO 63080",
-    "phone": "+1 573-468-7257",
-    "website": "http://preciouspalspet.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJkSaMUlJj2YcROH-6_AaYutg"
-  },
-  {
     "name": "Minter Funeral Chapel",
     "city": "Rock Port",
     "state": "Missouri",
@@ -6092,17 +5828,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJaejhi4MblYcRuJRJ4Ut4oV8"
-  },
-  {
-    "name": "From Paws to Wings In-Home Euthanasia and Pet Cremation",
-    "city": "Owensville",
-    "state": "Missouri",
-    "address": "2121 Simpson Rd, Owensville, MO 65066",
-    "phone": "+1 573-205-5006",
-    "website": "https://frompaws2wings.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJtfioy1PF24cRXMir57ry8H4"
   },
   {
     "name": "Chamberlain Funeral Home",
@@ -6138,17 +5863,6 @@
     "place_id": "ChIJzV3uogt0eIgRM7ZtXTcahSw"
   },
   {
-    "name": "Lake Memorial Gardens",
-    "city": "Osage Beach",
-    "state": "Missouri",
-    "address": "514 State Hwy 42, Osage Beach, MO 65065",
-    "phone": "+1 573-348-3232",
-    "website": "https://www.hedgesscottmillard.com/contact/osage-beach",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJpwMkbL3PxIcRrJNW6ZXZY4Q"
-  },
-  {
     "name": "Waters Funeral Home",
     "city": "Vandalia",
     "state": "Missouri",
@@ -6169,17 +5883,6 @@
     "rating": 5.0,
     "reviews": 7,
     "place_id": "ChIJ5bkckAxhxocRCVaHtLOOvR4"
-  },
-  {
-    "name": "Capps Cemetery",
-    "city": "Tuscumbia",
-    "state": "Missouri",
-    "address": "Tuscumbia, MO 65082",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJE0i4yHE324cR8lcStg8c6q4"
   },
   {
     "name": "Oliver Funeral Home, L.L.C.",
@@ -6699,17 +6402,6 @@
     "place_id": "ChIJNWHAa6_owYcRhult-BAmrsU"
   },
   {
-    "name": "bethany Memorial Monument",
-    "city": "Bethany",
-    "state": "Missouri",
-    "address": "1000 N 25th St, Bethany, MO 64424",
-    "phone": "+1 660-425-2297",
-    "website": "http://www.bethanymemorialchapel.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJtTBTG1U-6ocRmjiS2bd3_y8"
-  },
-  {
     "name": "Lindley Funeral Homes",
     "city": "Chillicothe",
     "state": "Missouri",
@@ -6853,17 +6545,6 @@
     "place_id": "ChIJ62nTTqQPwocRBcrgoJS9pPg"
   },
   {
-    "name": "The Meadows Pet Crematory",
-    "city": "Hamilton",
-    "state": "Missouri",
-    "address": "208 E School St, Hamilton, MO 64644",
-    "phone": "+1 816-649-8685",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJV9nOdsfpwYcR6OvZKserglY"
-  },
-  {
     "name": "Dickey Funeral Homes Inc",
     "city": "Harrisonville",
     "state": "Missouri",
@@ -6873,17 +6554,6 @@
     "rating": 4.6,
     "reviews": 16,
     "place_id": "ChIJb5MUd1gpwYcRdhRxJQDTS0g"
-  },
-  {
-    "name": "My Best Friends Pet Loss Service & Crematory",
-    "city": "Gallatin",
-    "state": "Missouri",
-    "address": "1329 W Grand St Suite B, Gallatin, MO 64640",
-    "phone": "+1 660-663-2117",
-    "website": "https://www.stithfamilyfunerals.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJbduH7bQJ6ocRekKdYuVDSHI"
   },
   {
     "name": "Vaughn Funeral Home",
@@ -6908,28 +6578,6 @@
     "place_id": "ChIJ6Udij2djxYcRs10dvuAalG8"
   },
   {
-    "name": "Otterbein Chapel",
-    "city": "Princeton",
-    "state": "Missouri",
-    "address": "Princeton, MO 64673",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJje3C53CX6YcRbX1qI51V6Wk"
-  },
-  {
-    "name": "June Colony Memorial Building",
-    "city": "Maysville",
-    "state": "Missouri",
-    "address": "701 E Main St, Maysville, MO 64469",
-    "phone": "",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJd1Q2JYPVwYcRBmEo6YwK9jo"
-  },
-  {
     "name": "Pettijohn & Crawford Funeral",
     "city": "Mound City",
     "state": "Missouri",
@@ -6950,17 +6598,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJq0fZKgA5wIcR_09L2RT_Hu4"
-  },
-  {
-    "name": "Foster Cemetery",
-    "city": "New Hampton",
-    "state": "Missouri",
-    "address": "1 W 120th Ave, New Hampton, MO 64471",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJg1-jeABD6ocRMXRpnXdS3o0"
   },
   {
     "name": "Bross & Spidle Funeral",
@@ -7315,17 +6952,6 @@
     "place_id": "ChIJuT_yv9zvwIcRam8PSeCxT0c"
   },
   {
-    "name": "Watkins Heritage Chapel",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "4000 Emanuel Cleaver II Blvd., Kansas City, MO 64130",
-    "phone": "+1 816-861-3030",
-    "website": "https://www.watkinsheritage.com/",
-    "rating": 4.1,
-    "reviews": 32,
-    "place_id": "ChIJ3694vRPlwIcRozdBnWn5JDo"
-  },
-  {
     "name": "Assurance Cremation Society",
     "city": "Kansas City",
     "state": "Missouri",
@@ -7348,17 +6974,6 @@
     "place_id": "ChIJuS3ME3YrwocRFADNzOkrruw"
   },
   {
-    "name": "Floral Hills East Memorial Gardens",
-    "city": "Lee's Summit",
-    "state": "Missouri",
-    "address": "25203 E US Hwy 50, Lee's Summit, MO 64086",
-    "phone": "+1 816-525-0100",
-    "website": "https://www.dignitymemorial.com/funeral-homes/missouri/lees-summit/floral-hills-east-mem-gardens/9693%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.1,
-    "reviews": 13,
-    "place_id": "ChIJ3xt7ng4iwYcRwntV0JSCqfs"
-  },
-  {
     "name": "Coplin Family Funeral Home",
     "city": "Bismarck",
     "state": "Missouri",
@@ -7368,17 +6983,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJ-8ETQp6z2YcR_M-13ce1HUA"
-  },
-  {
-    "name": "Glenridge Cemetery",
-    "city": "Liberty",
-    "state": "Missouri",
-    "address": "B Hwy, Liberty, MO 64068",
-    "phone": "+1 816-781-8228",
-    "website": "https://www.parklawnfunerals.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJO5Ek19WqwYcRyv0K_LFxy8Y"
   },
   {
     "name": "Playle-Rimer-Millard Family Funeral Chapel",
@@ -7403,28 +7007,6 @@
     "place_id": "ChIJy4m9ia2SeIgRtx4lm7izOvQ"
   },
   {
-    "name": "Mount Olivet Cemetery",
-    "city": "Kearney",
-    "state": "Missouri",
-    "address": "201 State Rte 92, Kearney, MO 64060",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJVVVVoQOtwYcRuUGogA4vd1w"
-  },
-  {
-    "name": "Resurrection Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "5001 NE Cookingham Dr, Kansas City, MO 64156",
-    "phone": "+1 816-353-1900",
-    "website": "http://sm923catholic.wpengine.com/cemeteries/",
-    "rating": 4.2,
-    "reviews": 9,
-    "place_id": "ChIJZ-eUUlZZwIcRTrtUu_WLdFM"
-  },
-  {
     "name": "Wilson Mortuary",
     "city": "Viburnum",
     "state": "Missouri",
@@ -7445,17 +7027,6 @@
     "rating": 3.8,
     "reviews": 4,
     "place_id": "ChIJXZxyRJ-BeIgRMPDzYi8Kmgs"
-  },
-  {
-    "name": "Dash Monument",
-    "city": "Liberty",
-    "state": "Missouri",
-    "address": "943 W Liberty Dr, Liberty, MO 64068",
-    "phone": "+1 816-736-3736",
-    "website": "https://dashmonument.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJj0YgGKpVwIcRDHYkoT8vsg4"
   },
   {
     "name": "Greening Eagan & Hayes Funeral",
@@ -7524,17 +7095,6 @@
     "place_id": "ChIJZdzIb4y_w4cRQLXVYPkTV1A"
   },
   {
-    "name": "Dignity Memorial",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "801 NW 108th St, Kansas City, MO 64155",
-    "phone": "+1 816-301-7900",
-    "website": "https://www.dignitymemorial.com/",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJQ92pDbxZwIcR9oAOGdW001U"
-  },
-  {
     "name": "Williams Funeral Home",
     "city": "Marionville",
     "state": "Missouri",
@@ -7601,17 +7161,6 @@
     "place_id": "ChIJAwm6YRQv2YcRUZXMaWQdt5A"
   },
   {
-    "name": "Mt Memorial Cemetery",
-    "city": "Liberty",
-    "state": "Missouri",
-    "address": "520 E Mississippi St, Liberty, MO 64068",
-    "phone": "",
-    "website": "https://www.libertymissouri.gov/2113/Mt-Memorial-Cemetery-History",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJJefGo_9VwIcR6zkvkUixw9M"
-  },
-  {
     "name": "Hutchens Mortuary & Cremation Center",
     "city": "Florissant",
     "state": "Missouri",
@@ -7632,17 +7181,6 @@
     "rating": 4.5,
     "reviews": 4,
     "place_id": "ChIJx_Tchy2NyIcRyIHtWFXYxzs"
-  },
-  {
-    "name": "Lathrop Cemetery",
-    "city": "Lathrop",
-    "state": "Missouri",
-    "address": "Clinton St, Lathrop, MO 64465",
-    "phone": "+1 816-528-4261",
-    "website": "http://lathropcemetery.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ7Va4qN61wYcRFfb4kuPtV6A"
   },
   {
     "name": "Hidden Valley Funeral Home of Richmond",
@@ -7876,17 +7414,6 @@
     "place_id": "ChIJKcMUUlX5wIcR1a3rNDkPXI4"
   },
   {
-    "name": "Forest Hill & Calvary Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "6901 Troost Ave, Kansas City, MO 64131",
-    "phone": "+1 816-523-2114",
-    "website": "http://fhccemetery.com/",
-    "rating": 3.2,
-    "reviews": 105,
-    "place_id": "ChIJ9Qt1eV3vwIcROWk21x46BUU"
-  },
-  {
     "name": "Cremation Society of Kansas & Missouri",
     "city": "Lee's Summit",
     "state": "Missouri",
@@ -7896,17 +7423,6 @@
     "rating": 5.0,
     "reviews": 25,
     "place_id": "ChIJF8TTYcwdwYcRyv2ZWMSOZFw"
-  },
-  {
-    "name": "Mount Moriah Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "10507 Holmes Rd, Kansas City, MO 64131",
-    "phone": "",
-    "website": "https://www.dignitymemorial.com/funeral-homes/missouri/kansas-city/mt-moriah-newcomer-and-freeman-funeral-home/2373",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJVVVVlWPowIcR-8AR1MPkyWM"
   },
   {
     "name": "Langsford Funeral Home",
@@ -7931,28 +7447,6 @@
     "place_id": "ChIJ1dx8BDL9wIcRc4MJHs4yTBo"
   },
   {
-    "name": "Memorial Park Cemetery & Green Lawn Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "8251 Hillcrest Rd, Kansas City, MO 64138",
-    "phone": "+1 816-523-1233",
-    "website": "https://www.parklawnfunerals.com/",
-    "rating": 3.6,
-    "reviews": 10,
-    "place_id": "ChIJT8730YPmwIcRDMv2FAZtOco"
-  },
-  {
-    "name": "Mount Saint Marys Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "2201 Cleveland Ave., Kansas City, MO 64127",
-    "phone": "+1 816-353-1900",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 17,
-    "place_id": "ChIJx5zcPML6wIcRLyvSR8-m0dE"
-  },
-  {
     "name": "Complete Cremation & Funeral Service",
     "city": "Harrisonville",
     "state": "Missouri",
@@ -7975,28 +7469,6 @@
     "place_id": "ChIJ78uhAosTwYcR19rjX85-AKs"
   },
   {
-    "name": "Union Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "227 E 28 Terrace, Kansas City, MO 64108",
-    "phone": "+1 816-472-4990",
-    "website": "https://www.uchskc.org/",
-    "rating": 4.7,
-    "reviews": 27,
-    "place_id": "ChIJv7p8jBfwwIcRUowpwk8C_oI"
-  },
-  {
-    "name": "Pilgrim Chapel",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "3801 Gillham Rd, Kansas City, MO 64111",
-    "phone": "+1 816-753-6719",
-    "website": "http://www.pilgrimcenterkc.org/",
-    "rating": 4.8,
-    "reviews": 85,
-    "place_id": "ChIJT4bJFufvwIcRhxMMcDbCP5A"
-  },
-  {
     "name": "Eternal rest memorial chapel",
     "city": "Grandview",
     "state": "Missouri",
@@ -8006,17 +7478,6 @@
     "rating": 4.5,
     "reviews": 18,
     "place_id": "ChIJN8TK-2kdwYcRYAIB0XzruFU"
-  },
-  {
-    "name": "Dignity Memorial",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "3325 NE Vivion Rd, Kansas City, MO 64119",
-    "phone": "+1 816-453-7700",
-    "website": "https://www.dignitymemorial.com/funeral-homes/kansas-city-mo",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJv7tfk7X5wIcRBAO4wtCukbk"
   },
   {
     "name": "Funeral Services of Independence",
@@ -8030,28 +7491,6 @@
     "place_id": "ChIJi4wWMxH9wIcRAUXJNTpJhhI"
   },
   {
-    "name": "Barry Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "1327 NW Barry Rd, Kansas City, MO 64155",
-    "phone": "+1 816-452-8419",
-    "website": "https://www.dignitymemorial.com/funeral-homes/missouri/kansas-city/barry-cemetery/9697%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJeZVFOWRYwIcRaP5_rJbYCBA"
-  },
-  {
-    "name": "Thomas H. Swope Memorial",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "6900 Swope Memorial Dr, Kansas City, MO 64132",
-    "phone": "+1 816-513-8910",
-    "website": "https://kcparks.org/places/swope-thomas-h-memorial/",
-    "rating": 4.6,
-    "reviews": 48,
-    "place_id": "ChIJ6ReHzzXkwIcRmA3UKcwibfk"
-  },
-  {
     "name": "Signature Funerals",
     "city": "Kansas City",
     "state": "Missouri",
@@ -8061,28 +7500,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJVVVBjdTuwIcRksBV_bb1H6g"
-  },
-  {
-    "name": "XII Gates Memorial Gardens",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "5800 Bannister Rd Suite 202, Kansas City, MO 64134",
-    "phone": "+1 816-219-2145",
-    "website": "http://12gatesmemorialgardens.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJR3_BWObhwIcRBfem0CNhYS4"
-  },
-  {
-    "name": "Blue Ridge Lawn Memorial Gardens",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "2640 Blue Ridge Blvd, Kansas City, MO 64129",
-    "phone": "+1 816-882-7926",
-    "website": "",
-    "rating": 2.2,
-    "reviews": 23,
-    "place_id": "ChIJ46sA9K78wIcRHwY2WiGdBP0"
   },
   {
     "name": "Wilbert Funeral Services",
@@ -8096,28 +7513,6 @@
     "place_id": "ChIJVdg9QYznwIcRqK2bis1ixhQ"
   },
   {
-    "name": "KC Dignified Pet Removal and Cremation Services",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "933 McGee St, Kansas City, MO 64106",
-    "phone": "+1 816-226-7879",
-    "website": "",
-    "rating": 3.7,
-    "reviews": 6,
-    "place_id": "ChIJYV2DamnxwIcReMAzK0uB5Fs"
-  },
-  {
-    "name": "Elmwood Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "4900 E Truman Rd, Kansas City, MO 64127",
-    "phone": "+1 816-945-4900",
-    "website": "http://www.elmwoodcemeterykc.org/",
-    "rating": 4.5,
-    "reviews": 26,
-    "place_id": "ChIJW2ruZOP6wIcRZfMsHB7Kn4U"
-  },
-  {
     "name": "Funeral Stream",
     "city": "Kansas City",
     "state": "Missouri",
@@ -8127,50 +7522,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJF-XkJ2TxwIcRq3bPWzH352o"
-  },
-  {
-    "name": "Jamison Memorial Temple CME",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "3115 Linwood Blvd, Kansas City, MO 64128",
-    "phone": "+1 816-921-8126",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 62,
-    "place_id": "ChIJH42ZnLT6wIcRdw7w-ME57pE"
-  },
-  {
-    "name": "Direct Casket Outlet",
-    "city": "Independence",
-    "state": "Missouri",
-    "address": "210 W Maple Ave, Independence, MO 64050",
-    "phone": "+1 816-252-0979",
-    "website": "https://www.directcasketoutlet.net/",
-    "rating": 4.3,
-    "reviews": 15,
-    "place_id": "ChIJxUlHyGr9wIcRcF8K4ncA8Gw"
-  },
-  {
-    "name": "Highland Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "1924 Blue Ridge Blvd, Kansas City, MO 64126",
-    "phone": "",
-    "website": "https://www.highlandcemeterykc.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJHb8RUgD9wIcRWJntqmwjhJA"
-  },
-  {
-    "name": "Johnson & Sons Monument Company",
-    "city": "Independence",
-    "state": "Missouri",
-    "address": "9206 E Truman Rd, Independence, MO 64052",
-    "phone": "+1 816-252-7279",
-    "website": "https://www.johnsonandsonsmonumentco.com/",
-    "rating": 4.3,
-    "reviews": 57,
-    "place_id": "ChIJ-_QfTJf8wIcRCTAluL-wKYY"
   },
   {
     "name": "Veterans Funeral Care",
@@ -8184,83 +7535,6 @@
     "place_id": "ChIJAUgNw5XjwIcRZ2z2_bTFP5Q"
   },
   {
-    "name": "Mt Washington Cemetery",
-    "city": "Independence",
-    "state": "Missouri",
-    "address": "614 S Brookside Ave, Independence, MO 64053",
-    "phone": "+1 816-252-4141",
-    "website": "https://www.charterfunerals.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-independence%26utm_id%3Dlocal%26utm_content%3Dindependence",
-    "rating": 3.6,
-    "reviews": 59,
-    "place_id": "ChIJt71wGJv8wIcR3MdmVLCdnVk"
-  },
-  {
-    "name": "Mt Olivet Catholic Cemetery",
-    "city": "Raytown",
-    "state": "Missouri",
-    "address": "7601 Blue Ridge Blvd, Raytown, MO 64138",
-    "phone": "+1 816-353-1900",
-    "website": "http://cemeterieskcsj.org/",
-    "rating": 3.8,
-    "reviews": 25,
-    "place_id": "ChIJRbopa1XhwIcRn0GIzodDsYY"
-  },
-  {
-    "name": "Brooking Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "10004 E 53rd St, Kansas City, MO 64133",
-    "phone": "+1 816-353-4278",
-    "website": "http://www.brookingcemetery.com/",
-    "rating": 3.6,
-    "reviews": 33,
-    "place_id": "ChIJFzd6WHXjwIcRFKI0QQItwmU"
-  },
-  {
-    "name": "Barker Memorial Cathedral of Praise",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "11401 E 47th St, Kansas City, MO 64133",
-    "phone": "+1 816-737-1740",
-    "website": "https://www.barkermemorial.com/",
-    "rating": 4.3,
-    "reviews": 36,
-    "place_id": "ChIJg9uTmAPjwIcRZTeSaHZA2qs"
-  },
-  {
-    "name": "XII Gates Memorial Gardens",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "9500 Bannister Rd, Kansas City, MO 64134",
-    "phone": "+1 816-353-3300",
-    "website": "",
-    "rating": 3.1,
-    "reviews": 27,
-    "place_id": "ChIJrYnlhEfhwIcRRuqdABMzrRw"
-  },
-  {
-    "name": "Kansas City Monument",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "6842 Troost Ave, Kansas City, MO 64131",
-    "phone": "+1 816-333-0075",
-    "website": "http://www.kcmonumentworks.com/",
-    "rating": 4.8,
-    "reviews": 45,
-    "place_id": "ChIJZXev1WnvwIcRpeBe0a3DJ_Q"
-  },
-  {
-    "name": "Pence Monument Company",
-    "city": "Raytown",
-    "state": "Missouri",
-    "address": "10004 E 53rd St, Raytown, MO 64133",
-    "phone": "+1 816-737-3151",
-    "website": "http://www.pencemonuments.com/",
-    "rating": 4.3,
-    "reviews": 15,
-    "place_id": "ChIJM6tP7p_jwIcRrF-Mhak62EE"
-  },
-  {
     "name": "Royer Funeral Home",
     "city": "Grain Valley",
     "state": "Missouri",
@@ -8270,17 +7544,6 @@
     "rating": 4.7,
     "reviews": 32,
     "place_id": "ChIJn9CELbkQwYcRiuc6bEkTKwI"
-  },
-  {
-    "name": "Mound Grove Cemetery",
-    "city": "Independence",
-    "state": "Missouri",
-    "address": "1818 N River Blvd, Independence, MO 64050",
-    "phone": "+1 816-833-3754",
-    "website": "https://www.charterfunerals.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-river-blvd%26utm_id%3Dlocal%26utm_content%3Driver-blvd",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJ5-9iB6j9wIcRZyGlOMHL3cM"
   },
   {
     "name": "eternal rest memorial chapel",
@@ -8305,17 +7568,6 @@
     "place_id": "ChIJC40FsnDdwIcRFcnp6SkvO6Y"
   },
   {
-    "name": "XII Gates Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "9300-, 9934 Bannister Rd, Kansas City, MO 64134",
-    "phone": "+1 816-353-3300",
-    "website": "https://www.12gatesmemorialgardens.com/",
-    "rating": 2.3,
-    "reviews": 8,
-    "place_id": "ChIJr5Wq9S7hwIcRXQ_dhepnjpw"
-  },
-  {
     "name": "Heartland Cremation & Burial Society",
     "city": "Blue Springs",
     "state": "Missouri",
@@ -8325,28 +7577,6 @@
     "rating": 5.0,
     "reviews": 10,
     "place_id": "ChIJi3-Rfrv3wIcR1cifNcEQJGg"
-  },
-  {
-    "name": "Memorial Missionary Baptist Church",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "11424 Hickman Mills Dr, Kansas City, MO 64134",
-    "phone": "+1 816-363-7939",
-    "website": "https://www.mcikc.org/",
-    "rating": 4.6,
-    "reviews": 141,
-    "place_id": "ChIJYdIdX57nwIcR8OLv_oUId4M"
-  },
-  {
-    "name": "Mid-America Muslim Cemetery",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "10451 James A Reed Rd, Kansas City, MO 64134",
-    "phone": "+1 816-213-3022",
-    "website": "https://www.isgkc.org/burial-services/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJN-oeORLnwIcRQe5q3p5-OlY"
   },
   {
     "name": "Rollins Funeral Home",
@@ -8380,17 +7610,6 @@
     "rating": 5.0,
     "reviews": 21,
     "place_id": "ChIJSW-3DIkRwYcRIXinKd3hzL0"
-  },
-  {
-    "name": "Parkville Cemetery at Creekside",
-    "city": "Parkville",
-    "state": "Missouri",
-    "address": "7583 Homer Pkwy, Parkville, MO 64152",
-    "phone": "+1 816-741-0251",
-    "website": "http://theparkvillecemetery.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ-dPtHGxhwIcR2asgEwxxNwA"
   },
   {
     "name": "Weng Funeral Chapel",
@@ -8470,17 +7689,6 @@
     "place_id": "ChIJx68tJ7l-yIcRnCc2Jf5ON2I"
   },
   {
-    "name": "Ozark Memorial Park Inc",
-    "city": "Joplin",
-    "state": "Missouri",
-    "address": "1747 E Broadway St, Joplin, MO 64801",
-    "phone": "+1 417-624-0184",
-    "website": "https://joplinozarkmemorialcrematory.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJme3hVNB7yIcRCAwHYN2xIZ4"
-  },
-  {
     "name": "Ozark Memorial Park Cemetery & Crematory",
     "city": "Joplin",
     "state": "Missouri",
@@ -8512,17 +7720,6 @@
     "rating": 4.1,
     "reviews": 13,
     "place_id": "ChIJ--HkL982xocRF2P6QVaACc0"
-  },
-  {
-    "name": "Chappel Casket",
-    "city": "Webb City",
-    "state": "Missouri",
-    "address": "506 Ware St, Webb City, MO 64870",
-    "phone": "+1 417-673-7020",
-    "website": "http://chappelcasket.com/contact/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ80dwgJh-yIcR7oMucN8pjsc"
   },
   {
     "name": "Simpson Funeral Home of Carl Junction",
@@ -8624,17 +7821,6 @@
     "place_id": "ChIJt7ITk7Lpz4cRUrIu0EI4dEM"
   },
   {
-    "name": "West Chestnut Monument",
-    "city": "Carthage",
-    "state": "Missouri",
-    "address": "1225 W Chestnut St, Carthage, MO 64836",
-    "phone": "+1 417-358-4226",
-    "website": "http://westchestnutmonument.net/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ--6VpHeByIcRnmKwp-fPQ7k"
-  },
-  {
     "name": "Pitts Chapel of Greenlawn Funeral Homes",
     "city": "Bolivar",
     "state": "Missouri",
@@ -8644,39 +7830,6 @@
     "rating": 5.0,
     "reviews": 17,
     "place_id": "ChIJLdmSi42_xYcRyRJocwcwIoA"
-  },
-  {
-    "name": "Joplin Pet Cremation",
-    "city": "Webb City",
-    "state": "Missouri",
-    "address": "400 W Daugherty St, Webb City, MO 64870",
-    "phone": "+1 417-673-2412",
-    "website": "https://joplinpetcremation.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJpbf7afx_yIcR88nxvikF0PU"
-  },
-  {
-    "name": "Wommack Monument Company",
-    "city": "Monett",
-    "state": "Missouri",
-    "address": "201 W Broadway St, Monett, MO 65708",
-    "phone": "+1 417-235-3444",
-    "website": "http://www.wommackmonuments.com/",
-    "rating": 3.6,
-    "reviews": 0,
-    "place_id": "ChIJM0lwq0e4yIcRCGK6oZgjkAk"
-  },
-  {
-    "name": "Aqua Pet Cremations",
-    "city": "Joplin",
-    "state": "Missouri",
-    "address": "1607 S Duquesne Rd, Joplin, MO 64801",
-    "phone": "+1 417-456-4624",
-    "website": "https://www.aquapetcremations.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJsRu3HWKe3w8R1rDIOp1LVFg"
   },
   {
     "name": "Weiker Funeral Chapel",
@@ -8745,17 +7898,6 @@
     "place_id": "ChIJw2opzEe4yIcR2h7xg8LOVYc"
   },
   {
-    "name": "Quality Memorials Inc",
-    "city": "Carthage",
-    "state": "Missouri",
-    "address": "2311 Missouri Ave, Carthage, MO 64836",
-    "phone": "+1 417-358-8903",
-    "website": "https://quality4memorials.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJzcZizFiByIcRb3pZSX-c4v0"
-  },
-  {
     "name": "Ferry Funeral Home",
     "city": "Nevada",
     "state": "Missouri",
@@ -8811,28 +7953,6 @@
     "place_id": "ChIJVeJSzUe4yIcRvX491jgsBuU"
   },
   {
-    "name": "Batesville Casket Co",
-    "city": "Mt Vernon",
-    "state": "Missouri",
-    "address": "580 State Dr, Mt Vernon, MO 65712",
-    "phone": "+1 417-461-1310",
-    "website": "https://www.batesville.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJZcsTD4auyIcR8_SBtz4mhtc"
-  },
-  {
-    "name": "Wommack Monument Company",
-    "city": "Aurora",
-    "state": "Missouri",
-    "address": "628 E Church St, Aurora, MO 65605",
-    "phone": "+1 417-678-3234",
-    "website": "http://www.wommackmonuments.com/",
-    "rating": 4.2,
-    "reviews": 0,
-    "place_id": "ChIJv_2QE3BLz4cREhfK0Ab2-4s"
-  },
-  {
     "name": "Rhodes Funeral Home",
     "city": "Brookfield",
     "state": "Missouri",
@@ -8866,17 +7986,6 @@
     "place_id": "ChIJJ-VegHOweIgR4RDjx5250dk"
   },
   {
-    "name": "Diamond Memorial Hall",
-    "city": "Diamond",
-    "state": "Missouri",
-    "address": "201 Maple St, Diamond, MO 64840",
-    "phone": "+1 417-325-4220",
-    "website": "https://diamondmo.net/memorial-hall",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJM_T4oTGPyIcRYWlhvVIaIgY"
-  },
-  {
     "name": "Casady-Luscan Funeral Solutions LLC",
     "city": "Greencastle",
     "state": "Missouri",
@@ -8897,17 +8006,6 @@
     "rating": 4.7,
     "reviews": 14,
     "place_id": "ChIJByMAwSof1ocRH9XG2CqMXOM"
-  },
-  {
-    "name": "Mt Hope Cemetery",
-    "city": "Webb City",
-    "state": "Missouri",
-    "address": "3700 N Rangeline Rd, Webb City, MO 64870",
-    "phone": "+1 417-673-1590",
-    "website": "https://www.mounthope-cemetery.com/%3Ffbclid%3DIwY2xjawFYHe1leHRuA2FlbQIxMAABHVoZhQOHrMws4f2d7BnaMbJMH4At1MtvkswCOpN3Hy9ywNTQAmEwuDd8rw_aem_mka_f-QuqfUdE__WP6S9CQ",
-    "rating": 4.4,
-    "reviews": 14,
-    "place_id": "ChIJNZBwRwB8yIcRQ-5rwec_WZA"
   },
   {
     "name": "Clary Funeral Home",
@@ -8965,28 +8063,6 @@
     "place_id": "ChIJdbQkAZ212IcRPWTTsuyWayE"
   },
   {
-    "name": "George Washington Carver National Monument",
-    "city": "Diamond",
-    "state": "Missouri",
-    "address": "5646 Carver Rd, Diamond, MO 64840",
-    "phone": "+1 417-325-4151",
-    "website": "http://www.nps.gov/gwca/index.htm",
-    "rating": 4.8,
-    "reviews": 1456,
-    "place_id": "ChIJof1CcwyJyIcRWWz3l89g-_4"
-  },
-  {
-    "name": "Spring River Cemetery",
-    "city": "Verona",
-    "state": "Missouri",
-    "address": "23027 Lawrence 1150, Verona, MO 65769",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqJlK0yIcRtgQuLb2Qf6w"
-  },
-  {
     "name": "Jones Memorial Chapel & Museum",
     "city": "Mt Vernon",
     "state": "Missouri",
@@ -9007,17 +8083,6 @@
     "rating": 4.0,
     "reviews": 2,
     "place_id": "ChIJbcS1RMnF2YcREJd8yeB1HXc"
-  },
-  {
-    "name": "Praying Hands Memorial",
-    "city": "Webb City",
-    "state": "Missouri",
-    "address": "Dawson Dr, Webb City, MO 64870",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 143,
-    "place_id": "ChIJxVOpE7t-yIcRW4AAA0YPU9Y"
   },
   {
     "name": "Mullinax Funeral Home",
@@ -9075,17 +8140,6 @@
     "place_id": "ChIJ1S4aW8KGyIcRgCSiYQXWWcY"
   },
   {
-    "name": "Gibson Cemetery",
-    "city": "Neosho",
-    "state": "Missouri",
-    "address": "Neosho, MO 64850",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVUSCLyIcRtM0zKQiQJx8"
-  },
-  {
     "name": "Newcomer Cremations, Funerals & Receptions, St. Peters Chapel",
     "city": "St Peters",
     "state": "Missouri",
@@ -9106,17 +8160,6 @@
     "rating": 4.4,
     "reviews": 36,
     "place_id": "ChIJs_86Zt-dz4cRPQeWDmocuko"
-  },
-  {
-    "name": "IOOF Cemetery",
-    "city": "Mt Vernon",
-    "state": "Missouri",
-    "address": "Co Rd 1137, Mt Vernon, MO 65712",
-    "phone": "+1 417-466-8275",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qq2umtyIcRbUqy1lOX4AM"
   },
   {
     "name": "Travis-Noe Funeral Home",
@@ -9150,50 +8193,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ92jWkS-zyYcRfBypm1p_Avs"
-  },
-  {
-    "name": "Simsberry Chapel",
-    "city": "Pineville",
-    "state": "Missouri",
-    "address": "101 State Hwy 90, Pineville, MO 64856",
-    "phone": "+1 417-455-6641",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 4,
-    "place_id": "ChIJRUe7jUL_yIcRnIR9KrZ9XEI"
-  },
-  {
-    "name": "Southwest Missouri Pet Crematory",
-    "city": "Cassville",
-    "state": "Missouri",
-    "address": "196 Sale Barn Rd, Cassville, MO 65625",
-    "phone": "+1 417-847-8402",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJdahckFXQyIcRZZIgkm8f8FY"
-  },
-  {
-    "name": "Premier Memorials",
-    "city": "Anderson",
-    "state": "Missouri",
-    "address": "100 MO-59, Anderson, MO 64831",
-    "phone": "+1 417-845-6943",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 13,
-    "place_id": "ChIJf_rzf-VWyIcRXBYaOGL5p8E"
-  },
-  {
-    "name": "Hierholzer-Clark Monuments",
-    "city": "Neosho",
-    "state": "Missouri",
-    "address": "312 S Wood St, Neosho, MO 64850",
-    "phone": "+1 417-451-2345",
-    "website": "https://www.clarkfuneralhomes.com/monuments",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJUYA1knj1yIcR-4y7XR0A2dM"
   },
   {
     "name": "Westrip Funeral Home Inc",
@@ -9249,17 +8248,6 @@
     "rating": 4.4,
     "reviews": 32,
     "place_id": "ChIJI-MhsRpvz4cRmeRdGq2dpHM"
-  },
-  {
-    "name": "4 state monument co",
-    "city": "Anderson",
-    "state": "Missouri",
-    "address": "109 Spring St, Anderson, MO 64831",
-    "phone": "+1 417-845-4248",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 9,
-    "place_id": "ChIJIUc10hpXyIcR2pfaq7g-2gc"
   },
   {
     "name": "Watkins & Sons Funeral Service, Inc.",
@@ -9537,39 +8525,6 @@
     "place_id": "ChIJNdAuu9A7xYcR1lym9xd_VsY"
   },
   {
-    "name": "Wommack Monument Co",
-    "city": "Bolivar",
-    "state": "Missouri",
-    "address": "2100 S Springfield Ave, Bolivar, MO 65613",
-    "phone": "+1 417-326-6261",
-    "website": "http://www.wommackmonuments.com/",
-    "rating": 4.6,
-    "reviews": 31,
-    "place_id": "ChIJM9igKOG_xYcR0OSnOMtN1gk"
-  },
-  {
-    "name": "Holt Monument Co LLC",
-    "city": "Buffalo",
-    "state": "Missouri",
-    "address": "117 Franklin St, Buffalo, MO 65622",
-    "phone": "+1 417-345-6114",
-    "website": "https://holtmonument.net/",
-    "rating": 4.7,
-    "reviews": 23,
-    "place_id": "ChIJXTgpInwKxYcRVDrVcFgqklk"
-  },
-  {
-    "name": "Greenlawn Memorial Gardens",
-    "city": "Springfield",
-    "state": "Missouri",
-    "address": "3600 N National Ave, Springfield, MO 65803",
-    "phone": "+1 417-833-1111",
-    "website": "https://greenlawnmemorialgardens.com/",
-    "rating": 4.3,
-    "reviews": 20,
-    "place_id": "ChIJPb-4PLxiz4cR7yEkVBO34dk"
-  },
-  {
     "name": "Clinkingbeard Funeral Homes, Inc.",
     "city": "Gainesville",
     "state": "Missouri",
@@ -9603,17 +8558,6 @@
     "place_id": "ChIJ43gbf5V2xocR7_GQWHHxB1w"
   },
   {
-    "name": "Citizens Memorial Healthcare Facility",
-    "city": "Bolivar",
-    "state": "Missouri",
-    "address": "1218 W Locust St, Bolivar, MO 65613",
-    "phone": "+1 417-326-7648",
-    "website": "https://www.citizensmemorial.com/locations/citizens-memorial-healthcare-facility/index.html",
-    "rating": 3.3,
-    "reviews": 32,
-    "place_id": "ChIJ2UuyEXTAxYcRbWjKTCs-DfY"
-  },
-  {
     "name": "Collier Funeral Homes Inc",
     "city": "Louisiana",
     "state": "Missouri",
@@ -9645,39 +8589,6 @@
     "rating": 2.5,
     "reviews": 11,
     "place_id": "ChIJn_CALSl9z4cReNhnCwq1slU"
-  },
-  {
-    "name": "Friends Of Family Pet Memorial",
-    "city": "Springfield",
-    "state": "Missouri",
-    "address": "1900 N Co Rd 123, Springfield, MO 65802",
-    "phone": "+1 417-883-0076",
-    "website": "http://petmemorialgardens.com/",
-    "rating": 4.6,
-    "reviews": 82,
-    "place_id": "ChIJDz3gucZhz4cRZLPAIggq5RE"
-  },
-  {
-    "name": "Cherished Pets Funeral Home and Crematory",
-    "city": "Springfield",
-    "state": "Missouri",
-    "address": "2021 W Walnut Lawn St, Springfield, MO 65807",
-    "phone": "+1 417-366-7387",
-    "website": "https://www.cherishedpetsfuneralhome.com/",
-    "rating": 4.9,
-    "reviews": 80,
-    "place_id": "ChIJq1orgo1lz4cRFMGloiQANuI"
-  },
-  {
-    "name": "Williams Memorial Chapel",
-    "city": "Point Lookout",
-    "state": "Missouri",
-    "address": "237 Christian St, Point Lookout, MO 65726",
-    "phone": "+1 800-222-0525",
-    "website": "http://www.cofo.edu/",
-    "rating": 4.9,
-    "reviews": 22,
-    "place_id": "ChIJL4g33CIDz4cRf4vsfCHx3Pc"
   },
   {
     "name": "Cremations of the Ozarks",
@@ -10021,17 +8932,6 @@
     "place_id": "ChIJ3f2p2kW-eIgRJO8kB1oXKYE"
   },
   {
-    "name": "Rivermonte Memorial Gardens",
-    "city": "Springfield",
-    "state": "Missouri",
-    "address": "4500 S Lone Pine Ave, Springfield, MO 65804",
-    "phone": "+1 417-590-5145",
-    "website": "https://www.rivermontecemetery.com/",
-    "rating": 3.8,
-    "reviews": 16,
-    "place_id": "ChIJsyi-7ht7z4cRaw4BPsV51zs"
-  },
-  {
     "name": "Chapel Hill Mortuary",
     "city": "Cedar Hill",
     "state": "Missouri",
@@ -10063,17 +8963,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJI_igl3eu2YcRMa_bcVNELRM"
-  },
-  {
-    "name": "Integrity Hills Chapel",
-    "city": "Ridgedale",
-    "state": "Missouri",
-    "address": "280 Integrity Hills Dr, Ridgedale, MO 65739",
-    "phone": "+1 417-339-5159",
-    "website": "http://www.bigcedarweddings.com/Page/Integrity-Hills.aspx",
-    "rating": 4.9,
-    "reviews": 69,
-    "place_id": "ChIJ8zSnhATjzocRQMs6637F90c"
   },
   {
     "name": "Garden Chapel",
@@ -10109,17 +8998,6 @@
     "place_id": "ChIJmVWI253p2IcRueWnwyb7HHk"
   },
   {
-    "name": "Dooley's Chapel on the Lake",
-    "city": "Branson",
-    "state": "Missouri",
-    "address": "1060 Crows Nest Trl, Branson, MO 65616",
-    "phone": "+1 417-338-2524",
-    "website": "http://dooleyweddings.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJn871ik4Zz4cRM5680dRfDjY"
-  },
-  {
     "name": "Craig-Hurtt Funeral Home & Cremation Care Center - Seymour",
     "city": "Seymour",
     "state": "Missouri",
@@ -10131,28 +9009,6 @@
     "place_id": "ChIJ_-jwWzDzz4cRUUZWRQEnwd4"
   },
   {
-    "name": "Stotts Cemetery",
-    "city": "Stotts City",
-    "state": "Missouri",
-    "address": "Stotts City, MO 65756",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVUVxvCkyIcRiuwn43uUUC8"
-  },
-  {
-    "name": "Beck Cemetery",
-    "city": "Stotts City",
-    "state": "Missouri",
-    "address": "10431 State Hwy 97, Stotts City, MO 65756",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__8_CzWkyIcRXKo2FisVyEQ"
-  },
-  {
     "name": "Wilbert Funeral Services",
     "city": "Springfield",
     "state": "Missouri",
@@ -10162,17 +9018,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJ89tOliRez4cRnzbrjYnuzfk"
-  },
-  {
-    "name": "Moores Cemetery",
-    "city": "Stotts City",
-    "state": "Missouri",
-    "address": "4387 Lawrence 2120, Stotts City, MO 65756",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVzoekyIcRXwiHKcLDnfw"
   },
   {
     "name": "Eden Cremation",
@@ -10197,28 +9042,6 @@
     "place_id": "ChIJY8-UrC4peIgRHbR3tKt24eU"
   },
   {
-    "name": "Nor-Don Vault Co",
-    "city": "Strafford",
-    "state": "Missouri",
-    "address": "6367 State Hwy OO, Strafford, MO 65757",
-    "phone": "+1 417-865-1486",
-    "website": "https://www.mapquest.com/us/missouri/nor-don-vault-co-8228805",
-    "rating": 4.8,
-    "reviews": 6,
-    "place_id": "ChIJwZusk5-AxYcRI2NOVnKMCl8"
-  },
-  {
-    "name": "Hilltop Victory Chapel",
-    "city": "Thornfield",
-    "state": "Missouri",
-    "address": "MO-95, Thornfield, MO 65762",
-    "phone": "+1 417-527-3128",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJJZlq__vOz4cRZ9dKw7pzTig"
-  },
-  {
     "name": "White Chapel Memorial Gardens",
     "city": "Springfield",
     "state": "Missouri",
@@ -10228,17 +9051,6 @@
     "rating": 4.0,
     "reviews": 26,
     "place_id": "ChIJc4gQm9aGxYcRbAJ6DhANVG8"
-  },
-  {
-    "name": "Memorial Day Special! Cozy Lakefront House w /Private Dock -Heart of Osage Beach!",
-    "city": "Osage Beach",
-    "state": "Missouri",
-    "address": "Osage Beach, MO 65065",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 97,
-    "place_id": "ChIJC7fOQufExIcR4vpdhRLyNvc"
   },
   {
     "name": "Richards Funeral Home Inc",
@@ -10263,28 +9075,6 @@
     "place_id": "ChIJSfqdSwBX0IcRKe77v8S8RTo"
   },
   {
-    "name": "Bernard Powell Memorial Fountain",
-    "city": "Kansas City",
-    "state": "Missouri",
-    "address": "Spring Valley Park Rd, Kansas City, MO 64109",
-    "phone": "+1 816-513-7500",
-    "website": "http://kcparks.org/places/powell-bernard-memorial-fountain/",
-    "rating": 4.2,
-    "reviews": 105,
-    "place_id": "ChIJnzh8sqj6wIcRXzYb3ck_kYw"
-  },
-  {
-    "name": "Coder Chapel",
-    "city": "La Belle",
-    "state": "Missouri",
-    "address": "104 Main St, La Belle, MO 63447",
-    "phone": "+1 660-213-3225",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJqSmQlViD54cR4Jpkrf7cTBI"
-  },
-  {
     "name": "Bethany Memorial Chapel Funeral",
     "city": "Bethany",
     "state": "Missouri",
@@ -10305,17 +9095,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJA-hQ-gJrwIcRp8d7xOVn_aA"
-  },
-  {
-    "name": "East Lawn Memorial Park",
-    "city": "Mexico",
-    "state": "Missouri",
-    "address": "2415 E Liberty St, Mexico, MO 65265",
-    "phone": "+1 573-581-5330",
-    "website": "http://www.arnoldfh.com/",
-    "rating": 4.0,
-    "reviews": 2,
-    "place_id": "ChIJ-eXEArv53IcRYFrxGuqRuSk"
   },
   {
     "name": "Mudd-Veach Funeral Homes",
@@ -10415,17 +9194,6 @@
     "rating": 4.8,
     "reviews": 34,
     "place_id": "ChIJvef1bBjm3YcRrp8IQiA737o"
-  },
-  {
-    "name": "Columbia Cemetery",
-    "city": "Columbia",
-    "state": "Missouri",
-    "address": "30 E Broadway, Columbia, MO 65203",
-    "phone": "+1 573-449-6320",
-    "website": "https://www.hawthornmemorialgardens.net/",
-    "rating": 4.8,
-    "reviews": 11,
-    "place_id": "ChIJKbm9rs633IcRad3FMJp6brk"
   },
   {
     "name": "Schaefer Mortuary Services",
@@ -10648,17 +9416,6 @@
     "place_id": "ChIJAZWxttRIwYcRCPOTu59kAo0"
   },
   {
-    "name": "State Casket Co",
-    "city": "Clinton",
-    "state": "Missouri",
-    "address": "914 S Orchard St, Clinton, MO 64735",
-    "phone": "+1 660-885-2301",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ8fCW1CGnxocRLxkqZBtPI_s"
-  },
-  {
     "name": "Williams Funeral Chapel",
     "city": "Holden",
     "state": "Missouri",
@@ -10668,17 +9425,6 @@
     "rating": 2.9,
     "reviews": 7,
     "place_id": "ChIJ67bh255PwYcRDyfJtxZPNTQ"
-  },
-  {
-    "name": "Hickory Point Cemetery",
-    "city": "Green Ridge",
-    "state": "Missouri",
-    "address": "MG3F+8J, Green Ridge, MO 65332",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJtTM_GAD1w4cRMNiy2H2cQqM"
   },
   {
     "name": "Evans Funeral Home",
@@ -10736,17 +9482,6 @@
     "place_id": "ChIJc4aZrSjfwYcR73egjxeJ4Zk"
   },
   {
-    "name": "Walley Cemetery",
-    "city": "Amsterdam",
-    "state": "Missouri",
-    "address": "Amsterdam, MO 64723",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJub8PrMw6x4cRXCGGnDjXQeY"
-  },
-  {
     "name": "Amick Burnett Funeral Chapel",
     "city": "Chaffee",
     "state": "Missouri",
@@ -10778,39 +9513,6 @@
     "rating": 5.0,
     "reviews": 15,
     "place_id": "ChIJdYeHoRXV2IcRq-0I-vMFA0M"
-  },
-  {
-    "name": "Legacy Memorials",
-    "city": "Clinton",
-    "state": "Missouri",
-    "address": "938 N 3rd St, Clinton, MO 64735",
-    "phone": "+1 660-890-0020",
-    "website": "http://legacymemorialsclinton.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJWZ6INyOnxocRUbBQ8OBj8Cs"
-  },
-  {
-    "name": "Home Services | Golden Valley Memorial Healthcare",
-    "city": "Clinton",
-    "state": "Missouri",
-    "address": "1703 N 2nd St, Clinton, MO 64735",
-    "phone": "+1 660-885-5088",
-    "website": "https://www.gvmh.org/service/home-hospice/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJV6rxpRSnxocRDstGa0JiMvI"
-  },
-  {
-    "name": "Freeman Monument CO",
-    "city": "Freeman",
-    "state": "Missouri",
-    "address": "400 S Washington St, Freeman, MO 64746",
-    "phone": "+1 816-250-2855",
-    "website": "http://freemanmonument.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJi0DXO6TTwIcRmiJOPpepgNo"
   },
   {
     "name": "Janssens Funeral Home",
@@ -10846,17 +9548,6 @@
     "place_id": "ChIJOzkkRjzZwIcR21Hm3kDZ_cU"
   },
   {
-    "name": "Wade's Pet Cremation",
-    "city": "Jefferson City",
-    "state": "Missouri",
-    "address": "5390 Wade Rd, Jefferson City, MO 65109",
-    "phone": "+1 573-584-9701",
-    "website": "http://cremation.wadeskennels.com/",
-    "rating": 5.0,
-    "reviews": 23,
-    "place_id": "ChIJseIUuuVZ24cRwXoS9P_VK9s"
-  },
-  {
     "name": "White Sanders Funeral Home",
     "city": "Qulin",
     "state": "Missouri",
@@ -10866,17 +9557,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJRyFQU8Y01ocRPA1xsdv9VyQ"
-  },
-  {
-    "name": "Memorial Stadium",
-    "city": "Columbia",
-    "state": "Missouri",
-    "address": "E Tower Dr, Columbia, MO 65203",
-    "phone": "+1 573-882-6501",
-    "website": "http://www.mutigers.com/facilities/%3Fid%3D1",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJAelRZbC33IcRW4J9ABD-1LQ"
   },
   {
     "name": "Amick-Burnett Funeral Chapel",
@@ -10967,28 +9647,6 @@
     "place_id": "ChIJFzJfnslfwocRRO99vRFXA7c"
   },
   {
-    "name": "Oldham Monument Co",
-    "city": "Marceline",
-    "state": "Missouri",
-    "address": "400 N Kansas Ave, Marceline, MO 64658",
-    "phone": "+1 660-376-2508",
-    "website": "https://oldhammonument.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJ3-8S3ReOwocRXhSNuoqg94g"
-  },
-  {
-    "name": "Firefighters Memorial",
-    "city": "Kingdom City",
-    "state": "Missouri",
-    "address": "5599 Angel Dr #5409, Kingdom City, MO 65262",
-    "phone": "",
-    "website": "https://mofirememorial-museum.org/memorial/",
-    "rating": 4.9,
-    "reviews": 27,
-    "place_id": "ChIJG17nJuSM3IcRYrLbbOqFq2U"
-  },
-  {
     "name": "McSpadden Funeral Home",
     "city": "Ellsinore",
     "state": "Missouri",
@@ -11055,17 +9713,6 @@
     "place_id": "ChIJoz26D9Hb0IcRLDc8-dF2cUo"
   },
   {
-    "name": "Funeral rentals",
-    "city": "Ellington",
-    "state": "Missouri",
-    "address": "495 Main St, Ellington, MO 63638",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJbRCzGQBf14cRh9phEQhWWzE"
-  },
-  {
     "name": "Morrison-Worley Funeral Chapel",
     "city": "Greenville",
     "state": "Missouri",
@@ -11097,39 +9744,6 @@
     "rating": 3.7,
     "reviews": 7,
     "place_id": "ChIJKTTZY0gf1ocReBFEJWk5wgQ"
-  },
-  {
-    "name": "Brodie Gargac Memorial Field",
-    "city": "Ellsinore",
-    "state": "Missouri",
-    "address": "Ellsinore, MO 63937",
-    "phone": "",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJO1FqUV4N14cRX2-VtjjSwv0"
-  },
-  {
-    "name": "Hammer Memorial Conservation Area",
-    "city": "Poplar Bluff",
-    "state": "Missouri",
-    "address": "Poplar Bluff, MO 63901",
-    "phone": "",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJpfCcrX6f14cRnINVGrKb_Zg"
-  },
-  {
-    "name": "Ripley County Monuments",
-    "city": "Doniphan",
-    "state": "Missouri",
-    "address": "108 Jefferson St, Doniphan, MO 63935",
-    "phone": "+1 573-637-4891",
-    "website": "https://monumentsdoniphan.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJbbYCqQEd14cRAn0ryUfeOag"
   },
   {
     "name": "Vigen Memorial Home",
@@ -11220,50 +9834,6 @@
     "place_id": "ChIJay953a-1eYgRbLv_kDtB5sQ"
   },
   {
-    "name": "Reagan's Chapel",
-    "city": "Patton",
-    "state": "Missouri",
-    "address": "38138 BCR 908, Patton, MO 63662",
-    "phone": "+1 573-518-4363",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJq9DF-4YJ2IcR5lK0rW255Pg"
-  },
-  {
-    "name": "Hillview Memorial Gardens",
-    "city": "Farmington",
-    "state": "Missouri",
-    "address": "5229 Westmeyer Rd, Farmington, MO 63640",
-    "phone": "+1 573-756-5257",
-    "website": "https://www.czboyer.com/about-us/hillview-memorial-gardens-and-mausoleum",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJkTUtQldE2IcRZAInfwYwuUk"
-  },
-  {
-    "name": "Liley Monument Works",
-    "city": "Patton",
-    "state": "Missouri",
-    "address": "MO-72 & MO-51, Patton, MO 63662",
-    "phone": "+1 573-866-2050",
-    "website": "https://fordandlileymonuments.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ19Ii4cgJ2IcRrx16pj0XHLs"
-  },
-  {
-    "name": "Naylor Memorial Cemetery",
-    "city": "Neelyville",
-    "state": "Missouri",
-    "address": "Ripley County B-3A, Neelyville, MO 63954",
-    "phone": "",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 4,
-    "place_id": "ChIJKVMj-BpV1ocRC6FM9qFEyX4"
-  },
-  {
     "name": "Driver Funeral Services",
     "city": "Sikeston",
     "state": "Missouri",
@@ -11275,17 +9845,6 @@
     "place_id": "ChIJNUTKjSBEeIgRdVuXps2xy3k"
   },
   {
-    "name": "Marjorie Powell Allen Chapel",
-    "city": "Bates City",
-    "state": "Missouri",
-    "address": "Unnamed Road, Bates City, MO 64011",
-    "phone": "",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 20,
-    "place_id": "ChIJB09QCeZBwYcRouYm_aLQ4KU"
-  },
-  {
     "name": "Southwest Cremation",
     "city": "Springfield",
     "state": "Missouri",
@@ -11295,17 +9854,6 @@
     "rating": 5.0,
     "reviews": 34,
     "place_id": "ChIJ248za1Jjz4cRVuH61lkmeKg"
-  },
-  {
-    "name": "Peace Chapel Assembly of God",
-    "city": "Fair Grove",
-    "state": "Missouri",
-    "address": "9260 N Farm Rd 183, Fair Grove, MO 65648",
-    "phone": "+1 417-759-2945",
-    "website": "https://www.peacechapelag.org/",
-    "rating": 4.8,
-    "reviews": 18,
-    "place_id": "ChIJU-FfCUmExYcRQZSkIQwqiSM"
   },
   {
     "name": "Whelchel Grace Funeral Home",
@@ -11330,17 +9878,6 @@
     "place_id": "ChIJPdFz5wwHz4cR0s93VG_2Oi8"
   },
   {
-    "name": "Bowling Chapel",
-    "city": "Galena",
-    "state": "Missouri",
-    "address": "Galena, MO 65656",
-    "phone": "+1 417-723-9102",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 7,
-    "place_id": "ChIJR1ZzOHY3z4cRK96-9D9_7_M"
-  },
-  {
     "name": "Fox Funeral Home",
     "city": "Licking",
     "state": "Missouri",
@@ -11350,17 +9887,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJMc3oQrOJ2ocRwM1tlweqZMc"
-  },
-  {
-    "name": "Thomas Chapel",
-    "city": "Lebanon",
-    "state": "Missouri",
-    "address": "Lebanon, MO 65536",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJgXbSZSU0xYcR3huVz4N_Ocs"
   },
   {
     "name": "Sixkiller Funeral Museum",
@@ -11374,50 +9900,6 @@
     "place_id": "ChIJr4UuA0Mf0YcR9IuDqF1WIzQ"
   },
   {
-    "name": "Cawvey's Monument Co",
-    "city": "West Plains",
-    "state": "Missouri",
-    "address": "10201 MO-17, West Plains, MO 65775",
-    "phone": "+1 417-256-4521",
-    "website": "https://cawveymonument.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJZTpxWddV0IcR5EwrLM4mmHQ"
-  },
-  {
-    "name": "Citizens Memorial Hospital",
-    "city": "Bolivar",
-    "state": "Missouri",
-    "address": "1500 N Oakland Ave, Bolivar, MO 65613",
-    "phone": "+1 417-326-6000",
-    "website": "http://www.citizensmemorial.com/",
-    "rating": 3.5,
-    "reviews": 414,
-    "place_id": "ChIJf6hLWXnAxYcRJ6IDueFinxM"
-  },
-  {
-    "name": "Citizens Memorial Catering Services",
-    "city": "Bolivar",
-    "state": "Missouri",
-    "address": "1500 N Oakland Ave, Bolivar, MO 65613",
-    "phone": "+1 417-328-7747",
-    "website": "https://www.citizensmemorial.com/services/food-service/index.html",
-    "rating": 3.7,
-    "reviews": 10,
-    "place_id": "ChIJ-UdKXHjAxYcRLlEm1qQ35qw"
-  },
-  {
-    "name": "Citizens Memorial Hospital Emergency Medical Services",
-    "city": "Bolivar",
-    "state": "Missouri",
-    "address": "1500 N Oakland Ave, Bolivar, MO 65613",
-    "phone": "+1 417-328-6301",
-    "website": "https://www.citizensmemorial.com/specialties/emergency-care/index.html",
-    "rating": 2.6,
-    "reviews": 62,
-    "place_id": "ChIJSUOB91jBxYcR8-eUYHODMkI"
-  },
-  {
     "name": "Boyer Funeral Homes",
     "city": "Leadwood",
     "state": "Missouri",
@@ -11427,17 +9909,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJkc4Q5TlT2IcR9qMgGvYQFdg"
-  },
-  {
-    "name": "Slagle Cemetery",
-    "city": "Brighton",
-    "state": "Missouri",
-    "address": "Brighton, MO 65617",
-    "phone": "+1 417-307-5949",
-    "website": "https://www.findagrave.com/cemetery/1984712/slagle-cemetery",
-    "rating": 2.8,
-    "reviews": 5,
-    "place_id": "ChIJtcinbHqUxYcRcEUGpJRUcCk"
   },
   {
     "name": "Ford & Sons Funeral Homes",
@@ -11506,28 +9977,6 @@
     "place_id": "ChIJ56lIKa-02IcR9FoDbl4WQGE"
   },
   {
-    "name": "Dale Blair Memorial Cemetery",
-    "city": "Camdenton",
-    "state": "Missouri",
-    "address": "205 Blair Ave, Camdenton, MO 65020",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJA9vAbgDfxIcRfV0NK2H0m9w"
-  },
-  {
-    "name": "Peggy Palmer Summers Memorial Library",
-    "city": "Lebanon",
-    "state": "Missouri",
-    "address": "915 S Jefferson Ave, Lebanon, MO 65536",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJPRoW26E5xYcRA6BZOcEooOM"
-  },
-  {
     "name": "Reliable Funeral Home",
     "city": "St. Louis",
     "state": "Missouri",
@@ -11550,28 +9999,6 @@
     "place_id": "ChIJs89ZDBC02IcRNlaW0lEo28A"
   },
   {
-    "name": "Allee Memorial Gardens",
-    "city": "Camdenton",
-    "state": "Missouri",
-    "address": "400 Old South, Camdenton, MO 65020",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ26XBHADfxIcRbK_pTGny5Q8"
-  },
-  {
-    "name": "Camdenton Memorial - Lake Regional Airport - KOZS",
-    "city": "Camdenton",
-    "state": "Missouri",
-    "address": "20 Airport Dr, Camdenton, MO 65020",
-    "phone": "+1 573-346-0300",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 16,
-    "place_id": "ChIJUVEQLc_YxIcRqRExTj5dfpY"
-  },
-  {
     "name": "Emmanuel Chapel",
     "city": "Lebanon",
     "state": "Missouri",
@@ -11583,72 +10010,6 @@
     "place_id": "ChIJQ77T56U_xYcRRzVTIHq1EZs"
   },
   {
-    "name": "West Plains Monument Co",
-    "city": "West Plains",
-    "state": "Missouri",
-    "address": "318 Joe Jones Blvd, West Plains, MO 65775",
-    "phone": "+1 417-256-3011",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 10,
-    "place_id": "ChIJeRhIwMBX0IcRnEGeAa8wEvc"
-  },
-  {
-    "name": "Robinson Memorials Inc",
-    "city": "Thayer",
-    "state": "Missouri",
-    "address": "420 Monroe St, Thayer, MO 65791",
-    "phone": "+1 417-264-3214",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 7,
-    "place_id": "ChIJBwddAk8f0YcRsoJiC-XdsUI"
-  },
-  {
-    "name": "Chaney Monument Works",
-    "city": "Gainesville",
-    "state": "Missouri",
-    "address": "20242 US-160, Gainesville, MO 65655",
-    "phone": "+1 417-679-3720",
-    "website": "https://www.chaneymonuments.com/",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJN53UljIr0IcRPKVzaWTzMGE"
-  },
-  {
-    "name": "Ozark Wilbert Vault Co",
-    "city": "Mountain Grove",
-    "state": "Missouri",
-    "address": "11443 Dunn Dr, Mountain Grove, MO 65711",
-    "phone": "+1 417-962-3126",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJczmD1q4N0IcRyHJsSATssrU"
-  },
-  {
-    "name": "Morrisville Cemetery",
-    "city": "Morrisville",
-    "state": "Missouri",
-    "address": "5265 N Main Ave, Morrisville, MO 65710",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJCdk-MwDtxYcRYN5zZAXlg7w"
-  },
-  {
-    "name": "Wommack Monument Company",
-    "city": "Springfield",
-    "state": "Missouri",
-    "address": "1524 W Walnut St, Springfield, MO 65806",
-    "phone": "+1 417-955-4690",
-    "website": "http://www.wommackmonuments.com/",
-    "rating": 3.9,
-    "reviews": 0,
-    "place_id": "ChIJIyyXIrNjz4cRNPz4pBT2nrE"
-  },
-  {
     "name": "Wesley Chapel Kingsville",
     "city": "Kingsville",
     "state": "Missouri",
@@ -11658,17 +10019,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJkQa5bA1HwYcRB9pVsdi2uwg"
-  },
-  {
-    "name": "Missouri City Cemetery",
-    "city": "Missouri City",
-    "state": "Missouri",
-    "address": "506-548 Cemetery Hill Rd, Missouri City, MO 64072",
-    "phone": "",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 10,
-    "place_id": "ChIJn3l15sKpwYcRS9_WCFwkZXs"
   },
   {
     "name": "Foster Funeral Chapel In Carrollton Mo",
@@ -11693,17 +10043,6 @@
     "place_id": "ChIJAQHb39sA6IcREYCrpnn941I"
   },
   {
-    "name": "Resthaven Memorial Gardens",
-    "city": "Chillicothe",
-    "state": "Missouri",
-    "address": "US-65, Chillicothe, MO 64601",
-    "phone": "+1 660-646-4857",
-    "website": "http://www.resthavenchillicothe.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ44MtVKQPwocRitxz0kb8lM8"
-  },
-  {
     "name": "McClendon Mortuary and Cremation Services",
     "city": "Florissant",
     "state": "Missouri",
@@ -11713,17 +10052,6 @@
     "rating": 3.1,
     "reviews": 65,
     "place_id": "ChIJy2Z6Y0lI34cRUzX5GhUwDIc"
-  },
-  {
-    "name": "Sloan Monument Works",
-    "city": "Cameron",
-    "state": "Missouri",
-    "address": "311 N Cherry St, Cameron, MO 64429",
-    "phone": "+1 816-632-2473",
-    "website": "http://www.polandthompson.com/",
-    "rating": 4.0,
-    "reviews": 2,
-    "place_id": "ChIJFXDRSQLQwYcRyBcc8X4aFZs"
   },
   {
     "name": "Richards Funeral Home Inc",
@@ -11825,39 +10153,6 @@
     "place_id": "ChIJd7PU9OmHd4gRU22_vXjccAE"
   },
   {
-    "name": "Cedar Hills Pet Cemetery",
-    "city": "Cape Girardeau",
-    "state": "Missouri",
-    "address": "MO-177, Cape Girardeau, MO 63701",
-    "phone": "+1 573-579-0706",
-    "website": "https://www.thehillpet.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJDSl7trOGd4gRYtCvuh-s3V0"
-  },
-  {
-    "name": "Sprigg St Chapel",
-    "city": "Cape Girardeau",
-    "state": "Missouri",
-    "address": "118 S Sprigg St, Cape Girardeau, MO 63703",
-    "phone": "+1 573-334-1211",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJlRzrC4yHd4gRf5ShHn6oIqs"
-  },
-  {
-    "name": "Cape County Memorial Park Cemetery",
-    "city": "Cape Girardeau",
-    "state": "Missouri",
-    "address": "2315 US-61, Cape Girardeau, MO 63701",
-    "phone": "+1 573-334-1909",
-    "website": "https://www.fordandsonsfuneralhome.com/tour-our-facilities/memorial-park",
-    "rating": 4.6,
-    "reviews": 9,
-    "place_id": "ChIJMVqsRgCJd4gRrcAO3OoYqtI"
-  },
-  {
     "name": "Duncan Funeral Home",
     "city": "Summersville",
     "state": "Missouri",
@@ -11902,28 +10197,6 @@
     "place_id": "ChIJUwYZ9QEh2YcRxVY2eNJ1vvY"
   },
   {
-    "name": "Mission Chapel Southern Baptist",
-    "city": "Elkland",
-    "state": "Missouri",
-    "address": "152 State Rte 38, Elkland, MO 65644",
-    "phone": "+1 417-329-5452",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJXb1CPO92xYcREhNsXRJEMWM"
-  },
-  {
-    "name": "Thorpe Cemetery",
-    "city": "Elkland",
-    "state": "Missouri",
-    "address": "Elkland, MO 65644",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJJx2i0hdxxYcR4oN2ixsx6go"
-  },
-  {
     "name": "Chapel Hill Mortuary",
     "city": "Kirkwood",
     "state": "Missouri",
@@ -11966,17 +10239,6 @@
     "rating": 4.8,
     "reviews": 38,
     "place_id": "ChIJE6vAuUgo34cRg_9z7gDojEI"
-  },
-  {
-    "name": "Pohl & King Monument Co",
-    "city": "Wentzville",
-    "state": "Missouri",
-    "address": "1015 E Pitman Ave, Wentzville, MO 63385",
-    "phone": "+1 636-332-5130",
-    "website": "https://www.pohlandking.com/",
-    "rating": 1.9,
-    "reviews": 22,
-    "place_id": "ChIJqd0nqKbI3ocRMnIo7EFVjZk"
   },
   {
     "name": "John L. Ziegenhein and Sons Funeral Homes South County Chapel",
@@ -12034,17 +10296,6 @@
     "place_id": "ChIJD9cFaXUb3IcRJDK7lHP-G_8"
   },
   {
-    "name": "Wildflower Chapel",
-    "city": "Moscow Mills",
-    "state": "Missouri",
-    "address": "580 John Creech Rd, Moscow Mills, MO 63362",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 5,
-    "place_id": "ChIJ-ZR-uSq53ocRpEDmj9Q5kgg"
-  },
-  {
     "name": "Archway Memorial Chapel",
     "city": "Hazelwood",
     "state": "Missouri",
@@ -12098,17 +10349,6 @@
     "rating": 4.8,
     "reviews": 109,
     "place_id": "ChIJWZA2L59M34cReE0vtN28IqU"
-  },
-  {
-    "name": "Our Lady Cemetery & Mausoleum",
-    "city": "Lake St Louis",
-    "state": "Missouri",
-    "address": "8701 Orf Rd, Lake St Louis, MO 63367",
-    "phone": "+1 314-792-7738",
-    "website": "https://awaittheblessedhope.org/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-st-louis%26utm_id%3Dlocal%26utm_content%3Dst-louis",
-    "rating": 4.5,
-    "reviews": 11,
-    "place_id": "ChIJ6aTisvrO3ocR3CE2YvuyNEA"
   },
   {
     "name": "Berger Memorial Chapel",
@@ -12331,17 +10571,6 @@
     "place_id": "ChIJk5MhplrM2IcRq3QwsbK2Ay0"
   },
   {
-    "name": "Monuments of St. Louis",
-    "city": "St Peters",
-    "state": "Missouri",
-    "address": "1219 Jungermann Rd, St Peters, MO 63376",
-    "phone": "+1 636-477-6006",
-    "website": "http://www.monumentsofstlouismo.com/",
-    "rating": 4.9,
-    "reviews": 20,
-    "place_id": "ChIJ2WmLLkAo34cRjyI48FBQjsg"
-  },
-  {
     "name": "Radford Funeral Home",
     "city": "St. Louis",
     "state": "Missouri",
@@ -12408,39 +10637,6 @@
     "place_id": "ChIJfffqP3dL34cRj9iGU7nVQ7Q"
   },
   {
-    "name": "Oak Grove Memorial Mausoleum",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "7800 St Charles Rock Rd, St. Louis, MO 63114",
-    "phone": "+1 314-721-7260",
-    "website": "http://oakgrovefhstl.com/",
-    "rating": 3.4,
-    "reviews": 29,
-    "place_id": "ChIJ4ejeVqY134cR5j9ci936s5k"
-  },
-  {
-    "name": "Oak Hill Cemetery",
-    "city": "Kirkwood",
-    "state": "Missouri",
-    "address": "10301 Big Bend Rd, Kirkwood, MO 63122",
-    "phone": "+1 314-965-8228",
-    "website": "https://www.stlfuneral.com/",
-    "rating": 4.7,
-    "reviews": 26,
-    "place_id": "ChIJx5ok8yDM2IcRCTCt9C9d-KY"
-  },
-  {
-    "name": "Lake Charles Park Cemetery",
-    "city": "BRECKNRDG HLS",
-    "state": "Missouri",
-    "address": "7775 St Charles Rock Rd, BRECKNRDG HLS, MO 63114",
-    "phone": "+1 314-725-7802",
-    "website": "http://www.lakecharlescemetery.com/",
-    "rating": 3.2,
-    "reviews": 25,
-    "place_id": "ChIJwTe9rKY134cRialV2tLocvo"
-  },
-  {
     "name": "Heiligtag-Lang-Fendler Funeral Home",
     "city": "Arnold",
     "state": "Missouri",
@@ -12461,28 +10657,6 @@
     "rating": 3.7,
     "reviews": 3,
     "place_id": "ChIJ_9SralQz34cRUIEpu4UmLWw"
-  },
-  {
-    "name": "Veterans Memorial Walk",
-    "city": "O'Fallon",
-    "state": "Missouri",
-    "address": "801 Belleau Creek Rd, O'Fallon, MO 63366",
-    "phone": "+1 636-240-2000",
-    "website": "https://www.ofallon.mo.us/veterans-memorial-walk",
-    "rating": 4.9,
-    "reviews": 42,
-    "place_id": "ChIJUcQkOkvX3ocROPExoMxDUUc"
-  },
-  {
-    "name": "Chesed Shel Emeth Cemetery",
-    "city": "Chesterfield",
-    "state": "Missouri",
-    "address": "650 White Rd, Chesterfield, MO 63017",
-    "phone": "+1 314-469-1891",
-    "website": "https://chesedshelemeth.org/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJp45raVor34cRvuPjlpVqfns"
   },
   {
     "name": "Cremation Society of Missouri",
@@ -12518,17 +10692,6 @@
     "place_id": "ChIJewc5Ni212IcRaw_TBFyu8gI"
   },
   {
-    "name": "St. Charles Memorial Gardens",
-    "city": "St Charles",
-    "state": "Missouri",
-    "address": "3950 W Clay St Ste 200, St Charles, MO 63301",
-    "phone": "+1 636-946-6935",
-    "website": "https://www.scmemorialgardens.com/",
-    "rating": 4.8,
-    "reviews": 59,
-    "place_id": "ChIJobkbjV4o34cRWXXZNQ-Wvho"
-  },
-  {
     "name": "Discount STL Cremation $600 Direct Cremation",
     "city": "St Charles",
     "state": "Missouri",
@@ -12560,17 +10723,6 @@
     "rating": 3.4,
     "reviews": 5,
     "place_id": "ChIJO2agK3TI54cRB7Bl-YdjKhM"
-  },
-  {
-    "name": "West Plains Vault & Manufacturing Co",
-    "city": "Pomona",
-    "state": "Missouri",
-    "address": "5598 US-63, Pomona, MO 65789",
-    "phone": "+1 417-256-6012",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 17,
-    "place_id": "ChIJAWie1_lb0IcRzu4eKgY2cn4"
   },
   {
     "name": "Gateway Cremation Services",
@@ -12617,17 +10769,6 @@
     "place_id": "ChIJoftFyWXN2IcRHm-zLIG0OuE"
   },
   {
-    "name": "St Louis Wilbert Vault Co",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "3239 Alfred Ave, St. Louis, MO 63116",
-    "phone": "+1 314-776-7300",
-    "website": "http://www.stlwilbert.com/",
-    "rating": 4.2,
-    "reviews": 5,
-    "place_id": "ChIJX2uffK212IcR7x4D7EqgYng"
-  },
-  {
     "name": "Discount STL Cremation $600 Direct Cremation",
     "city": "St. Louis",
     "state": "Missouri",
@@ -12637,17 +10778,6 @@
     "rating": 4.7,
     "reviews": 34,
     "place_id": "ChIJU96Nfs-12IcRM4y6nw-vsqk"
-  },
-  {
-    "name": "Bruns-Doric Vault Company, Inc",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "1400 Kingsland Ave, St. Louis, MO 63133",
-    "phone": "+1 314-721-3930",
-    "website": "https://www.bruns-doric.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJgbmzVOA134cR-GNr7KG5Nr8"
   },
   {
     "name": "Affordable Funeral and Cremation Solutions",
@@ -12661,17 +10791,6 @@
     "place_id": "ChIJE2_icKxL34cRUl2HHflVr0E"
   },
   {
-    "name": "Austin Layne Normandy Chapel",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "7733 Natural Bridge Rd, St. Louis, MO 63121",
-    "phone": "+1 314-381-6900",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJKVA9LI8134cRIAjtG07AlrE"
-  },
-  {
     "name": "Metroeast Mortuary",
     "city": "Florissant",
     "state": "Missouri",
@@ -12681,50 +10800,6 @@
     "rating": 5.0,
     "reviews": 7,
     "place_id": "ChIJqfsLKNw334cRfhue6doqYzg"
-  },
-  {
-    "name": "Heartland Pet Cremation",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "2130 Papin St, St. Louis, MO 63103",
-    "phone": "+1 314-241-5565",
-    "website": "https://heartlandpetcremation.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-st-louis%26utm_id%3Dlocal%26utm_content%3Dst-louis",
-    "rating": 4.9,
-    "reviews": 428,
-    "place_id": "ChIJW2AT_G-z2IcRX1KtlPk5aRM"
-  },
-  {
-    "name": "Friedens Cemetery & Mausoleum",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "8941 N Broadway, St. Louis, MO 63137",
-    "phone": "+1 314-867-5126",
-    "website": "http://friedenscemetery.weebly.com/",
-    "rating": 1.7,
-    "reviews": 18,
-    "place_id": "ChIJ3Reys_tL34cR8hJ8ywdicrg"
-  },
-  {
-    "name": "Artco Casket Co Inc",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "8822 Frost Ave, St. Louis, MO 63134",
-    "phone": "+1 314-522-0211",
-    "website": "https://artcocasket.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJn32An_Y234cRuDFjDhKJmso"
-  },
-  {
-    "name": "Laurel Hill Memorial Gardens",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "2000 Pennsylvania Ave, St. Louis, MO 63133",
-    "phone": "+1 314-725-7800",
-    "website": "http://www.laurelhillstl.com/",
-    "rating": 3.3,
-    "reviews": 32,
-    "place_id": "ChIJUSV6PnA134cRQOxyA9SFyvc"
   },
   {
     "name": "Chapel Hill Mortuary - Robert Brown Chapel",
@@ -12738,39 +10813,6 @@
     "place_id": "ChIJceyc_X7h2IcRVruU7Yx6AmU"
   },
   {
-    "name": "New Bethlehem Cemetery",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "9650 Bellefontaine Rd, St. Louis, MO 63137",
-    "phone": "+1 314-867-6234",
-    "website": "",
-    "rating": 2.8,
-    "reviews": 20,
-    "place_id": "ChIJc8rVn6xO34cRNHuEZfpO_gQ"
-  },
-  {
-    "name": "Calvary Cemetery & Mausoleum",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "5239 W Florissant Ave, St. Louis, MO 63115",
-    "phone": "+1 314-792-7738",
-    "website": "https://awaittheblessedhope.org/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-florissant-ave%26utm_id%3Dlocal%26utm_content%3Dflorissant-ave",
-    "rating": 4.0,
-    "reviews": 45,
-    "place_id": "ChIJo8fe_XVL34cRkwtolbs6Na4"
-  },
-  {
-    "name": "Mount Hope Cemetery & Mausoleum",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "1515 Lemay Ferry Rd, St. Louis, MO 63125",
-    "phone": "+1 314-544-2000",
-    "website": "https://www.dignitymemorial.com/funeral-homes/missouri/st-louis/mount-hope-cemetery-and-mausoleum/5549%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.4,
-    "reviews": 42,
-    "place_id": "ChIJQ9sNeC622IcRCJcPuNSKsRQ"
-  },
-  {
     "name": "Integrity Cremation & Funeral Care",
     "city": "St. Louis",
     "state": "Missouri",
@@ -12780,28 +10822,6 @@
     "rating": 5.0,
     "reviews": 18,
     "place_id": "ChIJEQs4xM-z2IcRGw2PaYx77-s"
-  },
-  {
-    "name": "Bellefontaine Cemetery and Arboretum",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "4947 W Florissant Ave, St. Louis, MO 63115",
-    "phone": "+1 314-381-0750",
-    "website": "http://bellefontainecemetery.org/",
-    "rating": 4.8,
-    "reviews": 99,
-    "place_id": "ChIJgYMTIHlL34cRMGraOAiOd-k"
-  },
-  {
-    "name": "McDermott Memorial Co",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "5200 Lucas and Hunt Rd, St. Louis, MO 63121",
-    "phone": "+1 314-389-3500",
-    "website": "http://memorialparkstlouis.com/",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJLyy8nW5K34cRQSZyS15gc3U"
   },
   {
     "name": "Wes & Williams Mortuary",
@@ -12848,17 +10868,6 @@
     "place_id": "ChIJB4vlZ8jN2IcRtStDlZ08zz4"
   },
   {
-    "name": "Carper Casket Co",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "3204 Samuel Shepard Dr, St. Louis, MO 63103",
-    "phone": "+1 314-531-6757",
-    "website": "http://carpercasket.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJGwTFXKe02IcR1dMh07nfCL4"
-  },
-  {
     "name": "St. Louis Cremation",
     "city": "Arnold",
     "state": "Missouri",
@@ -12868,28 +10877,6 @@
     "rating": 5.0,
     "reviews": 40,
     "place_id": "ChIJcTplS93F2IcRbUdpOp_WbD4"
-  },
-  {
-    "name": "Memorial Park Cemetery",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "5200 Lucas-Hunt Rd, St. Louis, MO 63121",
-    "phone": "+1 314-389-3500",
-    "website": "http://www.memorialparkstlouis.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJL2xatUFK34cRQFUKsLCQIes"
-  },
-  {
-    "name": "Pohl & King Monument Co Inc",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "8868 N Broadway, St. Louis, MO 63147",
-    "phone": "+1 314-867-5100",
-    "website": "http://www.pohlandking.com/",
-    "rating": 3.7,
-    "reviews": 41,
-    "place_id": "ChIJp38xZ_dL34cRtznklkXkzPI"
   },
   {
     "name": "McLaughlin Funeral Home",
@@ -12903,17 +10890,6 @@
     "place_id": "ChIJGVrDDf-z2IcRh_EFNi-Jn3s"
   },
   {
-    "name": "Pet Cremation of St. Louis, MO",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "12700 Southfork Rd, St. Louis, MO 63128",
-    "phone": "+1 409-710-9102",
-    "website": "https://petcremationofbeaumonttexas.ink/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJlWezuETP2IcRLnNZnpHJfzM"
-  },
-  {
     "name": "Memorial Chapel",
     "city": "St. Louis",
     "state": "Missouri",
@@ -12923,17 +10899,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJyXexteW32IcRCqp2h2eOWU8"
-  },
-  {
-    "name": "Park Lawn Cemetery",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "1800 Lemay Ferry Rd, St. Louis, MO 63125",
-    "phone": "+1 314-544-2002",
-    "website": "https://parklawncemetery.info/Parklawn-Package.html",
-    "rating": 5.0,
-    "reviews": 12,
-    "place_id": "ChIJ_aYJH9O32IcR8cnfiTbtvdI"
   },
   {
     "name": "Broder Cremation Services Inc",
@@ -12958,17 +10923,6 @@
     "place_id": "ChIJH5pha5vX3ocRr8CufIgHg20"
   },
   {
-    "name": "River Valley Caskets",
-    "city": "St Charles",
-    "state": "Missouri",
-    "address": "111 Toelle Dr, St Charles, MO 63304",
-    "phone": "+1 636-447-4111",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJOZzFUC8v34cR6U5PzJ_qIVM"
-  },
-  {
     "name": "Pleasant Hill Chapel",
     "city": "Defiance",
     "state": "Missouri",
@@ -12980,17 +10934,6 @@
     "place_id": "ChIJB7ZhZsMz2YcRctxmFsx9uBU"
   },
   {
-    "name": "Bourbon Cemetery",
-    "city": "Bourbon",
-    "state": "Missouri",
-    "address": "475 E Pine St, Bourbon, MO 65441",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJr8KBIwDZ24cRxMbcRZUGqy0"
-  },
-  {
     "name": "Missouri Military Funeral Honors",
     "city": "Rolla",
     "state": "Missouri",
@@ -13000,83 +10943,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJx8nvUvFV2ocRv6ejmY3zatI"
-  },
-  {
-    "name": "Healing Stone Monuments",
-    "city": "Sullivan",
-    "state": "Missouri",
-    "address": "449 Manion St, Sullivan, MO 63080",
-    "phone": "+1 573-468-6979",
-    "website": "http://healingstonemonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJq1W5w8Rj2YcRTTj2TItLKD8"
-  },
-  {
-    "name": "Phelps County Monument Co., LLC",
-    "city": "Rolla",
-    "state": "Missouri",
-    "address": "1001 Hauck Dr, Rolla, MO 65401",
-    "phone": "+1 573-364-3600",
-    "website": "http://www.pcmc.info/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJ_8IbjlhT2ocRTCaznFTVN6k"
-  },
-  {
-    "name": "Ozarks Pet Cremations",
-    "city": "Houston",
-    "state": "Missouri",
-    "address": "860 MO-17, Houston, MO 65483",
-    "phone": "+1 417-259-1112",
-    "website": "https://www.ozarkspetcremations.com/",
-    "rating": 4.8,
-    "reviews": 19,
-    "place_id": "ChIJ_xYnTraD2ocRxe0AOXMNVMA"
-  },
-  {
-    "name": "Steele Memorial Cemetery (Hartville Cemetery)",
-    "city": "Hartville",
-    "state": "Missouri",
-    "address": "331 S Main Ave, Hartville, MO 65667",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJV7o7TgD_z4cRdoGNVJ4Bo8A"
-  },
-  {
-    "name": "Soldier Memorial Chapel",
-    "city": "Fort Leonard Wood",
-    "state": "Missouri",
-    "address": "Fort Leonard Wood, MO 65473",
-    "phone": "+1 573-596-3913",
-    "website": "https://home.army.mil/wood/Garrison/chaplains/services",
-    "rating": 4.5,
-    "reviews": 31,
-    "place_id": "ChIJnZZirkbo2ocRzNC7r5GYEVY"
-  },
-  {
-    "name": "Missouri Veterans Cemetery Fort Leonard Wood",
-    "city": "Waynesville",
-    "state": "Missouri",
-    "address": "25350 State Hwy H, Waynesville, MO 65583",
-    "phone": "+1 573-774-3496",
-    "website": "https://mvc.dps.mo.gov/cemeteries/ftleonardwood.php",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJfwK4XGvQ2ocRroWp9Scyjfk"
-  },
-  {
-    "name": "Texas County Monument",
-    "city": "Houston",
-    "state": "Missouri",
-    "address": "6958 US-63, Houston, MO 65483",
-    "phone": "+1 417-967-3593",
-    "website": "https://texascountymonument.com/",
-    "rating": 4.2,
-    "reviews": 0,
-    "place_id": "ChIJXW4Ne-yC2ocR3qfV1h0EPDs"
   },
   {
     "name": "Meramec Crematory",
@@ -13112,61 +10978,6 @@
     "place_id": "ChIJoxYl6Z3p2IcRjXeHM5PyXyo"
   },
   {
-    "name": "Legacy Memorial",
-    "city": "Cedar Hill",
-    "state": "Missouri",
-    "address": "6300 State Rte 30, Cedar Hill, MO 63016",
-    "phone": "+1 636-274-4100",
-    "website": "http://www.stlfuneral.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJUwYZ9QEh2YcRt73Lj99gBrk"
-  },
-  {
-    "name": "Twin City Monuments",
-    "city": "Crystal City",
-    "state": "Missouri",
-    "address": "905 N Truman Blvd, Crystal City, MO 63019",
-    "phone": "+1 636-931-4948",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJoUJdTLLu2IcR_H_ESpjVNTs"
-  },
-  {
-    "name": "Rose Lawn Memorial Gardens Cemetery",
-    "city": "Crystal City",
-    "state": "Missouri",
-    "address": "1101 Missouri Ave, Crystal City, MO 63019",
-    "phone": "+1 636-937-8626",
-    "website": "http://roselawncrystalcity.com/",
-    "rating": 4.3,
-    "reviews": 11,
-    "place_id": "ChIJ9SK3mc3y2IcRkSEr98nxFLk"
-  },
-  {
-    "name": "Rose Lawn Monuments",
-    "city": "Crystal City",
-    "state": "Missouri",
-    "address": "1017 N Truman Blvd, Crystal City, MO 63019",
-    "phone": "+1 636-937-8626",
-    "website": "http://roselawnmonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJw4VGuK7v2IcRgn8mnpSVk0g"
-  },
-  {
-    "name": "Festus-Crystal Monument Co",
-    "city": "Imperial",
-    "state": "Missouri",
-    "address": "5938 US-61, Imperial, MO 63052",
-    "phone": "+1 636-464-9276",
-    "website": "https://festuscrystalmonument.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJVbfDdNjD2IcRYWjmNd_dclw"
-  },
-  {
     "name": "Larkin & Garcia Funeral Care",
     "city": "Fenton",
     "state": "Missouri",
@@ -13176,39 +10987,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJK1fp65zP2IcRw4S157IyTHo"
-  },
-  {
-    "name": "St. Francois Memorial Park",
-    "city": "Bonne Terre",
-    "state": "Missouri",
-    "address": "6776 Vo-Tec Rd, Bonne Terre, MO 63628",
-    "phone": "+1 573-358-2228",
-    "website": "https://www.stlfuneral.com/",
-    "rating": 5.0,
-    "reviews": 15,
-    "place_id": "ChIJzf0AaD1U2IcRZWnwV3WP9vo"
-  },
-  {
-    "name": "Peaceful Ridge Cemetery",
-    "city": "De Soto",
-    "state": "Missouri",
-    "address": "900 N Main St, De Soto, MO 63020",
-    "phone": "+1 636-586-2288",
-    "website": "https://www.mahnfuneralhome.com/about/peaceful-ridge-cemetery",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ6TWaGDPj2IcRmtvjIAVEYTQ"
-  },
-  {
-    "name": "Sacred Heart Cemetery & Mslm",
-    "city": "Florissant",
-    "state": "Missouri",
-    "address": "980 Graham Rd, Florissant, MO 63031",
-    "phone": "+1 314-792-7738",
-    "website": "https://awaittheblessedhope.org/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJscA_oqs334cROdSqY0HEkt4"
   },
   {
     "name": "St. Louis Prearranged Funeral Planning & Insurance Brokers",
@@ -13233,94 +11011,6 @@
     "place_id": "ChIJPUFRL39R2IcRZfClwO0NeOE"
   },
   {
-    "name": "Doe Run Monument Co",
-    "city": "Doe Run",
-    "state": "Missouri",
-    "address": "3244 Hwy 221, Doe Run, MO 63637",
-    "phone": "+1 573-756-3702",
-    "website": "",
-    "rating": 1.5,
-    "reviews": 0,
-    "place_id": "ChIJy2rkKeJO2IcR-g3zY6uWQJA"
-  },
-  {
-    "name": "Parkland Monument Co., Inc.",
-    "city": "Farmington",
-    "state": "Missouri",
-    "address": "5425 State Hwy 32, Farmington, MO 63640",
-    "phone": "+1 573-756-7773",
-    "website": "https://parklandmonumentco.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJMca_lhFQ2IcRFFyk9Y8dyiA"
-  },
-  {
-    "name": "Greensfelder Memorial Shelter",
-    "city": "Maryland Heights",
-    "state": "Missouri",
-    "address": "13236 Streetcar Dr, Maryland Heights, MO 63043",
-    "phone": "+1 314-615-4386",
-    "website": "http://www.stlouisco.com/parksandrecreation/parkpages/crevecoeur",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJu3bzzLkt34cR6-WznQee6Cs"
-  },
-  {
-    "name": "Batesville Casket Co",
-    "city": "Earth City",
-    "state": "Missouri",
-    "address": "13884 Parks Steed Dr, Earth City, MO 63045",
-    "phone": "+1 314-429-6350",
-    "website": "https://www.batesville.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJi2kjmUgu34cROpUYZzgHy6U"
-  },
-  {
-    "name": "Peaceful Ridge Cemetery",
-    "city": "De Soto",
-    "state": "Missouri",
-    "address": "4455 MO-110, De Soto, MO 63020",
-    "phone": "+1 636-586-2288",
-    "website": "http://www.mahnfuneralhome.com/",
-    "rating": 4.8,
-    "reviews": 5,
-    "place_id": "ChIJNZrkYBjj2IcRB7ScyQYIuHY"
-  },
-  {
-    "name": "Shepherd Hills Cemetery",
-    "city": "Barnhart",
-    "state": "Missouri",
-    "address": "1925 Old State Rd M, Barnhart, MO 63012",
-    "phone": "+1 636-464-6292",
-    "website": "http://shepherdhillscemetery.com/",
-    "rating": 4.4,
-    "reviews": 9,
-    "place_id": "ChIJpQw-ONPc2IcRNv2ETfgkiZE"
-  },
-  {
-    "name": "Oakdale Cemetery",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "3900 Mt Olive Rd, St. Louis, MO 63125",
-    "phone": "+1 314-544-2396",
-    "website": "",
-    "rating": 2.2,
-    "reviews": 28,
-    "place_id": "ChIJ3UaFMim22IcRd4-kWrV-j5Y"
-  },
-  {
-    "name": "Clayton Huff Monument Works, LLC",
-    "city": "Lonedell",
-    "state": "Missouri",
-    "address": "3370 Huff Rd, Lonedell, MO 63060",
-    "phone": "+1 636-629-7500",
-    "website": "http://www.claytonhuffmonuments.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJc_bNsnYV2YcRRoe27VCgpgI"
-  },
-  {
     "name": "Lorberg Memorial Funeral Chapel",
     "city": "Cape Girardeau",
     "state": "Missouri",
@@ -13341,116 +11031,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJlR3El-vWd4gRn3rnMhAHIIU"
-  },
-  {
-    "name": "Perry County Vault",
-    "city": "Perryville",
-    "state": "Missouri",
-    "address": "1120 Star St, Perryville, MO 63775",
-    "phone": "+1 573-547-7404",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJZ-BTz2Tbd4gRQxFCZiWzg4Y"
-  },
-  {
-    "name": "The Hill Pet Crematory, LLC",
-    "city": "Altenburg",
-    "state": "Missouri",
-    "address": "6796 MO-C, Altenburg, MO 63732",
-    "phone": "+1 888-573-0033",
-    "website": "http://thehillpet.com/",
-    "rating": 5.0,
-    "reviews": 10,
-    "place_id": "ChIJH5oWpv2Td4gRn51Q2YJEWsw"
-  },
-  {
-    "name": "Lorimier Cemetery",
-    "city": "Cape Girardeau",
-    "state": "Missouri",
-    "address": "500 N Fountain St, Cape Girardeau, MO 63701",
-    "phone": "+1 573-334-1917",
-    "website": "https://www.cityofcapegirardeau.org/departments/parks___recreation/cemeteries/old_lorimier_cemetery",
-    "rating": 4.0,
-    "reviews": 11,
-    "place_id": "ChIJuWGzo-eHd4gRxB7E02u0R_4"
-  },
-  {
-    "name": "Brewer Monument Co",
-    "city": "Perryville",
-    "state": "Missouri",
-    "address": "111 S West St, Perryville, MO 63775",
-    "phone": "+1 573-547-2324",
-    "website": "https://brewermonument.com/",
-    "rating": 3.9,
-    "reviews": 0,
-    "place_id": "ChIJLbjlVV_bd4gRy4E5PUPd1k0"
-  },
-  {
-    "name": "Stockhoff Memorial Nursing Home",
-    "city": "Fredericktown",
-    "state": "Missouri",
-    "address": "611 W Main St, Fredericktown, MO 63645",
-    "phone": "+1 573-783-3341",
-    "website": "https://madisonmedicalcenter.net/nursing-home/",
-    "rating": 3.4,
-    "reviews": 0,
-    "place_id": "ChIJzfgLKgI-2IcR5O5cO0eKE8s"
-  },
-  {
-    "name": "Bruns Monuments",
-    "city": "Pacific",
-    "state": "Missouri",
-    "address": "206 S 4th St, Pacific, MO 63069",
-    "phone": "+1 636-257-2326",
-    "website": "http://www.brunsmonument.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJw8fqvlcl2YcRw34Zed3RV08"
-  },
-  {
-    "name": "William H. Epstein Memorial Prairie",
-    "city": "Eureka",
-    "state": "Missouri",
-    "address": "Prairie Loop, Eureka, MO 63025",
-    "phone": "",
-    "website": "http://www.stlouisco.com/ParksandRecreation/ParkPages/WestTyson",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJEw1D9DTW2IcRvCHgKh3JimE"
-  },
-  {
-    "name": "Price Memorial",
-    "city": "Eureka",
-    "state": "Missouri",
-    "address": "300 Forby Rd, Eureka, MO 63025",
-    "phone": "+1 636-938-5151",
-    "website": "",
-    "rating": 2.7,
-    "reviews": 6,
-    "place_id": "ChIJ164fw1so2YcR-JjWPElVtvg"
-  },
-  {
-    "name": "Daniel Boone Burial Site and Monument",
-    "city": "Marthasville",
-    "state": "Missouri",
-    "address": "Boone Monument Rd, Marthasville, MO 63357",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 20,
-    "place_id": "ChIJaSuoVxFN2YcRY6HOg4Cmlbw"
-  },
-  {
-    "name": "Mineral Area Monument",
-    "city": "Farmington",
-    "state": "Missouri",
-    "address": "705 E Karsch Blvd, Farmington, MO 63640",
-    "phone": "+1 573-756-0871",
-    "website": "http://www.mineralareamonument.com/",
-    "rating": 4.8,
-    "reviews": 13,
-    "place_id": "ChIJm6VD4-BE2IcRgqQuw7-982I"
   },
   {
     "name": "Valley Park Chapel",
@@ -13475,61 +11055,6 @@
     "place_id": "ChIJ3R4hF9HT2IcRjs5cyUMcdhI"
   },
   {
-    "name": "Bellerive Gardens Cemetery",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "740 N Mason Rd, St. Louis, MO 63141",
-    "phone": "+1 314-434-3933",
-    "website": "http://bellerivegardens.com/",
-    "rating": 4.2,
-    "reviews": 28,
-    "place_id": "ChIJu9g2u0ct34cRistYudoXC_E"
-  },
-  {
-    "name": "Holy Cross Cemetery & Mausoleum",
-    "city": "Ballwin",
-    "state": "Missouri",
-    "address": "16200 Manchester Rd, Ballwin, MO 63011",
-    "phone": "+1 314-792-7738",
-    "website": "https://awaittheblessedhope.org/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-ballwin%26utm_id%3Dlocal%26utm_content%3Dballwin",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJme37MAsq2YcRsEujj5ONTQY"
-  },
-  {
-    "name": "Wildey Cemetery, Odd Fellows Pacific Lodge #86",
-    "city": "Washington",
-    "state": "Missouri",
-    "address": "1123 Wildey Way, Washington, MO 63090",
-    "phone": "+1 636-734-5260",
-    "website": "https://oddfellows86.wixsite.com/oddfellows86",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ2xx_tGhO2YcRVvKD7LtA4dI"
-  },
-  {
-    "name": "Immanuel Evangelical Cemetery",
-    "city": "Rosebud",
-    "state": "Missouri",
-    "address": "248 US-50, Rosebud, MO 63091",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjeGyKCrp24cR0LJbEPNse-Q"
-  },
-  {
-    "name": "Leidner Chapel",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "2223 St Louis Ave, St. Louis, MO 63106",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAXx9_O2z2IcRgme9QNCFBYE"
-  },
-  {
     "name": "Schnur Funeral Home",
     "city": "St. Louis",
     "state": "Missouri",
@@ -13552,17 +11077,6 @@
     "place_id": "ChIJZ4a3_L7K2IcRdPTjaAkdKLg"
   },
   {
-    "name": "Rosebrough Monument South",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "7001 Chippewa St, St. Louis, MO 63119",
-    "phone": "+1 314-351-4300",
-    "website": "https://rosebroughmonument.com/%3Futm_source%3Dgoogle%26utm_medium%3Dgmb%26utm_campaign%3Dgoogle_listing",
-    "rating": 4.7,
-    "reviews": 64,
-    "place_id": "ChIJp997QRTK2IcRLSzhTeCz0K4"
-  },
-  {
     "name": "Cutis Funeral Homes",
     "city": "Affton",
     "state": "Missouri",
@@ -13572,28 +11086,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJPVdyagDJ2IcRJU1gKlyHIVY"
-  },
-  {
-    "name": "Rosenbloom Monument Company",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "7511 Olive Blvd, St. Louis, MO 63130",
-    "phone": "+1 314-721-5070",
-    "website": "https://rosenbloommonument.com/%3Futm_source%3Dgoogle%26utm_medium%3Dgmb%26utm_campaign%3Dgoogle_listing",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJdz5k9SE134cRSaCoRnW9y4M"
-  },
-  {
-    "name": "Union Memorial Enrichment Center",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "5436 Bartmer Ave, St. Louis, MO 63112",
-    "phone": "+1 314-367-8314",
-    "website": "http://www.unionmemorialstl.org/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJZ6oJmD1L34cRJd5tewDoEjE"
   },
   {
     "name": "Ellise' Funeral & Cremation Center",
@@ -13618,28 +11110,6 @@
     "place_id": "ChIJr-FiO5jL2IcRxXLbsIlmpBw"
   },
   {
-    "name": "Zion Cemetery",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "7401 St Charles Rock Rd, St. Louis, MO 63133",
-    "phone": "+1 314-721-8631",
-    "website": "https://www.zioncemeterystl.org/",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJ_ykLynY134cRJBuPCum4nGI"
-  },
-  {
-    "name": "Chevra Kadisha Cemetery",
-    "city": "St. Louis",
-    "state": "Missouri",
-    "address": "1601 North and South Rd, St. Louis, MO 63130",
-    "phone": "+1 314-427-0160",
-    "website": "http://www.chevrakadishacemetery.org/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJQcTKXx0134cR1vDnQ0Iz3WY"
-  },
-  {
     "name": "Gerth Funeral Services",
     "city": "Memphis",
     "state": "Missouri",
@@ -13649,61 +11119,6 @@
     "rating": 3.7,
     "reviews": 3,
     "place_id": "ChIJ79L-cXHI54cR08mIAeKI-nM"
-  },
-  {
-    "name": "New London Cemetery",
-    "city": "New London",
-    "state": "Missouri",
-    "address": "New London, MO 63459",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAZHbD3YcRoEzi-tC8Ej4"
-  },
-  {
-    "name": "Barkley Cemetery",
-    "city": "New London",
-    "state": "Missouri",
-    "address": "New London, MO 63459",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAcA_D3YcRk13My3ntysQ"
-  },
-  {
-    "name": "Hannibal Monument",
-    "city": "Hannibal",
-    "state": "Missouri",
-    "address": "340 US-61, Hannibal, MO 63401",
-    "phone": "",
-    "website": "https://hannibalmonument.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJzaYIUero3YcRJiv7JqeUVi0"
-  },
-  {
-    "name": "Clark County Memorial Shop",
-    "city": "Kahoka",
-    "state": "Missouri",
-    "address": "116 E Main St, Kahoka, MO 63445",
-    "phone": "+1 660-727-2270",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJ1xw4jwEP54cRg75Hf3qtxIY"
-  },
-  {
-    "name": "Saint Patrick Cemetery",
-    "city": "Canton",
-    "state": "Missouri",
-    "address": "Canton, MO 63435",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAI_Fs54cRhaSH5s2RdDk"
   },
   {
     "name": "Greening Eagan & Hayes Funeral",
@@ -13728,72 +11143,6 @@
     "place_id": "ChIJQzDc1nPI54cR9ts0oUU4iOo"
   },
   {
-    "name": "Chariton River Monuments",
-    "city": "Kirksville",
-    "state": "Missouri",
-    "address": "22795 U.S. HWY 63, Kirksville, MO 63501",
-    "phone": "+1 660-341-0367",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJdXcUNg0P6IcRW2jjbRwI18k"
-  },
-  {
-    "name": "East Cemetery",
-    "city": "Annapolis",
-    "state": "Missouri",
-    "address": "Annapolis, MO 63620",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAwEgv2IcRKsXMrvwABoc"
-  },
-  {
-    "name": "Washington County Memorial Hospital Home",
-    "city": "Potosi",
-    "state": "Missouri",
-    "address": "108 Frizzell St, Potosi, MO 63664",
-    "phone": "+1 573-438-7901",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ2Z9pFU2m2YcROHC6A_QGCos"
-  },
-  {
-    "name": "Redbud Memorial Gardens",
-    "city": "Potosi",
-    "state": "Missouri",
-    "address": "Potosi, MO 63664",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJM6n7ZyKn2YcRniQH_W18i0I"
-  },
-  {
-    "name": "Amidon Memorial Conservation Area",
-    "city": "Fredericktown",
-    "state": "Missouri",
-    "address": "Madison 208 & Co Rd 253, Fredericktown, MO 63645",
-    "phone": "+1 573-290-5730",
-    "website": "https://mdc.mo.gov/discover-nature/places/amidon-memorial-conservation-area",
-    "rating": 4.9,
-    "reviews": 56,
-    "place_id": "ChIJnzCTBfsR2IcRAsR-Nmcg-I0"
-  },
-  {
-    "name": "Washington County Memorial Hospital",
-    "city": "Potosi",
-    "state": "Missouri",
-    "address": "300 Healthway Dr, Potosi, MO 63664",
-    "phone": "+1 573-438-5451",
-    "website": "http://www.wcmhosp.org/",
-    "rating": 2.8,
-    "reviews": 0,
-    "place_id": "ChIJjzi10Emm2YcRG95XXb5ZeRY"
-  },
-  {
     "name": "American Crematory & Boil Rpr",
     "city": "Bismarck",
     "state": "Missouri",
@@ -13803,61 +11152,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJqw5bvOuy2YcRqPUSpfKpsjY"
-  },
-  {
-    "name": "Believers Chapel",
-    "city": "Ellington",
-    "state": "Missouri",
-    "address": "21710 Cr 549, Ellington, MO 63638",
-    "phone": "+1 573-663-2683",
-    "website": "https://www.facebook.com/share/1P41fFxbeA/%3Fmibextid%3DwwXIfr",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ1XwjOQBR14cRcQBSwzMtUh4"
-  },
-  {
-    "name": "Cook Family Cemetery",
-    "city": "Mineral Point",
-    "state": "Missouri",
-    "address": "207 N Main St, Mineral Point, MO 63660",
-    "phone": "+1 573-854-1003",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJJ_kJLNqp2YcRJ8xdiXrA-bc"
-  },
-  {
-    "name": "C &C Monuments onuments",
-    "city": "Mineral Point",
-    "state": "Missouri",
-    "address": "207 N Main St, Mineral Point, MO 63660",
-    "phone": "+1 573-854-1003",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJE37nv9qp2YcRdhTvIx_O4F0"
-  },
-  {
-    "name": "Washington County Memorial Hospital: Emergency Room",
-    "city": "Mineral Point",
-    "state": "Missouri",
-    "address": "300 Healthway Dr, Mineral Point, MO 63660",
-    "phone": "+1 573-438-5451",
-    "website": "http://www.wcmhosp.org/",
-    "rating": 2.3,
-    "reviews": 0,
-    "place_id": "ChIJVVVV0Umm2YcRPrq2OqNQUfM"
-  },
-  {
-    "name": "Wampler Monuments",
-    "city": "Ironton",
-    "state": "Missouri",
-    "address": "2414 County Rd 96, Ironton, MO 63650",
-    "phone": "+1 573-546-3636",
-    "website": "http://www.wamplermonuments.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJq6Wvq-PK2YcRLsANNJHqQ7Y"
   },
   {
     "name": "Amick-Burnett Funeral Chapel",

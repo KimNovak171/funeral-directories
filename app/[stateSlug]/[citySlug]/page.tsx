@@ -9,6 +9,7 @@ import {
   getCityFacilities,
   getHreflangForRegionSlug,
   getOtherCitiesInState,
+  getDirectoryIndex,
 } from "@/lib/stateFacilities";
 
 export const dynamic = "force-static";
@@ -34,7 +35,7 @@ export async function generateMetadata({
     await getCityFacilities(safeState, safeCity);
   const count = Array.isArray(cityFacilities) ? cityFacilities.length : 0;
   const title = `Funeral Homes in ${cityName}, ${stateName} | Funeral Home Directories`;
-  const description = `Find trusted funeral homes and mortuaries in ${cityName}, ${stateName}—browse ${count.toLocaleString()} verified listings with contact details, maps, and Google ratings so you can choose with confidence.`;
+  const description = `Find trusted funeral homes and mortuaries in ${cityName}, ${stateName}—browse ${count.toLocaleString()} listings with contact details, maps, and Google ratings so you can choose with confidence.`;
 
   return {
     title,
@@ -64,7 +65,10 @@ export async function generateMetadata({
 }
 
 export async function generateStaticParams() {
-  return [];
+  const directory = await getDirectoryIndex();
+  return directory.flatMap((state) =>
+    state.cities.map((city) => ({ stateSlug: state.stateSlug, citySlug: city.citySlug })),
+  );
 }
 
 export default async function CityPage({ params }: CityPageProps) {
@@ -167,7 +171,7 @@ export default async function CityPage({ params }: CityPageProps) {
           Funeral Homes in {cityName}, {stateName}
         </h1>
         <p className="max-w-2xl text-sm text-slate-600">
-          {cityName} has {facilities.length.toLocaleString()} verified funeral home
+          {cityName} has {facilities.length.toLocaleString()} funeral home
           listings {careTypesClause}. Browse all options below, each with
           Google Maps profile links and ratings data where available.
         </p>

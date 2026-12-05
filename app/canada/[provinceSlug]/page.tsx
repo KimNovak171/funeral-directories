@@ -28,7 +28,7 @@ export async function generateMetadata({
   );
 
   const title = `Funeral Homes in ${provinceName}, Canada | Funeral Home Directories`;
-  const descriptor = `Find ${totalFacilities.toLocaleString()} funeral homes in ${provinceName}, Canada. Compare services and contact details. Verified listings with ratings and reviews.`;
+  const descriptor = `Find ${totalFacilities.toLocaleString()} funeral homes in ${provinceName}, Canada. Compare services, contact details, ratings and reviews.`;
 
   return {
     title,
@@ -120,7 +120,7 @@ export default async function ProvincePage({ params }: ProvincePageProps) {
         name: `How many funeral homes are in ${provinceName}?`,
         acceptedAnswer: {
           "@type": "Answer",
-          text: `Our directory lists ${totalFacilities.toLocaleString()} verified facilities across ${cities.length.toLocaleString()} cities.`,
+          text: `Our directory lists ${totalFacilities.toLocaleString()} funeral homes across ${cities.length.toLocaleString()} cities.`,
         },
       },
       {
@@ -136,7 +136,7 @@ export default async function ProvincePage({ params }: ProvincePageProps) {
         name: "How are funeral homes selected for this directory?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "All listings are sourced from Google Maps, verified, and must have a minimum 3-star rating.",
+          text: "Listings come from public Google Maps business information. Always confirm details directly with the funeral home.",
         },
       },
     ],
@@ -246,7 +246,7 @@ export default async function ProvincePage({ params }: ProvincePageProps) {
               Top Picks in {provinceName}
             </h2>
             <p className="text-sm text-slate-600">
-              Featured funeral homes in {provinceName} — verified listings with
+              Featured funeral homes in {provinceName} — listings with
               priority placement.
             </p>
             <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">

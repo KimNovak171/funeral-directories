@@ -264,28 +264,6 @@
     "place_id": "ChIJ93IyFDAioFMRwEeOHAOSUpg"
   },
   {
-    "name": "Peace Memorial LTD",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "5209 87 St NW, Edmonton, AB T6E 5L5",
-    "phone": "+1 780-800-5593",
-    "website": "http://peacememorial.ca/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJT1k_HagZoFMR24htvFRNoyE"
-  },
-  {
-    "name": "Park Memorial Ltd",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "9709 111 Ave NW, Edmonton, AB T5G 0B2",
-    "phone": "+1 780-426-0050",
-    "website": "https://www.parkmemorial.com/obituaries",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJEatqRKwjoFMRYqIpmOI_qWA"
-  },
-  {
     "name": "Trinity Funeral",
     "city": "Edmonton",
     "state": "Alberta",
@@ -317,17 +295,6 @@
     "rating": 4.9,
     "reviews": 87,
     "place_id": "ChIJJ-n2nS6On1MRhHtinol3cyk"
-  },
-  {
-    "name": "Chevra Kadisha Chapel",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "12313 105 Ave NW, Edmonton, AB T5N 1N7",
-    "phone": "+1 780-482-3065",
-    "website": "https://edmontonjewishcemetery.ca/chevra-kadisha/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJt6UPadMjoFMREqkKiiBIDCk"
   },
   {
     "name": "Foster & McGarvey Funeral Homes",
@@ -372,17 +339,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJdcSrTxshoFMRoLO_S98Es3Q"
-  },
-  {
-    "name": "Cedar Casket Co Ltd",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "11010 120 St NW, Edmonton, AB T5H 3P7",
-    "phone": "+1 780-455-0411",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJxX2098UjoFMR-UanJt3vSDY"
   },
   {
     "name": "Wheatland Funeral Home Ltd.",
@@ -691,17 +647,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJE3R8eXllcVMR45YlVkKvgN4"
-  },
-  {
-    "name": "Pet Heaven Crematorium And Funeral Chapel",
-    "city": "Calgary",
-    "state": "Alberta",
-    "address": "5648 Burbank Rd SE, Calgary, AB T2H 1Z4",
-    "phone": "+1 403-266-2911",
-    "website": "http://petheavencalgary.com/",
-    "rating": 4.9,
-    "reviews": 226,
-    "place_id": "ChIJsVy20GFwcVMRA4JIIJiy7q4"
   },
   {
     "name": "Airdrie Funeral Home - McInnis & Holloway Funeral Homes",
@@ -1331,17 +1276,6 @@
     "place_id": "ChIJRS95CY1tcVMRR8hLQI5fi94"
   },
   {
-    "name": "Remco Memorials Ltd",
-    "city": "Calgary",
-    "state": "Alberta",
-    "address": "3106 4 St NW, Calgary, AB T2M 3A4",
-    "phone": "+1 403-276-5649",
-    "website": "https://remco-memorials.ca/Calgary_Alberta.html",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJB6qRt3tlcVMRKz3w8LVI4rM"
-  },
-  {
     "name": "SoulEssence Cremation Keepsakes",
     "city": "Calgary",
     "state": "Alberta",
@@ -1362,28 +1296,6 @@
     "rating": 1.0,
     "reviews": 2,
     "place_id": "ChIJE3R8eXllcVMRghx-ENNMMXU"
-  },
-  {
-    "name": "Rocky View Garden of Peace Cemetery",
-    "city": "Calgary",
-    "state": "Alberta",
-    "address": "243208 Garden Rd, Calgary, AB T1X 1G2",
-    "phone": "+1 403-285-0660",
-    "website": "http://www.rockyview.ca/CountyServices/CemeteriesMemorials",
-    "rating": 4.9,
-    "reviews": 8,
-    "place_id": "ChIJyS3qQ8F8cVMReEX2wsBwyQQ"
-  },
-  {
-    "name": "Gateway Pet Memorial",
-    "city": "Calgary",
-    "state": "Alberta",
-    "address": "8080 36 St SE BAY C, Calgary, AB T2C 2L8",
-    "phone": "+1 403-474-6060",
-    "website": "http://gatewaypetmemorial.com/",
-    "rating": 4.3,
-    "reviews": 60,
-    "place_id": "ChIJVVWVWAR6cVMRxcR6bTIGxoQ"
   },
   {
     "name": "Prairie Rose Cremation & Funeral Services",
@@ -1474,39 +1386,6 @@
     "place_id": "ChIJJ4J8vpDtCVMRCoEVc-IcWvY"
   },
   {
-    "name": "First Call Cemetery Monuments Ltd.",
-    "city": "Calgary",
-    "state": "Alberta",
-    "address": "5010 1st St SE, Calgary, AB T2G 2L3",
-    "phone": "+1 403-723-0800",
-    "website": "https://www.firstcallmonuments.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJqaajGFpwcVMR0WYxF-98vYk"
-  },
-  {
-    "name": "Sunset Memorial & Stone Ltd.",
-    "city": "Calgary",
-    "state": "Alberta",
-    "address": "3300 8 St SE, Calgary, AB T2G 5S7",
-    "phone": "+1 403-243-3393",
-    "website": "https://www.sunsetstone.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJkx-vnXRwcVMRtiocJaDo4wk"
-  },
-  {
-    "name": "Somerville Memorials Ltd",
-    "city": "Calgary",
-    "state": "Alberta",
-    "address": "7134 Fisher St SE, Calgary, AB T2H 0W5",
-    "phone": "+1 403-265-0780",
-    "website": "http://somervillememorials.com/",
-    "rating": 3.9,
-    "reviews": 0,
-    "place_id": "ChIJcZaynPlucVMRpDZE7BbM-us"
-  },
-  {
     "name": "Park Place Funeral Home Chapel & Crematorium Ltd",
     "city": "Sherwood Park",
     "state": "Alberta",
@@ -1516,50 +1395,6 @@
     "rating": 4.0,
     "reviews": 79,
     "place_id": "ChIJRzFXUNUXoFMRYf6eYc5i5rg"
-  },
-  {
-    "name": "Evergreen Memorial Gardens",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "Fort Rd NW, Edmonton, AB T5Y 6A2",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJx2jPXgAjoFMRxw5xZLP6HHo"
-  },
-  {
-    "name": "Guardian Pet Cremation Services",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "11004 205th St, Edmonton, AB T5S 1Z4",
-    "phone": "+1 780-433-8900",
-    "website": "http://www.guardianco.net/",
-    "rating": 5.0,
-    "reviews": 234,
-    "place_id": "ChIJr6_KqgOLn1MRdcaNzJKwIOk"
-  },
-  {
-    "name": "Faithful Friends Pet Memorial Services",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "11440 Ellerslie Rd SW #205, Edmonton, AB T6W 3W7",
-    "phone": "+1 780-707-6599",
-    "website": "http://www.faithfulfriendspetmemorial.com/",
-    "rating": 4.9,
-    "reviews": 59,
-    "place_id": "ChIJt0mB7f71n1MRVMHlQMTtuxg"
-  },
-  {
-    "name": "Summit Memorials",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "4435 97 St NW, Edmonton, AB T6E 6W6",
-    "phone": "+1 780-433-7100",
-    "website": "http://summit-memorials.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJz_XLDMwYoFMRv2frOpY2FIQ"
   },
   {
     "name": "Serenity Funeral Service - Leduc",
@@ -1595,17 +1430,6 @@
     "place_id": "ChIJO0Rix7-Gx6ER9Lo1A_RT5Jk"
   },
   {
-    "name": "Valleyview Cemetery",
-    "city": "Camrose",
-    "state": "Alberta",
-    "address": "4205 53 St, Camrose, AB T4V 4C3",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJNZkbEAC7ClMR1Wg4sm3vn58"
-  },
-  {
     "name": "Sturgeon Memorial Inc.: Funeral Services for Sturgeon County, Morinville, St.Albert, and Redwater",
     "city": "Bon Accord",
     "state": "Alberta",
@@ -1626,17 +1450,6 @@
     "rating": 1.0,
     "reviews": 1,
     "place_id": "ChIJUcT42hEkoFMR9JPnXnrIpm0"
-  },
-  {
-    "name": "Golden Memorials Ltd.",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "12163 68 St NW, Edmonton, AB T5B 1P9",
-    "phone": "+1 780-328-3113",
-    "website": "http://goldenmemorials.ca/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ8XpCGzsjoFMRuA5-rd2JVQA"
   },
   {
     "name": "Serenity Funeral Service - Spruce Grove",
@@ -1683,17 +1496,6 @@
     "place_id": "ChIJYScxY3oinFMRAm5Eh2ibdZw"
   },
   {
-    "name": "Paws Pet Memorial Svc",
-    "city": "Barrhead",
-    "state": "Alberta",
-    "address": "Site 2 Rr2, Barrhead, AB T7N 0B2",
-    "phone": "+1 780-305-9465",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAkyJcn1MR-4_dDtBHjF8"
-  },
-  {
     "name": "Prairie Sunset Funeral Home Ltd",
     "city": "Westlock",
     "state": "Alberta",
@@ -1738,17 +1540,6 @@
     "place_id": "ChIJh0F1B9mNnFMRRR7jeUZdXdE"
   },
   {
-    "name": "Atim Creek Pet Crematory",
-    "city": "Spruce Grove",
-    "state": "Alberta",
-    "address": "53330 Range Rd 270, Spruce Grove, AB T7X 3L9",
-    "phone": "+1 780-915-9187",
-    "website": "http://www.petcrem.net/",
-    "rating": 5.0,
-    "reviews": 144,
-    "place_id": "ChIJHVn6RY2In1MR7dFsmjWg1Wg"
-  },
-  {
     "name": "Parkland Funeral Home",
     "city": "Blackfalds",
     "state": "Alberta",
@@ -1771,50 +1562,6 @@
     "place_id": "ChIJY5tIOi9UdFMRdJz9211EsOs"
   },
   {
-    "name": "Mount Pleasant Cemetery",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "5420 106 St, Edmonton, AB T6H 2S9",
-    "phone": "+1 780-442-0974",
-    "website": "http://www.edmonton.ca/cemeteries",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJpaUsd04foFMRQYyFwNLMV5o"
-  },
-  {
-    "name": "St. Anthony Cemetery",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "and, 106 Street, 53 Ave NW, Edmonton, AB",
-    "phone": "+1 780-447-2921",
-    "website": "https://ecc.caedm.ca/our-cemeteries/st-anthony/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJ4Z8ht04foFMRdqDnkdxtUmg"
-  },
-  {
-    "name": "Edmonton Granite Memorials (South Location)",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "6005 97 St NW, Edmonton, AB T6E 3J4",
-    "phone": "+1 825-401-5608",
-    "website": "https://edmontongranite.ca/%3Futm_source%3DGBP-SOUTH%26utm_medium%3Dorganic",
-    "rating": 5.0,
-    "reviews": 71,
-    "place_id": "ChIJeXMLnecZoFMRILiNHQ2KXT0"
-  },
-  {
-    "name": "NJ Monuments",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "5805 98 St NW Unit 202, Edmonton, AB T6E 3L4",
-    "phone": "+1 780-554-1701",
-    "website": "https://njmonuments.ca/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJfewFecwfoFMRalqIVc0y3C0"
-  },
-  {
     "name": "St. Albert Funeral Home",
     "city": "St. Albert",
     "state": "Alberta",
@@ -1824,17 +1571,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ14T7NN4loFMRheLz_9YIXsw"
-  },
-  {
-    "name": "Park Memorial Reception Centre",
-    "city": "Edmonton",
-    "state": "Alberta",
-    "address": "Edmonton, AB T5H 2T2",
-    "phone": "+1 780-426-0050",
-    "website": "https://www.parkmemorial.com/reception-centre",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJhz0xX6wjoFMRfMBXtq0fauc"
   },
   {
     "name": "Cochrane Country Funeral Home",
@@ -2033,39 +1769,6 @@
     "rating": 4.6,
     "reviews": 10,
     "place_id": "ChIJW4w-wMuHblMR25koFsCO5JA"
-  },
-  {
-    "name": "Southern Monument and Tile Company Ltd",
-    "city": "Lethbridge",
-    "state": "Alberta",
-    "address": "139 13, Lethbridge, AB T1H 2R5",
-    "phone": "+1 403-328-4577",
-    "website": "http://southernmonument.ca/",
-    "rating": 4.3,
-    "reviews": 34,
-    "place_id": "ChIJu8JAJreHblMRiZuUrBA7Hqk"
-  },
-  {
-    "name": "LHS Pet Cremations Lethbridge",
-    "city": "Lethbridge",
-    "state": "Alberta",
-    "address": "340 Trackside Dr, Lethbridge, AB T1K 8H4",
-    "phone": "+1 403-634-0802",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 29,
-    "place_id": "ChIJ_yeITQGFblMRKd4B7oIV4Pc"
-  },
-  {
-    "name": "Royal View Memorial Cemetery",
-    "city": "Lethbridge",
-    "state": "Alberta",
-    "address": "5920 13 St N, Lethbridge, AB T1H 6C6",
-    "phone": "+1 403-320-3008",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJoyEzzZd9blMR-oZMFvsZUsk"
   },
   {
     "name": "Affordable Cremation Svc",

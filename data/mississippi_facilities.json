@@ -462,17 +462,6 @@
     "place_id": "ChIJYZUiPa13m4gRTXY5xG9vWcI"
   },
   {
-    "name": "Holcomb Monument Co",
-    "city": "Waynesboro",
-    "state": "Mississippi",
-    "address": "1401 Mississippi Dr, Waynesboro, MS 39367",
-    "phone": "+1 601-735-2094",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJHxNEKpOthIgRqyRsR_BMP9Y"
-  },
-  {
     "name": "Lowndes Funeral Home-Crematory",
     "city": "Columbus",
     "state": "Mississippi",
@@ -682,17 +671,6 @@
     "place_id": "ChIJG6NhqaMBKoYR-2pgB6lqxEc"
   },
   {
-    "name": "Delta Burial Corporation Inc",
-    "city": "Marks",
-    "state": "Mississippi",
-    "address": "491 1st St, Marks, MS 38646",
-    "phone": "+1 662-326-2271",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJtTMRBsW4KoYR_44MtxiRycg"
-  },
-  {
     "name": "Tutwiler Funeral Home",
     "city": "Tutwiler",
     "state": "Mississippi",
@@ -702,28 +680,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJ19Duu6HvKoYRa4JnSzYSAIo"
-  },
-  {
-    "name": "Century Burial Association",
-    "city": "Clarksdale",
-    "state": "Mississippi",
-    "address": "906 Desoto Ave, Clarksdale, MS 38614",
-    "phone": "+1 662-627-4182",
-    "website": "",
-    "rating": 3.5,
-    "reviews": 8,
-    "place_id": "ChIJLWufdAffKoYRWQE5KSImRD4"
-  },
-  {
-    "name": "Delta Burial Corporation",
-    "city": "Clarksdale",
-    "state": "Mississippi",
-    "address": "615 S State St, Clarksdale, MS 38614",
-    "phone": "+1 662-624-4161",
-    "website": "https://www.deltaburial.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJxf_-lAffKoYRLuHXjeSm_P8"
   },
   {
     "name": "Southern Rest Mortuary",
@@ -924,17 +880,6 @@
     "place_id": "ChIJ80VTawpJKoYRu1ErxWKhn3o"
   },
   {
-    "name": "Delta Burial Corporation",
-    "city": "Mound Bayou",
-    "state": "Mississippi",
-    "address": "112 Edwards Ave, Mound Bayou, MS 38762",
-    "phone": "+1 662-741-2332",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVUSGLdwFK4YRjKAsPFn6GaE"
-  },
-  {
     "name": "Ray Funeral Home",
     "city": "Cleveland",
     "state": "Mississippi",
@@ -1054,17 +999,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJo-6iG7TdK4YRrpOTi6c7EKc"
-  },
-  {
-    "name": "Joseph Chapel",
-    "city": "Cleveland",
-    "state": "Mississippi",
-    "address": "Cleveland, MS 38732",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJn713XuWpK4YRlWwBXzKmqVQ"
   },
   {
     "name": "Williams & Lord Funeral Home",
@@ -1210,17 +1144,6 @@
     "place_id": "ChIJz1GdP0WpK4YRQPt8jFeXr60"
   },
   {
-    "name": "Benevolent Aid and Burial Society",
-    "city": "Glendora",
-    "state": "Mississippi",
-    "address": "127 Thomas St, Glendora, MS 38928",
-    "phone": "+1 662-375-8512",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJN2d8OryLKoYRtpcUmpG0gKw"
-  },
-  {
     "name": "Boone Funeral Home",
     "city": "Greenville",
     "state": "Mississippi",
@@ -1241,28 +1164,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJ-d54NEBUKoYRhQIDWAYGah8"
-  },
-  {
-    "name": "Bellamy Chapel",
-    "city": "Mound Bayou",
-    "state": "Mississippi",
-    "address": "Mound Bayou, MS 38762",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6pqqE8JK4YRuLtYZ7aUHZs"
-  },
-  {
-    "name": "B&S Memorials, Inc.",
-    "city": "Cleveland",
-    "state": "Mississippi",
-    "address": "3754 US-61, Cleveland, MS 38732",
-    "phone": "+1 662-545-4684",
-    "website": "https://www.bandsmemorials.com/",
-    "rating": 4.8,
-    "reviews": 32,
-    "place_id": "ChIJp0oc1kupK4YRpLTXjgY0xxc"
   },
   {
     "name": "Watson Edwards & Evans Funeral",
@@ -1428,17 +1329,6 @@
     "rating": 4.4,
     "reviews": 109,
     "place_id": "ChIJgWQlFI2Rf4gRx_4I5_Ej_Mc"
-  },
-  {
-    "name": "Hickory Ridge Caskets, LLC",
-    "city": "Houston",
-    "state": "Mississippi",
-    "address": "366 Co Rd 20, Houston, MS 38851",
-    "phone": "+1 662-542-8480",
-    "website": "https://hickoryridgewoodproducts.com/caskets/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJl6iaYzzdgIgRxe6Z-msAKaE"
   },
   {
     "name": "Boone Funeral Home",
@@ -2420,17 +2310,6 @@
     "place_id": "ChIJU4ef3dbYKYYRtbyFFJnkrHk"
   },
   {
-    "name": "Natchez Trace Memorial",
-    "city": "Madison",
-    "state": "Mississippi",
-    "address": "751 US-51, Madison, MS 39110",
-    "phone": "+1 601-898-8565",
-    "website": "https://natcheztracefuneralhome.com/52/Cemetery.html",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJhc4il67TKYYR0OBkoU9P9gY"
-  },
-  {
     "name": "Parkway Funeral Home & Parkway Memorial Cemetery",
     "city": "Ridgeland",
     "state": "Mississippi",
@@ -2464,17 +2343,6 @@
     "place_id": "ChIJaYFwxq0pKIYRxWnG-x29qkc"
   },
   {
-    "name": "Lakeland Place Memorial Park",
-    "city": "Brandon",
-    "state": "Mississippi",
-    "address": "6004 MS-25, Brandon, MS 39047",
-    "phone": "+1 601-992-7590",
-    "website": "https://www.lakelandplace.com/",
-    "rating": 2.0,
-    "reviews": 3,
-    "place_id": "ChIJAyNYFh9_gogRV7J7fMUSBQE"
-  },
-  {
     "name": "Baldwin-Lee Funeral Home",
     "city": "Pearl",
     "state": "Mississippi",
@@ -2506,17 +2374,6 @@
     "rating": 4.2,
     "reviews": 11,
     "place_id": "ChIJ97zi-O0rKIYR4imtOJ0U5jk"
-  },
-  {
-    "name": "Delta Burial Corporation",
-    "city": "Lexington",
-    "state": "Mississippi",
-    "address": "Lexington, MS 39095",
-    "phone": "+1 662-834-1611",
-    "website": "",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJmVp-n7wBKoYRYlADUMPD-GY"
   },
   {
     "name": "Family Memorial Funeral Services",
@@ -2651,28 +2508,6 @@
     "place_id": "ChIJn8PCsINuKoYRH4mDzQDqXDk"
   },
   {
-    "name": "Delta Burial Corporation Inc",
-    "city": "Marks",
-    "state": "Mississippi",
-    "address": "491 1st St, Marks, MS 38646",
-    "phone": "+1 662-326-2271",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJtTMRBsW4KoYR_44MtxiRycg"
-  },
-  {
-    "name": "Delta Burial Corporation",
-    "city": "Clarksdale",
-    "state": "Mississippi",
-    "address": "615 S State St, Clarksdale, MS 38614",
-    "phone": "+1 662-624-4161",
-    "website": "https://www.deltaburial.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJxf_-lAffKoYRLuHXjeSm_P8"
-  },
-  {
     "name": "Porter and Sons Funeral Home",
     "city": "Lexington",
     "state": "Mississippi",
@@ -2770,17 +2605,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJAxKnsyXAK4YRQTgqCT4aB2E"
-  },
-  {
-    "name": "Delta Burial Corporation",
-    "city": "Mound Bayou",
-    "state": "Mississippi",
-    "address": "112 Edwards Ave, Mound Bayou, MS 38762",
-    "phone": "+1 662-741-2332",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVUSGLdwFK4YRjKAsPFn6GaE"
   },
   {
     "name": "Century Funeral Home of Yazoo",
@@ -2937,17 +2761,6 @@
     "place_id": "ChIJz1GdP0WpK4YRQPt8jFeXr60"
   },
   {
-    "name": "Deltaview CustomDesign Monuments",
-    "city": "Yazoo City",
-    "state": "Mississippi",
-    "address": "794 E Broadway St, Yazoo City, MS 39194",
-    "phone": "+1 662-746-5060",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 3,
-    "place_id": "ChIJYXtQGgWRKYYRoDDHVuJhA6o"
-  },
-  {
     "name": "Sanders-Byas Funeral Home",
     "city": "Hollandale",
     "state": "Mississippi",
@@ -3023,17 +2836,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJXaA2tsJtKoYRDsob_soPyko"
-  },
-  {
-    "name": "Andrew Chapel",
-    "city": "Flora",
-    "state": "Mississippi",
-    "address": "Flora, MS 39071",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJeVURR9XGKYYRvTHEkJSiO1Q"
   },
   {
     "name": "J & M Funeral Home",
@@ -3188,17 +2990,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJ7WTTkUUtnYgROwueVO_87o4"
-  },
-  {
-    "name": "SimpCo Memorials",
-    "city": "Mendenhall",
-    "state": "Mississippi",
-    "address": "1653 MS-149, Mendenhall, MS 39114",
-    "phone": "+1 601-675-7266",
-    "website": "https://simpcomemorials.com/",
-    "rating": 4.8,
-    "reviews": 8,
-    "place_id": "ChIJVz8I8_GigogRz3Nxsi99Zp0"
   },
   {
     "name": "Johnson Funeral Home Inc",
@@ -3597,17 +3388,6 @@
     "place_id": "ChIJ86aQgtamgIgRV2y5j0pnsiQ"
   },
   {
-    "name": "Bellamy Chapel",
-    "city": "Mound Bayou",
-    "state": "Mississippi",
-    "address": "Mound Bayou, MS 38762",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6pqqE8JK4YRuLtYZ7aUHZs"
-  },
-  {
     "name": "Jones and Son Funeral Home",
     "city": "Richton",
     "state": "Mississippi",
@@ -3773,17 +3553,6 @@
     "place_id": "ChIJad3tUvuoK4YRfRgxOz8pGKk"
   },
   {
-    "name": "Joseph Chapel",
-    "city": "Cleveland",
-    "state": "Mississippi",
-    "address": "Cleveland, MS 38732",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJn713XuWpK4YRlWwBXzKmqVQ"
-  },
-  {
     "name": "New Era Funeral Home",
     "city": "Holcomb",
     "state": "Mississippi",
@@ -3826,17 +3595,6 @@
     "rating": 4.4,
     "reviews": 9,
     "place_id": "ChIJyUZ5T-jMgYgRdCgA8RHYeAc"
-  },
-  {
-    "name": "B&S Memorials, Inc.",
-    "city": "Cleveland",
-    "state": "Mississippi",
-    "address": "3754 US-61, Cleveland, MS 38732",
-    "phone": "+1 662-545-4684",
-    "website": "https://www.bandsmemorials.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJp0oc1kupK4YRpLTXjgY0xxc"
   },
   {
     "name": "Bennett's Funeral Home",
@@ -3927,17 +3685,6 @@
     "place_id": "ChIJS-zq733fKoYR0xjbWMzlm00"
   },
   {
-    "name": "Benevolent Aid and Burial Society",
-    "city": "Glendora",
-    "state": "Mississippi",
-    "address": "127 Thomas St, Glendora, MS 38928",
-    "phone": "+1 662-375-8512",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJN2d8OryLKoYRtpcUmpG0gKw"
-  },
-  {
     "name": "L. Watkins Memorial Services, LLC",
     "city": "Greenville",
     "state": "Mississippi",
@@ -3949,17 +3696,6 @@
     "place_id": "ChIJbypv3BvtK4YRs-4A55gSOYI"
   },
   {
-    "name": "Century Burial Association",
-    "city": "Clarksdale",
-    "state": "Mississippi",
-    "address": "906 Desoto Ave, Clarksdale, MS 38614",
-    "phone": "+1 662-627-4182",
-    "website": "",
-    "rating": 3.5,
-    "reviews": 8,
-    "place_id": "ChIJLWufdAffKoYRWQE5KSImRD4"
-  },
-  {
     "name": "Funeral home",
     "city": "Clarksdale",
     "state": "Mississippi",
@@ -3969,17 +3705,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJhUAYZrPfKoYRQjfdLvvjd1k"
-  },
-  {
-    "name": "Hillhouse Cemetery",
-    "city": "Doddsville",
-    "state": "Mississippi",
-    "address": "Doddsville, MS 38736",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____FN5SKoYRYML0V0yKaZw"
   },
   {
     "name": "Redmon Funeral Home",
@@ -4026,17 +3751,6 @@
     "place_id": "ChIJ-_4PjpOdKoYRpvXmb7PpW34"
   },
   {
-    "name": "Holmes Chapel Full Gospel Baptist",
-    "city": "Drew",
-    "state": "Mississippi",
-    "address": "3973 Highway 49, Drew, MS 38737",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJo9K4CEXxKoYRdBENZEDVySQ"
-  },
-  {
     "name": "Wilson & Knight Funeral Home",
     "city": "Greenwood",
     "state": "Mississippi",
@@ -4068,17 +3782,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJfaYeu2K9fYgRcRNp-QBivas"
-  },
-  {
-    "name": "James Jenkins Memorial Cemetery",
-    "city": "Glen Allan",
-    "state": "Mississippi",
-    "address": "143 Mound Spencer Rd, Glen Allan, MS 38744",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJl89pIgBfKYYRvzKZrdxDz5I"
   },
   {
     "name": "Tisdale-Lann Memorial Funeral",
@@ -4147,17 +3850,6 @@
     "place_id": "ChIJfTu-X6uRKYYR_rTnf808Jro"
   },
   {
-    "name": "Natchez Trace Memorial Park Cemetery",
-    "city": "Madison",
-    "state": "Mississippi",
-    "address": "759 US-51, Madison, MS 39110",
-    "phone": "+1 601-898-8565",
-    "website": "http://www.natcheztracefuneralhome.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJvVA2gCbSKYYRKkZsmsQEJjI"
-  },
-  {
     "name": "McKibben and Guinn Funeral Service",
     "city": "Grenada",
     "state": "Mississippi",
@@ -4200,17 +3892,6 @@
     "rating": 3.7,
     "reviews": 3,
     "place_id": "ChIJBXWrOI72gIgRQAETbz8aTFQ"
-  },
-  {
-    "name": "Bryant Chapel",
-    "city": "Big Creek",
-    "state": "Mississippi",
-    "address": "435 Co Rd 200, Big Creek, MS 38914",
-    "phone": "+1 662-412-2023",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJZQ8PmglVgIgRQipZW6zOQOU"
   },
   {
     "name": "Walker Funeral Services",
@@ -4277,17 +3958,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJlSpUJdpHgIgRp7VODkT3Nrw"
-  },
-  {
-    "name": "Crain-Dotson Memorial",
-    "city": "Kosciusko",
-    "state": "Mississippi",
-    "address": "138 S Jackson St, Kosciusko, MS 39090",
-    "phone": "+1 662-289-9710",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ923R4XQngogRP_vk06Y60TU"
   },
   {
     "name": "Hughes and Sons Funeral Home",
@@ -4409,17 +4079,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ_6VaIpo9gYgRPRdcDA7n5T8"
-  },
-  {
-    "name": "Daves Monument Co",
-    "city": "Greenwood",
-    "state": "Mississippi",
-    "address": "703 US-82, Greenwood, MS 38930",
-    "phone": "+1 662-453-6122",
-    "website": "http://www.columbusmarbleworks.net/",
-    "rating": 3.3,
-    "reviews": 0,
-    "place_id": "ChIJi-DmuT1sKoYRnsPStRN3he8"
   },
   {
     "name": "Serenity-Daniels Funeral Home",
@@ -4554,17 +4213,6 @@
     "place_id": "ChIJVVVFX4r3f4gRMYRx3C4nL-Q"
   },
   {
-    "name": "Apostle Florida Jackson Chapel",
-    "city": "Batesville",
-    "state": "Mississippi",
-    "address": "125 Martinez St, Batesville, MS 38606",
-    "phone": "+1 662-712-6102",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ7eJ1WhcdgIgRyF369XNiU5w"
-  },
-  {
     "name": "L Hodges Funeral Service",
     "city": "Oxford",
     "state": "Mississippi",
@@ -4640,17 +4288,6 @@
     "rating": 5.0,
     "reviews": 9,
     "place_id": "ChIJtTobzsfPhogR72KiA_n1Bs0"
-  },
-  {
-    "name": "IOOF Cemetery",
-    "city": "Greenwood",
-    "state": "Mississippi",
-    "address": "1635 Carrollton Ave, Greenwood, MS 38930",
-    "phone": "+1 662-453-5225",
-    "website": "",
-    "rating": 3.8,
-    "reviews": 0,
-    "place_id": "ChIJd0PZS-9tKoYRV6d9UDreMrM"
   },
   {
     "name": "Tutor Memorial Funeral Home",
@@ -4983,17 +4620,6 @@
     "place_id": "ChIJU_0wfXbMf4gReoiQeJsSexE"
   },
   {
-    "name": "Thomas Monuments",
-    "city": "Holly Springs",
-    "state": "Mississippi",
-    "address": "1160 MS-311, Holly Springs, MS 38635",
-    "phone": "+1 662-252-1161",
-    "website": "http://www.hsfuneralhome.com/Viewer.aspx%3FID%3D7",
-    "rating": 2.4,
-    "reviews": 7,
-    "place_id": "ChIJ034D6JXLf4gRJwBkfgv4QpM"
-  },
-  {
     "name": "Wolf Funeral Services",
     "city": "Lake",
     "state": "Mississippi",
@@ -5047,17 +4673,6 @@
     "rating": 4.5,
     "reviews": 8,
     "place_id": "ChIJA_-DiBs61YcR_IEgUK9jPJI"
-  },
-  {
-    "name": "Twin Oaks Memorial Gardens",
-    "city": "Southaven",
-    "state": "Mississippi",
-    "address": "290 Goodman Rd E, Southaven, MS 38671",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ67MBSwCJf4gR-aKMufo5g8w"
   },
   {
     "name": "Brantley Funeral Home",
@@ -5115,17 +4730,6 @@
     "place_id": "ChIJu76cngffKoYROlRQoaXWRLU"
   },
   {
-    "name": "Heavenly Rest Memorial Park",
-    "city": "Lyon",
-    "state": "Mississippi",
-    "address": "Lyon, MS 38645",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qq9trbKoYRfC_Y-jMexZE"
-  },
-  {
     "name": "Nowell Memorial Funeral Home",
     "city": "Tunica",
     "state": "Mississippi",
@@ -5135,17 +4739,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJC7u0fQY61YcRgt9jEhVckEs"
-  },
-  {
-    "name": "Everett Chapel Mssnry Baptist Church",
-    "city": "Michigan City",
-    "state": "Mississippi",
-    "address": "10939 US-72, Michigan City, MS 38647",
-    "phone": "+1 662-224-8337",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJRzTQpIpGfogR7gro8HeXLeY"
   },
   {
     "name": "Memorial Funeral Home Inc",
@@ -5599,39 +5192,6 @@
     "place_id": "ChIJZz6BY4GthIgRC1zX0qo3ZGY"
   },
   {
-    "name": "Greenview Memorial Garden",
-    "city": "Nesbit",
-    "state": "Mississippi",
-    "address": "Christopher Ln, Nesbit, MS 38651",
-    "phone": "",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJH7yl8X2Lf4gRnwYAN52d9a0"
-  },
-  {
-    "name": "Robinson Family Cemetery",
-    "city": "Nesbit",
-    "state": "Mississippi",
-    "address": "1910 Gwynn Rd, Nesbit, MS 38651",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJuavTQABh1YcRWho4ghWaou4"
-  },
-  {
-    "name": "Desoto Memorial Gardens",
-    "city": "Southaven",
-    "state": "Mississippi",
-    "address": "630 Starlanding Rd E, Southaven, MS 38672",
-    "phone": "+1 662-985-4516",
-    "website": "http://www.desotomemorialgardens.com/",
-    "rating": 4.9,
-    "reviews": 9,
-    "place_id": "ChIJy4cCr_WKf4gRFNQu1DaZIbk"
-  },
-  {
     "name": "Coleman Funeral Home of Oxford",
     "city": "Oxford",
     "state": "Mississippi",
@@ -5652,17 +5212,6 @@
     "rating": 3.5,
     "reviews": 4,
     "place_id": "ChIJUwTfxft6gIgR4t_XxCuTrMU"
-  },
-  {
-    "name": "Heavenly Rest Affrdbl Caskets",
-    "city": "Senatobia",
-    "state": "Mississippi",
-    "address": "Senatobia, MS 38668",
-    "phone": "+1 662-292-1372",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJz2bDvt34f4gR7jTkzHVLn84"
   },
   {
     "name": "Glenfield Funeral Cremation & Memorial Park",
@@ -5707,28 +5256,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJoy2WDyQ71YcRtok6_7sk8Vg"
-  },
-  {
-    "name": "Potts Camp Cemetery",
-    "city": "Potts Camp",
-    "state": "Mississippi",
-    "address": "6764 MS-178, Potts Camp, MS 38659",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ1ULPSAAvfogRs7r7mD_Ge-Y"
-  },
-  {
-    "name": "Red Banks Cemetery",
-    "city": "Red Banks",
-    "state": "Mississippi",
-    "address": "100 N Red Banks Rd, Red Banks, MS 38661",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqw8bHf4gRaQNXSKSkINM"
   },
   {
     "name": "Berry & Gardner Funeral Homes.",
@@ -5795,17 +5322,6 @@
     "rating": 3.0,
     "reviews": 2,
     "place_id": "ChIJuTRRm2kKg4gR1szK1v6S2Is"
-  },
-  {
-    "name": "Rose Hill Cemetery",
-    "city": "Meridian",
-    "state": "Mississippi",
-    "address": "Rose Hill Cemetery, 701 40th Ave, Meridian, MS 39307",
-    "phone": "+1 601-693-1361",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 6,
-    "place_id": "ChIJIUZMsg9-hIgRWGpPLSOuhUg"
   },
   {
     "name": "Milling Funeral Home",
@@ -5929,17 +5445,6 @@
     "place_id": "ChIJe5VajQp-hIgRUYxAZth5zJc"
   },
   {
-    "name": "Heidelberg Chapel",
-    "city": "Heidelberg",
-    "state": "Mississippi",
-    "address": "Pine St, Heidelberg, MS 39439",
-    "phone": "+1 601-787-4831",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJGxan5UFEg4gRs5LMgJMr0jg"
-  },
-  {
     "name": "Clarks Funeral Home",
     "city": "Newton",
     "state": "Mississippi",
@@ -5995,17 +5500,6 @@
     "place_id": "ChIJvRH1_eJ9hIgR63YX8M6h-_Q"
   },
   {
-    "name": "Heidelberg Memorial Planning Service Inc.",
-    "city": "Heidelberg",
-    "state": "Mississippi",
-    "address": "916 Beech St, Heidelberg, MS 39439",
-    "phone": "+1 601-344-8889",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJazstVF1Fg4gRIHX3xySfgGM"
-  },
-  {
     "name": "Enterprise Funeral Home",
     "city": "Meridian",
     "state": "Mississippi",
@@ -6028,17 +5522,6 @@
     "place_id": "ChIJiVgUg8o1g4gRoH1sTWmSUxo"
   },
   {
-    "name": "Rainbow Bridge Pet Crematory",
-    "city": "Bailey",
-    "state": "Mississippi",
-    "address": "3744 Dogwood Lake Rd, Bailey, MS 39320",
-    "phone": "+1 601-938-7100",
-    "website": "http://www.rainbowbridgepets.co/",
-    "rating": 5.0,
-    "reviews": 42,
-    "place_id": "ChIJN7G8n4J5hIgR4ayZy9p32fs"
-  },
-  {
     "name": "Kelly & Williams Funeral Home",
     "city": "Philadelphia",
     "state": "Mississippi",
@@ -6048,39 +5531,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJAXDv8b7Bg4gRUqNhpULXmlM"
-  },
-  {
-    "name": "Mississippi Veterans Memorial Cemetery",
-    "city": "Newton",
-    "state": "Mississippi",
-    "address": "248 Honor Circle, Newton, MS 39345",
-    "phone": "+1 601-683-2959",
-    "website": "https://www.msva.ms.gov/cemeteries",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJWxyLmhJ1g4gRIhXJOCcIljY"
-  },
-  {
-    "name": "Davidson Monument Company, Forest Office",
-    "city": "Forest",
-    "state": "Mississippi",
-    "address": "450 North St, Forest, MS 39074",
-    "phone": "+1 601-564-7080",
-    "website": "https://www.davidsonmarbleandgranite.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJxaSC7WlXgogRgTIefym7nUU"
-  },
-  {
-    "name": "J H O'Neil monument company",
-    "city": "Meridian",
-    "state": "Mississippi",
-    "address": "1019 13th St, Meridian, MS 39301",
-    "phone": "+1 601-485-5153",
-    "website": "https://www.davidsonmarbleandgranite.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJZ510pZV9hIgRr1EOFACCKYg"
   },
   {
     "name": "Malone Funeral Home and Florist",
@@ -6158,17 +5608,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ02OJwdnNnIgRcwB0lpplTMU"
-  },
-  {
-    "name": "Legacy Memorial LLC",
-    "city": "Hattiesburg",
-    "state": "Mississippi",
-    "address": "1207 W Pine St #5061, Hattiesburg, MS 39401",
-    "phone": "+1 601-620-0097",
-    "website": "",
-    "rating": 3.3,
-    "reviews": 4,
-    "place_id": "ChIJF8XNLkjcnIgR8kyHkn-ZpKk"
   },
   {
     "name": "Hulett-Winstead Funeral Home",
@@ -6347,17 +5786,6 @@
     "place_id": "ChIJzz9mAHLenIgRyP9v-4n-M9g"
   },
   {
-    "name": "Holcomb Monument Co",
-    "city": "Waynesboro",
-    "state": "Mississippi",
-    "address": "1401 Mississippi Dr, Waynesboro, MS 39367",
-    "phone": "+1 601-735-2094",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJHxNEKpOthIgRqyRsR_BMP9Y"
-  },
-  {
     "name": "Chambers-Byas Funeral Home",
     "city": "Hattiesburg",
     "state": "Mississippi",
@@ -6433,17 +5861,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ4Tob68qzg4gRhrT8s-2jiH8"
-  },
-  {
-    "name": "Lake Park Cemetery",
-    "city": "Laurel",
-    "state": "Mississippi",
-    "address": "2806 Emmy Dr, Laurel, MS 39440",
-    "phone": "+1 601-428-0395",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJo_pmb3Q0g4gRD_uJ9Xw2wuI"
   },
   {
     "name": "Venia Park Funeral Home",
@@ -6589,17 +6006,6 @@
     "place_id": "ChIJ4XjET3LAnYgReeR-vhMpWsI"
   },
   {
-    "name": "Magnolia Monument Co.",
-    "city": "Carriere",
-    "state": "Mississippi",
-    "address": "40 Pine Hill Dr, Carriere, MS 39426",
-    "phone": "+1 601-798-3004",
-    "website": "http://www.magnoliamonumentco.com/",
-    "rating": 4.8,
-    "reviews": 12,
-    "place_id": "ChIJN3CNLIq-nYgRd7JuC2KlRvE"
-  },
-  {
     "name": "McDonald Funeral Home And Cremation Services",
     "city": "Picayune",
     "state": "Mississippi",
@@ -6644,17 +6050,6 @@
     "place_id": "ChIJYy9t2gXAnYgRftV6bOrKud4"
   },
   {
-    "name": "Memorial Gardens Cemetery",
-    "city": "Picayune",
-    "state": "Mississippi",
-    "address": "2618 Hwy 43 S, Picayune, MS 39466",
-    "phone": "+1 601-798-5238",
-    "website": "https://www.picayunefh.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJJS9dPaXAnYgRDT8VQM6U2ac"
-  },
-  {
     "name": "Riemann Family Funeral Homes",
     "city": "Waveland",
     "state": "Mississippi",
@@ -6675,17 +6070,6 @@
     "rating": 4.6,
     "reviews": 40,
     "place_id": "ChIJDac1IIWonYgRBsezRx6JeHc"
-  },
-  {
-    "name": "Legacy Monument Company",
-    "city": "Picayune",
-    "state": "Mississippi",
-    "address": "411 Memorial Blvd, Picayune, MS 39466",
-    "phone": "+1 769-926-2012",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJidEuG6TBnYgRDYPBRV7jpAw"
   },
   {
     "name": "Westhaven Memorial Funeral Home",
@@ -6919,17 +6303,6 @@
     "place_id": "ChIJrdFOlUD2KIYRKIWwBOikur0"
   },
   {
-    "name": "Collins Northside Chapel",
-    "city": "Jackson",
-    "state": "Mississippi",
-    "address": "461 W Northside Dr, Jackson, MS 39206",
-    "phone": "",
-    "website": "http://www.servicebycollins.com/",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJa21nL9UyKIYRpRKXjHQjET8"
-  },
-  {
     "name": "Young's Funeral Home",
     "city": "Summit",
     "state": "Mississippi",
@@ -6963,17 +6336,6 @@
     "place_id": "ChIJKagrBMA2KIYRNP1wUm6CD7o"
   },
   {
-    "name": "Heavenly Monuments",
-    "city": "Jackson",
-    "state": "Mississippi",
-    "address": "4660 US-80, Jackson, MS 39209",
-    "phone": "+1 601-983-2818",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 6,
-    "place_id": "ChIJX43vCL8zKIYRdmuMfuOZ908"
-  },
-  {
     "name": "Mississippi Funeral Directors Association",
     "city": "Jackson",
     "state": "Mississippi",
@@ -6994,17 +6356,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ3T72LREtKIYR4e5XeVL_DqM"
-  },
-  {
-    "name": "J T BIGGS MEMORIAL LIBRARY",
-    "city": "Crystal Springs",
-    "state": "Mississippi",
-    "address": "200 S Jackson St, Crystal Springs, MS 39059",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJX841jAxqKIYRQ8sXIVwJ3Mw"
   },
   {
     "name": "West Gate Funeral Home",
@@ -7051,28 +6402,6 @@
     "place_id": "ChIJy_w-bunrhogRY7NcZtRu5A8"
   },
   {
-    "name": "Magee Monument",
-    "city": "Magee",
-    "state": "Mississippi",
-    "address": "522 Main Ave S, Magee, MS 39111",
-    "phone": "+1 601-849-3513",
-    "website": "http://www.mageemonument.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJJWngu-S4gogRlIH1sr4551U"
-  },
-  {
-    "name": "Brookhaven Monument Company, Inc.",
-    "city": "Brookhaven",
-    "state": "Mississippi",
-    "address": "807 Highway 51 N, Brookhaven, MS 39601",
-    "phone": "+1 601-833-5701",
-    "website": "http://www.brookhavenmonument.com/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJ91833IjXJ4YR0B5RxktLQRA"
-  },
-  {
     "name": "Rodney D. Swilley- Unity Funeral Home & Cremation Services",
     "city": "Moss Point",
     "state": "Mississippi",
@@ -7115,17 +6444,6 @@
     "rating": 4.4,
     "reviews": 7,
     "place_id": "ChIJtQ3x1uXMKYYRfSV4X7dwrQs"
-  },
-  {
-    "name": "Rawls Chapel",
-    "city": "Pelahatchie",
-    "state": "Mississippi",
-    "address": "109 McAllister Ln, Pelahatchie, MS 39145",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJmTHq1v6HgogRe5JM3WnrcqA"
   },
   {
     "name": "Funeral Home",
@@ -7192,17 +6510,6 @@
     "rating": 4.5,
     "reviews": 10,
     "place_id": "ChIJPT3BWC7gKIYRCMrI8u2gZ7o"
-  },
-  {
-    "name": "Braxton Cemetery Association",
-    "city": "Braxton",
-    "state": "Mississippi",
-    "address": "702 Memorial Dr, Braxton, MS 39044",
-    "phone": "+1 601-382-4699",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ15WVdEKfgogRVQME597Ui9Y"
   },
   {
     "name": "Cheap Funeral Homes",
@@ -7293,17 +6600,6 @@
     "place_id": "ChIJVVmImNThKIYRXv1XsgM3OMY"
   },
   {
-    "name": "Batesville Casket Co",
-    "city": "Vicksburg",
-    "state": "Mississippi",
-    "address": "687 Warrenton Ln, Vicksburg, MS 39180",
-    "phone": "+1 601-636-1133",
-    "website": "https://www.batesville.com/",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJJ_W3_-ndKIYRxqksKwwIs4U"
-  },
-  {
     "name": "Collins Funeral Home",
     "city": "Jackson",
     "state": "Mississippi",
@@ -7313,17 +6609,6 @@
     "rating": 3.5,
     "reviews": 8,
     "place_id": "ChIJafBag6wzKIYRklp9cHSzfrM"
-  },
-  {
-    "name": "Gibson Monuments & Vases",
-    "city": "Vicksburg",
-    "state": "Mississippi",
-    "address": "6434 US-61, Vicksburg, MS 39180",
-    "phone": "+1 601-636-1534",
-    "website": "https://www.gibsonmonumentsandvases.com/",
-    "rating": 3.5,
-    "reviews": 0,
-    "place_id": "ChIJpWpBjj3gKIYRf8Bv39hDxiE"
   },
   {
     "name": "Glenwood Funeral Home",
@@ -7434,28 +6719,6 @@
     "rating": 4.4,
     "reviews": 18,
     "place_id": "ChIJCxZzIZEJnIgRgmb8whM7Ohc"
-  },
-  {
-    "name": "Garden Memorial Park",
-    "city": "Jackson",
-    "state": "Mississippi",
-    "address": "8001 US 49, Jackson, MS 39209",
-    "phone": "+1 601-366-6311",
-    "website": "https://www.gardenmemorialpark.com/",
-    "rating": 3.6,
-    "reviews": 16,
-    "place_id": "ChIJDdsEWeXKKYYRIc4e-WqGKKA"
-  },
-  {
-    "name": "Autumn Woods Memorial Gardens",
-    "city": "Jackson",
-    "state": "Mississippi",
-    "address": "4000 W Northside Dr, Jackson, MS 39209",
-    "phone": "+1 601-287-3042",
-    "website": "https://autumnwoodsjacksonms.com/",
-    "rating": 1.5,
-    "reviews": 28,
-    "place_id": "ChIJSdPuTTXLKYYRTD9umlZJ3wg"
   },
   {
     "name": "Colonial Chapel Funeral Home",
@@ -7579,28 +6842,6 @@
     "place_id": "ChIJDXvUZfpegYgR1XjgSd4VtKA"
   },
   {
-    "name": "Tri-Lakes Monuments",
-    "city": "Sardis",
-    "state": "Mississippi",
-    "address": "18742 US-51, Sardis, MS 38666",
-    "phone": "+1 662-934-0697",
-    "website": "https://tri-lakesmonument.godaddysites.com/",
-    "rating": 2.5,
-    "reviews": 0,
-    "place_id": "ChIJ448MjogDgIgRUdEaT5ABkjI"
-  },
-  {
-    "name": "B & W Memorials",
-    "city": "Oxford",
-    "state": "Mississippi",
-    "address": "844 MS-6, Oxford, MS 38655",
-    "phone": "+1 662-563-7323",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 0,
-    "place_id": "ChIJBS6gfmoNgIgR5EEqjiPFjlI"
-  },
-  {
     "name": "O’Bryant-O'Keefe Funeral Home",
     "city": "Pascagoula",
     "state": "Mississippi",
@@ -7610,28 +6851,6 @@
     "rating": 4.5,
     "reviews": 8,
     "place_id": "ChIJTWAK3B_pm4gRQMnVgL7ISJ4"
-  },
-  {
-    "name": "Magnolia Monument & Memorial Co.",
-    "city": "Sardis",
-    "state": "Mississippi",
-    "address": "18742 US-51, Sardis, MS 38666",
-    "phone": "+1 662-934-5291",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 0,
-    "place_id": "ChIJfXq4q-sDgIgRJBRatbunpKY"
-  },
-  {
-    "name": "Bridges Chapel",
-    "city": "Pittsboro",
-    "state": "Mississippi",
-    "address": "80 Co Rd 200, Pittsboro, MS 38951",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJR_4D5br5gIgRxGKoXWKyifs"
   },
   {
     "name": "Fields Funeral Home",
@@ -7654,28 +6873,6 @@
     "rating": 4.9,
     "reviews": 11,
     "place_id": "ChIJIUkmF-rrhogReRG1jtRtzKc"
-  },
-  {
-    "name": "Peoples First Street Chapel",
-    "city": "Pickens",
-    "state": "Mississippi",
-    "address": "350 N 1st St, Pickens, MS 39146",
-    "phone": "+1 662-468-2882",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ19MihG0IgogRpw3gOhsfpEY"
-  },
-  {
-    "name": "Suttons Monuments & Cemetery",
-    "city": "Belzoni",
-    "state": "Mississippi",
-    "address": "901 Church St, Belzoni, MS 39038",
-    "phone": "+1 662-836-7583",
-    "website": "http://suttonmonuments.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJJeGyht8uKoYR7VHc3jzzorY"
   },
   {
     "name": "Tutor Memorial Funeral Home",
@@ -7744,17 +6941,6 @@
     "place_id": "ChIJJ2gfhZk8nIgRkXiLVAH47p8"
   },
   {
-    "name": "D'Iberville Memorial Park: Bradford-O'Keefe",
-    "city": "D'Iberville",
-    "state": "Mississippi",
-    "address": "11041 Gorenflo Rd, D'Iberville, MS 39540",
-    "phone": "+1 228-392-4127",
-    "website": "https://www.bradfordokeefe.com/contact-us/diberville-memorial-park",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJ6TyhFD0MnIgRJLAUC4ZQdzk"
-  },
-  {
     "name": "MS Gulf Coast Crematory: Bradford-O'Keefe",
     "city": "D'Iberville",
     "state": "Mississippi",
@@ -7766,17 +6952,6 @@
     "place_id": "ChIJ_xVmTJANnIgRAaewX4BSKQY"
   },
   {
-    "name": "Pets Memory Pet Cremation",
-    "city": "Biloxi",
-    "state": "Mississippi",
-    "address": "Biloxi, MS 39532",
-    "phone": "+1 228-392-3177",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJaQEW3OcOnIgRgtNkIIZy8pc"
-  },
-  {
     "name": "Hartwells Christian Mortuary & Funeral Home",
     "city": "Gulfport",
     "state": "Mississippi",
@@ -7786,17 +6961,6 @@
     "rating": 5.0,
     "reviews": 29,
     "place_id": "ChIJUckXS3o9nIgR02ZzPRigM4s"
-  },
-  {
-    "name": "Biloxi Mausoleum Cemetery",
-    "city": "Biloxi",
-    "state": "Mississippi",
-    "address": "1128 Robertson St, Biloxi, MS 39530",
-    "phone": "+1 228-967-7037",
-    "website": "https://biloximausoleumcemetery.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJ5bYRiMgPnIgRHuqoDiDZuBQ"
   },
   {
     "name": "Bradford-O'Keefe Funeral Homes",
@@ -7821,17 +6985,6 @@
     "place_id": "ChIJ77q67y4-nIgRbD8WEPnGSVM"
   },
   {
-    "name": "Murphy's Monuments LLC",
-    "city": "Biloxi",
-    "state": "Mississippi",
-    "address": "15301 Lemoyne Blvd, Biloxi, MS 39532",
-    "phone": "+1 228-392-6300",
-    "website": "http://murphysmonumentsllc.com/",
-    "rating": 4.3,
-    "reviews": 14,
-    "place_id": "ChIJVYrTAwgMnIgRWdH-kguEcq0"
-  },
-  {
     "name": "O'Bryant & O'Keefe Funeral Home",
     "city": "Ocean Springs",
     "state": "Mississippi",
@@ -7841,17 +6994,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ39ydycsKnIgRpd3ROwHHwaE"
-  },
-  {
-    "name": "Eternal Pet Cremation Services",
-    "city": "Biloxi",
-    "state": "Mississippi",
-    "address": "8146 E Oaklawn Rd, Biloxi, MS 39532",
-    "phone": "+1 662-506-4335",
-    "website": "",
-    "rating": 3.5,
-    "reviews": 8,
-    "place_id": "ChIJUQCY5HETnIgRtNRyhGGjFP0"
   },
   {
     "name": "Holder-Wells Coastal Funeral Home",
@@ -7865,17 +7007,6 @@
     "place_id": "ChIJudr0_c6Um4gRBzCP9M8mWqw"
   },
   {
-    "name": "Memorial Hospital Biloxi",
-    "city": "Biloxi",
-    "state": "Mississippi",
-    "address": "150 Reynoir St, Biloxi, MS 39530",
-    "phone": "+1 228-432-1571",
-    "website": "https://wearememorial.com/locations/memorial-hospital-biloxi/",
-    "rating": 4.1,
-    "reviews": 0,
-    "place_id": "ChIJ3yot8uUOnIgREuRWakB6lpI"
-  },
-  {
     "name": "Heritage Funeral Home",
     "city": "Moss Point",
     "state": "Mississippi",
@@ -7887,17 +7018,6 @@
     "place_id": "ChIJp-D06HLrm4gR7Yz5-DKBquk"
   },
   {
-    "name": "Beauvoir Memorial Cemetery",
-    "city": "Biloxi",
-    "state": "Mississippi",
-    "address": "177 Beauvoir Rd, Biloxi, MS 39531",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJOTLZn_ARnIgRaeanacujbR0"
-  },
-  {
     "name": "Edmond Fahey Funeral Home: Bradford-O'Keefe Property",
     "city": "Bay St Louis",
     "state": "Mississippi",
@@ -7907,61 +7027,6 @@
     "rating": 4.5,
     "reviews": 20,
     "place_id": "ChIJf7Jyd8QtnIgR9vTw-VTvEzY"
-  },
-  {
-    "name": "Biloxi National Cemetery",
-    "city": "Biloxi",
-    "state": "Mississippi",
-    "address": "400 Veterans Ave, Biloxi, MS 39531",
-    "phone": "+1 228-388-6668",
-    "website": "https://www.cem.va.gov/cems/nchp/biloxi.asp",
-    "rating": 4.7,
-    "reviews": 71,
-    "place_id": "ChIJmZzHoOYRnIgR0lCqQTrgB6w"
-  },
-  {
-    "name": "Hurricane Katrina Memorial",
-    "city": "Biloxi",
-    "state": "Mississippi",
-    "address": "133 Main St, Biloxi, MS 39530",
-    "phone": "+1 228-374-3105",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 0,
-    "place_id": "ChIJ-3lft-cOnIgRr_KCHewB_JI"
-  },
-  {
-    "name": "Southern Memorial Park",
-    "city": "Biloxi",
-    "state": "Mississippi",
-    "address": "2076 Beach Blvd, Biloxi, MS 39531",
-    "phone": "+1 228-896-9496",
-    "website": "https://www.coastalcemeteries.com/",
-    "rating": 3.2,
-    "reviews": 14,
-    "place_id": "ChIJTYLeJrYRnIgREeycaZWzT-k"
-  },
-  {
-    "name": "Memorial Physician Clinics Cedar Lake Family Practice and Walk-In",
-    "city": "Biloxi",
-    "state": "Mississippi",
-    "address": "1756 Popp's Ferry Rd, Biloxi, MS 39532",
-    "phone": "+1 228-865-3200",
-    "website": "https://wearememorial.com/locations/primary-care-cedar-lake-walk-in/",
-    "rating": 2.9,
-    "reviews": 0,
-    "place_id": "ChIJc1CZh_cNnIgRhhrA1MpZVGM"
-  },
-  {
-    "name": "Old Biloxi Cemetery",
-    "city": "Biloxi",
-    "state": "Mississippi",
-    "address": "1166 Irish Hill Dr, Biloxi, MS 39530",
-    "phone": "+1 228-435-6254",
-    "website": "https://www.biloxi.ms.us/photosvideos/2007-cemetery/",
-    "rating": 4.6,
-    "reviews": 18,
-    "place_id": "ChIJNdlC9FoOnIgRuWxXiuYN7tE"
   },
   {
     "name": "Guardian Angels Funeral Home",
@@ -7986,28 +7051,6 @@
     "place_id": "ChIJY2NSez7pm4gRKeMQWnO9CGM"
   },
   {
-    "name": "Crestlawn Memorial Park: Bradford-O'Keefe",
-    "city": "Ocean Springs",
-    "state": "Mississippi",
-    "address": "4111 Bienville Blvd, Ocean Springs, MS 39564",
-    "phone": "+1 228-875-5522",
-    "website": "http://www.bradfordokeefe.com/",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJ1cGXO2f2m4gRE4OmLtebfPw"
-  },
-  {
-    "name": "Memorial Biloxi Diagnostic Center D’Iberville",
-    "city": "D'Iberville",
-    "state": "Mississippi",
-    "address": "3200 Mallett Rd Suite E-2, D'Iberville, MS 39540",
-    "phone": "+1 228-314-7226",
-    "website": "https://wearememorial.com/locations/memorial-biloxi-diagnostic-center-diberville/",
-    "rating": 3.2,
-    "reviews": 26,
-    "place_id": "ChIJac_B3UYMnIgRdzOIaArG6Iw"
-  },
-  {
     "name": "Millender's Funeral Home Inc",
     "city": "Moss Point",
     "state": "Mississippi",
@@ -8017,17 +7060,6 @@
     "rating": 4.8,
     "reviews": 10,
     "place_id": "ChIJXYiLDUDpm4gRLfsbjMPONuU"
-  },
-  {
-    "name": "Gulf Coast Memorial Cemetery: Edmond Fahey: Bradford-O'Keefe",
-    "city": "Bay St Louis",
-    "state": "Mississippi",
-    "address": "2177 Longfellow Dr, Bay St Louis, MS 39520",
-    "phone": "+1 228-467-3314",
-    "website": "http://www.bslef.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJf7Jyd8QtnIgRCNVe21VVhWk"
   },
   {
     "name": "Pre Need Funeral Program",
@@ -8050,39 +7082,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ_____289nIgRyju0rloM8XY"
-  },
-  {
-    "name": "Phillips Monument, LLC",
-    "city": "Moss Point",
-    "state": "Mississippi",
-    "address": "4501 Kreole Ave, Moss Point, MS 39563",
-    "phone": "+1 228-460-5390",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJHbs5OIrpm4gRcm3exHNQ7Fc"
-  },
-  {
-    "name": "Serene Memorial Gardens",
-    "city": "Moss Point",
-    "state": "Mississippi",
-    "address": "12800 MS-613, Moss Point, MS 39562",
-    "phone": "+1 228-475-7705",
-    "website": "https://www.holderwells.com/our-cemetery/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJyQBVQzOVm4gRL9XgDb_Zlx0"
-  },
-  {
-    "name": "Pearlington Cemetery",
-    "city": "Pearlington",
-    "state": "Mississippi",
-    "address": "5089 Hancock Ave, Pearlington, MS 39572",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJl2w0VwDZnYgRxK-t7Qcy7Kw"
   },
   {
     "name": "Edward Fehy funeral home",
@@ -8116,50 +7115,6 @@
     "rating": 4.8,
     "reviews": 4,
     "place_id": "ChIJvxZkkP9egYgROS7XLDGT8Fw"
-  },
-  {
-    "name": "Wilbert Burial Vault Co",
-    "city": "Jackson",
-    "state": "Mississippi",
-    "address": "820 Larson St, Jackson, MS 39202",
-    "phone": "+1 601-353-7083",
-    "website": "http://www.jacksonmswilbert.com/",
-    "rating": 4.0,
-    "reviews": 0,
-    "place_id": "ChIJlcaljGAyKIYRrWejWLw-MHI"
-  },
-  {
-    "name": "Pet Angel Memorial Center - Mississippi",
-    "city": "Jackson",
-    "state": "Mississippi",
-    "address": "100 Shubuta St, Jackson, MS 39209",
-    "phone": "+1 601-922-5554",
-    "website": "https://www.petangelmemorialcenter.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJ5Z6AZdM0KIYRD3Fiuj6vhMI"
-  },
-  {
-    "name": "Medgar and Myrlie Evers Home National Monument",
-    "city": "Jackson",
-    "state": "Mississippi",
-    "address": "2332 Margaret W Alexander Dr, Jackson, MS 39213",
-    "phone": "+1 601-345-7211",
-    "website": "https://www.nps.gov/memy/index.htm",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJIbg5WEQzKIYRzeW95-TBBaY"
-  },
-  {
-    "name": "Glenwood Memorial Park",
-    "city": "Richland",
-    "state": "Mississippi",
-    "address": "840 Old Hwy 49 S, Richland, MS 39218",
-    "phone": "+1 601-932-0005",
-    "website": "https://www.glenwoodmemorialpark.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJGV54xskxKIYR9mMD3mm5PxE"
   },
   {
     "name": "Cockrell Funeral Home",
@@ -8217,17 +7172,6 @@
     "place_id": "ChIJJX-gOiynhogRbDBlecQajEs"
   },
   {
-    "name": "Benchmark Memorial Life Center",
-    "city": "Columbus",
-    "state": "Mississippi",
-    "address": "250 Lehmberg Rd, Columbus, MS 39702",
-    "phone": "+1 662-570-1944",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 3,
-    "place_id": "ChIJhRr31srthogRWwgJ1Z8KMNs"
-  },
-  {
     "name": "Hampton Funeral Home",
     "city": "Louisville",
     "state": "Mississippi",
@@ -8248,17 +7192,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJo3mb4YKThogRxfumc4a84sk"
-  },
-  {
-    "name": "Matthews Casket Division",
-    "city": "West Point",
-    "state": "Mississippi",
-    "address": "10 Lone Oak Dr, West Point, MS 39773",
-    "phone": "+1 662-492-1916",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJpUSo8crRhogRJvhU2UZZ3MQ"
   },
   {
     "name": "Westbrooks Funeral Home",
@@ -8305,17 +7238,6 @@
     "place_id": "ChIJjQqhePgyh4gRpPqGuLM6SIQ"
   },
   {
-    "name": "Aurora Casket Co",
-    "city": "West Point",
-    "state": "Mississippi",
-    "address": "409 W Main St, West Point, MS 39773",
-    "phone": "+1 662-494-4151",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJUTsATt7PhogRX09Whp_ndqc"
-  },
-  {
     "name": "Jackson Mortuary & Burial Insurance",
     "city": "Aberdeen",
     "state": "Mississippi",
@@ -8338,39 +7260,6 @@
     "place_id": "ChIJYeercsYgh4gRk87Zq6hG5XU"
   },
   {
-    "name": "Diane Jackson Memorial Park",
-    "city": "Sturgis",
-    "state": "Mississippi",
-    "address": "S McKinnon St, Sturgis, MS 39769",
-    "phone": "",
-    "website": "https://www.campspot.com/book/townofsturgisms",
-    "rating": 4.3,
-    "reviews": 17,
-    "place_id": "ChIJuXLFsoRDgYgRw2M1kCK0Frw"
-  },
-  {
-    "name": "Boyd Chapel United Methodist",
-    "city": "Sturgis",
-    "state": "Mississippi",
-    "address": "Sturgis Rd, Sturgis, MS 39769",
-    "phone": "+1 662-465-7416",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJv6iEi_FcgYgRmmaj8btayxU"
-  },
-  {
-    "name": "Morgan Chapel Baptist Church",
-    "city": "Sturgis",
-    "state": "Mississippi",
-    "address": "4950 Morgantown Rd, Sturgis, MS 39769",
-    "phone": "+1 662-465-7467",
-    "website": "http://www.morganchapel.org/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJ-fXAnl5EgYgRbI9Q3Pj8Gxc"
-  },
-  {
     "name": "Hathorn Funeral Home",
     "city": "Columbia",
     "state": "Mississippi",
@@ -8380,17 +7269,6 @@
     "rating": 4.2,
     "reviews": 9,
     "place_id": "ChIJKSrrB-VpnYgRNAbJzzHJ99A"
-  },
-  {
-    "name": "Society Hill Monuments",
-    "city": "Oak Vale",
-    "state": "Mississippi",
-    "address": "Between Prentiss and Columbia, 4026 MS-13, Oak Vale, MS 39656",
-    "phone": "+1 601-946-2027",
-    "website": "https://societyhillmonuments.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJVUVD84JbnYgR5fP3-f8CGKI"
   },
   {
     "name": "Brown Funeral Home, Inc.",
@@ -8437,61 +7315,6 @@
     "place_id": "ChIJD57lNhhEJoYRWdUIKVTACGU"
   },
   {
-    "name": "Beacham Memorial Hospital",
-    "city": "Osyka",
-    "state": "Mississippi",
-    "address": "1081 Second St, Osyka, MS 39657",
-    "phone": "+1 601-542-3090",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJCYphsA2vJ4YRRGTodsy4pGI"
-  },
-  {
-    "name": "Pike Memorial Gardens",
-    "city": "McComb",
-    "state": "Mississippi",
-    "address": "6HFJ+4M, McComb, MS 39648",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJyYUZUQC5J4YRWGo3S26LRZQ"
-  },
-  {
-    "name": "McComb Monument Co",
-    "city": "McComb",
-    "state": "Mississippi",
-    "address": "430 S Broadway St, McComb, MS 39648",
-    "phone": "+1 601-684-3111",
-    "website": "http://www.mccombmonumentco.com/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJsWYhKou3J4YRnD3TKM9dUuQ"
-  },
-  {
-    "name": "Bates Vault & Services, LLC",
-    "city": "Tylertown",
-    "state": "Mississippi",
-    "address": "37 MS-48 Lot 1, Tylertown, MS 39667",
-    "phone": "+1 601-222-1743",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJNdjlA7iPJ4YRLRDFWGyyNEs"
-  },
-  {
-    "name": "Tru-Stone Monument INC.",
-    "city": "Tylertown",
-    "state": "Mississippi",
-    "address": "62 Hospital Dr, Tylertown, MS 39667",
-    "phone": "+1 601-876-4600",
-    "website": "https://www.tru-stonemonument.com/",
-    "rating": 4.2,
-    "reviews": 6,
-    "place_id": "ChIJjXcrei6QJ4YR636NeyYmq68"
-  },
-  {
     "name": "Hulett Winstead Funeral Chapel",
     "city": "Sumrall",
     "state": "Mississippi",
@@ -8501,17 +7324,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJPd9G9dcknYgReg38ptc09lA"
-  },
-  {
-    "name": "Pace Monument Services",
-    "city": "Foxworth",
-    "state": "Mississippi",
-    "address": "2887 Hwy 35 S, Foxworth, MS 39483",
-    "phone": "+1 601-395-8024",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 18,
-    "place_id": "ChIJdairoTtmnYgRCU0WcEEJvVw"
   },
   {
     "name": "Hartman-Jones Funeral Home, LLC",
@@ -8569,17 +7381,6 @@
     "place_id": "ChIJ_f_zz6FKKIYRnOATYIQoD5s"
   },
   {
-    "name": "Midway Cemetery",
-    "city": "Vaiden",
-    "state": "Mississippi",
-    "address": "Vaiden, MS 39176",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVeZ3vgYgRLsV-iDzZe5k"
-  },
-  {
     "name": "Frank J. Fisher Funeral Home",
     "city": "Vicksburg",
     "state": "Mississippi",
@@ -8602,17 +7403,6 @@
     "place_id": "ChIJQ-dEHNYfKYYRyEiKXZIOdtc"
   },
   {
-    "name": "Greenlawn Gardens Cemetery",
-    "city": "Vicksburg",
-    "state": "Mississippi",
-    "address": "191 US-80, Vicksburg, MS 39180",
-    "phone": "+1 601-636-6259",
-    "website": "http://greenlawngardens.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJE3ZzH6TiKIYRFUsgno4-49Y"
-  },
-  {
     "name": "Robert's Funeral Homes",
     "city": "Gulfport",
     "state": "Mississippi",
@@ -8624,116 +7414,6 @@
     "place_id": "ChIJsYRbn1IWnIgR2GlKX4DIeQk"
   },
   {
-    "name": "A Pet's Memory Pet Funeral Home and Crematory, Inc.",
-    "city": "Gulfport",
-    "state": "Mississippi",
-    "address": "1520 28th St, Gulfport, MS 39501",
-    "phone": "+1 228-863-7389",
-    "website": "http://www.apetsmemorycremation.com/",
-    "rating": 4.8,
-    "reviews": 97,
-    "place_id": "ChIJ6dtsjcwXnIgRBVqp1b86UJU"
-  },
-  {
-    "name": "In Memory Casket Wraps",
-    "city": "Gulfport",
-    "state": "Mississippi",
-    "address": "2111 28th St suite c 1, Gulfport, MS 39501",
-    "phone": "+1 228-731-1650",
-    "website": "https://heyzine.com/flip-book/b2b906ef94.html",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJmQqIRBEXnIgRCvrsfZNGaKs"
-  },
-  {
-    "name": "Ramsay Memorial United Methodist",
-    "city": "Gulfport",
-    "state": "Mississippi",
-    "address": "12472 Dedeaux Rd, Gulfport, MS 39503",
-    "phone": "+1 228-832-5849",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 20,
-    "place_id": "ChIJ6X3grDYUnIgR7EdbznmeB4Q"
-  },
-  {
-    "name": "Memorial Health System",
-    "city": "Gulfport",
-    "state": "Mississippi",
-    "address": "4500 13th St, Gulfport, MS 39501",
-    "phone": "+1 228-867-4000",
-    "website": "https://wearememorial.com/",
-    "rating": 3.1,
-    "reviews": 699,
-    "place_id": "ChIJP2Sx8RQ9nIgRlZErLlATjdk"
-  },
-  {
-    "name": "Floral Hills Memorial Gardens",
-    "city": "Gulfport",
-    "state": "Mississippi",
-    "address": "8910 Carl Legett Rd, Gulfport, MS 39503",
-    "phone": "+1 228-896-9496",
-    "website": "https://www.coastalcemeteries.com/",
-    "rating": 3.5,
-    "reviews": 6,
-    "place_id": "ChIJMwB8XbkWnIgR-LObcc8K8Zo"
-  },
-  {
-    "name": "Memorial Physician Clinics Diamondhead Family Medicine",
-    "city": "Diamondhead",
-    "state": "Mississippi",
-    "address": "45000 E Aloha Dr, Diamondhead, MS 39525",
-    "phone": "+1 228-822-6006",
-    "website": "https://wearememorial.com/locations/diamondhead-family-medicine-walk-in-clinic/",
-    "rating": 3.0,
-    "reviews": 29,
-    "place_id": "ChIJt_ts4-cynIgRBePebrXNmSo"
-  },
-  {
-    "name": "Memorial Woodland Village Rehabilitation and Nursing Center",
-    "city": "Diamondhead",
-    "state": "Mississippi",
-    "address": "5427 Gex Rd, Diamondhead, MS 39525",
-    "phone": "+1 228-255-4832",
-    "website": "https://wearememorial.com/locations/woodland-village-nursing-center/",
-    "rating": 2.4,
-    "reviews": 24,
-    "place_id": "ChIJoTsa4-cynIgRfigGGJEzpow"
-  },
-  {
-    "name": "Memorial Physician Clinics Diamondhead Multispecialty",
-    "city": "Diamondhead",
-    "state": "Mississippi",
-    "address": "45000 E Aloha Dr, Diamondhead, MS 39525",
-    "phone": "+1 228-822-6006",
-    "website": "https://wearememorial.com/locations/diamondhead-multispecialty/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJG-cw64YznIgRtYJR6wAi2gQ"
-  },
-  {
-    "name": "Memorial Diagnostic Center Diamondhead",
-    "city": "Diamondhead",
-    "state": "Mississippi",
-    "address": "45000 E Aloha Dr, Diamondhead, MS 39525",
-    "phone": "+1 228-867-4395",
-    "website": "https://wearememorial.com/locations/memorial-diagnostic-center-diamondhead/",
-    "rating": 3.3,
-    "reviews": 7,
-    "place_id": "ChIJxScBaU0znIgR26SMA6ZFuaI"
-  },
-  {
-    "name": "Florals For Memorials",
-    "city": "Noxapater",
-    "state": "Mississippi",
-    "address": "1968 Oak Grove Rd, Noxapater, MS 39346",
-    "phone": "+1 601-557-2499",
-    "website": "http://www.etsy.com/shop/floralsformemorials",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJIWLgsHHlg4gRGC5SRYqNGLc"
-  },
-  {
     "name": "Colonial Chapel Funeral Home Office",
     "city": "Louin",
     "state": "Mississippi",
@@ -8743,39 +7423,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ_e781KYXg4gRe6qPX6jfcVE"
-  },
-  {
-    "name": "Briggs Chapel Memorial Church",
-    "city": "Porterville",
-    "state": "Mississippi",
-    "address": "8053 MS-498, Porterville, MS 39352",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJkzj0CeBHhIgR8lXveErfmfY"
-  },
-  {
-    "name": "Central Mississippi Monuments, Louisville Office",
-    "city": "Louisville",
-    "state": "Mississippi",
-    "address": "15860 W Main St, Louisville, MS 39339",
-    "phone": "+1 662-773-8025",
-    "website": "https://www.davidsonmarbleandgranite.com/",
-    "rating": 4.2,
-    "reviews": 5,
-    "place_id": "ChIJ_4PhahdfgYgR-LPPdpYSc08"
-  },
-  {
-    "name": "Mooreville Monument Company",
-    "city": "Mooreville",
-    "state": "Mississippi",
-    "address": "100 Road 1427, Mooreville, MS 38857",
-    "phone": "+1 662-553-4330",
-    "website": "http://moorevillemonuments.com/",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJi0upBolFh4gRusuZi3CaM-0"
   },
   {
     "name": "Allied Funeral Associates Inc",
@@ -8800,28 +7447,6 @@
     "place_id": "ChIJ63h9ot27gIgRDEyxnAm5Pbg"
   },
   {
-    "name": "Heritage Memorial Funding",
-    "city": "Tupelo",
-    "state": "Mississippi",
-    "address": "2605 Old Belden Cir, Tupelo, MS 38801",
-    "phone": "+1 877-463-8630",
-    "website": "http://www.heritagememorialfunding.com/",
-    "rating": 4.8,
-    "reviews": 20,
-    "place_id": "ChIJGZJpzhZNh4gRq2ap5iRwqho"
-  },
-  {
-    "name": "Doric Vault",
-    "city": "Tupelo",
-    "state": "Mississippi",
-    "address": "107 Old Runway Rd, Tupelo, MS 38801",
-    "phone": "+1 662-205-4370",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJafkprZRMh4gRaO1aLFXAhmU"
-  },
-  {
     "name": "Senter Funeral Directors",
     "city": "Fulton",
     "state": "Mississippi",
@@ -8831,17 +7456,6 @@
     "rating": 5.0,
     "reviews": 8,
     "place_id": "ChIJo2Z9TFNph4gRT-iX01ioFfo"
-  },
-  {
-    "name": "Crescent Memorial",
-    "city": "Tupelo",
-    "state": "Mississippi",
-    "address": "4975 W Main St, Tupelo, MS 38801",
-    "phone": "+1 888-856-4516",
-    "website": "http://www.crescentmemorial.com/",
-    "rating": 4.6,
-    "reviews": 90,
-    "place_id": "ChIJcwJTr1OzgIgREgvXbKRM-Uc"
   },
   {
     "name": "Community Funeral Directors",
@@ -8910,17 +7524,6 @@
     "place_id": "ChIJ46aWv59Oh4gRYbRDfj9Safo"
   },
   {
-    "name": "Tupelo Wilbert Vault Co",
-    "city": "Verona",
-    "state": "Mississippi",
-    "address": "139 Godfrey Rd, Verona, MS 38879",
-    "phone": "+1 662-566-7712",
-    "website": "http://www.tupelowilbert.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJPcvHA_VJh4gRoRJPUROIBc0"
-  },
-  {
     "name": "Darden Funeral Home",
     "city": "Amory",
     "state": "Mississippi",
@@ -8987,28 +7590,6 @@
     "place_id": "ChIJddhAwSZ8hIgR8sdzxIQebMk"
   },
   {
-    "name": "Memorial Hospital Stone County",
-    "city": "Wiggins",
-    "state": "Mississippi",
-    "address": "1434 E Central Ave, Wiggins, MS 39577",
-    "phone": "+1 601-928-6600",
-    "website": "https://wearememorial.com/locations/memorial-hospital-stone-county/",
-    "rating": 2.5,
-    "reviews": 0,
-    "place_id": "ChIJmffIAktenIgRu4HvCWdNO7c"
-  },
-  {
-    "name": "John Willis Chapel",
-    "city": "Wiggins",
-    "state": "Mississippi",
-    "address": "Wiggins, MS 39577",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJaVnZo_VgnIgRwAl6mzw1YCg"
-  },
-  {
     "name": "Brennan And Brennon Funeral Home",
     "city": "Waveland",
     "state": "Mississippi",
@@ -9020,17 +7601,6 @@
     "place_id": "ChIJZ-M6wdPSnYgRsPTY-ufZpeI"
   },
   {
-    "name": "Summers Chapel",
-    "city": "Liberty",
-    "state": "Mississippi",
-    "address": "Liberty, MS 39645",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVax_DJ9LJoYRC3tYipwb_Gw"
-  },
-  {
     "name": "Agnew & Sons Funeral Home",
     "city": "Baldwyn",
     "state": "Mississippi",
@@ -9040,17 +7610,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJBZrRcAL4fYgRToNil94_0Fk"
-  },
-  {
-    "name": "Kimble Chapel",
-    "city": "Belden",
-    "state": "Mississippi",
-    "address": "3215 Walsh Rd, Belden, MS 38826",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJ54-PhLWygIgR3f6mZq7GsUE"
   },
   {
     "name": "Cutshall Funeral Home",
@@ -9108,28 +7667,6 @@
     "place_id": "ChIJ3wCgzNLAfYgRBIHMmJYlTts"
   },
   {
-    "name": "American Made Casket Company",
-    "city": "Guntown",
-    "state": "Mississippi",
-    "address": "238 Co Rd 2446, Guntown, MS 38849",
-    "phone": "+1 662-488-6883",
-    "website": "https://casketmaker.net/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJlxsJHAVXh4gR85OHohvp6YA"
-  },
-  {
-    "name": "Morris Chapel",
-    "city": "Sardis",
-    "state": "Mississippi",
-    "address": "Sardis, MS 38666",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJm0IWibUFgIgRKTD-SR9Qjfo"
-  },
-  {
     "name": "NBC Funeral Venue",
     "city": "Southaven",
     "state": "Mississippi",
@@ -9139,61 +7676,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJD2Cns1SJf4gRT0H-XGuLEk4"
-  },
-  {
-    "name": "H & L Monuments",
-    "city": "Corinth",
-    "state": "Mississippi",
-    "address": "2686 S Harper Rd, Corinth, MS 38834",
-    "phone": "+1 662-287-2088",
-    "website": "https://hlmonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJySf0_xHBfYgROkKp_bjbXy8"
-  },
-  {
-    "name": "Baptist Memorial Hospital-Booneville",
-    "city": "Booneville",
-    "state": "Mississippi",
-    "address": "100 Hospital Dr, Booneville, MS 38829",
-    "phone": "+1 662-720-5000",
-    "website": "https://www.baptistonline.org/locations/booneville",
-    "rating": 4.6,
-    "reviews": 601,
-    "place_id": "ChIJG5nEhfLxfYgRapyjHMga0lo"
-  },
-  {
-    "name": "Paris-Yates Chapel",
-    "city": "University",
-    "state": "Mississippi",
-    "address": "60 Chapel Ln, University, MS 38677",
-    "phone": "",
-    "website": "http://olemiss.edu/chapel",
-    "rating": 4.7,
-    "reviews": 15,
-    "place_id": "ChIJQYdPyI96gIgRBO2UBCcwNEc"
-  },
-  {
-    "name": "Minor Memorial United Methodist",
-    "city": "Walls",
-    "state": "Mississippi",
-    "address": "6120 Goodman Rd, Walls, MS 38680",
-    "phone": "+1 662-781-1333",
-    "website": "http://www.minormemorial.org/",
-    "rating": 4.6,
-    "reviews": 36,
-    "place_id": "ChIJ6XKAWTtk1YcR0VmOUuAFJH0"
-  },
-  {
-    "name": "Hinds Chapel U.M. Church Cemetery",
-    "city": "Nesbit",
-    "state": "Mississippi",
-    "address": "4866 Fogg Rd N, Nesbit, MS 38651",
-    "phone": "+1 662-781-0158",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJxY5GybVm1YcR1bWt5QbEnNw"
   },
   {
     "name": "N L Jones Funeral Directors",
@@ -9216,61 +7698,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJAQBw0zpKh4gRpndP4HTN4_4"
-  },
-  {
-    "name": "Armistead Cemetery",
-    "city": "Walls",
-    "state": "Mississippi",
-    "address": "7870 Nail Rd, Walls, MS 38680",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJP4IEMgBn1YcRPmf4jwxoYpk"
-  },
-  {
-    "name": "Halliburton Baptist Church Cemetery",
-    "city": "Nesbit",
-    "state": "Mississippi",
-    "address": "3031 N Robertson Rd, Nesbit, MS 38651",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJp9poQABh1YcRXfoCBDx7BPQ"
-  },
-  {
-    "name": "Sam Lapidus Memorial Library",
-    "city": "Crenshaw",
-    "state": "Mississippi",
-    "address": "108 E Missouri Ave, Crenshaw, MS 38621",
-    "phone": "+1 662-382-7479",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ61wRJSyzKoYRagpS_F0c_sc"
-  },
-  {
-    "name": "Adkins Chapel",
-    "city": "Blue Mountain",
-    "state": "Mississippi",
-    "address": "Blue Mountain, MS 38610",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJCTurnnYQfogR9Ov1fAeY7FE"
-  },
-  {
-    "name": "Memorial Hospice Inc",
-    "city": "Clarksdale",
-    "state": "Mississippi",
-    "address": "600 Ohio Ave, Clarksdale, MS 38614",
-    "phone": "+1 662-624-2872",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJFc_wefHeKoYRi3QMOuEjMDM"
   },
   {
     "name": "Smith Brothers Funeral Home",
@@ -9667,17 +8094,6 @@
     "rating": 5.0,
     "reviews": 7,
     "place_id": "ChIJt1lrSNsRfogRnxgo3il6hjo"
-  },
-  {
-    "name": "Marshall County Home Cemetery",
-    "city": "Holly Springs",
-    "state": "Mississippi",
-    "address": "W Woodward Ave, Holly Springs, MS 38635",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJebNU8lvJf4gRKgsJJD2isnQ"
   },
   {
     "name": "Twin Oaks Funeral Home",

@@ -99,17 +99,6 @@
     "place_id": "ChIJH3YB0C4zEYgReYOvrftM-DM"
   },
   {
-    "name": "McGann Hay University Chapel",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "2313 Edison Rd, South Bend, IN 46615",
-    "phone": "+1 574-232-1411",
-    "website": "http://www.mcgannhay.com/",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJzRmOwQnNFogRqDHA3vC1IWQ"
-  },
-  {
     "name": "Palmer Funeral Home - Guisinger Chapel",
     "city": "South Bend",
     "state": "Indiana",
@@ -462,17 +451,6 @@
     "place_id": "ChIJ623B7LzhcYgRsl1pmUvE9rc"
   },
   {
-    "name": "Johnson Chapel United Methodist Church Cemetery",
-    "city": "Elkhart",
-    "state": "Indiana",
-    "address": "0\"N 87°04'58., 34°27'02 Co Rd 9, Elkhart, IN 46514",
-    "phone": "",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJW3N18r8niIgRQWPXVHA7iPU"
-  },
-  {
     "name": "Frurip-May Funeral Home",
     "city": "LaGrange",
     "state": "Indiana",
@@ -682,39 +660,6 @@
     "place_id": "ChIJZ8sFQrArbogReei5TlzBu6c"
   },
   {
-    "name": "Titzer Family Funeral Homes and Best Friend Pet Bereavement Services",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "100 E Columbia St, Evansville, IN 47711",
-    "phone": "+1 812-424-9288",
-    "website": "http://www.titzerfuneralhomes.com/",
-    "rating": 4.3,
-    "reviews": 21,
-    "place_id": "ChIJIce0eBLVcYgRRdyeqBrmotw"
-  },
-  {
-    "name": "Alexander Memorial Park",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "2200 Mesker Park Dr, Evansville, IN 47720",
-    "phone": "+1 812-422-1674",
-    "website": "https://www.dignitymemorial.com/funeral-homes/indiana/evansville/alexander-memorial-park/0629%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.8,
-    "reviews": 51,
-    "place_id": "ChIJffcWgn7UcYgR-Xeamjm0Igc"
-  },
-  {
-    "name": "Heritage Chapel",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "Evansville, IN 47720",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJDzGsln7UcYgRpeOXpu67CmM"
-  },
-  {
     "name": "Evansville Crematory",
     "city": "Evansville",
     "state": "Indiana",
@@ -746,17 +691,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJZ0gSlswlbogRKXOWyrhSvL8"
-  },
-  {
-    "name": "Ziemer Pet Memorial Services",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "6300 North First Avenue Evansville Center Township, Evansville, IN 47710",
-    "phone": "+1 812-431-7035",
-    "website": "http://www.ziemerpetmemorial.com/about-us/about-us",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__8vC9bVcYgRLM9YOCfhkUU"
   },
   {
     "name": "Erlewein Mortuary & Crematory",
@@ -1362,17 +1296,6 @@
     "rating": 4.3,
     "reviews": 3,
     "place_id": "ChIJ4YAKKo0cbIgRM8yVaw0ENAA"
-  },
-  {
-    "name": "Bradley's Colonial Chapel",
-    "city": "Boonville",
-    "state": "Indiana",
-    "address": "1005 E Main St, Boonville, IN 47601",
-    "phone": "+1 812-897-1459",
-    "website": "http://www.bradleyscc.com/",
-    "rating": 4.6,
-    "reviews": 12,
-    "place_id": "ChIJgeB5LIg2bogROuVIq0t-b_g"
   },
   {
     "name": "Pemberton-Bradley Funeral Home",
@@ -2739,28 +2662,6 @@
     "place_id": "ChIJn09Ab8aUD4gR4CHMwFAQ-TM"
   },
   {
-    "name": "Hartley Monuments",
-    "city": "Arcadia",
-    "state": "Indiana",
-    "address": "6340 E 266th St, Arcadia, IN 46030",
-    "phone": "+1 317-697-5958",
-    "website": "https://www.hartleymonuments.com/about-us",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVUZbYy8FIgRxm_BHeSucCk"
-  },
-  {
-    "name": "Pet Angel Memorial Center",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "4202 S Meridian St, Indianapolis, IN 46217",
-    "phone": "+1 888-843-6545",
-    "website": "http://www.petangelmemorialcenter.com/",
-    "rating": 4.5,
-    "reviews": 74,
-    "place_id": "ChIJu2D_I8lba4gRLdBDEpmxf5s"
-  },
-  {
     "name": "College Park Chapel of Armes-Hunt Funeral Home & Cremation Services",
     "city": "Marion",
     "state": "Indiana",
@@ -2781,28 +2682,6 @@
     "rating": 4.4,
     "reviews": 280,
     "place_id": "ChIJ9bpa90xRa4gRYLO5kONN7G8"
-  },
-  {
-    "name": "Batesville Casket Co",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "5770 Decatur Blvd, Indianapolis, IN 46241",
-    "phone": "",
-    "website": "https://www.batesville.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJnf5pPSqnbIgR-uiQH47Kaa0"
-  },
-  {
-    "name": "Greenwood Monuments",
-    "city": "Greenwood",
-    "state": "Indiana",
-    "address": "240 US 31 S, Greenwood, IN 46142",
-    "phone": "+1 317-529-6812",
-    "website": "http://www.greenwood-monument.com/",
-    "rating": 4.7,
-    "reviews": 47,
-    "place_id": "ChIJ97pzehZda4gRbP4tb7i3h0I"
   },
   {
     "name": "Norman Funeral Home",
@@ -3210,17 +3089,6 @@
     "rating": 4.6,
     "reviews": 11,
     "place_id": "ChIJZQI2CHJRa4gRGgGJHLQGTJ0"
-  },
-  {
-    "name": "V&L Retail Casket Store",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "5601 E 38th St, Indianapolis, IN 46218",
-    "phone": "+1 317-809-1439",
-    "website": "http://www.vlretailcasketstore.com/",
-    "rating": 5.0,
-    "reviews": 10,
-    "place_id": "ChIJ5UIyJnNOa4gRbYfHQ4CcpIs"
   },
   {
     "name": "Myers Funeral Home",
@@ -3817,17 +3685,6 @@
     "place_id": "ChIJ0YU50cqoFogRFlcnRGDaUIc"
   },
   {
-    "name": "Caldwell Monument Company -Tipton Branch",
-    "city": "Tipton",
-    "state": "Indiana",
-    "address": "865 W Jefferson St, Tipton, IN 46072",
-    "phone": "+1 765-675-2122",
-    "website": "http://www.caldwellmonument.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJk0yXs6qXFIgRv37PaV_eE3o"
-  },
-  {
     "name": "Forest Lawn Memory Gardens & Funeral Home",
     "city": "Greenwood",
     "state": "Indiana",
@@ -3958,17 +3815,6 @@
     "rating": 5.0,
     "reviews": 64,
     "place_id": "ChIJvQCWWwAJFogR8L8oZbDX_i0"
-  },
-  {
-    "name": "McGann Hay University Chapel",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "2313 Edison Rd, South Bend, IN 46615",
-    "phone": "+1 574-232-1411",
-    "website": "http://www.mcgannhay.com/",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJzRmOwQnNFogRqDHA3vC1IWQ"
   },
   {
     "name": "White-Love Funeral Home",
@@ -4191,17 +4037,6 @@
     "place_id": "ChIJCzOhW8awFogRnnVuEsprs4M"
   },
   {
-    "name": "Bender Chapel/Grandstaff",
-    "city": "North Manchester",
-    "state": "Indiana",
-    "address": "207 W Main St, North Manchester, IN 46962",
-    "phone": "+1 260-982-4393",
-    "website": "https://www.grandstaff-hentgen.com/obits",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJPaH_FXw6FIgR1m2GUFFWfCs"
-  },
-  {
     "name": "Hartzler Funeral Home",
     "city": "Akron",
     "state": "Indiana",
@@ -4266,17 +4101,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ6S-J4y4GFIgRJ8K-YRxfOnw"
-  },
-  {
-    "name": "Heritage Monument Company",
-    "city": "Warsaw",
-    "state": "Indiana",
-    "address": "1421 E Center St, Warsaw, IN 46580",
-    "phone": "+1 574-267-7131",
-    "website": "https://www.heritage-fcs.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJfcq5OXKeFogRJo_9ljiGpo4"
   },
   {
     "name": "Mc Donald Funeral Home Inc",
@@ -4409,17 +4233,6 @@
     "rating": 4.7,
     "reviews": 14,
     "place_id": "ChIJvWEnWWzsFogR-uuQvtuAqBk"
-  },
-  {
-    "name": "Faithful Friends Pet Cremation",
-    "city": "Elkhart",
-    "state": "Indiana",
-    "address": "1606 Navajo St, Elkhart, IN 46516",
-    "phone": "+1 574-389-9900",
-    "website": "http://www.faithfulpetfriends.com/",
-    "rating": 4.7,
-    "reviews": 39,
-    "place_id": "ChIJC_lMiEHDFogREogLUxdPkuI"
   },
   {
     "name": "Eastlund Funeral Home",
@@ -4662,17 +4475,6 @@
     "rating": 4.8,
     "reviews": 6,
     "place_id": "ChIJj6iefICUE4gRZlZqopxPUtA"
-  },
-  {
-    "name": "Cemetery",
-    "city": "Grovertown",
-    "state": "Indiana",
-    "address": "R, IN-23, Grovertown, IN 46531",
-    "phone": "",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 1,
-    "place_id": "ChIJmXK9-PBdEYgRC7U-jJxBUkQ"
   },
   {
     "name": "Moeller Funeral Home & Crematory",
@@ -4939,17 +4741,6 @@
     "place_id": "ChIJSQKTgAwtEYgRjzXIu23Uvf0"
   },
   {
-    "name": "Southlawn Cemetery and Pet Services",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "61430 IN-931, South Bend, IN 46614",
-    "phone": "+1 574-291-3782",
-    "website": "https://www.palmerfuneralhomes.com/southlawn-cemetery",
-    "rating": 4.5,
-    "reviews": 17,
-    "place_id": "ChIJK9GSlEvLFogRRON15kiwCJs"
-  },
-  {
     "name": "Jackson Funeral Service of DeMotte",
     "city": "De Motte",
     "state": "Indiana",
@@ -5005,39 +4796,6 @@
     "place_id": "ChIJJUb5nlaXEYgRIxQ-yncloHs"
   },
   {
-    "name": "Kovenz Memorial Shop",
-    "city": "La Porte",
-    "state": "Indiana",
-    "address": "1352 Pne Lk Ave, La Porte, IN 46350",
-    "phone": "+1 219-362-2457",
-    "website": "http://kovenzmemorial.com/",
-    "rating": 4.6,
-    "reviews": 18,
-    "place_id": "ChIJ8X2twgAOEYgRomnx1vSsXMI"
-  },
-  {
-    "name": "Ever Rest Memorial Park",
-    "city": "Logansport",
-    "state": "Indiana",
-    "address": "8315 Logansport Rd, Logansport, IN 46947",
-    "phone": "+1 574-753-2412",
-    "website": "https://everrestmemorialpark.com/",
-    "rating": 2.6,
-    "reviews": 5,
-    "place_id": "ChIJAZDuL6J3FIgRmyWiearUt6g"
-  },
-  {
-    "name": "Palmers Pet Cemetery & Crmtry",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "61430 US-31, South Bend, IN 46614",
-    "phone": "+1 574-291-3782",
-    "website": "http://www.palmerfuneralhomes.com/",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJDXgk00rLFogRYrgnVn2rZS8"
-  },
-  {
     "name": "Angelcrest Crematory",
     "city": "Valparaiso",
     "state": "Indiana",
@@ -5080,17 +4838,6 @@
     "rating": 4.4,
     "reviews": 22,
     "place_id": "ChIJXVHk60g_EogRWCsjzNcXmew"
-  },
-  {
-    "name": "St. Joseph's Polish Roman Catholic Cemetery",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "24980 IN-2, South Bend, IN 46619",
-    "phone": "+1 574-288-4685",
-    "website": "https://www.sjfh.net/saint-joseph-cemetery",
-    "rating": 4.1,
-    "reviews": 8,
-    "place_id": "ChIJUdzbXZoxEYgRsJXxA0K52k4"
   },
   {
     "name": "Downing & Glancy Funeral Home",
@@ -5179,17 +4926,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJFSG04LkhEogRm7pe4yydiWc"
-  },
-  {
-    "name": "McElrath Cemetery",
-    "city": "Plymouth",
-    "state": "Indiana",
-    "address": "13865 Queen Rd, Plymouth, IN 46563",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____PuJWEYgRx3DgL_cQpYQ"
   },
   {
     "name": "Fitzpatrick Funeral Home",
@@ -5324,17 +5060,6 @@
     "place_id": "ChIJm90lFFRsaYgRyYP_NLmBbHQ"
   },
   {
-    "name": "Oswego Cemetery",
-    "city": "Leesburg",
-    "state": "Indiana",
-    "address": "6070 N 2nd St, Leesburg, IN 46538",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqJSCbFogRow43jgbbIT0"
-  },
-  {
     "name": "Zimmerman Bros Funeral Homes",
     "city": "Rochester",
     "state": "Indiana",
@@ -5399,17 +5124,6 @@
     "rating": 4.0,
     "reviews": 19,
     "place_id": "ChIJPXRh37YUFogRbe5jyzQExno"
-  },
-  {
-    "name": "Sweet Retreat 3 Mins to Notre Dame Eddy St Commons and Memorial Hospital - Vacation Home",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "South Bend, IN 46617",
-    "phone": "",
-    "website": "https://br.bluepillow.com/search/695e9482ac408a6eb70b457f%3Fdest%3Dbkng%26cat%3DHouse%26lat%3D41.68922%26lng%3D-86.24687%26language%3Dpt",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJy-Rr-0_NFogRq17fdLQv3ts"
   },
   {
     "name": "Hartzler Clapper Funeral Home",
@@ -5874,17 +5588,6 @@
     "place_id": "ChIJq6pOAolVFIgR5Vj_DKDI6JA"
   },
   {
-    "name": "Park Lawn Cemetery",
-    "city": "Amboy",
-    "state": "Indiana",
-    "address": "Unnamed Road, Amboy, IN 46911",
-    "phone": "+1 765-395-7271",
-    "website": "https://www.eddyfuneralhomes.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJRYSauR5hFIgRX8yIGAClPUU"
-  },
-  {
     "name": "Swarens Funeral Home Inc",
     "city": "Ramsey",
     "state": "Indiana",
@@ -5894,17 +5597,6 @@
     "rating": 4.4,
     "reviews": 18,
     "place_id": "ChIJqf7PPjlJaYgRJH3CFJh4XBE"
-  },
-  {
-    "name": "Wearly Monuments",
-    "city": "Marion",
-    "state": "Indiana",
-    "address": "1606 W 26th St, Marion, IN 46953",
-    "phone": "+1 765-664-9317",
-    "website": "http://gmpcares.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJddMbYHf_FIgRj4RfW9Tub-E"
   },
   {
     "name": "Riggle-Waltermann Mortuary Inc",
@@ -6103,17 +5795,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJb907fYtHbYgRWg9l1JLemzg"
-  },
-  {
-    "name": "Bargersville Community Chapel",
-    "city": "Bargersville",
-    "state": "Indiana",
-    "address": "158 N Main St, Bargersville, IN 46106",
-    "phone": "+1 317-422-5231",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJJSHL57Zma4gRWL6MPrFtEgM"
   },
   {
     "name": "Spurgeon Funeral Home Inc",
@@ -6457,17 +6138,6 @@
     "place_id": "ChIJ38US8XqnbYgRaZu4bjKlprs"
   },
   {
-    "name": "Indiana Green Burial",
-    "city": "Bloomington",
-    "state": "Indiana",
-    "address": "5169 North Old, State Road 37, Bloomington, IN 47408",
-    "phone": "+1 812-961-1960",
-    "website": "https://www.indianagreenburials.com/",
-    "rating": 5.0,
-    "reviews": 12,
-    "place_id": "ChIJ4zuluXVhbIgRZ5mxralg2Pw"
-  },
-  {
     "name": "Neal & Summers Funeral and Cremation Center",
     "city": "Martinsville",
     "state": "Indiana",
@@ -6534,17 +6204,6 @@
     "place_id": "ChIJg11Usi8xa4gRpR2vP8ppTLQ"
   },
   {
-    "name": "Franklin Township Chapel",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "5950 W Thompson Rd, Indianapolis, IN 46237",
-    "phone": "+1 317-783-3653",
-    "website": "http://www.wilsonstpierre.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJaZuvRe5Ea4gRtqSP7252ris"
-  },
-  {
     "name": "Servies Funeral & Cremation Services - Ladoga",
     "city": "Ladoga",
     "state": "Indiana",
@@ -6609,17 +6268,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJhzG3Pan2bIgRjpqvtz8iXhU"
-  },
-  {
-    "name": "Hunt And Sons Memorials, L.L.C.",
-    "city": "Danville",
-    "state": "Indiana",
-    "address": "2655 E Main St, Danville, IN 46122",
-    "phone": "+1 317-745-0940",
-    "website": "https://www.huntandsonsmemorials.com/",
-    "rating": 5.0,
-    "reviews": 22,
-    "place_id": "ChIJ30Q6CXW6bIgR5ttWPt2hV1Y"
   },
   {
     "name": "Murphy-Parks Funeral Services",
@@ -6710,39 +6358,6 @@
     "place_id": "ChIJ8Y8szxC0aogRxJ5DTQkhBLE"
   },
   {
-    "name": "Waskom Capitol Hill Chapel",
-    "city": "Cambridge City",
-    "state": "Indiana",
-    "address": "1010 E Main St, Cambridge City, IN 47327",
-    "phone": "+1 765-478-4221",
-    "website": "http://www.waskoms.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJu8j73s6zaogR08gDWbxoSZI"
-  },
-  {
-    "name": "Wimmer Burial Vaults",
-    "city": "New Castle",
-    "state": "Indiana",
-    "address": "201 W County Rd 100 S, New Castle, IN 47362",
-    "phone": "+1 765-529-5702",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJW74fUp8zFYgR8MqAm1IOSIw"
-  },
-  {
-    "name": "Miller-Wearly Monuments",
-    "city": "New Castle",
-    "state": "Indiana",
-    "address": "2016 S Memorial Dr Suite A, New Castle, IN 47362",
-    "phone": "+1 765-529-0703",
-    "website": "https://www.wearlymonuments.com/",
-    "rating": 3.7,
-    "reviews": 7,
-    "place_id": "ChIJtc2JvRczFYgRzUkMt8rInOM"
-  },
-  {
     "name": "Wilson St Pierre Funeral Service",
     "city": "Greenwood",
     "state": "Indiana",
@@ -6752,17 +6367,6 @@
     "rating": 4.8,
     "reviews": 56,
     "place_id": "ChIJ1R8bCRZda4gRttE_rFeZjYk"
-  },
-  {
-    "name": "Indiana Pet Cremation Services",
-    "city": "Greenwood",
-    "state": "Indiana",
-    "address": "481 West Main Street, Greenwood, IN 46142",
-    "phone": "+1 317-632-0344",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJW4iwKoBQa4gRaU1-QD49VUQ"
   },
   {
     "name": "Stuart Mortuary",
@@ -6798,17 +6402,6 @@
     "place_id": "ChIJBcEq8S1Ta4gRwe1KnXVRmqc"
   },
   {
-    "name": "Homeward Bound Pet Memorial Care",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "3562 W 10th St, Indianapolis, IN 46222",
-    "phone": "+1 317-637-5339",
-    "website": "http://www.homewardboundpet.net/",
-    "rating": 4.7,
-    "reviews": 87,
-    "place_id": "ChIJJ80TUaFXa4gRCkILqJKoWZs"
-  },
-  {
     "name": "Grundy Memorial Chapel Inc.",
     "city": "Indianapolis",
     "state": "Indiana",
@@ -6842,39 +6435,6 @@
     "place_id": "ChIJkwRSKgBNa4gR_e1VisCATG0"
   },
   {
-    "name": "Oaklawn Memorial Gardens",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "9700 Allisonville Rd, Indianapolis, IN 46250",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq9LniEizFIgRBKd1y13khKo"
-  },
-  {
-    "name": "Family Forever Pet Cremation",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "2110 Bloyd Ave, Indianapolis, IN 46218",
-    "phone": "+1 317-775-7689",
-    "website": "http://www.familyforeverpets.com/",
-    "rating": 4.9,
-    "reviews": 140,
-    "place_id": "ChIJa64gCfpRa4gRmvHfe-bjTvI"
-  },
-  {
-    "name": "Pinna Monuments",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "2742 Madison Ave, Indianapolis, IN 46225",
-    "phone": "+1 317-786-9060",
-    "website": "http://www.pinnamonuments.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJ5V1HWShNa4gRJZlv3kPz_5M"
-  },
-  {
     "name": "Shirley Brothers Mortuaries & Crematory-Drexel Chapel",
     "city": "Indianapolis",
     "state": "Indiana",
@@ -6895,28 +6455,6 @@
     "rating": 3.5,
     "reviews": 2,
     "place_id": "ChIJdflJsvdPa4gRlF1QupNdUCY"
-  },
-  {
-    "name": "Rose Pet Memorial Center",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "9595 Valparaiso Ct, Indianapolis, IN 46268",
-    "phone": "+1 317-872-4500",
-    "website": "http://rosepetmemorialcenter.com/",
-    "rating": 4.8,
-    "reviews": 130,
-    "place_id": "ChIJlXszG86qFIgRXYSrfpBPzZA"
-  },
-  {
-    "name": "Our Lady of Peace Cemetery",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "9001 Haverstick Rd, Indianapolis, IN 46240",
-    "phone": "+1 317-574-8898",
-    "website": "http://catholiccemeteries.cc/",
-    "rating": 4.8,
-    "reviews": 6,
-    "place_id": "ChIJ8XcVaTWtFIgRR__leRit8NU"
   },
   {
     "name": "Companion Meadow at Crown Hill Funeral Home and Cemetery",
@@ -6961,17 +6499,6 @@
     "rating": 4.9,
     "reviews": 49,
     "place_id": "ChIJT7-wfy6jEYgRXk-VuQ2sMy4"
-  },
-  {
-    "name": "Chesterton Chapel",
-    "city": "Chesterton",
-    "state": "Indiana",
-    "address": "517 Broadway Ave, Chesterton, IN 46304",
-    "phone": "+1 219-926-1330",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJT7-wfy6jEYgRhALr2wrPEkI"
   },
   {
     "name": "Lincoln Ridge Funeral Home",
@@ -7205,17 +6732,6 @@
     "place_id": "ChIJF8tiOBTnEYgR7G4xyIWACPc"
   },
   {
-    "name": "Elmwood Cemetery Memorials",
-    "city": "Hammond",
-    "state": "Indiana",
-    "address": "1413 169th St, Hammond, IN 46324",
-    "phone": "+1 219-844-7009",
-    "website": "http://www.elmwoodcaskets.com/",
-    "rating": 4.9,
-    "reviews": 30,
-    "place_id": "ChIJxTmkIjTeEYgRageWyKPOoVY"
-  },
-  {
     "name": "Amber Care Cremation Society",
     "city": "Hammond",
     "state": "Indiana",
@@ -7280,61 +6796,6 @@
     "rating": 4.4,
     "reviews": 72,
     "place_id": "ChIJtS8aOrTCEYgRyL0ZuTCZskI"
-  },
-  {
-    "name": "Bass Lake Lutheran Community Cemetery",
-    "city": "Knox",
-    "state": "Indiana",
-    "address": "3250 S 700 E, Knox, IN 46534",
-    "phone": "",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 2,
-    "place_id": "ChIJTR1sttlfEYgRPtfwhXDAgsQ"
-  },
-  {
-    "name": "Graceland Cemetery",
-    "city": "Valparaiso",
-    "state": "Indiana",
-    "address": "1505 Morthland Dr, Valparaiso, IN 46383",
-    "phone": "+1 219-462-3511",
-    "website": "https://gracelandcemeteryinc.com/",
-    "rating": 3.9,
-    "reviews": 22,
-    "place_id": "ChIJE-t-YkGaEYgRKBaOGg6qBOQ"
-  },
-  {
-    "name": "Angelcrest Cemetery",
-    "city": "Valparaiso",
-    "state": "Indiana",
-    "address": "180 E 600 N, Valparaiso, IN 46383",
-    "phone": "+1 219-531-8690",
-    "website": "http://www.angelcrestinc.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ58C5SKyZEYgRL87wUna2a_Q"
-  },
-  {
-    "name": "Kovenz Memorial",
-    "city": "Valparaiso",
-    "state": "Indiana",
-    "address": "2404 Roosevelt Rd, Valparaiso, IN 46383",
-    "phone": "+1 219-531-2717",
-    "website": "https://kovenzmemorial.com/",
-    "rating": 4.2,
-    "reviews": 6,
-    "place_id": "ChIJu8MHwvOZEYgRUWWnaW3RDl8"
-  },
-  {
-    "name": "Round Lake Cemetery",
-    "city": "Knox",
-    "state": "Indiana",
-    "address": "Knox, IN 46534",
-    "phone": "",
-    "website": "",
-    "rating": 2.3,
-    "reviews": 3,
-    "place_id": "ChIJVVw25QRhEYgR5dya-ocv-_s"
   },
   {
     "name": "Sheets Funeral Home & Cremation Services",
@@ -7469,17 +6930,6 @@
     "place_id": "ChIJkb57TvPoEYgRdYbI2Pan9Ms"
   },
   {
-    "name": "Calumet Park Cemetery Inc",
-    "city": "Merrillville",
-    "state": "Indiana",
-    "address": "2305 W 73rd Ave, Merrillville, IN 46410",
-    "phone": "+1 219-769-8803",
-    "website": "http://www.mycalumetpark.com/",
-    "rating": 4.5,
-    "reviews": 62,
-    "place_id": "ChIJV7_ONE3vEYgRkY7vyMN58rA"
-  },
-  {
     "name": "Abbott Funeral Home",
     "city": "Delphi",
     "state": "Indiana",
@@ -7489,28 +6939,6 @@
     "rating": 1.0,
     "reviews": 1,
     "place_id": "ChIJQ6Ba5VenE4gRpfXJKuo7xgc"
-  },
-  {
-    "name": "Maplewood Memorial Cemetery & Monuments",
-    "city": "Crown Point",
-    "state": "Indiana",
-    "address": "555 S Indiana Ave, Crown Point, IN 46307",
-    "phone": "+1 219-663-3688",
-    "website": "https://maplewoodmemorialcemetery.com/",
-    "rating": 4.7,
-    "reviews": 9,
-    "place_id": "ChIJue26ICHwEYgRj6JKn3CWvUo"
-  },
-  {
-    "name": "Weaver Memorials",
-    "city": "La Porte",
-    "state": "Indiana",
-    "address": "8679 W Joliet Rd, La Porte, IN 46350",
-    "phone": "+1 219-785-2796",
-    "website": "http://weavermemorialslaporte.com/Contact.aspx",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJW52M3CJ1EYgRys5UZ9fQPEE"
   },
   {
     "name": "Lakeshore Funeral Services Inc",
@@ -7535,39 +6963,6 @@
     "place_id": "ChIJzWY9FgRYa4gRzdSX4rEQLcs"
   },
   {
-    "name": "Floral Park Cemetery - Washington Park Cemetery Association",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "425 N Holt Rd, Indianapolis, IN 46222",
-    "phone": "+1 317-241-9311",
-    "website": "https://www.washingtonparkcemetery.org/cemetery-locations/floral-park-cemetery",
-    "rating": 4.0,
-    "reviews": 11,
-    "place_id": "ChIJ4xAGkZ9Xa4gR0SqR14SB-qk"
-  },
-  {
-    "name": "West Ridge Park Cemetery - Washington Park Cemetery Association",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "9295 W 21st St, Indianapolis, IN 46234",
-    "phone": "+1 317-271-3123",
-    "website": "https://www.washingtonparkcemetery.org/west-ridge",
-    "rating": 3.3,
-    "reviews": 21,
-    "place_id": "ChIJmdSintuobIgRZmTvKa2iNbM"
-  },
-  {
-    "name": "Aurora Casket Co Inc",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "2040 S Lynhurst Dr # M, Indianapolis, IN 46241",
-    "phone": "+1 317-247-4998",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJPwIQjQxYa4gRk_QgSkaEBNE"
-  },
-  {
     "name": "Rawls Mortuary",
     "city": "Indianapolis",
     "state": "Indiana",
@@ -7590,28 +6985,6 @@
     "place_id": "ChIJd_60QOVda4gRaXTyrAhbZlM"
   },
   {
-    "name": "Washington Park North Cemetery - Washington Park Cemetery Association",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "2702 Kessler Blvd W Dr, Indianapolis, IN 46228",
-    "phone": "+1 317-259-1253",
-    "website": "https://www.washingtonparkcemetery.org/washington-park-north",
-    "rating": 3.9,
-    "reviews": 21,
-    "place_id": "ChIJ83lYwTZUa4gR5S3La5lPl8s"
-  },
-  {
-    "name": "Oaklawn Memorial Gardens - Washington Park Cemetery",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "9700 Allisonville Rd, Indianapolis, IN 46250",
-    "phone": "+1 317-849-3616",
-    "website": "https://www.washingtonparkcemetery.org/oaklawn-memorial-gardens",
-    "rating": 3.3,
-    "reviews": 21,
-    "place_id": "ChIJ6-cVOMOyFIgRtNVZO_V86ZU"
-  },
-  {
     "name": "Archibald Memorial Home",
     "city": "Indianapolis",
     "state": "Indiana",
@@ -7623,17 +6996,6 @@
     "place_id": "ChIJDdCSNO9Va4gRRMlEKjrAGP0"
   },
   {
-    "name": "Washington Park East Cemetery - Washington Park Cemetery Association",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "10612 E Washington St, Indianapolis, IN 46229",
-    "phone": "+1 317-898-6611",
-    "website": "https://www.washingtonparkcemetery.org/cemetery-locations/washington-park-east",
-    "rating": 3.1,
-    "reviews": 46,
-    "place_id": "ChIJIyM31vdIa4gR0WWWtTyk8hE"
-  },
-  {
     "name": "Lincoln Heritage Funeral Advantage, Indianapolis IN",
     "city": "Indianapolis",
     "state": "Indiana",
@@ -7643,39 +7005,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJNwRzR5hJa4gRuZNA-_nWv0g"
-  },
-  {
-    "name": "Wilbert Burial Vault Co",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "2165 N Sherman Dr, Indianapolis, IN 46218",
-    "phone": "+1 317-547-1387",
-    "website": "https://www.indywilbert.com/",
-    "rating": 4.0,
-    "reviews": 6,
-    "place_id": "ChIJDWVEhNFRa4gRXapQ4TXOhHs"
-  },
-  {
-    "name": "Wayne Burial Vault Co",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "602 S Emerson Ave, Indianapolis, IN 46203",
-    "phone": "+1 317-357-4656",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 16,
-    "place_id": "ChIJ11FmfPpPa4gRrEzsLVEj8LE"
-  },
-  {
-    "name": "Thomas Monuments",
-    "city": "Indianapolis",
-    "state": "Indiana",
-    "address": "7009 W Washington St, Indianapolis, IN 46241",
-    "phone": "+1 317-244-6525",
-    "website": "https://thomasmonument.com/our-showrooms/thomas-monuments-indianapolis/",
-    "rating": 4.9,
-    "reviews": 119,
-    "place_id": "ChIJG-CpecanbIgRI3ZZWjCcjpE"
   },
   {
     "name": "Funeral & Cemetery Board",
@@ -7786,17 +7115,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJwblzpb89FYgRL6dVIwi_OuE"
-  },
-  {
-    "name": "Adams Chapel",
-    "city": "Muncie",
-    "state": "Indiana",
-    "address": "801 W Adams St, Muncie, IN 47305",
-    "phone": "+1 765-282-5941",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJGaxlNac9FYgRoplGon1GP8c"
   },
   {
     "name": "Meacham Funeral Service",
@@ -8096,17 +7414,6 @@
     "place_id": "ChIJqyTX17kOFYgR-2WOZPD5hYk"
   },
   {
-    "name": "D W Jones Chapel",
-    "city": "Dunkirk",
-    "state": "Indiana",
-    "address": "221 S Main St, Dunkirk, IN 47336",
-    "phone": "+1 765-768-6012",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ7fJWSXVyFYgRy7rePHfJD7s"
-  },
-  {
     "name": "D.O. McComb & Sons Funeral Homes - Foster Park",
     "city": "Fort Wayne",
     "state": "Indiana",
@@ -8116,17 +7423,6 @@
     "rating": 4.6,
     "reviews": 8,
     "place_id": "ChIJ__8_bHrlFYgRcjrwElKzguM"
-  },
-  {
-    "name": "D W Jones Chapel",
-    "city": "Redkey",
-    "state": "Indiana",
-    "address": "107 S Meridian St, Redkey, IN 47373",
-    "phone": "+1 765-369-2016",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJPzQ7kkpuFYgRdk5bfDxtKuo"
   },
   {
     "name": "Covington Memorial Gardens & Funeral Home",
@@ -8162,72 +7458,6 @@
     "place_id": "ChIJQZJQMM7caogRlJ_2-46vQVc"
   },
   {
-    "name": "Matthews Casket Division",
-    "city": "Richmond",
-    "state": "Indiana",
-    "address": "620 S J St, Richmond, IN 47374",
-    "phone": "+1 765-966-1576",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 0,
-    "place_id": "ChIJOeiNwwgBQIgRiziqnQKL8_U"
-  },
-  {
-    "name": "R & M Casket",
-    "city": "Lynn",
-    "state": "Indiana",
-    "address": "206 N Main St, Lynn, IN 47355",
-    "phone": "+1 765-874-1900",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJy-9zWKfiP4gRru5CO7eiDtM"
-  },
-  {
-    "name": "All Creatures Loved Pet Crematory",
-    "city": "Dublin",
-    "state": "Indiana",
-    "address": "1993 Cumberland St, Dublin, IN 47335",
-    "phone": "+1 765-478-5161",
-    "website": "http://www.marshallanderleweinfuneralhome.com/",
-    "rating": 4.3,
-    "reviews": 6,
-    "place_id": "ChIJoeuwwBC0aogRuc0PMpHHgxg"
-  },
-  {
-    "name": "Paragon Casket Inc",
-    "city": "Richmond",
-    "state": "Indiana",
-    "address": "1751 S 8th St, Richmond, IN 47374",
-    "phone": "+1 888-855-3601",
-    "website": "http://www.paragoncasketinc.com/",
-    "rating": 3.2,
-    "reviews": 9,
-    "place_id": "ChIJC-wlI1KpaogRsye1-1hJ5IQ"
-  },
-  {
-    "name": "West River Cemetery",
-    "city": "Economy",
-    "state": "Indiana",
-    "address": "10636 Lacy Rd, Economy, IN 47339",
-    "phone": "+1 765-489-5512",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJpfiqwl9OFYgR9HK56AxqAMA"
-  },
-  {
-    "name": "CJ Boots Casket Company",
-    "city": "Richmond",
-    "state": "Indiana",
-    "address": "1620 Rich Rd, Richmond, IN 47374",
-    "phone": "+1 765-966-7676",
-    "website": "http://www.vandorfuneralproducts.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJIX5Xwu_ZFIgRaGnNSU-hbkQ"
-  },
-  {
     "name": "Porter-Oliger-Pearson Funeral Home",
     "city": "Greensburg",
     "state": "Indiana",
@@ -8261,17 +7491,6 @@
     "place_id": "ChIJK2Kw019FFYgRlAlcVw9v_3c"
   },
   {
-    "name": "Dwyer Family Memorials",
-    "city": "Richmond",
-    "state": "Indiana",
-    "address": "1014 W Nat'l Rd, Richmond, IN 47374",
-    "phone": "+1 765-962-3605",
-    "website": "http://www.dwyerfamilymemorials.net/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJ_QnSVbQBQIgRAWKlPbZE4k4"
-  },
-  {
     "name": "Bass & Gasper Funeral Home, Inc.",
     "city": "Westport",
     "state": "Indiana",
@@ -8303,17 +7522,6 @@
     "rating": 4.9,
     "reviews": 32,
     "place_id": "ChIJyXggzFW-a4gRGu_PyoXkbFI"
-  },
-  {
-    "name": "Earlham Cemetery",
-    "city": "Richmond",
-    "state": "Indiana",
-    "address": "1101 W Nat'l Rd #40, Richmond, IN 47374",
-    "phone": "+1 765-962-7712",
-    "website": "http://www.earlhamcemetery.com/",
-    "rating": 4.0,
-    "reviews": 16,
-    "place_id": "ChIJkbIUJ7YBQIgRgRnpNjd6nIw"
   },
   {
     "name": "Gooch Funeral Home",
@@ -8402,17 +7610,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJF82ccF-ibYgRpUWP30mU03g"
-  },
-  {
-    "name": "Riverside Cemetery",
-    "city": "Losantville",
-    "state": "Indiana",
-    "address": "10800 W 800 S, Losantville, IN 47354",
-    "phone": "+1 765-748-3437",
-    "website": "https://losantvilleriverside.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJQ9PF8pdFFYgRJk0JN110Oe0"
   },
   {
     "name": "Weigel Funeral Home",
@@ -8525,17 +7722,6 @@
     "place_id": "ChIJWQunGqs-bogRX22l42Wo81o"
   },
   {
-    "name": "New Lisbon Cemetery",
-    "city": "Straughn",
-    "state": "Indiana",
-    "address": "7422 E County Rd 500 S, Straughn, IN 47387",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJp3vtcAC1aogR8S4qNDIbGlE"
-  },
-  {
     "name": "Gundrum Funeral Home & Crematory",
     "city": "Logansport",
     "state": "Indiana",
@@ -8556,17 +7742,6 @@
     "rating": 4.9,
     "reviews": 78,
     "place_id": "ChIJZwNsY4RxaYgRyHqFimZb4Q8"
-  },
-  {
-    "name": "Christopher Long Memorial",
-    "city": "New Castle",
-    "state": "Indiana",
-    "address": "2112-2000 S County Rd 500 E, New Castle, IN 47362",
-    "phone": "",
-    "website": "https://www.findagrave.com/memorial/6891433/christopher-ware-long",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ5d1eBwA1FYgRu3n2C4XJykE"
   },
   {
     "name": "Rans Funeral Homes & Crematory- Marocco Chapel",
@@ -8712,17 +7887,6 @@
     "place_id": "ChIJxR7bhKqPbYgR3C5u5KDLkno"
   },
   {
-    "name": "Loyal & True Pet Cremation Services",
-    "city": "Anderson",
-    "state": "Indiana",
-    "address": "200 W 53rd St, Anderson, IN 46013",
-    "phone": "+1 765-643-7387",
-    "website": "http://www.loyalandtrue.com/",
-    "rating": 4.9,
-    "reviews": 209,
-    "place_id": "ChIJK7ps_1TXFIgRQCfEZWioqVA"
-  },
-  {
     "name": "Beams Funeral Home",
     "city": "Fremont",
     "state": "Indiana",
@@ -8754,17 +7918,6 @@
     "rating": 4.5,
     "reviews": 24,
     "place_id": "ChIJJ6fMe4eAa4gRP-yTzAnRKMk"
-  },
-  {
-    "name": "South Mound Cemetery",
-    "city": "New Castle",
-    "state": "Indiana",
-    "address": "505 Bundy Ave, New Castle, IN 47362",
-    "phone": "+1 765-521-6850",
-    "website": "http://www.cityofnewcastle.net/department/%3Fstructureid%3D70",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJ-a1_mQ0zFYgRGge8yI1CaPM"
   },
   {
     "name": "Community Family Funeral Home",
@@ -8800,17 +7953,6 @@
     "place_id": "ChIJpZH32gIXbogR2d7t2ZkX2Xw"
   },
   {
-    "name": "Parker City Memorial Library",
-    "city": "Parker City",
-    "state": "Indiana",
-    "address": "241 S Main St, Parker City, IN 47368",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVXRSZNBFYgRrj39Wwo9-Cg"
-  },
-  {
     "name": "Hughes-Taylor Funeral Homes Inc. Pekin Chapel",
     "city": "New Pekin",
     "state": "Indiana",
@@ -8842,17 +7984,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJXXk1VwCjbYgRMCceZ4OApMs"
-  },
-  {
-    "name": "Simpson Chapel",
-    "city": "Bloomfield",
-    "state": "Indiana",
-    "address": "Bloomfield, IN 47424",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJwTI-Tny1bYgRWxZ1ORvaVUY"
   },
   {
     "name": "Blake Funeral Home",
@@ -9031,17 +8162,6 @@
     "place_id": "ChIJeaNlaHr_bYgRmIPxNgkSAaM"
   },
   {
-    "name": "Dutch Caskets Co",
-    "city": "Loogootee",
-    "state": "Indiana",
-    "address": "10670 County Rd 325 N, Loogootee, IN 47553",
-    "phone": "+1 812-295-1071",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJwZDY1vPTbYgRtoKHb2Mw8XA"
-  },
-  {
     "name": "Brust Funeral Home",
     "city": "Sullivan",
     "state": "Indiana",
@@ -9174,28 +8294,6 @@
     "place_id": "ChIJPQZSFrwqbogRMyO8LYr8cnI"
   },
   {
-    "name": "Schum Monuments Inc",
-    "city": "Dale",
-    "state": "Indiana",
-    "address": "122 E Vine St, Dale, IN 47523",
-    "phone": "+1 812-937-4921",
-    "website": "http://www.schummonuments.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJZZ6tjdtbbogR_1FpighpCKs"
-  },
-  {
-    "name": "Crawford Family Memorials",
-    "city": "Tell City",
-    "state": "Indiana",
-    "address": "948 9th St, Tell City, IN 47586",
-    "phone": "+1 812-547-5555",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJF-hFxGz9bogRhjnB8rXcxzY"
-  },
-  {
     "name": "Fidler Mattox Funeral Home",
     "city": "Farmersburg",
     "state": "Indiana",
@@ -9293,28 +8391,6 @@
     "rating": 4.7,
     "reviews": 25,
     "place_id": "ChIJ--yZcHJlbYgRH1kC4rMvLn8"
-  },
-  {
-    "name": "Eternal Grace Memorials",
-    "city": "Vincennes",
-    "state": "Indiana",
-    "address": "1002 Main St, Vincennes, IN 47591",
-    "phone": "+1 812-316-0707",
-    "website": "https://www.eternalgracememorial.com/",
-    "rating": 4.7,
-    "reviews": 23,
-    "place_id": "ChIJlZGxDVTfbYgRl6uZBfeQnIs"
-  },
-  {
-    "name": "Holt Monument Works",
-    "city": "Bloomfield",
-    "state": "Indiana",
-    "address": "220 W Main St, Bloomfield, IN 47424",
-    "phone": "+1 812-384-8576",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 12,
-    "place_id": "ChIJX84rloC0bYgRz6RqCtr9130"
   },
   {
     "name": "Simple Cremation Evansville",
@@ -9515,39 +8591,6 @@
     "place_id": "ChIJC4BE5-SmbogRSekaqGYxNZw"
   },
   {
-    "name": "Hamline Chapel",
-    "city": "Monroe City",
-    "state": "Indiana",
-    "address": "9034 E Hamlin Chapel Rd, Monroe City, IN 47557",
-    "phone": "",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 6,
-    "place_id": "ChIJucM2B8AIbogR4RwXg1zVP1Y"
-  },
-  {
-    "name": "Bradley's Colonial Chapel",
-    "city": "Boonville",
-    "state": "Indiana",
-    "address": "1005 E Main St, Boonville, IN 47601",
-    "phone": "+1 812-897-1459",
-    "website": "http://www.bradleyscc.com/",
-    "rating": 4.6,
-    "reviews": 12,
-    "place_id": "ChIJgeB5LIg2bogROuVIq0t-b_g"
-  },
-  {
-    "name": "Abbey Caskets",
-    "city": "St Meinrad",
-    "state": "Indiana",
-    "address": "200 Hill Drive, St Meinrad, IN 47577",
-    "phone": "+1 800-987-7380",
-    "website": "https://www.abbeycaskets.com/",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJ1eXPRzjxbogRt2Ryb1-M2UU"
-  },
-  {
     "name": "Dillman-Green Funeral Home",
     "city": "Marengo",
     "state": "Indiana",
@@ -9614,17 +8657,6 @@
     "place_id": "ChIJRWH6jlzVcYgR9Ty_VGBqUxM"
   },
   {
-    "name": "Titzer Family Funeral Homes and Best Friend Pet Bereavement Services",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "100 E Columbia St, Evansville, IN 47711",
-    "phone": "+1 812-424-9288",
-    "website": "http://www.titzerfuneralhomes.com/",
-    "rating": 4.3,
-    "reviews": 21,
-    "place_id": "ChIJIce0eBLVcYgRRdyeqBrmotw"
-  },
-  {
     "name": "Ziemer Funeral Home",
     "city": "Evansville",
     "state": "Indiana",
@@ -9636,28 +8668,6 @@
     "place_id": "ChIJdxwt7RzVcYgRB_ZsdHfUVG0"
   },
   {
-    "name": "Heritage Chapel",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "Evansville, IN 47720",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJDzGsln7UcYgRpeOXpu67CmM"
-  },
-  {
-    "name": "Ziemer Pet Memorial Services",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "6300 North First Avenue Evansville Center Township, Evansville, IN 47710",
-    "phone": "+1 812-431-7035",
-    "website": "http://www.ziemerpetmemorial.com/about-us/about-us",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__8vC9bVcYgRLM9YOCfhkUU"
-  },
-  {
     "name": "Pierre Funeral Home",
     "city": "Evansville",
     "state": "Indiana",
@@ -9667,17 +8677,6 @@
     "rating": 4.6,
     "reviews": 13,
     "place_id": "ChIJYbpWVJHUcYgRZxtZtQZpMpM"
-  },
-  {
-    "name": "Rakestraw Monuments",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "1730 W Franklin St, Evansville, IN 47712",
-    "phone": "+1 812-402-5702",
-    "website": "http://rakestrawmonuments.com/",
-    "rating": 4.2,
-    "reviews": 30,
-    "place_id": "ChIJHZhetejUcYgRvtbMjhLjaPQ"
   },
   {
     "name": "Alexander Funeral Home-West Chapel",
@@ -9702,39 +8701,6 @@
     "place_id": "ChIJZ7wsWpHUcYgRbrv3d4irTNM"
   },
   {
-    "name": "Alexander Memorial Park",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "2200 Mesker Park Dr, Evansville, IN 47720",
-    "phone": "+1 812-422-1674",
-    "website": "https://www.dignitymemorial.com/funeral-homes/indiana/evansville/alexander-memorial-park/0629%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.8,
-    "reviews": 51,
-    "place_id": "ChIJffcWgn7UcYgR-Xeamjm0Igc"
-  },
-  {
-    "name": "Park Lawn Cemetery & Mausoleum",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "1526 S Green River Rd, Evansville, IN 47715",
-    "phone": "+1 812-562-4446",
-    "website": "https://www.parklawncemetery-in.com/",
-    "rating": 4.4,
-    "reviews": 67,
-    "place_id": "ChIJxwrDFzIrbogRYJJSPD41HJU"
-  },
-  {
-    "name": "Scherer Monument Works",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "2810 Mesker Park Dr, Evansville, IN 47720",
-    "phone": "+1 812-425-7546",
-    "website": "http://www.scherermonumentworks.com/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJeRu9SJ_UcYgR9mJl1xDJBQ4"
-  },
-  {
     "name": "Wade Funeral Home",
     "city": "Haubstadt",
     "state": "Indiana",
@@ -9744,17 +8710,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJSXXf_tTYcYgRbe85Lp1pL6A"
-  },
-  {
-    "name": "Memorial Community Development Corporation",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "645 Connie Robinson Wy, Evansville, IN 47713",
-    "phone": "+1 812-423-2500",
-    "website": "https://www.memorialcdc.org/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJB3AcvkHVcYgRYItGeZ298MU"
   },
   {
     "name": "Werry Funeral Homes Inc",
@@ -9777,17 +8732,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJTXpTsTPVcYgR1r4OZC6FvZ0"
-  },
-  {
-    "name": "Oak Hill Cemetery and Arboretum",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "1400 E Virginia St, Evansville, IN 47711",
-    "phone": "+1 812-435-6045",
-    "website": "https://www.evansvillegov.org/city/department/index.php%3Fstructureid%3D18",
-    "rating": 4.2,
-    "reviews": 29,
-    "place_id": "ChIJq_2GFoMqbogRT9Cpqn2h40k"
   },
   {
     "name": "Callahan & Hughes Funeral Home",
@@ -9867,17 +8811,6 @@
     "place_id": "ChIJXSon6cfEcYgR93a7rZZDbgg"
   },
   {
-    "name": "Harmony Chapel",
-    "city": "New Harmony",
-    "state": "Indiana",
-    "address": "525 Steam Mill St, New Harmony, IN 47631",
-    "phone": "+1 812-682-3288",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJTedRwKqwcYgRwFsyqKaMwNk"
-  },
-  {
     "name": "Doyle Funeral Home",
     "city": "Princeton",
     "state": "Indiana",
@@ -9922,17 +8855,6 @@
     "place_id": "ChIJ-Yn1LBIAQIgRMPf_yY7Vp3Y"
   },
   {
-    "name": "Manor Monument Co.",
-    "city": "Salamonia",
-    "state": "Indiana",
-    "address": "5845 E North St, Salamonia, IN 47381",
-    "phone": "+1 260-335-2881",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJIR5YLjfXP4gRsK4nOM_Xh3E"
-  },
-  {
     "name": "Daves Funeral Home",
     "city": "Bloomington",
     "state": "Indiana",
@@ -9955,28 +8877,6 @@
     "place_id": "ChIJg0fXCnZhbIgRvW6OxiRa_ss"
   },
   {
-    "name": "The Hoosier Hideaway ~ 3BR 2B House across the street from Memorial Stadium",
-    "city": "Bloomington",
-    "state": "Indiana",
-    "address": "Bloomington, IN 47404",
-    "phone": "",
-    "website": "https://www.decolar.com/hoteis/h-5225892",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJmSjMyNBmbIgRPz-zrOeGZfU"
-  },
-  {
-    "name": "Memorial Stadium & Assembly Hall House: The Porch",
-    "city": "Bloomington",
-    "state": "Indiana",
-    "address": "Bloomington, IN 47408",
-    "phone": "",
-    "website": "https://www.decolar.com/hoteis/h-5443572",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJl_ubL85mbIgRY7eriXcsm90"
-  },
-  {
     "name": "Deremiah Frye Mortuary Greene & Harrell Chapel",
     "city": "Bloomington",
     "state": "Indiana",
@@ -9997,17 +8897,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJd94vf9-xbYgRg1i4eoQupuE"
-  },
-  {
-    "name": "Collins Monument",
-    "city": "Scottsburg",
-    "state": "Indiana",
-    "address": "90 S Elm St, Scottsburg, IN 47170",
-    "phone": "+1 812-722-3341",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJV1WWwuXba4gRam5Nc00kJDw"
   },
   {
     "name": "Collins Funeral Home",
@@ -10065,17 +8954,6 @@
     "place_id": "ChIJc87IcCrba4gRZJp6fnelKgo"
   },
   {
-    "name": "Crest Haven Cemetery",
-    "city": "Bedford",
-    "state": "Indiana",
-    "address": "3296 Dixie Hwy, Bedford, IN 47421",
-    "phone": "",
-    "website": "",
-    "rating": 2.9,
-    "reviews": 11,
-    "place_id": "ChIJvUuahygXbIgR13VQfXUrfY0"
-  },
-  {
     "name": "Weathers Funeral Home",
     "city": "Salem",
     "state": "Indiana",
@@ -10107,39 +8985,6 @@
     "rating": 4.8,
     "reviews": 236,
     "place_id": "ChIJS-TrVswyEYgRcR6Axzt0mhM"
-  },
-  {
-    "name": "Highland Cemetery",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "2257 Portage Ave, South Bend, IN 46616",
-    "phone": "+1 574-393-8361",
-    "website": "https://www.highlandcemeterysouthbend.com/",
-    "rating": 3.8,
-    "reviews": 31,
-    "place_id": "ChIJuz4gBVctEYgR0BCEHdRRjrY"
-  },
-  {
-    "name": "Carl Kay Memorials",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "4105 S Michigan St, South Bend, IN 46614",
-    "phone": "+1 574-291-6041",
-    "website": "http://carlkaymemorials.com/",
-    "rating": 3.7,
-    "reviews": 15,
-    "place_id": "ChIJI20-cLHMFogR9Vf4mVgLy_Q"
-  },
-  {
-    "name": "Nelson Memorial Gardens Inc",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "1338 Eliza St, Fort Wayne, IN 46803",
-    "phone": "+1 260-422-5577",
-    "website": "http://www.nelsonmemorialgardens.com/",
-    "rating": 4.7,
-    "reviews": 28,
-    "place_id": "ChIJ8b38hcbkFYgRvGS8Iyp4xkU"
   },
   {
     "name": "Advantage Funeral & Cremation Services – Mungovan",
@@ -10217,17 +9062,6 @@
     "rating": 5.0,
     "reviews": 6,
     "place_id": "ChIJZYsCSFmKPYgREOPHWEj6reY"
-  },
-  {
-    "name": "Wilson Burial Vault",
-    "city": "Huntington",
-    "state": "Indiana",
-    "address": "446 W Markle Rd, Huntington, IN 46750",
-    "phone": "+1 260-356-5722",
-    "website": "http://wilsonburialvault.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJIXUToN23FYgR-QQXkGBaKH8"
   },
   {
     "name": "Northern Indiana Funeral Care",
@@ -10395,17 +9229,6 @@
     "place_id": "ChIJf65caaF5aYgRu717ulpQ5Ss"
   },
   {
-    "name": "Pennington Chapel",
-    "city": "Corydon",
-    "state": "Indiana",
-    "address": "Corydon, IN 47112",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ8YbM08JJaYgRU76HWYhlYhY"
-  },
-  {
     "name": "Mid-America College of Funeral Service",
     "city": "Jeffersonville",
     "state": "Indiana",
@@ -10437,17 +9260,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJdXRC07FxaYgRBTEzENdKK7w"
-  },
-  {
-    "name": "Faithful Companions Pet Cremation",
-    "city": "Jeffersonville",
-    "state": "Indiana",
-    "address": "2517 Veterans Pkwy, Jeffersonville, IN 47130",
-    "phone": "+1 812-283-7387",
-    "website": "https://www.faithful-companions.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorgnic%26utm_campaign%3Dgbp",
-    "rating": 4.8,
-    "reviews": 118,
-    "place_id": "ChIJZwNsY4RxaYgRl0Ho_PaM3as"
   },
   {
     "name": "Express Funeral Funding",
@@ -10505,17 +9317,6 @@
     "place_id": "ChIJF_tHw6cPaogReOdItNDzNuI"
   },
   {
-    "name": "Fewell Monument - Sales Office",
-    "city": "Scottsburg",
-    "state": "Indiana",
-    "address": "161 W McClain Ave, Scottsburg, IN 47170",
-    "phone": "+1 812-752-2701",
-    "website": "https://www.fewellmonument.com/",
-    "rating": 4.5,
-    "reviews": 13,
-    "place_id": "ChIJTRZijXPaa4gRCPNt4hQ91rw"
-  },
-  {
     "name": "Morgan and Nay Funeral Centre, Hanover Chapel",
     "city": "Hanover",
     "state": "Indiana",
@@ -10571,17 +9372,6 @@
     "place_id": "ChIJ8zJs-yxsaYgRH3jKC5aggJU"
   },
   {
-    "name": "Kraft-Graceland Memorial Park",
-    "city": "New Albany",
-    "state": "Indiana",
-    "address": "2778 Charlestown Rd, New Albany, IN 47150",
-    "phone": "+1 812-945-6181",
-    "website": "https://www.dignitymemorial.com/funeral-homes/indiana/new-albany/kraft-funeral-service/1437%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 3.5,
-    "reviews": 18,
-    "place_id": "ChIJh5u7i9dtaYgR7Vu-EzeJlWA"
-  },
-  {
     "name": "Funeral Products Direct",
     "city": "New Albany",
     "state": "Indiana",
@@ -10593,28 +9383,6 @@
     "place_id": "ChIJtY5p-cpvaYgRMeYLKiXQJoc"
   },
   {
-    "name": "Brummett Monument Company",
-    "city": "New Albany",
-    "state": "Indiana",
-    "address": "2655 Charlestown Rd, New Albany, IN 47150",
-    "phone": "+1 812-945-9731",
-    "website": "https://brummettmonument.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJKbYJzHZraYgRAnQ3UmgmyIo"
-  },
-  {
-    "name": "Pursell Monument Ellettsville - Custom Headstones, Gravestones And Memorials",
-    "city": "Ellettsville",
-    "state": "Indiana",
-    "address": "7502 IN-46, Ellettsville, IN 47429",
-    "phone": "+1 812-360-5002",
-    "website": "http://yellowpages.com/elettsville-in/mip/pursell-monument-sales-521702321%3Flid%3D521702321%23yp-rating",
-    "rating": 4.1,
-    "reviews": 15,
-    "place_id": "ChIJJdT7klRebIgRsmxVmXnFJSI"
-  },
-  {
     "name": "Voss & Sons Funeral Service",
     "city": "Seymour",
     "state": "Indiana",
@@ -10624,17 +9392,6 @@
     "rating": 4.6,
     "reviews": 31,
     "place_id": "ChIJjT3xllW-a4gRnosSZX4ybew"
-  },
-  {
-    "name": "Everlasting Memorials Monument",
-    "city": "Bloomington",
-    "state": "Indiana",
-    "address": "2332 W 3rd St, Bloomington, IN 47404",
-    "phone": "+1 812-334-2068",
-    "website": "",
-    "rating": 2.2,
-    "reviews": 10,
-    "place_id": "ChIJf3GGOGpnbIgRZUW08RXOK_U"
   },
   {
     "name": "Sibbett Moore Funeral Home",
@@ -10659,17 +9416,6 @@
     "place_id": "ChIJxUbDuK2ha4gRq2g03uzZHHg"
   },
   {
-    "name": "Memorial Hall",
-    "city": "Bloomington",
-    "state": "Indiana",
-    "address": "1021 E 3rd St, Bloomington, IN 47401",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJ92laVJVmbIgRmRQ3HsNpjtE"
-  },
-  {
     "name": "Maus Funeral Homes",
     "city": "Attica",
     "state": "Indiana",
@@ -10679,17 +9425,6 @@
     "rating": 5.0,
     "reviews": 11,
     "place_id": "ChIJdUdxlmWVEogRNGBZAwu78Fg"
-  },
-  {
-    "name": "Tunnelton Cemetery",
-    "city": "Bedford",
-    "state": "Indiana",
-    "address": "12192 Tunnelton Rd, Bedford, IN 47421",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJp9pGPAAPbIgRUpt1TIgosHE"
   },
   {
     "name": "Springer-Voorhis-Draper Funeral Home",
@@ -10703,17 +9438,6 @@
     "place_id": "ChIJWbrdDt2vE4gRmO_sMQ8Ap1U"
   },
   {
-    "name": "Skilled Caring Center-Memorial Hospital",
-    "city": "Jasper",
-    "state": "Indiana",
-    "address": "800 W 9th St, Jasper, IN 47546",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjSzt51JibogRyTarxiiF2Cg"
-  },
-  {
     "name": "Deverter Funeral Home",
     "city": "Cayuga",
     "state": "Indiana",
@@ -10723,17 +9447,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJt7majKpUbYgR9D8VivNbf7w"
-  },
-  {
-    "name": "G&W Monuments LLC",
-    "city": "Shoals",
-    "state": "Indiana",
-    "address": "431 High St, Shoals, IN 47581",
-    "phone": "+1 812-583-3422",
-    "website": "https://www.gwmonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJJyjyeI33n4YROLdTc7i8GIs"
   },
   {
     "name": "Ketcham Memorial Center",
@@ -10813,39 +9526,6 @@
     "place_id": "ChIJ9RrogvBwaogRqeo8trjSOdA"
   },
   {
-    "name": "Pet Cremations",
-    "city": "Hope",
-    "state": "Indiana",
-    "address": "11550 E County Rd 950 N, Hope, IN 47246",
-    "phone": "+1 812-603-3150",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 4,
-    "place_id": "ChIJD-q8cDsPa4gR_6nhg0gnkU8"
-  },
-  {
-    "name": "Etched In Stone Memorials",
-    "city": "Freetown",
-    "state": "Indiana",
-    "address": "7136 IN-135, Freetown, IN 47235",
-    "phone": "+1 812-799-3498",
-    "website": "http://www.etchedinstonememorials.com/",
-    "rating": 4.5,
-    "reviews": 12,
-    "place_id": "ChIJR7_-ItS-a4gRY5QKqbo4zO8"
-  },
-  {
-    "name": "Greensburg Vault Works",
-    "city": "Greensburg",
-    "state": "Indiana",
-    "address": "914 N Anderson St, Greensburg, IN 47240",
-    "phone": "+1 812-663-2452",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJl_M5i7r7aogRzvW7HwmfUbs"
-  },
-  {
     "name": "Bozell Funeral Homes - Condo Chapel",
     "city": "Wilkinson",
     "state": "Indiana",
@@ -10868,50 +9548,6 @@
     "place_id": "ChIJmzJVh28Xa4gR9BDRvPJYy5c"
   },
   {
-    "name": "Patriot Monuments",
-    "city": "Scottsburg",
-    "state": "Indiana",
-    "address": "161 W McClain Ave, Scottsburg, IN 47170",
-    "phone": "+1 812-722-5019",
-    "website": "http://patriotmonuments.com/",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJB6lYsdHba4gRpkc6dUOOD3Q"
-  },
-  {
-    "name": "Scottsburg Cemetery",
-    "city": "Scottsburg",
-    "state": "Indiana",
-    "address": "Scottsburg, IN 47170",
-    "phone": "",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 11,
-    "place_id": "ChIJaREdXQzaa4gR1Uz2bgczD0E"
-  },
-  {
-    "name": "Scheidler-Neal Monuments",
-    "city": "Greensburg",
-    "state": "Indiana",
-    "address": "703 E Main St, Greensburg, IN 47240",
-    "phone": "+1 812-222-0703",
-    "website": "https://scheidlernealmonuments.com/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJY5tDCkr6aogRkNhMMLELp34"
-  },
-  {
-    "name": "Oakley Monuments, Inc.",
-    "city": "Greensburg",
-    "state": "Indiana",
-    "address": "964 IN-46, Greensburg, IN 47240",
-    "phone": "+1 812-663-2478",
-    "website": "https://oakleymonuments.com/",
-    "rating": 4.4,
-    "reviews": 5,
-    "place_id": "ChIJ03gQFj_6aogROB04_hFV5AE"
-  },
-  {
     "name": "Fitch-Denney Funeral Home",
     "city": "Greendale",
     "state": "Indiana",
@@ -10921,28 +9557,6 @@
     "rating": 4.3,
     "reviews": 7,
     "place_id": "ChIJh6MiGLTWQYgRGCVcEA1DDH8"
-  },
-  {
-    "name": "Majestic Casket & Urn Inc",
-    "city": "Seymour",
-    "state": "Indiana",
-    "address": "2019 2nd Ave, Seymour, IN 47274",
-    "phone": "+1 812-523-3630",
-    "website": "https://www.majesticurns.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJqzml-pO_a4gRIuV2G9rKC0U"
-  },
-  {
-    "name": "Vernon Cemetery",
-    "city": "Vernon",
-    "state": "Indiana",
-    "address": "315 S Pike St, Vernon, IN 47282",
-    "phone": "+1 812-346-5873",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 8,
-    "place_id": "ChIJX46t56-0a4gRpoMZEVb1agI"
   },
   {
     "name": "Community Funeral Care, Carmichael Chapel",
@@ -10967,50 +9581,6 @@
     "place_id": "ChIJu5mksALwFYgRsjWfrxY6J-c"
   },
   {
-    "name": "Greenlawn Memorial Park",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "6600-6858 Covington Rd, Fort Wayne, IN 46804",
-    "phone": "+1 260-432-3914",
-    "website": "http://www.greenlawnmp.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJzaJsF1XmFYgR6Ublo_NAffM"
-  },
-  {
-    "name": "Lindenwood Cemetery",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "2324 W Main St, Fort Wayne, IN 46808",
-    "phone": "+1 260-432-4542",
-    "website": "https://www.dignitymemorial.com/funeral-homes/indiana/fort-wayne/lindenwood-cemetery/0643%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.3,
-    "reviews": 50,
-    "place_id": "ChIJjQpjJhbkFYgR5DBGz-y9w2w"
-  },
-  {
-    "name": "Fort Wayne Catholic Cemetery",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "3500 Lake Ave, Fort Wayne, IN 46805",
-    "phone": "+1 260-426-2044",
-    "website": "https://fortwaynecatholiccemetery.org/",
-    "rating": 4.2,
-    "reviews": 10,
-    "place_id": "ChIJpQBeMcj7FYgRiXX25npvajE"
-  },
-  {
-    "name": "Birkmeier & Sons Monument Co",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "2323 W Main St, Fort Wayne, IN 46808",
-    "phone": "+1 260-432-5112",
-    "website": "https://www.birkmeiermonuments.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJWUjQqz_kFYgR1ezHx7pAbuE"
-  },
-  {
     "name": "ChoiceFuneral Care",
     "city": "Fort Wayne",
     "state": "Indiana",
@@ -11022,61 +9592,6 @@
     "place_id": "ChIJlxJv4Xr8FYgRwsZri_bR718"
   },
   {
-    "name": "Greenlawn Memorial Park",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "6600 Covington Rd, Fort Wayne, IN 46804",
-    "phone": "+1 260-432-3914",
-    "website": "https://www.dignitymemorial.com/funeral-homes/indiana/fort-wayne/greenlawn-memorial-park/0255%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.2,
-    "reviews": 13,
-    "place_id": "ChIJuXK0of_mFYgRLIhaJZAFhoo"
-  },
-  {
-    "name": "Ft Wayne Wilbert Vault Inc",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "222 N Thomas Rd, Fort Wayne, IN 46808",
-    "phone": "+1 260-432-5031",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ09em-aLmFYgRyQC7BiAqPs0"
-  },
-  {
-    "name": "Highland Park Cemetery & Mausoleum",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "2403 E Wallen Rd, Fort Wayne, IN 46825",
-    "phone": "+1 260-489-5522",
-    "website": "https://www.dignitymemorial.com/funeral-homes/indiana/fort-wayne/advantage-funeral-cremation-services-highland-park/4011%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 3.7,
-    "reviews": 51,
-    "place_id": "ChIJITvUcbHiFYgRqnEYrYP5CRA"
-  },
-  {
-    "name": "Bnei Zion Burial",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "5424 S Hanna St, Fort Wayne, IN 46806",
-    "phone": "+1 260-868-4891",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJO39KeWrlFYgRI0xxpX3TW2Q"
-  },
-  {
-    "name": "My Best Friend Pet Mortuary",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "4602 Newaygo Rd, Fort Wayne, IN 46808",
-    "phone": "+1 260-496-9800",
-    "website": "http://midwestfuneralhome.com/",
-    "rating": 1.5,
-    "reviews": 4,
-    "place_id": "ChIJw3oMo6LjFYgRRw99lwbddB8"
-  },
-  {
     "name": "Owen-Weilert Duncan Funeral",
     "city": "Gas City",
     "state": "Indiana",
@@ -11086,17 +9601,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJp4As3B_-FIgR61x3dk1gjR4"
-  },
-  {
-    "name": "Gas City Chapel",
-    "city": "Gas City",
-    "state": "Indiana",
-    "address": "200 N 7th St, Gas City, IN 46933",
-    "phone": "+1 765-674-4400",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJiYcs3B_-FIgR-ySpCkK63Tg"
   },
   {
     "name": "Foster-Clapper Funeral Home",
@@ -11130,28 +9634,6 @@
     "rating": 5.0,
     "reviews": 6,
     "place_id": "ChIJYwEifvCVEogRBRhdzQI3RNE"
-  },
-  {
-    "name": "Batesville Casket Co",
-    "city": "Batesville",
-    "state": "Indiana",
-    "address": "1 Batesville Blvd, Batesville, IN 47006",
-    "phone": "+1 812-934-7444",
-    "website": "https://www.batesville.com/",
-    "rating": 4.5,
-    "reviews": 10,
-    "place_id": "ChIJ_____5SeaYgRvFOJG6zHdrs"
-  },
-  {
-    "name": "Batesville Monument",
-    "city": "Batesville",
-    "state": "Indiana",
-    "address": "464 N Township Line Rd, Batesville, IN 47006",
-    "phone": "+1 812-212-7602",
-    "website": "http://batesvillemonument.com/",
-    "rating": 4.9,
-    "reviews": 382,
-    "place_id": "ChIJ5XwIe_OLaogRtMH_pDElYw8"
   },
   {
     "name": "Soller-Baker Funeral Homes",
@@ -11209,61 +9691,6 @@
     "place_id": "ChIJUe1wXR9dbYgRJ24Kdk6-aZ0"
   },
   {
-    "name": "Swan Lake Memorial Gardens",
-    "city": "Michigan City",
-    "state": "Indiana",
-    "address": "5700 US-20, Michigan City, IN 46360",
-    "phone": "+1 219-873-1522",
-    "website": "https://m.facebook.com/pages/Swan-Lake-Memorial-Gardens/111526478887888",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJv_q6y8cIEYgRa6NNG4xr1Q8"
-  },
-  {
-    "name": "Michigan City Monuments",
-    "city": "Michigan City",
-    "state": "Indiana",
-    "address": "5401 Johnson Rd, Michigan City, IN 46360",
-    "phone": "+1 219-874-7414",
-    "website": "https://kovenzmemorial.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJH9-AuuUIEYgRxkIvrARaXl4"
-  },
-  {
-    "name": "Krueger Memorial Hall",
-    "city": "Michigan City",
-    "state": "Indiana",
-    "address": "801 Liberty Trail, Michigan City, IN 46360",
-    "phone": "+1 219-873-1506",
-    "website": "https://www.emichigancity.com/314/Krueger-Memorial-Hall",
-    "rating": 4.5,
-    "reviews": 97,
-    "place_id": "ChIJD9mES9gHEYgR0LIDdgHEMRY"
-  },
-  {
-    "name": "Memorial Park Krueger",
-    "city": "Michigan City",
-    "state": "Indiana",
-    "address": "801 Liberty Trail, Michigan City, IN 46360",
-    "phone": "+1 219-873-1506",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 43,
-    "place_id": "ChIJRZRGctcHEYgRm6xZzPsbSDU"
-  },
-  {
-    "name": "Heritage Cemetery",
-    "city": "Portage",
-    "state": "Indiana",
-    "address": "6941 Central Ave, Portage, IN 46368",
-    "phone": "+1 219-762-4903",
-    "website": "https://heritagecemeteryportage.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJE6prigW-EYgRjh5VXmsBfU4"
-  },
-  {
     "name": "Frain Mortuary",
     "city": "Francesville",
     "state": "Indiana",
@@ -11286,17 +9713,6 @@
     "place_id": "ChIJ4T8WrkToEYgRNKvFV6Fy3EA"
   },
   {
-    "name": "Calumet Wilbert Vault Co. Inc.",
-    "city": "Gary",
-    "state": "Indiana",
-    "address": "1920 W 41st Ave, Gary, IN 46408",
-    "phone": "+1 219-980-1173",
-    "website": "https://www.calwilbert.com/",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJox8GR0LoEYgRJnyMa6cdv_8"
-  },
-  {
     "name": "Rees Funeral Home, Brady Chapel",
     "city": "Lake Station",
     "state": "Indiana",
@@ -11308,28 +9724,6 @@
     "place_id": "ChIJ36XjFBnAEYgRUznsvy_lOT4"
   },
   {
-    "name": "Oak Hill Cemetery",
-    "city": "Gary",
-    "state": "Indiana",
-    "address": "4450 Harrison St, Gary, IN 46408",
-    "phone": "+1 219-887-7339",
-    "website": "http://www.cbtaylorfuneralhome.com/",
-    "rating": 2.8,
-    "reviews": 27,
-    "place_id": "ChIJpRC6rFHoEYgRJIOmzg-8T3o"
-  },
-  {
-    "name": "Oak Ridge Cemetery",
-    "city": "Bristol",
-    "state": "Indiana",
-    "address": "17000 IN-120, Bristol, IN 46507",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJcQiQWADlFogRk_a83FjLZhg"
-  },
-  {
     "name": "Charles G Moore Funeral Director",
     "city": "Milan",
     "state": "Indiana",
@@ -11339,28 +9733,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ_9ZOo5ZkaogRsylFBrPfN7Y"
-  },
-  {
-    "name": "Jonas Memorial Arts",
-    "city": "West Harrison",
-    "state": "Indiana",
-    "address": "799 Harrison Brookville Rd, West Harrison, IN 47060",
-    "phone": "+1 812-637-3200",
-    "website": "http://www.jonasmemorialarts.com/",
-    "rating": 4.8,
-    "reviews": 34,
-    "place_id": "ChIJx4OKAD0sQIgRmHmARe884cs"
-  },
-  {
-    "name": "Concordia Cemetery Associates Inc",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "5365 Lake Ave, Fort Wayne, IN 46815",
-    "phone": "+1 260-749-9836",
-    "website": "http://www.concordiacemetery.com/",
-    "rating": 4.9,
-    "reviews": 10,
-    "place_id": "ChIJt0fjqX77FYgRKcgjE2_FZl8"
   },
   {
     "name": "Carney-Frost Funeral Home",
@@ -11385,83 +9757,6 @@
     "place_id": "ChIJB7rU0z8mFogRtPeJ-SGfpxs"
   },
   {
-    "name": "Leo Memorial Park",
-    "city": "Leo",
-    "state": "Indiana",
-    "address": "14600 Leo Rd, Leo, IN 46765",
-    "phone": "",
-    "website": "http://leocemetery.org/",
-    "rating": 4.2,
-    "reviews": 6,
-    "place_id": "ChIJj5gWnS8BFogRQb3qHFq_up0"
-  },
-  {
-    "name": "Lagrange Monument Works",
-    "city": "LaGrange",
-    "state": "Indiana",
-    "address": "4770 US-20, LaGrange, IN 46761",
-    "phone": "+1 260-463-2438",
-    "website": "http://www.lagrangemonumentworks.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJLZtlBilaFogR0BpT9bACjZQ"
-  },
-  {
-    "name": "R & T Monuments",
-    "city": "Kendallville",
-    "state": "Indiana",
-    "address": "125 S Main St, Kendallville, IN 46755",
-    "phone": "+1 260-349-9188",
-    "website": "http://www.rtmonumentkendallville.com/",
-    "rating": 4.9,
-    "reviews": 7,
-    "place_id": "ChIJt5ajMLYUFogRHRNPPrGE1rY"
-  },
-  {
-    "name": "David Rogers Memorial Park",
-    "city": "Wolcottville",
-    "state": "Indiana",
-    "address": "2355 W 550 S, Wolcottville, IN 46795",
-    "phone": "+1 260-854-2225",
-    "website": "https://www.lagrangecounty.org/topic/index.php%3Ftopicid%3D15%26structureid%3D33",
-    "rating": 4.9,
-    "reviews": 11,
-    "place_id": "ChIJF9fervpcFogR7ZjyMmGojqY"
-  },
-  {
-    "name": "Ace Monuments Inc",
-    "city": "Auburn",
-    "state": "Indiana",
-    "address": "1108 Auburn Dr, Auburn, IN 46706",
-    "phone": "+1 260-927-5357",
-    "website": "http://www.acemonuments.com/",
-    "rating": 4.6,
-    "reviews": 11,
-    "place_id": "ChIJK6ObkN4aFogRLeTpsoY3RBA"
-  },
-  {
-    "name": "McClintic Cemetery",
-    "city": "Syracuse",
-    "state": "Indiana",
-    "address": "8319 E Hatchery Rd, Syracuse, IN 46567",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJAQAAn0yPFogR7fMOZhI_A8Y"
-  },
-  {
-    "name": "Lakeview Cemetery",
-    "city": "Kendallville",
-    "state": "Indiana",
-    "address": "1061 Riley Rd, Kendallville, IN 46755",
-    "phone": "+1 260-347-3245",
-    "website": "http://www.kendallville-in.org/departments/cemetery/locations.aspx",
-    "rating": 4.8,
-    "reviews": 6,
-    "place_id": "ChIJXYOjLNwUFogRrZUKnoDAzSs"
-  },
-  {
     "name": "Burns Funeral Home",
     "city": "Milroy",
     "state": "Indiana",
@@ -11473,17 +9768,6 @@
     "place_id": "ChIJs3furWjmaogRHX6Y-57oPjo"
   },
   {
-    "name": "Friendship Park Cemetery",
-    "city": "Paragon",
-    "state": "Indiana",
-    "address": "S Graveyard Rd, Paragon, IN 46166",
-    "phone": "+1 765-346-5788",
-    "website": "http://www.findagrave.com/",
-    "rating": 4.4,
-    "reviews": 5,
-    "place_id": "ChIJ_evhaBWNbIgRN544vghEbKA"
-  },
-  {
     "name": "Moster Mortuary",
     "city": "Rushville",
     "state": "Indiana",
@@ -11493,28 +9777,6 @@
     "rating": 4.2,
     "reviews": 14,
     "place_id": "ChIJERkrI9HcaogR-qUxo-NpP78"
-  },
-  {
-    "name": "D & L Monuments",
-    "city": "Waldron",
-    "state": "Indiana",
-    "address": "5717 E Michigan Rd, Waldron, IN 46182",
-    "phone": "+1 317-604-1417",
-    "website": "http://www.dlmonuments.com/",
-    "rating": 4.8,
-    "reviews": 6,
-    "place_id": "ChIJYUYlAREca4gRolbNrSwgq2g"
-  },
-  {
-    "name": "West Newton Cemetery",
-    "city": "West Newton",
-    "state": "Indiana",
-    "address": "6701 Milton St, West Newton, IN 46183",
-    "phone": "+1 317-856-4009",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 13,
-    "place_id": "ChIJseIkrZSgbIgRB9FTHJiY5zk"
   },
   {
     "name": "Star Cremation",
@@ -11550,17 +9812,6 @@
     "place_id": "ChIJkf-C-GBQa4gRtOwFe7_D6q4"
   },
   {
-    "name": "Wilbert Burial Vault Co",
-    "city": "Terre Haute",
-    "state": "Indiana",
-    "address": "509 E Preston St, Terre Haute, IN 47802",
-    "phone": "+1 812-235-0339",
-    "website": "http://www.thwilbert.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ0QAsLN16bYgRaBoKVX5bm6c"
-  },
-  {
     "name": "Butler Funeral Home",
     "city": "Rockville",
     "state": "Indiana",
@@ -11570,50 +9821,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJF1kr3OxHbYgRI6N1iEuBZME"
-  },
-  {
-    "name": "Miller Casket Company LLC",
-    "city": "Brazil",
-    "state": "Indiana",
-    "address": "1892 US-40, Brazil, IN 47834",
-    "phone": "+1 800-359-0949",
-    "website": "http://millercaskets.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJEWR8cVIXbYgRKH_Hq-RrstQ"
-  },
-  {
-    "name": "Terre Haute Monument",
-    "city": "Terre Haute",
-    "state": "Indiana",
-    "address": "4047 Wabash Ave, Terre Haute, IN 47803",
-    "phone": "+1 812-232-2493",
-    "website": "http://www.terrehautemonument.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJnTX9r8FvbYgRze1eC2NUGHA"
-  },
-  {
-    "name": "Wabash Valley Monument Co",
-    "city": "Terre Haute",
-    "state": "Indiana",
-    "address": "509 E Preston St, Terre Haute, IN 47802",
-    "phone": "+1 812-232-0470",
-    "website": "https://wabashvalleymonument.com/",
-    "rating": 3.0,
-    "reviews": 21,
-    "place_id": "ChIJ0QAsLN16bYgRfNcwjQ8iSg0"
-  },
-  {
-    "name": "Woodlawn Cemetery",
-    "city": "Terre Haute",
-    "state": "Indiana",
-    "address": "1230 N 3rd St, Terre Haute, IN 47807",
-    "phone": "+1 812-877-2531",
-    "website": "http://www.terrehaute.in.gov/",
-    "rating": 3.6,
-    "reviews": 9,
-    "place_id": "ChIJof0mNBllbYgROL95ZWca_cg"
   },
   {
     "name": "Medaryville Mortuary",
@@ -11649,28 +9856,6 @@
     "place_id": "ChIJd2uDdgcdE4gRGD2suTCFaxU"
   },
   {
-    "name": "Concordia Lutheran Cemetery",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "1801 Maumee Ave, Fort Wayne, IN 46803",
-    "phone": "+1 260-749-9836",
-    "website": "https://www.concordiacemetery.com/",
-    "rating": 3.3,
-    "reviews": 3,
-    "place_id": "ChIJax7uHXz7FYgRHvfK46Xei9s"
-  },
-  {
-    "name": "Allen County War Memorial Coliseum",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "4000 Parnell Ave, Fort Wayne, IN 46805",
-    "phone": "+1 260-482-9502",
-    "website": "https://www.memorialcoliseum.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJ8SuwiUHjFYgRBulypPedUP4"
-  },
-  {
     "name": "The Chapel",
     "city": "Fort Wayne",
     "state": "Indiana",
@@ -11682,61 +9867,6 @@
     "place_id": "ChIJZ3s-SgHdFYgRiO1Cnv97zJM"
   },
   {
-    "name": "Rest Haven Memorial Park",
-    "city": "Lafayette",
-    "state": "Indiana",
-    "address": "1200 Sagamore Pkwy N, Lafayette, IN 47904",
-    "phone": "+1 765-447-1797",
-    "website": "http://www.resthavenlafayette.com/",
-    "rating": 4.7,
-    "reviews": 7,
-    "place_id": "ChIJf5v9KCsDE4gRPzwCOaX6G6o"
-  },
-  {
-    "name": "Indiana Veterans' Home Cemetery",
-    "city": "West Lafayette",
-    "state": "Indiana",
-    "address": "Indiana Veterans' Home Cemetery, 3500-3916 Soldiers Home Rd, West Lafayette, IN 47906",
-    "phone": "+1 765-497-8591",
-    "website": "https://www.in.gov/ivh/ivh-cemetery/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJxVrDkH0CE4gRlg7I5K6k3V4"
-  },
-  {
-    "name": "Spring Vale Cemetery",
-    "city": "Lafayette",
-    "state": "Indiana",
-    "address": "2580 Schuyler Ave, Lafayette, IN 47905",
-    "phone": "+1 765-742-7028",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 14,
-    "place_id": "ChIJX4wsbSADE4gRT8hLhnEtsVw"
-  },
-  {
-    "name": "Pets Remembered Cremation Services",
-    "city": "Lafayette",
-    "state": "Indiana",
-    "address": "1608 Schuyler Ave, Lafayette, IN 47904",
-    "phone": "+1 765-742-0396",
-    "website": "http://www.petsremembered.us/",
-    "rating": 4.1,
-    "reviews": 17,
-    "place_id": "ChIJQzMJoMgCE4gRfqZKL-1zNYo"
-  },
-  {
-    "name": "Greenbush Cemetery",
-    "city": "Lafayette",
-    "state": "Indiana",
-    "address": "1408 N 12th St, Lafayette, IN 47904",
-    "phone": "+1 765-742-7476",
-    "website": "https://fairfieldtownship79.in.gov/greenbush-cemetery",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJ24L8IbUCE4gREuJAzQdXuhE"
-  },
-  {
     "name": "Covenant Funeral & Cremation",
     "city": "Monon",
     "state": "Indiana",
@@ -11746,61 +9876,6 @@
     "rating": 3.7,
     "reviews": 3,
     "place_id": "ChIJfQru7ei0E4gRpM2TRiIGBQE"
-  },
-  {
-    "name": "Allen Monument Company",
-    "city": "Monticello",
-    "state": "Indiana",
-    "address": "1011 N Main St, Monticello, IN 47960",
-    "phone": "+1 574-240-1880",
-    "website": "http://www.allenmonuments.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJBSfo9N2vE4gRmw1eKrP3-vY"
-  },
-  {
-    "name": "Mc Kinley Monuments",
-    "city": "Winamac",
-    "state": "Indiana",
-    "address": "108 W Pearl St, Winamac, IN 46996",
-    "phone": "+1 574-946-3352",
-    "website": "",
-    "rating": 2.4,
-    "reviews": 0,
-    "place_id": "ChIJH35ykMHCE4gRIDc4c4bRKLY"
-  },
-  {
-    "name": "Caldwell Monument Company",
-    "city": "Kokomo",
-    "state": "Indiana",
-    "address": "3047 IN-18, Kokomo, IN 46901",
-    "phone": "+1 765-459-8480",
-    "website": "http://caldwellmonument.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJpSyQQnF9FIgR9LmCZN7YRJU"
-  },
-  {
-    "name": "Seele Monument, LLC",
-    "city": "Rockfield",
-    "state": "Indiana",
-    "address": "6358 N 270 W, Rockfield, IN 46977",
-    "phone": "+1 574-686-2532",
-    "website": "http://www.seelemonumentshop.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJT5IwNWGfE4gRwMhdxYRNrRE"
-  },
-  {
-    "name": "Monon Chapel",
-    "city": "Monon",
-    "state": "Indiana",
-    "address": "Monon, IN 47959",
-    "phone": "",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJRR2s7iq0E4gR8OQkGervlWQ"
   },
   {
     "name": "Feller & Clark Funeral Home",
@@ -12331,17 +10406,6 @@
     "place_id": "ChIJv76PZpzVcYgRJHuYkEOqULs"
   },
   {
-    "name": "Bradley's Colonial Chapel",
-    "city": "Boonville",
-    "state": "Indiana",
-    "address": "1005 E Main St, Boonville, IN 47601",
-    "phone": "+1 812-897-1459",
-    "website": "http://www.bradleyscc.com/",
-    "rating": 4.6,
-    "reviews": 12,
-    "place_id": "ChIJgeB5LIg2bogROuVIq0t-b_g"
-  },
-  {
     "name": "Koehler Funeral Home Perigo Chapel",
     "city": "Chandler",
     "state": "Indiana",
@@ -12386,17 +10450,6 @@
     "place_id": "ChIJZ0gSlswlbogRKXOWyrhSvL8"
   },
   {
-    "name": "Titzer Family Funeral Homes and Best Friend Pet Bereavement Services",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "100 E Columbia St, Evansville, IN 47711",
-    "phone": "+1 812-424-9288",
-    "website": "http://www.titzerfuneralhomes.com/",
-    "rating": 4.3,
-    "reviews": 21,
-    "place_id": "ChIJIce0eBLVcYgRRdyeqBrmotw"
-  },
-  {
     "name": "Osborne Funeral Home",
     "city": "Evansville",
     "state": "Indiana",
@@ -12439,17 +10492,6 @@
     "rating": 4.8,
     "reviews": 124,
     "place_id": "ChIJ8X4gushtaYgRZf2T0Paxvt8"
-  },
-  {
-    "name": "Park Lawn Cemetery & Mausoleum",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "1526 S Green River Rd, Evansville, IN 47715",
-    "phone": "+1 812-562-4446",
-    "website": "https://www.parklawncemetery-in.com/",
-    "rating": 4.4,
-    "reviews": 67,
-    "place_id": "ChIJxwrDFzIrbogRYJJSPD41HJU"
   },
   {
     "name": "Fitzpatrick Funeral Home",
@@ -12505,17 +10547,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJZ7wsWpHUcYgRbrv3d4irTNM"
-  },
-  {
-    "name": "Heritage Chapel",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "Evansville, IN 47720",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJDzGsln7UcYgRpeOXpu67CmM"
   },
   {
     "name": "Becher-Kluesner Funeral Homes",
@@ -12650,17 +10681,6 @@
     "place_id": "ChIJUVJoXiBwaYgRaRgypwf830E"
   },
   {
-    "name": "Faithful Companions Pet Cremation",
-    "city": "Jeffersonville",
-    "state": "Indiana",
-    "address": "2517 Veterans Pkwy, Jeffersonville, IN 47130",
-    "phone": "+1 812-283-7387",
-    "website": "https://www.faithful-companions.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorgnic%26utm_campaign%3Dgbp",
-    "rating": 4.8,
-    "reviews": 118,
-    "place_id": "ChIJZwNsY4RxaYgRl0Ho_PaM3as"
-  },
-  {
     "name": "Roscka Roth & Clapper Funeral Home",
     "city": "Monticello",
     "state": "Indiana",
@@ -12769,28 +10789,6 @@
     "rating": 4.2,
     "reviews": 10,
     "place_id": "ChIJCzOhW8awFogRnnVuEsprs4M"
-  },
-  {
-    "name": "Alexander Memorial Park",
-    "city": "Evansville",
-    "state": "Indiana",
-    "address": "2200 Mesker Park Dr, Evansville, IN 47720",
-    "phone": "+1 812-422-1674",
-    "website": "https://www.dignitymemorial.com/funeral-homes/indiana/evansville/alexander-memorial-park/0629%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.8,
-    "reviews": 51,
-    "place_id": "ChIJffcWgn7UcYgR-Xeamjm0Igc"
-  },
-  {
-    "name": "Crawford Family Memorials",
-    "city": "Tell City",
-    "state": "Indiana",
-    "address": "948 9th St, Tell City, IN 47586",
-    "phone": "+1 812-547-5555",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 9,
-    "place_id": "ChIJF-hFxGz9bogRhjnB8rXcxzY"
   },
   {
     "name": "St Joseph Funeral Home",
@@ -12978,17 +10976,6 @@
     "rating": 4.3,
     "reviews": 12,
     "place_id": "ChIJ7_XQk5zeEYgRN034cOJop8s"
-  },
-  {
-    "name": "Sweet Retreat 3 Mins to Notre Dame Eddy St Commons and Memorial Hospital - Vacation Home",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "South Bend, IN 46617",
-    "phone": "",
-    "website": "https://br.bluepillow.com/search/695e9482ac408a6eb70b457f%3Fdest%3Dbkng%26cat%3DHouse%26lat%3D41.68922%26lng%3D-86.24687%26language%3Dpt",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJy-Rr-0_NFogRq17fdLQv3ts"
   },
   {
     "name": "Coleman & Hicks Funeral Home and Crematory",
@@ -13209,17 +11196,6 @@
     "rating": 4.8,
     "reviews": 21,
     "place_id": "ChIJaf2B7fjNFogRiZP9lo6Wx4I"
-  },
-  {
-    "name": "Kovenz Memorial Shop",
-    "city": "La Porte",
-    "state": "Indiana",
-    "address": "1352 Pne Lk Ave, La Porte, IN 46350",
-    "phone": "+1 219-362-2457",
-    "website": "http://kovenzmemorial.com/",
-    "rating": 4.6,
-    "reviews": 18,
-    "place_id": "ChIJ8X2twgAOEYgRomnx1vSsXMI"
   },
   {
     "name": "Alford's Mortuary",
@@ -13673,28 +11649,6 @@
     "place_id": "ChIJP_cUE0ESEYgRfPm6WJxC-5A"
   },
   {
-    "name": "Michigan City Monuments",
-    "city": "Michigan City",
-    "state": "Indiana",
-    "address": "5401 Johnson Rd, Michigan City, IN 46360",
-    "phone": "+1 219-874-7414",
-    "website": "https://kovenzmemorial.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJH9-AuuUIEYgRxkIvrARaXl4"
-  },
-  {
-    "name": "Swan Lake Memorial Gardens",
-    "city": "Michigan City",
-    "state": "Indiana",
-    "address": "5700 US-20, Michigan City, IN 46360",
-    "phone": "+1 219-873-1522",
-    "website": "https://m.facebook.com/pages/Swan-Lake-Memorial-Gardens/111526478887888",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJv_q6y8cIEYgRa6NNG4xr1Q8"
-  },
-  {
     "name": "Shirley & Stout Funeral Homes & Crematory",
     "city": "Kokomo",
     "state": "Indiana",
@@ -13902,17 +11856,6 @@
     "rating": 4.5,
     "reviews": 23,
     "place_id": "ChIJ-cTTsUTSFogRPRYU_Aqxrmk"
-  },
-  {
-    "name": "McGann Hay University Chapel",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "2313 Edison Rd, South Bend, IN 46615",
-    "phone": "+1 574-232-1411",
-    "website": "http://www.mcgannhay.com/",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJzRmOwQnNFogRqDHA3vC1IWQ"
   },
   {
     "name": "Alford's Mortuary",
@@ -14245,17 +12188,6 @@
     "place_id": "ChIJiX6UYGOcaogRwTI8y_4FkUw"
   },
   {
-    "name": "Jonas Memorial Arts",
-    "city": "West Harrison",
-    "state": "Indiana",
-    "address": "799 Harrison Brookville Rd, West Harrison, IN 47060",
-    "phone": "+1 812-637-3200",
-    "website": "http://www.jonasmemorialarts.com/",
-    "rating": 4.8,
-    "reviews": 34,
-    "place_id": "ChIJx4OKAD0sQIgRmHmARe884cs"
-  },
-  {
     "name": "Riggle-Waltermann Mortuary Inc",
     "city": "Richmond",
     "state": "Indiana",
@@ -14410,17 +12342,6 @@
     "place_id": "ChIJSV8y8pCHFYgRePaZ8oAukN4"
   },
   {
-    "name": "Penrod Monuments",
-    "city": "Portland",
-    "state": "Indiana",
-    "address": "208 N Commerce St, Portland, IN 47371",
-    "phone": "+1 260-726-7111",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJm4GlyaR9FYgRWtThKdiuNFc"
-  },
-  {
     "name": "Baird-Freeman Funeral Home",
     "city": "Portland",
     "state": "Indiana",
@@ -14443,28 +12364,6 @@
     "place_id": "ChIJdQonbbJfFYgRabE3Zi5AbXA"
   },
   {
-    "name": "Price Monuments",
-    "city": "Portland",
-    "state": "Indiana",
-    "address": "6604 W 400 S, Portland, IN 47371",
-    "phone": "+1 765-524-5294",
-    "website": "http://pricemonuments.com/",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJpZhGy-B7FYgRsB25sTy7ghY"
-  },
-  {
-    "name": "Manor Monument Co.",
-    "city": "Salamonia",
-    "state": "Indiana",
-    "address": "5845 E North St, Salamonia, IN 47381",
-    "phone": "+1 260-335-2881",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJIR5YLjfXP4gRsK4nOM_Xh3E"
-  },
-  {
     "name": "MJS Mortuaries of Dunkirk: Jones Chapel",
     "city": "Dunkirk",
     "state": "Indiana",
@@ -14485,17 +12384,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJXa-jFgtyFYgR_kVLT3-2ySc"
-  },
-  {
-    "name": "D W Jones Chapel",
-    "city": "Dunkirk",
-    "state": "Indiana",
-    "address": "221 S Main St, Dunkirk, IN 47336",
-    "phone": "+1 765-768-6012",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ7fJWSXVyFYgRy7rePHfJD7s"
   },
   {
     "name": "Midwest Funeral Home",
@@ -14542,39 +12430,6 @@
     "place_id": "ChIJZ9hcsLCraogRGJEBnbIATnA"
   },
   {
-    "name": "Paragon Casket Inc",
-    "city": "Richmond",
-    "state": "Indiana",
-    "address": "1751 S 8th St, Richmond, IN 47374",
-    "phone": "+1 888-855-3601",
-    "website": "http://www.paragoncasketinc.com/",
-    "rating": 3.2,
-    "reviews": 9,
-    "place_id": "ChIJC-wlI1KpaogRsye1-1hJ5IQ"
-  },
-  {
-    "name": "Matthews Casket Division",
-    "city": "Richmond",
-    "state": "Indiana",
-    "address": "620 S J St, Richmond, IN 47374",
-    "phone": "+1 765-966-1576",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 7,
-    "place_id": "ChIJOeiNwwgBQIgRiziqnQKL8_U"
-  },
-  {
-    "name": "R & M Casket",
-    "city": "Lynn",
-    "state": "Indiana",
-    "address": "206 N Main St, Lynn, IN 47355",
-    "phone": "+1 765-874-1900",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJy-9zWKfiP4gRru5CO7eiDtM"
-  },
-  {
     "name": "Culberson Funeral Home",
     "city": "Modoc",
     "state": "Indiana",
@@ -14584,17 +12439,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJK2Kw019FFYgRlAlcVw9v_3c"
-  },
-  {
-    "name": "Dwyer Family Memorials",
-    "city": "Richmond",
-    "state": "Indiana",
-    "address": "1014 W Nat'l Rd, Richmond, IN 47374",
-    "phone": "+1 765-962-3605",
-    "website": "http://www.dwyerfamilymemorials.net/",
-    "rating": 4.8,
-    "reviews": 14,
-    "place_id": "ChIJ_QnSVbQBQIgRAWKlPbZE4k4"
   },
   {
     "name": "Neal's Funeral Home",
@@ -15191,17 +13035,6 @@
     "place_id": "ChIJH3YB0C4zEYgReYOvrftM-DM"
   },
   {
-    "name": "McGann Hay University Chapel",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "2313 Edison Rd, South Bend, IN 46615",
-    "phone": "+1 574-232-1411",
-    "website": "http://www.mcgannhay.com/",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJzRmOwQnNFogRqDHA3vC1IWQ"
-  },
-  {
     "name": "Palmer Funeral Home - Guisinger Chapel",
     "city": "South Bend",
     "state": "Indiana",
@@ -15510,17 +13343,6 @@
     "place_id": "ChIJcxEUcTQyEYgRlFP_03YMMD8"
   },
   {
-    "name": "Palmers Pet Cemetery & Crmtry",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "61430 US-31, South Bend, IN 46614",
-    "phone": "+1 574-291-3782",
-    "website": "http://www.palmerfuneralhomes.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJDXgk00rLFogRYrgnVn2rZS8"
-  },
-  {
     "name": "Grandstaff-Hentgen Funeral Service, INC",
     "city": "Wabash",
     "state": "Indiana",
@@ -15618,28 +13440,6 @@
     "rating": 4.6,
     "reviews": 27,
     "place_id": "ChIJSQKTgAwtEYgRjzXIu23Uvf0"
-  },
-  {
-    "name": "McGann Hay University Chapel",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "2313 Edison Rd, South Bend, IN 46615",
-    "phone": "+1 574-232-1411",
-    "website": "http://www.mcgannhay.com/",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJzRmOwQnNFogRqDHA3vC1IWQ"
-  },
-  {
-    "name": "Southlawn Cemetery and Pet Services",
-    "city": "South Bend",
-    "state": "Indiana",
-    "address": "61430 IN-931, South Bend, IN 46614",
-    "phone": "+1 574-291-3782",
-    "website": "https://www.palmerfuneralhomes.com/southlawn-cemetery",
-    "rating": 4.5,
-    "reviews": 17,
-    "place_id": "ChIJK9GSlEvLFogRRON15kiwCJs"
   },
   {
     "name": "Hanley & Sons Funeral Home",
@@ -15783,17 +13583,6 @@
     "rating": 4.8,
     "reviews": 102,
     "place_id": "ChIJoZ-UySjdFogRTr2bQSoVgW8"
-  },
-  {
-    "name": "Nelson Memorial Gardens Inc",
-    "city": "Fort Wayne",
-    "state": "Indiana",
-    "address": "1338 Eliza St, Fort Wayne, IN 46803",
-    "phone": "+1 260-422-5577",
-    "website": "http://www.nelsonmemorialgardens.com/",
-    "rating": 4.7,
-    "reviews": 28,
-    "place_id": "ChIJ8b38hcbkFYgRvGS8Iyp4xkU"
   },
   {
     "name": "Feller & Clark Funeral Home",

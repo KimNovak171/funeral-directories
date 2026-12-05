@@ -902,17 +902,6 @@
     "place_id": "ChIJTaMfXDKqx4kReaPOE41qfkQ"
   },
   {
-    "name": "Pippin Mausoleums and Monuments LLC",
-    "city": "Wyoming",
-    "state": "Delaware",
-    "address": "114 Broad St, Wyoming, DE 19934",
-    "phone": "+1 302-697-2021",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 9,
-    "place_id": "ChIJD5_JQNN9x4kRil7Pk45MvQI"
-  },
-  {
     "name": "Nichols-Gilmore Funeral Home",
     "city": "Wilmington",
     "state": "Delaware",
@@ -935,17 +924,6 @@
     "place_id": "ChIJc1_ztPKhx4kR3NVWqeG0QNY"
   },
   {
-    "name": "Lloyd’s StoneWorks Custom Monuments - Felton",
-    "city": "Felton",
-    "state": "Delaware",
-    "address": "7586 S Dupont Hwy, Felton, DE 19943",
-    "phone": "+1 302-734-5300",
-    "website": "https://www.lloydsstoneworks.com/",
-    "rating": 5.0,
-    "reviews": 128,
-    "place_id": "ChIJFR1ilbmDuIkR6om6KPogFt4"
-  },
-  {
     "name": "Cartwright Family Mortuary",
     "city": "Milford",
     "state": "Delaware",
@@ -955,28 +933,6 @@
     "rating": 5.0,
     "reviews": 7,
     "place_id": "ChIJR4YSkQuZuIkRsXy2MFGtJjI"
-  },
-  {
-    "name": "Sharon Hills Memorial Park",
-    "city": "Dover",
-    "state": "Delaware",
-    "address": "2928 Sharon Hill Rd, Dover, DE 19904",
-    "phone": "+1 302-734-3535",
-    "website": "http://sharonhillsoddfellows.com/rules/",
-    "rating": 3.9,
-    "reviews": 30,
-    "place_id": "ChIJzdypxnl8x4kRp835Xzvi9Xc"
-  },
-  {
-    "name": "Lakeside Cemetery",
-    "city": "Dover",
-    "state": "Delaware",
-    "address": "558 N State St, Dover, DE 19901",
-    "phone": "",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 3,
-    "place_id": "ChIJyVfLXkt7x4kRn4Fo0dIATw8"
   },
   {
     "name": "Barratt's Chapel Cemetery",
@@ -1087,17 +1043,6 @@
     "rating": 4.9,
     "reviews": 59,
     "place_id": "ChIJ0a6j7y0Ax4kRJxyRP7gqQEk"
-  },
-  {
-    "name": "Delaware Veterans Memorial Cemetery",
-    "city": "Bear",
-    "state": "Delaware",
-    "address": "2465 Chesapeake City Rd, Bear, DE 19701",
-    "phone": "+1 302-834-8046",
-    "website": "https://vets.delaware.gov/delaware-veterans-memorial-cemetery/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJS_hTs6Cnx4kR6QM3txLbZqY"
   },
   {
     "name": "Gore Funeral Home",
@@ -1232,28 +1177,6 @@
     "place_id": "ChIJsZkBBmvbuIkRaD-FcOaHV7w"
   },
   {
-    "name": "A F Du Pont Memorial House",
-    "city": "Rehoboth Beach",
-    "state": "Delaware",
-    "address": "54 Oak Ave, Rehoboth Beach, DE 19971",
-    "phone": "+1 302-567-2808",
-    "website": "https://memorialhouse.church/",
-    "rating": 4.9,
-    "reviews": 15,
-    "place_id": "ChIJL6yt2Ge2uIkRS5pvywwixnQ"
-  },
-  {
-    "name": "Heavenly Gates Pet Cremation",
-    "city": "Seaford",
-    "state": "Delaware",
-    "address": "118 Park Ave R, Seaford, DE 19973",
-    "phone": "+1 302-404-5958",
-    "website": "http://heavenlygatespets.com/",
-    "rating": 5.0,
-    "reviews": 288,
-    "place_id": "ChIJ_Rgg79X3uIkRjJSi69QxYdc"
-  },
-  {
     "name": "Miller Funeral Home & Cremation Services",
     "city": "Laurel",
     "state": "Delaware",
@@ -1375,72 +1298,6 @@
     "place_id": "ChIJLYOaJSLjxokRhmwEJTxEVCo"
   },
   {
-    "name": "DFS Memorials",
-    "city": "Wilmington",
-    "state": "Delaware",
-    "address": "3 Germay Dr Suite 4-4261, Wilmington, DE 19804",
-    "phone": "+1 800-548-7310",
-    "website": "http://dfsmemorials.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ8QqpwYD9xokRRasVwYsLU64"
-  },
-  {
-    "name": "The Animal Soul- Delaware Pet Cremation",
-    "city": "Wilmington",
-    "state": "Delaware",
-    "address": "304 Robinson Ln, Wilmington, DE 19805",
-    "phone": "+1 302-656-5737",
-    "website": "http://www.theanimalsoul.com/",
-    "rating": 4.8,
-    "reviews": 130,
-    "place_id": "ChIJgxzOBoH9xokRrcOF0MEi658"
-  },
-  {
-    "name": "Royal Pet Cremation",
-    "city": "Wilmington",
-    "state": "Delaware",
-    "address": "Richardson Park, 34 Brookside Dr, Wilmington, DE 19804",
-    "phone": "+1 302-655-7009",
-    "website": "http://www.royalpetcremation.com/",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJCzDr0XgCx4kRtMeYYmvcfQY"
-  },
-  {
-    "name": "Silverbrook Cemetery",
-    "city": "Wilmington",
-    "state": "Delaware",
-    "address": "3300 Lancaster Pike, Wilmington, DE 19805",
-    "phone": "+1 302-658-0953",
-    "website": "https://silverbrookcemetery.com/",
-    "rating": 2.7,
-    "reviews": 41,
-    "place_id": "ChIJ17wUdZb9xokRndmgDkrdPis"
-  },
-  {
-    "name": "Wilmington Memorial Co Inc",
-    "city": "Wilmington",
-    "state": "Delaware",
-    "address": "2511 Lancaster Ave, Wilmington, DE 19805",
-    "phone": "+1 302-388-0626",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 0,
-    "place_id": "ChIJt7zKNJ_9xokR-X8Nuv_2FRY"
-  },
-  {
-    "name": "Gracelawn Memorial Park",
-    "city": "New Castle",
-    "state": "Delaware",
-    "address": "2220 N Dupont Hwy, New Castle, DE 19720",
-    "phone": "+1 302-654-6158",
-    "website": "https://www.dignitymemorial.com/funeral-homes/delaware/new-castle/gracelawn-memorial-park/5282%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.6,
-    "reviews": 127,
-    "place_id": "ChIJiU2_1_ACx4kR-Fbj3RdiXpY"
-  },
-  {
     "name": "Barratt's Chapel & Museum",
     "city": "Frederica",
     "state": "Delaware",
@@ -1450,50 +1307,6 @@
     "rating": 4.7,
     "reviews": 3,
     "place_id": "ChIJIzWqcUmcuIkR7UQ5Ml3iMbQ"
-  },
-  {
-    "name": "Head of Christiana Cemetery",
-    "city": "Newark",
-    "state": "Delaware",
-    "address": "Newark, DE 19711",
-    "phone": "+1 302-273-3682",
-    "website": "http://hoccemetery.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJP8sbMa-rx4kRK037dNDfaRc"
-  },
-  {
-    "name": "All Saints Cemetery",
-    "city": "Wilmington",
-    "state": "Delaware",
-    "address": "6001 Kirkwood Hwy, Wilmington, DE 19808",
-    "phone": "+1 302-737-2524",
-    "website": "http://cathcemde.com/",
-    "rating": 3.7,
-    "reviews": 33,
-    "place_id": "ChIJK8R65EQAx4kRNQSVstggL1M"
-  },
-  {
-    "name": "Cecil Vault & Memorial Co",
-    "city": "Wilmington",
-    "state": "Delaware",
-    "address": "5701 Kirkwood Hwy, Wilmington, DE 19808",
-    "phone": "+1 302-994-3806",
-    "website": "",
-    "rating": 3.3,
-    "reviews": 0,
-    "place_id": "ChIJX88L-E4Ax4kRCIlSNS6X1ig"
-  },
-  {
-    "name": "Abba Monument Co",
-    "city": "Newark",
-    "state": "Delaware",
-    "address": "94 Albe Dr #8, Newark, DE 19702",
-    "phone": "+1 302-738-0272",
-    "website": "https://headstonesnewarkde.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJQZmCAF8Hx4kRQAHT92r92xg"
   },
   {
     "name": "First State Cremation Center, Inc.",
@@ -1507,28 +1320,6 @@
     "place_id": "ChIJx-CKsx3DuIkR7olX5DMRc5I"
   },
   {
-    "name": "Gate of Heaven Cemetery",
-    "city": "Dagsboro",
-    "state": "Delaware",
-    "address": "32112 Vines Creek Rd, Dagsboro, DE 19939",
-    "phone": "+1 302-732-3690",
-    "website": "http://www.cathcemde.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJ4TBwtMjEuIkRLjoNIvXJcKc"
-  },
-  {
-    "name": "Delaware Veterans Memorial Cemetery",
-    "city": "Millsboro",
-    "state": "Delaware",
-    "address": "26669 Patriots Way, Millsboro, DE 19966",
-    "phone": "+1 302-934-5653",
-    "website": "http://veteransaffairs.delaware.gov/dvmc.shtml",
-    "rating": 5.0,
-    "reviews": 31,
-    "place_id": "ChIJIXuEp2rCuIkRokaIjIlFa50"
-  },
-  {
     "name": "Legacy of Love | Funeral Planning Service, Funeral Pre-Planning and Final Expense Insurance Solutions",
     "city": "Wilmington",
     "state": "Delaware",
@@ -1538,83 +1329,6 @@
     "rating": 5.0,
     "reviews": 6,
     "place_id": "ChIJaYGXllRLPogRg_OI3eu1M28"
-  },
-  {
-    "name": "Townsend Cemetery",
-    "city": "Townsend",
-    "state": "Delaware",
-    "address": "Caldwell Corner Rd, Townsend, DE 19734",
-    "phone": "+1 302-378-3410",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJrf_kGTGex4kRxcrAlehnHkw"
-  },
-  {
-    "name": "Cooper Wilbert Vault",
-    "city": "Middletown",
-    "state": "Delaware",
-    "address": "4971 Summit Bridge Rd, Middletown, DE 19709",
-    "phone": "+1 302-376-1331",
-    "website": "https://www.coopervault.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ5QepFp-gx4kRu5OgOpA_RJE"
-  },
-  {
-    "name": "Hockessin Memorial Hall",
-    "city": "Hockessin",
-    "state": "Delaware",
-    "address": "610 Yorklyn Rd, Hockessin, DE 19707",
-    "phone": "+1 302-239-5279",
-    "website": "http://hockessinhall.com/",
-    "rating": 4.6,
-    "reviews": 113,
-    "place_id": "ChIJx86BzHX_xokRXebKKxO4Hhg"
-  },
-  {
-    "name": "Muslim Cemetery of Delaware",
-    "city": "Middletown",
-    "state": "Delaware",
-    "address": "786 Port Penn Rd, Middletown, DE 19709",
-    "phone": "+1 302-786-5202",
-    "website": "https://muslimfuneralde.org/",
-    "rating": 5.0,
-    "reviews": 16,
-    "place_id": "ChIJowoJJcsPx4kRl1ovWTrkQxQ"
-  },
-  {
-    "name": "Hickory Grove Cemetery",
-    "city": "Middletown",
-    "state": "Delaware",
-    "address": "451 Port Penn Rd, Middletown, DE 19709",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJCSRcDwAJx4kR89dCMOuOqTc"
-  },
-  {
-    "name": "IOOF Cemetery",
-    "city": "Smyrna",
-    "state": "Delaware",
-    "address": "420 S Dupont Blvd, Smyrna, DE 19977",
-    "phone": "+1 302-653-7784",
-    "website": "",
-    "rating": 2.8,
-    "reviews": 0,
-    "place_id": "ChIJk-r9jCJxx4kRASLNyT1hV40"
-  },
-  {
-    "name": "Camden Odd Fellows Cemetery",
-    "city": "Camden Wyoming",
-    "state": "Delaware",
-    "address": "35 Rising Sun Rd, Camden Wyoming, DE 19934",
-    "phone": "+1 302-697-7686",
-    "website": "",
-    "rating": 2.0,
-    "reviews": 3,
-    "place_id": "ChIJwQgFDil9x4kRx6nnumeiGV8"
   },
   {
     "name": "Parsell Funeral Homes & Crematorium - Dodd-Carey Chapel",
@@ -2013,17 +1727,6 @@
     "place_id": "ChIJIZzv91Z7x4kRoiLTIT4ydIA"
   },
   {
-    "name": "Pippin Mausoleums and Monuments LLC",
-    "city": "Wyoming",
-    "state": "Delaware",
-    "address": "114 Broad St, Wyoming, DE 19934",
-    "phone": "+1 302-697-2021",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJD5_JQNN9x4kRil7Pk45MvQI"
-  },
-  {
     "name": "Trader Funeral Home",
     "city": "Dover",
     "state": "Delaware",
@@ -2143,17 +1846,6 @@
     "rating": 3.0,
     "reviews": 4,
     "place_id": "ChIJ1aBrfv3CuIkRzy8KKdm7EoM"
-  },
-  {
-    "name": "Heavenly Gates Pet Cremation",
-    "city": "Seaford",
-    "state": "Delaware",
-    "address": "118 Park Ave R, Seaford, DE 19973",
-    "phone": "+1 302-404-5958",
-    "website": "http://heavenlygatespets.com/",
-    "rating": 5.0,
-    "reviews": 288,
-    "place_id": "ChIJ_Rgg79X3uIkRjJSi69QxYdc"
   },
   {
     "name": "Bishop-Hastings Funeral Home",
@@ -2321,17 +2013,6 @@
     "place_id": "ChIJ5ykQPHeqx4kRjrhGEtgI190"
   },
   {
-    "name": "Cooper Wilbert Vault",
-    "city": "Middletown",
-    "state": "Delaware",
-    "address": "4971 Summit Bridge Rd, Middletown, DE 19709",
-    "phone": "+1 302-376-1331",
-    "website": "https://www.coopervault.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ5QepFp-gx4kRu5OgOpA_RJE"
-  },
-  {
     "name": "Beeson Funeral Home of Newark",
     "city": "Newark",
     "state": "Delaware",
@@ -2418,17 +2099,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ69lAe339uIkR4S450c9MIz4"
-  },
-  {
-    "name": "LeCompte Monument",
-    "city": "Laurel",
-    "state": "Delaware",
-    "address": "30653 Sussex Hwy, Laurel, DE 19956",
-    "phone": "+1 302-875-9510",
-    "website": "http://lecomptemonument.com/",
-    "rating": 4.3,
-    "reviews": 6,
-    "place_id": "ChIJLwkhLIH6uIkRq1kdzJ6T7gA"
   },
   {
     "name": "Mealey Funeral Homes & Crematory",
@@ -3223,17 +2893,6 @@
     "place_id": "ChIJFyqMBowFx4kRMjxNMvuouek"
   },
   {
-    "name": "The Animal Soul- Delaware Pet Cremation",
-    "city": "Wilmington",
-    "state": "Delaware",
-    "address": "304 Robinson Ln, Wilmington, DE 19805",
-    "phone": "+1 302-656-5737",
-    "website": "http://www.theanimalsoul.com/",
-    "rating": 4.8,
-    "reviews": 130,
-    "place_id": "ChIJgxzOBoH9xokRrcOF0MEi658"
-  },
-  {
     "name": "Beeson Funeral Home of Newark",
     "city": "Newark",
     "state": "Delaware",
@@ -3265,17 +2924,6 @@
     "rating": 4.8,
     "reviews": 25,
     "place_id": "ChIJUzr473agx4kRRE_l5By-WpM"
-  },
-  {
-    "name": "Cecil Vault & Memorial Co",
-    "city": "Wilmington",
-    "state": "Delaware",
-    "address": "5701 Kirkwood Hwy, Wilmington, DE 19808",
-    "phone": "+1 302-994-3806",
-    "website": "",
-    "rating": 3.3,
-    "reviews": 12,
-    "place_id": "ChIJX88L-E4Ax4kRCIlSNS6X1ig"
   },
   {
     "name": "Evan W Smith Funeral Services",

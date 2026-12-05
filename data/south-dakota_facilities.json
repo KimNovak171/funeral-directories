@@ -1529,17 +1529,6 @@
     "place_id": "ChIJo8_EmfYRgIcRq4pP_bX0BXc"
   },
   {
-    "name": "Wookey Memorial Assisted Living",
-    "city": "Clark",
-    "state": "South Dakota",
-    "address": "700 N Smith St, Clark, SD 57225",
-    "phone": "+1 605-532-5799",
-    "website": "http://www.wookeyassistedliving.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJm2OucqtQzVIR3up5Fg0w8tE"
-  },
-  {
     "name": "Anderson Funeral Home & Cremation Services",
     "city": "Canton",
     "state": "South Dakota",
@@ -1672,17 +1661,6 @@
     "place_id": "ChIJZSy78voRgIcRaBp-yPTybjc"
   },
   {
-    "name": "Sisseton-Wahpeton Sioux Veterans Cemetery",
-    "city": "Sisseton",
-    "state": "South Dakota",
-    "address": "45385 SD-10, Sisseton, SD 57262",
-    "phone": "+1 605-698-3388",
-    "website": "https://swo-nsn.gov/departments/human-services-department/veterans-service-office/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJuy6ZewBJzFIRvMjQm_Jqz3A"
-  },
-  {
     "name": "Houseman Family Funeral Home",
     "city": "Clear Lake",
     "state": "South Dakota",
@@ -1736,28 +1714,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJv-_PdamjiYcRca-VepTXJW0"
-  },
-  {
-    "name": "Family Memorials By Gibson - Watertown",
-    "city": "Watertown",
-    "state": "South Dakota",
-    "address": "12 E Kemp Ave, Watertown, SD 57201",
-    "phone": "+1 605-884-0980",
-    "website": "http://gibsonmonuments.com/",
-    "rating": 4.8,
-    "reviews": 5,
-    "place_id": "ChIJL2a5h9rXzFIR6muVm2T4Wx4"
-  },
-  {
-    "name": "Watertown Monument - A Sunburst Memorials Store",
-    "city": "Watertown",
-    "state": "South Dakota",
-    "address": "501 10th St NW, Watertown, SD 57201",
-    "phone": "+1 605-886-6942",
-    "website": "https://www.sunburstmemorials.com/locations/watertown-memorial/",
-    "rating": 4.9,
-    "reviews": 12,
-    "place_id": "ChIJB5bkfy3WzFIRBhaTYB2G_O0"
   },
   {
     "name": "Rude's Funeral Home & Cremation Services",
@@ -1848,17 +1804,6 @@
     "place_id": "ChIJu3cYll9CfYcR4ESgC_uS6zY"
   },
   {
-    "name": "Pets At Rest Cremation Services",
-    "city": "Aberdeen",
-    "state": "South Dakota",
-    "address": "414 5th Ave NW, Aberdeen, SD 57401",
-    "phone": "+1 605-225-0691",
-    "website": "https://www.schriversmemorial.com/pets-at-rest",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJq6NtRLJF0lIRmmg_Ri9sMS8"
-  },
-  {
     "name": "Iverson-Siecke-Kober Funeral",
     "city": "Vermillion",
     "state": "South Dakota",
@@ -1879,17 +1824,6 @@
     "rating": 5.0,
     "reviews": 14,
     "place_id": "ChIJbckBkSRDfYcRBl4UVCzD0nU"
-  },
-  {
-    "name": "Aberdeen Monument - A Sunburst Memorials store",
-    "city": "Aberdeen",
-    "state": "South Dakota",
-    "address": "101 6th Ave SW, Aberdeen, SD 57401",
-    "phone": "+1 605-225-0295",
-    "website": "https://www.sunburstmemorials.com/locations/aberdeen-monument/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJs9NBQB5F0lIRE00ak4_Lc1k"
   },
   {
     "name": "Minnehaha Funeral Home & Cremation Services",
@@ -2068,39 +2002,6 @@
     "place_id": "ChIJGVd395S1jocRxngkOWUaZSc"
   },
   {
-    "name": "Artco Casket Co Inc",
-    "city": "Sioux Falls",
-    "state": "South Dakota",
-    "address": "1105 N Cliff Ave, Sioux Falls, SD 57103",
-    "phone": "+1 605-336-2300",
-    "website": "https://artcocasket.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJn2rWMAG1jocR-_rYT7s9BJs"
-  },
-  {
-    "name": "Family Memorials By Gibson",
-    "city": "Sioux Falls",
-    "state": "South Dakota",
-    "address": "5000 W 12th St, Sioux Falls, SD 57107",
-    "phone": "+1 605-335-0980",
-    "website": "http://gibsonmonuments.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJk-P6KlLKjocROjjas_cH3Po"
-  },
-  {
-    "name": "Nelson Memorials",
-    "city": "Sioux Falls",
-    "state": "South Dakota",
-    "address": "3213 S Norton Ave, Sioux Falls, SD 57105",
-    "phone": "+1 605-271-0334",
-    "website": "http://www.nelsonmemorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ22_Zw3i3jocRucJMY9JT8lU"
-  },
-  {
     "name": "Heartland Funeral Home",
     "city": "Brandon",
     "state": "South Dakota",
@@ -2112,28 +2013,6 @@
     "place_id": "ChIJ2zTewdWyjocRnRtvmxrGdLc"
   },
   {
-    "name": "St Michael Catholic Cemetery",
-    "city": "Sioux Falls",
-    "state": "South Dakota",
-    "address": "3001 N Cliff Ave, Sioux Falls, SD 57104",
-    "phone": "+1 605-338-3376",
-    "website": "http://www.stmichaelcemeterysf.com/",
-    "rating": 4.1,
-    "reviews": 11,
-    "place_id": "ChIJjWk-6yG1jocRvp9I8OVJfYE"
-  },
-  {
-    "name": "Sioux Falls Monument - A Sunburst Memorials Store",
-    "city": "Sioux Falls",
-    "state": "South Dakota",
-    "address": "4901 W 12th St, Sioux Falls, SD 57106",
-    "phone": "+1 605-339-3180",
-    "website": "https://www.sunburstmemorials.com/locations/sioux-falls-memorial/",
-    "rating": 4.6,
-    "reviews": 18,
-    "place_id": "ChIJS4kBpVHKjocRFlv-INOXMwo"
-  },
-  {
     "name": "Hills of Rest Cemetery Wildwood Chapel & Mausoleum",
     "city": "Sioux Falls",
     "state": "South Dakota",
@@ -2143,28 +2022,6 @@
     "rating": 4.6,
     "reviews": 9,
     "place_id": "ChIJDVRH0me0jocRO9F6Q5Zh1Kw"
-  },
-  {
-    "name": "Woodlawn Cemetery",
-    "city": "Sioux Falls",
-    "state": "South Dakota",
-    "address": "2001 S Cliff Ave, Sioux Falls, SD 57105",
-    "phone": "+1 605-332-5221",
-    "website": "http://woodlawncemeterysf.com/",
-    "rating": 3.8,
-    "reviews": 32,
-    "place_id": "ChIJc-uPx9G1jocR079r5G6doHM"
-  },
-  {
-    "name": "Faith Memorial Chapel-Evenson",
-    "city": "Faith",
-    "state": "South Dakota",
-    "address": "201 Main St S, Faith, SD 57626",
-    "phone": "+1 605-967-2805",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ7e1NTcCeK1MRP7OLYdlSxIc"
   },
   {
     "name": "Evanson Jensen Funeral Home",
@@ -2255,17 +2112,6 @@
     "place_id": "ChIJE4oxV5XiiIcRmqr3CIkpKSE"
   },
   {
-    "name": "Brookings Monument - A Sunburst Memorials Store",
-    "city": "Brookings",
-    "state": "South Dakota",
-    "address": "507 Main Ave S, Brookings, SD 57006",
-    "phone": "+1 605-692-4224",
-    "website": "https://www.brookingsmonumentcompany.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJmX7-47GjiYcRKpGrtvC96Zw"
-  },
-  {
     "name": "Skroch Funeral Chapel",
     "city": "Flandreau",
     "state": "South Dakota",
@@ -2354,17 +2200,6 @@
     "place_id": "ChIJ5cIdlqEtiYcRCtx-ycOcU-o"
   },
   {
-    "name": "Delker Memorial Library",
-    "city": "Chester",
-    "state": "South Dakota",
-    "address": "Chester, SD 57016",
-    "phone": "+1 605-489-2245",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVVRUYiYcRag8OsKdLGjM"
-  },
-  {
     "name": "Skroch Funeral Chapel",
     "city": "Colman",
     "state": "South Dakota",
@@ -2407,17 +2242,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJA2q6DeEvj4cRtyw35ATpElA"
-  },
-  {
-    "name": "Prospect Cemetery",
-    "city": "Chester",
-    "state": "South Dakota",
-    "address": "Chester, SD 57016",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqfowYiYcRYmlyeMkgypg"
   },
   {
     "name": "Rush Funeral Home",
@@ -2508,17 +2332,6 @@
     "place_id": "ChIJFYMACXrF1VIRt7PWnX3QDxQ"
   },
   {
-    "name": "Capital City Monuments - A Sunburst Memorials store",
-    "city": "Pierre",
-    "state": "South Dakota",
-    "address": "313 S Pierre St, Pierre, SD 57501",
-    "phone": "+1 605-224-4411",
-    "website": "https://sunburstmemorials.com/locations/capital-city-monuments/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJNyWv20YSgIcR1HoDh20fYt4"
-  },
-  {
     "name": "Peters Funeral Home LLC",
     "city": "Wagner",
     "state": "South Dakota",
@@ -2530,17 +2343,6 @@
     "place_id": "ChIJS0Isr266hYcRcfqRZcJfZlo"
   },
   {
-    "name": "Pioneer Memorial Manor",
-    "city": "Spearfish",
-    "state": "South Dakota",
-    "address": "930 N 10th St, Spearfish, SD 57783",
-    "phone": "",
-    "website": "",
-    "rating": 3.3,
-    "reviews": 0,
-    "place_id": "ChIJu9pI_7KZMlMRlTYs-mTuvTw"
-  },
-  {
     "name": "Black Hills Funeral Home & Cremation Services",
     "city": "Sturgis",
     "state": "South Dakota",
@@ -2550,28 +2352,6 @@
     "rating": 5.0,
     "reviews": 35,
     "place_id": "ChIJ2XVvP5tbLVMR9Wm8K_vqgwo"
-  },
-  {
-    "name": "Black Hills Wilbert Vault Co",
-    "city": "Black Hawk",
-    "state": "South Dakota",
-    "address": "5308 North St, Black Hawk, SD 57718",
-    "phone": "+1 605-787-4168",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ34rhRX5ZfYcRTEXd61bEpNg"
-  },
-  {
-    "name": "Wounded Knee Memorial",
-    "city": "Wounded Knee",
-    "state": "South Dakota",
-    "address": "Wounded Knee, SD 57794",
-    "phone": "",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 444,
-    "place_id": "ChIJVW1Fvz4KfIcRlJkwshKjwto"
   },
   {
     "name": "Hofmeister-Jones Funeral Home",
@@ -2607,50 +2387,6 @@
     "place_id": "ChIJVbHuJ3SZhYcRtnUMcTYyWBs"
   },
   {
-    "name": "Schroeder Memorials",
-    "city": "Tyndall",
-    "state": "South Dakota",
-    "address": "1611 Main St, Tyndall, SD 57066",
-    "phone": "+1 605-464-4867",
-    "website": "http://schroedermemorials.com/",
-    "rating": 5.0,
-    "reviews": 19,
-    "place_id": "ChIJ5d9amEyNQ6QRHFQUPoGDqEo"
-  },
-  {
-    "name": "Big Sioux Monuments",
-    "city": "Canton",
-    "state": "South Dakota",
-    "address": "1125 E 5th St, Canton, SD 57013",
-    "phone": "+1 605-254-2094",
-    "website": "https://bigsiouxmonuments.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJec_8FF-jjocRpexfhlo0t7I"
-  },
-  {
-    "name": "Yankton Monument Co",
-    "city": "Yankton",
-    "state": "South Dakota",
-    "address": "325 Douglas Ave, Yankton, SD 57078",
-    "phone": "+1 605-664-0980",
-    "website": "https://gibsonmonuments.com/our-locations/yankton/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJy430p3ehj4cR0bdbWeOHdVw"
-  },
-  {
-    "name": "Pioneer Memorial Hospital & Health Services",
-    "city": "Viborg",
-    "state": "South Dakota",
-    "address": "315 N Washington St, Viborg, SD 57070",
-    "phone": "+1 605-326-5161",
-    "website": "https://www.pioneermemorial.org/default.aspx",
-    "rating": 3.5,
-    "reviews": 0,
-    "place_id": "ChIJPaZDew7ijocRO0-6Cxz-Dw8"
-  },
-  {
     "name": "Walter Funeral Home",
     "city": "Bridgewater",
     "state": "South Dakota",
@@ -2660,17 +2396,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ4-xi2Mu0iIcRAJAminULYPw"
-  },
-  {
-    "name": "Faye Wookey Memorial",
-    "city": "Clark",
-    "state": "South Dakota",
-    "address": "Clark, SD 57225",
-    "phone": "+1 605-532-1320",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJtcScj7JQzVIRZGrt8r_0OkQ"
   },
   {
     "name": "Hettinger-Bittner Funeral Chapel",
@@ -2684,17 +2409,6 @@
     "place_id": "ChIJFTip_O-tiIcRu4Yw-yYoZsk"
   },
   {
-    "name": "Paulson Monuments Inc",
-    "city": "Canton",
-    "state": "South Dakota",
-    "address": "47888 US-18 Suite A, Canton, SD 57013",
-    "phone": "+1 800-987-5911",
-    "website": "http://paulsonmonuments.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ9V1csJq9jocRma4Fg1puVao"
-  },
-  {
     "name": "Tieszen Memorial Home Inc",
     "city": "Marion",
     "state": "South Dakota",
@@ -2704,94 +2418,6 @@
     "rating": 4.3,
     "reviews": 6,
     "place_id": "ChIJrbFefecvj4cRbvWCT0GYPRw"
-  },
-  {
-    "name": "Pioneer Memorial Nursing Home",
-    "city": "Viborg",
-    "state": "South Dakota",
-    "address": "315 N Washington St, Viborg, SD 57070",
-    "phone": "+1 605-326-5161",
-    "website": "https://www.pioneermemorial.org/custom/nursing-home",
-    "rating": 3.0,
-    "reviews": 0,
-    "place_id": "ChIJPaZDew7ijocRA5LKFbPH2VU"
-  },
-  {
-    "name": "Forever Friends Pet Cemetery & Cremation Services",
-    "city": "Worthing",
-    "state": "South Dakota",
-    "address": "47043 279th St, Worthing, SD 57077",
-    "phone": "+1 605-366-7406",
-    "website": "https://www.foreverfriendscemetery.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJRflrZqfBjocRcb1HNdc7KpY"
-  },
-  {
-    "name": "Pioneer Memorial Emergency Services",
-    "city": "Viborg",
-    "state": "South Dakota",
-    "address": "315 N Washington St, Viborg, SD 57070",
-    "phone": "+1 605-326-5161",
-    "website": "https://www.pioneermemorial.org/custom/emergency-room",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJeaVDew7ijocR26MZEa3Pqts"
-  },
-  {
-    "name": "Garden of Memories Cemetery",
-    "city": "Yankton",
-    "state": "South Dakota",
-    "address": "Yankton, SD 57078",
-    "phone": "+1 605-665-3645",
-    "website": "https://www.wintzrayfuneralhome.com/services/gardenofmemories",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJJQH08_igj4cR9e1QBbcFM7g"
-  },
-  {
-    "name": "Landmann-Jungman Memorial Hospital Avera : Emergency Room",
-    "city": "Scotland",
-    "state": "South Dakota",
-    "address": "600 Billars St, Scotland, SD 57059",
-    "phone": "+1 605-583-2226",
-    "website": "https://www.avera.org/locations/profile/%3Fid%3D195",
-    "rating": 1.0,
-    "reviews": 0,
-    "place_id": "ChIJxUMKFGNhj4cRYoG4UjSVZVU"
-  },
-  {
-    "name": "Jedediah Smith Historical Monument",
-    "city": "Mobridge",
-    "state": "South Dakota",
-    "address": "HGF8+MP, Mobridge, SD 57601",
-    "phone": "",
-    "website": "https://www.findagrave.com/cemetery/2457917/jedediah-strong-smith-historical-monument",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJGSasGwDF1VIRC0AQOu0AXAA"
-  },
-  {
-    "name": "Mount Moriah Cemetery",
-    "city": "Deadwood",
-    "state": "South Dakota",
-    "address": "10 Mt Moriah Dr, Deadwood, SD 57732",
-    "phone": "+1 605-722-0837",
-    "website": "https://www.cityofdeadwood.com/%3FSEC%3DA0DB4AD3-F0E9-4EAC-8E22-995D27A3329B",
-    "rating": 4.5,
-    "reviews": 258,
-    "place_id": "ChIJoz2Y-KGmMlMRd6EQTWOgwOo"
-  },
-  {
-    "name": "Resting Pawz Pet Cremation",
-    "city": "Black Hawk",
-    "state": "South Dakota",
-    "address": "11630 Quaal Rd, Black Hawk, SD 57718",
-    "phone": "+1 605-206-0024",
-    "website": "https://restingpawz.com/",
-    "rating": 5.0,
-    "reviews": 320,
-    "place_id": "ChIJgzY8aadZfYcRibdrM5UKw-Y"
   },
   {
     "name": "Cohen Memorial Home",
@@ -2805,17 +2431,6 @@
     "place_id": "ChIJKWrsNzSJe4cRdS0jbNHSqvo"
   },
   {
-    "name": "Bear Creek Casket Co LLC",
-    "city": "Rapid City",
-    "state": "South Dakota",
-    "address": "Rapid City, SD 57701",
-    "phone": "+1 605-381-7654",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJXyj8r9JcfYcRtYCtBhDAnFg"
-  },
-  {
     "name": "Kline Funeral Chapel",
     "city": "Belle Fourche",
     "state": "South Dakota",
@@ -2827,61 +2442,6 @@
     "place_id": "ChIJuS9w2NyDMlMRaAjSaiGC9F8"
   },
   {
-    "name": "Pine Lawn Memorial Park",
-    "city": "Rapid City",
-    "state": "South Dakota",
-    "address": "Rapid City, SD 57702",
-    "phone": "+1 605-343-2348",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 21,
-    "place_id": "ChIJ4wXPlHVDfYcRfS0Dcow9Hr0"
-  },
-  {
-    "name": "Open Arms Pet Cremation - Rapid City",
-    "city": "Rapid City",
-    "state": "South Dakota",
-    "address": "550 N 5th St, Rapid City, SD 57701",
-    "phone": "+1 605-389-3624",
-    "website": "https://www.facebook.com/profile.php%3Fid%3D100057604922807",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJR_2ZNn5pfYcRUEHNpfZtYTE"
-  },
-  {
-    "name": "Edward H. Swander Memorial Scout Service Center",
-    "city": "Rapid City",
-    "state": "South Dakota",
-    "address": "140 North St, Rapid City, SD 57701",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVoQHSldfYcR8pwHDvVOFYc"
-  },
-  {
-    "name": "Mitchell Monuments & More",
-    "city": "Mitchell",
-    "state": "South Dakota",
-    "address": "824 W Havens Ave, Mitchell, SD 57301",
-    "phone": "+1 605-292-0730",
-    "website": "http://mitchellmonuments.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJwzz21XkRhocRo0bqoDj842Y"
-  },
-  {
-    "name": "Josten Wilbert Vault Co",
-    "city": "Mitchell",
-    "state": "South Dakota",
-    "address": "5851 Airport Rd, Mitchell, SD 57301",
-    "phone": "+1 605-996-6561",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJaUtkdYMWhocRHbyi9EhORHk"
-  },
-  {
     "name": "Rapid City Funeral Flowers The Best For Less",
     "city": "Rapid City",
     "state": "South Dakota",
@@ -2891,72 +2451,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJbQEWCllDfYcRAMFbEnbuAEQ"
-  },
-  {
-    "name": "Stavekirke Chapel",
-    "city": "Rapid City",
-    "state": "South Dakota",
-    "address": "3788 Chapel Ln, Rapid City, SD 57702",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 15,
-    "place_id": "ChIJs05rtehEfYcR8KKrNLvcUJ4"
-  },
-  {
-    "name": "Monument Health Box Elder Clinic",
-    "city": "Box Elder",
-    "state": "South Dakota",
-    "address": "375 Berky Dr, Box Elder, SD 57719",
-    "phone": "+1 605-755-2273",
-    "website": "https://directory.monument.health/facility/sd/box-elder/375-berky-drive-2021304731",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ36cRsh1lfYcR2D1Ky9filR4"
-  },
-  {
-    "name": "Monument Health Box Elder Urgent Care",
-    "city": "Box Elder",
-    "state": "South Dakota",
-    "address": "375 Berky Dr, Box Elder, SD 57719",
-    "phone": "+1 605-755-2273",
-    "website": "https://directory.monument.health/facility/sd/box-elder/375-berky-drive-2022286296",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJ5__pCD5lfYcR4c7CfsQSTSA"
-  },
-  {
-    "name": "Monument Health Buffalo Clinic",
-    "city": "Buffalo",
-    "state": "South Dakota",
-    "address": "209 Ramsland St, Buffalo, SD 57720",
-    "phone": "+1 605-375-3744",
-    "website": "https://directory.monument.health/facility/sd/buffalo/209-ramsland-street",
-    "rating": 4.8,
-    "reviews": 58,
-    "place_id": "ChIJ-QXYH-5kLlMRRsA1yC-rf8k"
-  },
-  {
-    "name": "Shafer Memorials",
-    "city": "Mitchell",
-    "state": "South Dakota",
-    "address": "1023 N Main St, Mitchell, SD 57301",
-    "phone": "+1 605-996-3115",
-    "website": "http://shafermemorials.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJaYTgpmoRhocRmA5mjfg-pzw"
-  },
-  {
-    "name": "Saint Johns Cemetery",
-    "city": "Lesterville",
-    "state": "South Dakota",
-    "address": "Lesterville, SD 57040",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVEvZwj4cRad9ht1_k6CQ"
   },
   {
     "name": "George Boom Funeral Home - Brandon Valley Chapel",

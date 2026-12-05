@@ -1177,17 +1177,6 @@
     "place_id": "ChIJuYGeD3jBwIcRpXgCouuYHFc"
   },
   {
-    "name": "Maple Hill Cemetery",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "2301 S 34th St, Kansas City, KS 66106",
-    "phone": "+1 913-262-6610",
-    "website": "https://www.maplehillfuneralhome.com/",
-    "rating": 4.9,
-    "reviews": 17,
-    "place_id": "ChIJv81d6vTtwIcRPBt84YC8gNQ"
-  },
-  {
     "name": "Charter Funerals",
     "city": "Shawnee",
     "state": "Kansas",
@@ -1197,17 +1186,6 @@
     "rating": 4.8,
     "reviews": 16,
     "place_id": "ChIJy3-vJAj9wIcRKVwLl6QoO8w"
-  },
-  {
-    "name": "Resurrection Catholic Cemetery",
-    "city": "Lenexa",
-    "state": "Kansas",
-    "address": "8300 Quivira Rd, Lenexa, KS 66215",
-    "phone": "+1 913-371-4040",
-    "website": "https://cathcemks.org/resurrection-cemetery/",
-    "rating": 3.9,
-    "reviews": 16,
-    "place_id": "ChIJvzWGs6rswIcR7SVgby2Oz1w"
   },
   {
     "name": "Newcomer’s Shawnee Mission Funeral Home",
@@ -1230,17 +1208,6 @@
     "rating": 4.1,
     "reviews": 13,
     "place_id": "ChIJq1HwtfyPwIcRsLCzV4HxiyU"
-  },
-  {
-    "name": "Amos Family Pet Companion Crematory, LLC",
-    "city": "Shawnee",
-    "state": "Kansas",
-    "address": "10901 Johnson Dr, Shawnee, KS 66203",
-    "phone": "+1 913-631-7314",
-    "website": "http://www.amospets.com/",
-    "rating": 5.0,
-    "reviews": 29,
-    "place_id": "ChIJE0ZPpibtwIcR4vVuKJw0IoI"
   },
   {
     "name": "Charter Funerals",
@@ -1318,17 +1285,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJF6PnA3cpv4cRPBZOPPU0JyI"
-  },
-  {
-    "name": "Highland Park Cemetery and Mausoleum",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "4101 State Ave, Kansas City, KS 66102",
-    "phone": "+1 913-371-0667",
-    "website": "http://www.highlandparkfh.com/",
-    "rating": 3.5,
-    "reviews": 11,
-    "place_id": "ChIJTSE4zunzwIcREQn7oiAJm4w"
   },
   {
     "name": "Lawrence Chapel Oaks",
@@ -1430,39 +1386,6 @@
     "place_id": "ChIJf2qyneWbwIcRThmVt4tFaLw"
   },
   {
-    "name": "Lenexa Cemetery",
-    "city": "Lenexa",
-    "state": "Kansas",
-    "address": "8805 Pflumm Rd, Lenexa, KS 66215",
-    "phone": "",
-    "website": "https://lenexacemetery.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____Q6SUwIcRi4SNqPFEx7E"
-  },
-  {
-    "name": "St. John Catholic Cemetery",
-    "city": "Lenexa",
-    "state": "Kansas",
-    "address": "13322 W 89th Terrace, Lenexa, KS 66215",
-    "phone": "+1 913-371-4040",
-    "website": "https://cathcemks.org/st-johns-cemetery-lenexa/",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJzWMzlKSUwIcRs01vBBXGoco"
-  },
-  {
-    "name": "Newcomer’s Oak Lawn Memorial Gardens",
-    "city": "Olathe",
-    "state": "Kansas",
-    "address": "13901 S Black Bob Rd, Olathe, KS 66062",
-    "phone": "+1 913-782-0582",
-    "website": "https://www.dignitymemorial.com/funeral-homes/kansas/olathe/oak-lawn-memorial-gardens/9688%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.4,
-    "reviews": 20,
-    "place_id": "ChIJS3UTBca_wIcRX1ck2xYEg3o"
-  },
-  {
     "name": "RL Leintz Funeral Home",
     "city": "Leavenworth",
     "state": "Kansas",
@@ -1496,17 +1419,6 @@
     "place_id": "ChIJpYlj9_q9wIcRk5dJwF2v5N0"
   },
   {
-    "name": "St. Joseph Catholic Cemetery",
-    "city": "Shawnee",
-    "state": "Kansas",
-    "address": "6115 Quivira Rd, Shawnee, KS 66216",
-    "phone": "+1 913-371-4040",
-    "website": "https://cathcemks.org/st-joseph-cemetery/",
-    "rating": 2.3,
-    "reviews": 3,
-    "place_id": "ChIJP1rLDCrtwIcRXmU1keSm_js"
-  },
-  {
     "name": "Peaceful Rest Funeral Chapels & Cremations",
     "city": "Topeka",
     "state": "Kansas",
@@ -1538,17 +1450,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJAUtagU8EwIcRe4QcRopl1ao"
-  },
-  {
-    "name": "9/11 Memorial",
-    "city": "Overland Park",
-    "state": "Kansas",
-    "address": "12401 Hemlock St, Overland Park, KS 66213",
-    "phone": "+1 913-895-8416",
-    "website": "https://www.opkansas.org/recreation-fun/memorials/9-11-memorial/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJTw0v7HzqwIcRUsVHcN43Ta0"
   },
   {
     "name": "Dengel & Son Mortuary - Crematory",
@@ -1672,17 +1573,6 @@
     "place_id": "ChIJR-J_662MvYcROoJToCr-9tU"
   },
   {
-    "name": "West Lawn Memorial Gardens",
-    "city": "Topeka",
-    "state": "Kansas",
-    "address": "820 SW Auburn Rd, Topeka, KS 66615",
-    "phone": "+1 785-251-6808",
-    "website": "http://parks.snco.us/facilities/facility/details/westlawnmemorialgarden-112",
-    "rating": 3.2,
-    "reviews": 10,
-    "place_id": "ChIJ2y90rH_7vocRAq-9IWVqelg"
-  },
-  {
     "name": "Yazel-Megli Funeral Homes",
     "city": "Marion",
     "state": "Kansas",
@@ -1703,28 +1593,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJO3iLAbIyu4cRw9UKoMvvCnY"
-  },
-  {
-    "name": "Heavenly Pet Memorials",
-    "city": "Topeka",
-    "state": "Kansas",
-    "address": "1137 SW Gage Blvd, Topeka, KS 66604",
-    "phone": "+1 785-272-1582",
-    "website": "https://www.heavenlypetmemorials.net/",
-    "rating": 4.9,
-    "reviews": 105,
-    "place_id": "ChIJEdUGgoMCv4cRTDPmlzV4-3Y"
-  },
-  {
-    "name": "Lardner Monuments",
-    "city": "Topeka",
-    "state": "Kansas",
-    "address": "3000 SW 10th Ave, Topeka, KS 66604",
-    "phone": "+1 785-234-3720",
-    "website": "http://www.lardnermonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ809BRIkCv4cRLm5aLaA2s2k"
   },
   {
     "name": "Glidden-Ediger-Wiggins Funeral Home",
@@ -2110,17 +1978,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJlxhZdggrlocROQKwBH34x9k"
-  },
-  {
-    "name": "Trigard Vaults",
-    "city": "Marysville",
-    "state": "Kansas",
-    "address": "603 Oak St, Marysville, KS 66508",
-    "phone": "+1 785-562-3291",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJd2yudzEclocR5_vWePt1KsQ"
   },
   {
     "name": "Ward Funeral Home",
@@ -2596,17 +2453,6 @@
     "place_id": "ChIJI-sXVgH7uocRxl69imExb80"
   },
   {
-    "name": "Cozine Memorial Group",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "11500 E 21st St N, Wichita, KS 67206",
-    "phone": "+1 316-262-3435",
-    "website": "http://www.cozinememorial.com/",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJMcdxWfHjuocR-1KzXlzMh4I"
-  },
-  {
     "name": "Old Mission Cemetery and Mortuary",
     "city": "Wichita",
     "state": "Kansas",
@@ -2629,17 +2475,6 @@
     "place_id": "ChIJNZfq-YHjuocR63fwFpFUqMU"
   },
   {
-    "name": "Kensington Gardens by Cozine Memorial Group",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "11500 E 21st St N, Wichita, KS 67206",
-    "phone": "+1 316-634-0500",
-    "website": "http://www.cozinememorial.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJBY0L6bb9uocRVqK7SWmv7vg"
-  },
-  {
     "name": "White Chapel Memorial Gardens",
     "city": "Wichita",
     "state": "Kansas",
@@ -2651,17 +2486,6 @@
     "place_id": "ChIJa9spLtriuocRiW4GvcEKYrM"
   },
   {
-    "name": "West Chapel",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "10515 W Maple St, Wichita, KS 67209",
-    "phone": "+1 316-773-4553",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJZVNvCWreuocR31zDEFq2pkE"
-  },
-  {
     "name": "Heritage Funeral Home",
     "city": "Andover",
     "state": "Kansas",
@@ -2671,17 +2495,6 @@
     "rating": 5.0,
     "reviews": 23,
     "place_id": "ChIJ-2hLyN7-uocRsncLMkQ1hRE"
-  },
-  {
-    "name": "Trusted Journey Pet Memorial Center",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "2260 N Ridge Rd STE 100, Wichita, KS 67205",
-    "phone": "+1 316-729-7070",
-    "website": "https://kansas.trustedjourney.com/",
-    "rating": 4.8,
-    "reviews": 149,
-    "place_id": "ChIJUWWmxBLguocRGWFmG1TuBDc"
   },
   {
     "name": "Carlson Funeral Home",
@@ -2761,83 +2574,6 @@
     "place_id": "ChIJpzjTe3kTu4cR6K7-wURqesY"
   },
   {
-    "name": "Artco Casket Co",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "2543 S Sheridan St, Wichita, KS 67217",
-    "phone": "+1 316-942-0808",
-    "website": "https://artcocasket.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJIUIEZ8TmuocR16eI75Jfdzw"
-  },
-  {
-    "name": "Wilbert Vault Co",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "2532 N Washington St, Wichita, KS 67219",
-    "phone": "+1 316-832-1114",
-    "website": "https://www.wilbert.com/",
-    "rating": 4.5,
-    "reviews": 4,
-    "place_id": "ChIJlWxj40HiuocR1OI6V7DXKF8"
-  },
-  {
-    "name": "Wilbert Memorials New Location",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "3102 E 2nd St N, Wichita, KS 67214",
-    "phone": "+1 316-682-5572",
-    "website": "http://www.simemorials.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJNf8zPA3juocRJLhu2aXtLIc"
-  },
-  {
-    "name": "Maple Grove Cemetery",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "1000 N Hillside St, Wichita, KS 67214",
-    "phone": "+1 316-682-4821",
-    "website": "http://maplegrovecemetery.org/",
-    "rating": 3.2,
-    "reviews": 21,
-    "place_id": "ChIJO178DRvjuocRVmSvBCQUSR8"
-  },
-  {
-    "name": "Harry Hynes Memorial Hospice, Administrative Office",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "313 S Market St, Wichita, KS 67202",
-    "phone": "+1 316-265-9441",
-    "website": "https://www.hynesmemorial.org/",
-    "rating": 4.4,
-    "reviews": 48,
-    "place_id": "ChIJ7zJ0EenjuocRn7i-vZVpIWM"
-  },
-  {
-    "name": "Calvary Cemetery",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "610 S Vassar St, Wichita, KS 67218",
-    "phone": "+1 316-722-1971",
-    "website": "https://catholiccemeterieswichita.org/calvary/",
-    "rating": 3.5,
-    "reviews": 10,
-    "place_id": "ChIJpyj9cGXjuocRmd09JdBC1WM"
-  },
-  {
-    "name": "Wichita Park Cemetery",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "3424 E 21st St N, Wichita, KS 67220",
-    "phone": "+1 316-686-5594",
-    "website": "",
-    "rating": 2.8,
-    "reviews": 11,
-    "place_id": "ChIJuVqmkO3iuocRP0mO8xsZzzY"
-  },
-  {
     "name": "Dunsford Funeral Home",
     "city": "Augusta",
     "state": "Kansas",
@@ -2847,17 +2583,6 @@
     "rating": 4.9,
     "reviews": 13,
     "place_id": "ChIJ4e-fcG9RuocR1w4MtkPKy60"
-  },
-  {
-    "name": "Greenwood Cemetery",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "6231 W 47th St S, Wichita, KS 67215",
-    "phone": "+1 316-524-7119",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 19,
-    "place_id": "ChIJcQY_jr3nuocRNy8hf8ZlmEc"
   },
   {
     "name": "Wulf Ast Mortuary",
@@ -3069,17 +2794,6 @@
     "place_id": "ChIJmSXu4FFvv4cRi812jzJ5h1U"
   },
   {
-    "name": "Quality Monuments",
-    "city": "Holton",
-    "state": "Kansas",
-    "address": "106 Arizona Ave, Holton, KS 66436",
-    "phone": "+1 785-364-4454",
-    "website": "http://www.quality-monuments.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJb9P9-jxLvocRaUkV-d0jv9U"
-  },
-  {
     "name": "Potts Chapel",
     "city": "Caney",
     "state": "Kansas",
@@ -3111,17 +2825,6 @@
     "rating": 4.9,
     "reviews": 65,
     "place_id": "ChIJHcmpS6e8uIcR0k8q2r-Y1N8"
-  },
-  {
-    "name": "Lardner Monuments",
-    "city": "Topeka",
-    "state": "Kansas",
-    "address": "612 US-24, Topeka, KS 66608",
-    "phone": "+1 785-235-8393",
-    "website": "http://www.lardnermonuments.com/",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJS4CBjNwDv4cR21WbNVUJjBc"
   },
   {
     "name": "Nutter Mortuary",
@@ -3509,17 +3212,6 @@
     "place_id": "ChIJV7EQQXgEpIcRjxBeflQgLxg"
   },
   {
-    "name": "Olsburg Cemetery",
-    "city": "Olsburg",
-    "state": "Kansas",
-    "address": "4050-4072 KS-16, Olsburg, KS 66520",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 10,
-    "place_id": "ChIJ-5kvz_jCvYcR34fFVnQFgCM"
-  },
-  {
     "name": "Webb & Rodrick Chapel & Crematory",
     "city": "Independence",
     "state": "Kansas",
@@ -3564,17 +3256,6 @@
     "place_id": "ChIJX91xGewduIcRobMr48Wbl_Y"
   },
   {
-    "name": "MasterCarved Memorial",
-    "city": "Clay Center",
-    "state": "Kansas",
-    "address": "401 Grant Ave, Clay Center, KS 67432",
-    "phone": "+1 785-632-3191",
-    "website": "https://www.quality-monuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJXRaCGUkKvYcRuRAKTX6hv3I"
-  },
-  {
     "name": "Fidler Orme-Bachman Mortuary",
     "city": "Meade",
     "state": "Kansas",
@@ -3595,17 +3276,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ-eQ6kFFvu4cR_nwC95mNaQY"
-  },
-  {
-    "name": "Kansas Veteran's Cemetery",
-    "city": "Manhattan",
-    "state": "Kansas",
-    "address": "5181 Wildcat Creek Rd, Manhattan, KS 66503",
-    "phone": "+1 785-717-3050",
-    "website": "https://www.kovs.ks.gov/veteran-cemeteries/fort-riley-manhattan",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ0RBI4UnLvYcRrY9t6EWksMw"
   },
   {
     "name": "Parsons Funeral Home - Hall Chapel",
@@ -3663,28 +3333,6 @@
     "place_id": "ChIJdS8H5nL_t4cR6VZvM3eYP5E"
   },
   {
-    "name": "Manhattan Monuments",
-    "city": "Manhattan",
-    "state": "Kansas",
-    "address": "2301 Stagg Hill Rd, Manhattan, KS 66502",
-    "phone": "+1 785-539-0441",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJA4UWzXPNvYcRCvP9rrmnLi4"
-  },
-  {
-    "name": "Colton Monuments",
-    "city": "Clay Center",
-    "state": "Kansas",
-    "address": "715 3rd St, Clay Center, KS 67432",
-    "phone": "+1 785-632-3733",
-    "website": "http://coltonmonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJIZ1eaJELvYcRqATQLd6cBtk"
-  },
-  {
     "name": "Wheeler Funeral Home",
     "city": "Burden",
     "state": "Kansas",
@@ -3694,28 +3342,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJvRADSCptuocRQO1KBhVAQlg"
-  },
-  {
-    "name": "Mount Hope Cemetery",
-    "city": "Hiawatha",
-    "state": "Kansas",
-    "address": "606 E Iowa St, Hiawatha, KS 66434",
-    "phone": "+1 785-740-4236",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 8,
-    "place_id": "ChIJRQMU43XYv4cR9OmEWUsArf8"
-  },
-  {
-    "name": "Sunset Creek Pet Cremations, LLC",
-    "city": "Atchison",
-    "state": "Kansas",
-    "address": "8797 US-59, Atchison, KS 66002",
-    "phone": "+1 913-426-2709",
-    "website": "https://www.sunsetcreekpet.com/",
-    "rating": 5.0,
-    "reviews": 12,
-    "place_id": "ChIJzdGwn-bIHQIRjtlxNrBV11I"
   },
   {
     "name": "Boomhower Funeral Home",
@@ -3828,17 +3454,6 @@
     "place_id": "ChIJXetaiyJYv4cRgvEXQwiulsg"
   },
   {
-    "name": "Precious Pets Cremation Services",
-    "city": "Lebo",
-    "state": "Kansas",
-    "address": "107 W 6th St, Lebo, KS 66856",
-    "phone": "+1 620-256-6522",
-    "website": "https://www.preciouspetscs.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJp9TyxZwvuYcRZX0cM3abZT8"
-  },
-  {
     "name": "Schoen Funeral Home & Monuments",
     "city": "Downs",
     "state": "Kansas",
@@ -3859,17 +3474,6 @@
     "rating": 4.7,
     "reviews": 14,
     "place_id": "ChIJs7RgTqhduIcR8FMe4PSuHvM"
-  },
-  {
-    "name": "Clarice L. Osborne Memorial Chapel",
-    "city": "Baldwin City",
-    "state": "Kansas",
-    "address": "515 6th St, Baldwin City, KS 66006",
-    "phone": "+1 785-594-8325",
-    "website": "https://www.bakeru.edu/clarice-l-osborne-memorial-chapel/",
-    "rating": 4.8,
-    "reviews": 13,
-    "place_id": "ChIJudllvXdbv4cR3Ym4HgP8WiI"
   },
   {
     "name": "Wickham Funeral Home",
@@ -3905,17 +3509,6 @@
     "place_id": "ChIJZ5hRJ4VYt4cRz3TQIg2jmHQ"
   },
   {
-    "name": "Williams Monuments",
-    "city": "Garnett",
-    "state": "Kansas",
-    "address": "519 E 6th Ave, Garnett, KS 66032",
-    "phone": "+1 620-365-3741",
-    "website": "http://www.williams-monuments.com/",
-    "rating": 5.0,
-    "reviews": 21,
-    "place_id": "ChIJkVaryBm9uIcRGv-HvHquGLw"
-  },
-  {
     "name": "Wilkinson Funeral Home",
     "city": "Ashland",
     "state": "Kansas",
@@ -3938,17 +3531,6 @@
     "place_id": "ChIJ0YR9nbNdpIcR1qVX6UDEpuQ"
   },
   {
-    "name": "East Central Monument Co",
-    "city": "Lebo",
-    "state": "Kansas",
-    "address": "11 W 7th St, Lebo, KS 66856",
-    "phone": "+1 620-256-6833",
-    "website": "http://www.millergranitememorials.com/east-central-monument-location",
-    "rating": 3.8,
-    "reviews": 6,
-    "place_id": "ChIJ2ap3T34uuYcRS02Vd6QYp-E"
-  },
-  {
     "name": "Mickey-Leopold Funeral Home",
     "city": "Hoxie",
     "state": "Kansas",
@@ -3958,17 +3540,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJhyVyylH3oYcRk2aIdnfg_is"
-  },
-  {
-    "name": "University of Kansas Memorial Corporation",
-    "city": "Lawrence",
-    "state": "Kansas",
-    "address": "1321 Oread Ave, Lawrence, KS 66045",
-    "phone": "+1 785-864-4590",
-    "website": "https://union.ku.edu/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJp5t4Nklvv4cR7vosv5R92yY"
   },
   {
     "name": "Parsons Funeral Home",
@@ -4059,17 +3630,6 @@
     "place_id": "ChIJRUvktJRVoocRUjXxTwIqM4o"
   },
   {
-    "name": "Miller Granite Memorials",
-    "city": "Ottawa",
-    "state": "Kansas",
-    "address": "335 N Main St, Ottawa, KS 66067",
-    "phone": "+1 785-242-3350",
-    "website": "http://www.millergranitememorials.com/",
-    "rating": 3.9,
-    "reviews": 18,
-    "place_id": "ChIJBxjyM35Ov4cRrxnDnmUYcnQ"
-  },
-  {
     "name": "Mc Killip Memorial Funeral Home",
     "city": "Kinsley",
     "state": "Kansas",
@@ -4112,17 +3672,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJyQz_5IZboYcR5ek1daI7XV4"
-  },
-  {
-    "name": "David Booth Kansas Memorial Stadium",
-    "city": "Lawrence",
-    "state": "Kansas",
-    "address": "1101 Mississippi St, Lawrence, KS 66044",
-    "phone": "+1 785-864-2700",
-    "website": "https://kugatewaydistrict.com/david-booth-kansas-memorial-stadium/",
-    "rating": 4.4,
-    "reviews": 703,
-    "place_id": "ChIJ5TiuoDRvv4cRQhTjHwZRopI"
   },
   {
     "name": "Stockham Family Funeral Home",
@@ -4246,17 +3795,6 @@
     "place_id": "ChIJEbSaLMG3pIcRS94tSz2cuC0"
   },
   {
-    "name": "Byrd Memorial Co",
-    "city": "Atchison",
-    "state": "Kansas",
-    "address": "219 Commercial St, Atchison, KS 66002",
-    "phone": "+1 913-367-0103",
-    "website": "http://www.byrdmemorials.com/",
-    "rating": 3.6,
-    "reviews": 14,
-    "place_id": "ChIJMXC_u-n0v4cR8NNqTXc9km4"
-  },
-  {
     "name": "Rentschler Family Mortuaries Sylvan Chapel",
     "city": "Sylvan Grove",
     "state": "Kansas",
@@ -4334,28 +3872,6 @@
     "place_id": "ChIJyw9dzRmLo4cRGf0LSlw9uGk"
   },
   {
-    "name": "Kautz Monument Company",
-    "city": "Atchison",
-    "state": "Kansas",
-    "address": "204 N 5th St, Atchison, KS 66002",
-    "phone": "+1 913-370-1801",
-    "website": "http://kautzmonument.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJIRwqlrj0v4cRF68VfRS3S0Q"
-  },
-  {
-    "name": "St Martins Memorial Hall",
-    "city": "Atchison",
-    "state": "Kansas",
-    "address": "1020 N 2nd St, Atchison, KS 66002",
-    "phone": "",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJ4UEPfTX1v4cRKWq6uiytMOk"
-  },
-  {
     "name": "Potts Chapel",
     "city": "Independence",
     "state": "Kansas",
@@ -4376,28 +3892,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJxy_3Ke59pocRKbLQiRNX5fE"
-  },
-  {
-    "name": "Mount Vernon Cemetery",
-    "city": "Atchison",
-    "state": "Kansas",
-    "address": "6920 Rawlins Rd, Atchison, KS 66002",
-    "phone": "",
-    "website": "",
-    "rating": 3.9,
-    "reviews": 7,
-    "place_id": "ChIJAzqlk1WLv4cRXOPzPjPir9A"
-  },
-  {
-    "name": "Wetmore Cemetery",
-    "city": "Wetmore",
-    "state": "Kansas",
-    "address": "Wetmore, KS 66550",
-    "phone": "",
-    "website": "https://cityofwetmoreks.org/Community/Attractions",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJWQokSVkzvocRD5VmtrQdZ-0"
   },
   {
     "name": "Miller Mortuary",
@@ -4565,17 +4059,6 @@
     "place_id": "ChIJ12bIGRfuCYcRWeVhxFVV5c4"
   },
   {
-    "name": "Sunset Cemetery",
-    "city": "Manhattan",
-    "state": "Kansas",
-    "address": "2000 Leavenworth St, Manhattan, KS 66502",
-    "phone": "+1 785-587-2780",
-    "website": "https://www.mhkprd.com/213/Cemeteries",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJmeUf9ZvNvYcRMfRBx0vqq_4"
-  },
-  {
     "name": "Giffin Funeral Home",
     "city": "Plevna Township",
     "state": "Kansas",
@@ -4598,28 +4081,6 @@
     "place_id": "ChIJ4XcfpsvyuYcR9IsCXg1MA3Y"
   },
   {
-    "name": "Memorial Park Cemetery",
-    "city": "Topeka",
-    "state": "Kansas",
-    "address": "3616 SW 6th Ave, Topeka, KS 66606",
-    "phone": "+1 785-234-6605",
-    "website": "http://www.memorialparktopeka.com/",
-    "rating": 3.0,
-    "reviews": 7,
-    "place_id": "ChIJ24UsjnsCv4cR_bo-JLcqJI8"
-  },
-  {
-    "name": "Free State Caskets",
-    "city": "Baldwin City",
-    "state": "Kansas",
-    "address": "1197 N 400 Rd, Baldwin City, KS 66006",
-    "phone": "+1 913-488-8701",
-    "website": "http://freestatecaskets.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJY2alJHNDv4cRjr2IwkYNQHs"
-  },
-  {
     "name": "Carson-Wall Funeral Home",
     "city": "St Paul",
     "state": "Kansas",
@@ -4631,17 +4092,6 @@
     "place_id": "ChIJTX8O_M4MuIcRBz9vCSzvvZ0"
   },
   {
-    "name": "Eagle Memorials Inc",
-    "city": "Lawrence",
-    "state": "Kansas",
-    "address": "Lawrence, KS 66044",
-    "phone": "+1 785-331-7400",
-    "website": "https://eaglememorials.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJOUXh5Fxvv4cRrF-li7TN0Lg"
-  },
-  {
     "name": "Koons Funeral Home Inc",
     "city": "Sharon Springs",
     "state": "Kansas",
@@ -4651,17 +4101,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJc6iSwnhtC4cR__M9TBUQOKw"
-  },
-  {
-    "name": "Silver Lake Cemetery",
-    "city": "Silver Lake",
-    "state": "Kansas",
-    "address": "4040 NW Thomas Rd, Silver Lake, KS 66539",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJh_zLVwD5vocRCELSopr9kec"
   },
   {
     "name": "Larrison Funeral Home",
@@ -4697,17 +4136,6 @@
     "place_id": "ChIJtW3cPWh7wIcRK6E9UwkXtVM"
   },
   {
-    "name": "Bonner Springs Cemetery",
-    "city": "Bonner Springs",
-    "state": "Kansas",
-    "address": "801 Sheidley Ave, Bonner Springs, KS 66012",
-    "phone": "+1 913-422-1020",
-    "website": "http://www.bonnersprings.org/637/Cemetery",
-    "rating": 4.4,
-    "reviews": 5,
-    "place_id": "ChIJkQlN4-yPwIcR_kklNaiXVVQ"
-  },
-  {
     "name": "Cremation Marbles",
     "city": "Linwood",
     "state": "Kansas",
@@ -4728,17 +4156,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJRfat3cQkoocRSIof1Ta0U5A"
-  },
-  {
-    "name": "St. Philippine Duchesne Memorial Park",
-    "city": "Centerville",
-    "state": "Kansas",
-    "address": "8499 W 1525th Rd, Centerville, KS 66014",
-    "phone": "+1 913-795-2724",
-    "website": "http://www.potawatomi-tda.org/kansas/stphilip.htm",
-    "rating": 4.8,
-    "reviews": 75,
-    "place_id": "ChIJucmSlqJdx4cRDzdmGn-0BMI"
   },
   {
     "name": "Sleeper Mortuary",
@@ -4807,17 +4224,6 @@
     "place_id": "ChIJDxe7pC6GoocRzMhc6S33OwU"
   },
   {
-    "name": "Johnson Chapel",
-    "city": "Chanute",
-    "state": "Kansas",
-    "address": "101 N Highland Ave, Chanute, KS 66720",
-    "phone": "+1 620-431-1220",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ421CSTNDuIcRYYSMSqomijo"
-  },
-  {
     "name": "Plumer-Overlease Funeral Home",
     "city": "Stockton",
     "state": "Kansas",
@@ -4862,28 +4268,6 @@
     "place_id": "ChIJbZtA-7Vgn4cRR8VcJR1FKxc"
   },
   {
-    "name": "Reeble Monuments",
-    "city": "Iola",
-    "state": "Kansas",
-    "address": "202 S State St, Iola, KS 66749",
-    "phone": "+1 620-363-5005",
-    "website": "http://www.millergranitememorials.com/reeble-monuments-llc-second-location",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__8DLrn0uIcRoVfpfgraxw0"
-  },
-  {
-    "name": "Bowman Monument Co",
-    "city": "Fort Scott",
-    "state": "Kansas",
-    "address": "111 Scott Ave, Fort Scott, KS 66701",
-    "phone": "+1 620-223-3350",
-    "website": "http://bowmanmonuments.com/",
-    "rating": 4.2,
-    "reviews": 5,
-    "place_id": "ChIJ6RyiGbWhx4cRPe9M-pE-fc8"
-  },
-  {
     "name": "Stinemetz Funeral Home",
     "city": "Hill City",
     "state": "Kansas",
@@ -4893,39 +4277,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ90mldgDNoYcR8oH0wJL7Xgo"
-  },
-  {
-    "name": "St. Rose Philippine Duchesne Memorial Park and Shrine",
-    "city": "Mound City",
-    "state": "Kansas",
-    "address": "729 W Main St, Mound City, KS 66056",
-    "phone": "+1 913-795-2724",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJ9ez39VBpx4cRxTUfM4u9N8M"
-  },
-  {
-    "name": "Spring Hill Cemetery",
-    "city": "Spring Hill",
-    "state": "Kansas",
-    "address": "800 W Lawrence Ave, Spring Hill, KS 66083",
-    "phone": "",
-    "website": "https://www.springhillks.gov/63/Cemetery-Board",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJGwQNBQC7wIcRMGWYU5XZRNM"
-  },
-  {
-    "name": "Langley Cemetery",
-    "city": "Easton",
-    "state": "Kansas",
-    "address": "25108 7 Sisters Rd, Easton, KS 66020",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__-_g-2Fv4cRN4arA__K1hU"
   },
   {
     "name": "Derfelt's Baxter Chapel",
@@ -4972,17 +4323,6 @@
     "place_id": "ChIJO3ouvkVrCocRJWqorl5UEC0"
   },
   {
-    "name": "Round Prairie Cemetery Association",
-    "city": "Easton",
-    "state": "Kansas",
-    "address": "20648 Lowemont Rd, Easton, KS 66020",
-    "phone": "+1 913-682-7393",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ-yjZkf53wIcR-7l4QtHFeeo"
-  },
-  {
     "name": "Garnand Funeral Home",
     "city": "Elkhart",
     "state": "Kansas",
@@ -4994,61 +4334,6 @@
     "place_id": "ChIJP03_d4O3CIcRX9pWwJBPww8"
   },
   {
-    "name": "Rock Creek Cemetery",
-    "city": "Edgerton",
-    "state": "Kansas",
-    "address": "Edgerton, KS 66021",
-    "phone": "",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJAQAAHYGowIcRIobsyvrPIDE"
-  },
-  {
-    "name": "KICKAPOO MEMORIAL CEMETERY",
-    "city": "Leavenworth",
-    "state": "Kansas",
-    "address": "16794 Kickapoo Rd, Leavenworth, KS 66048",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ6zVOXgBxwIcRGwidewMmbiA"
-  },
-  {
-    "name": "Memorial Chapel",
-    "city": "Fort Leavenworth",
-    "state": "Kansas",
-    "address": "626 Scott Ave, Fort Leavenworth, KS 66027",
-    "phone": "+1 913-684-2210",
-    "website": "https://home.army.mil/leavenworth/my-fort/all-services/religious-services-organization",
-    "rating": 4.9,
-    "reviews": 15,
-    "place_id": "ChIJX9JBmxDycEARewP7td0iJ6U"
-  },
-  {
-    "name": "Frontier Chapel",
-    "city": "Fort Leavenworth",
-    "state": "Kansas",
-    "address": "625 Thomas Ave, Fort Leavenworth, KS 66027",
-    "phone": "+1 913-684-2210",
-    "website": "https://home.army.mil/leavenworth/my-fort/all-services/religious-services-organization",
-    "rating": 4.4,
-    "reviews": 8,
-    "place_id": "ChIJLyhuWu56wIcRLCijuVIubrI"
-  },
-  {
-    "name": "Hillsdale Cemetery",
-    "city": "Paola",
-    "state": "Kansas",
-    "address": "22550 W 255th St, Paola, KS 66071",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJpZT4VwCxwIcRxeNFKQpIAfM"
-  },
-  {
     "name": "YAZEL MEGLI FUNERAL HOME",
     "city": "Hillsboro",
     "state": "Kansas",
@@ -5058,83 +4343,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJy32BGPZ7u4cR-iM6Agrkioc"
-  },
-  {
-    "name": "Olathe Memorial Cemetery(Office)",
-    "city": "Olathe",
-    "state": "Kansas",
-    "address": "730 N Chestnut St, Olathe, KS 66061",
-    "phone": "+1 913-971-5226",
-    "website": "http://cemetery.olatheks.org/",
-    "rating": 3.3,
-    "reviews": 6,
-    "place_id": "ChIJr9svG_m9wIcRRQeMcvpY7DU"
-  },
-  {
-    "name": "Mt. Calvary Catholic Cemetery",
-    "city": "Olathe",
-    "state": "Kansas",
-    "address": "15800 South Hwy, US-169, Olathe, KS 66062",
-    "phone": "+1 913-371-4040",
-    "website": "https://cathcemks.org/mt-calvary-cemetery-olathe/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJWSKYWym8wIcRSTYpLeJdmTA"
-  },
-  {
-    "name": "Mt. Calvary Catholic Cemetery",
-    "city": "Lansing",
-    "state": "Kansas",
-    "address": "1011 Desoto Rd, Lansing, KS 66043",
-    "phone": "+1 913-371-4040",
-    "website": "https://cathcemks.org/mt-calvary-catholic-cemetery-lansing-kansas/",
-    "rating": 3.5,
-    "reviews": 2,
-    "place_id": "ChIJFZhGReR8wIcROgVtJBDCfTI"
-  },
-  {
-    "name": "Leavenworth National Cemetery",
-    "city": "Leavenworth",
-    "state": "Kansas",
-    "address": "150 Muncie Rd, Leavenworth, KS 66048",
-    "phone": "+1 913-727-1376",
-    "website": "http://www.cem.va.gov/cems/nchp/leavenworth.asp",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJ7XR2hjZjwIcRhjH32uLCvQo"
-  },
-  {
-    "name": "Mount Muncie Cemetery",
-    "city": "Lansing",
-    "state": "Kansas",
-    "address": "1500 8th St, Lansing, KS 66043",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJbcjjVABjwIcRIWkHHWEkR48"
-  },
-  {
-    "name": "Memorial Sunset Gardens",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "3223 N 18th St, Kansas City, KS 66104",
-    "phone": "+1 913-321-5100",
-    "website": "http://memorialsunset.com/",
-    "rating": 3.2,
-    "reviews": 24,
-    "place_id": "ChIJK4YDQgD0wIcREupd2dgBDhk"
-  },
-  {
-    "name": "Oak Hill Cemetery",
-    "city": "Lawrence",
-    "state": "Kansas",
-    "address": "1605 Oak Hill Ave, Lawrence, KS 66044",
-    "phone": "+1 785-832-3451",
-    "website": "https://lawrenceks.org/lprd/parks/oakhillcemetery",
-    "rating": 4.0,
-    "reviews": 43,
-    "place_id": "ChIJWUOA6uNlv4cRiWamw1pyBN8"
   },
   {
     "name": "Wasinger-Keithley Funeral",
@@ -5190,28 +4398,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJr-gXfqsbp4cRQVEUk5vj5s0"
-  },
-  {
-    "name": "Smith Monuments Inc",
-    "city": "Stockton",
-    "state": "Kansas",
-    "address": "110 S Cedar St, Stockton, KS 67669",
-    "phone": "+1 785-425-6762",
-    "website": "http://www.smithmonumentsstockton.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJJYh_elL3oYcRClNFxlXQgQs"
-  },
-  {
-    "name": "Stockton Monuments",
-    "city": "Stockton",
-    "state": "Kansas",
-    "address": "521 Main St, Stockton, KS 67669",
-    "phone": "+1 785-425-7111",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJnykQiFL3oYcRWhjpDpbkRog"
   },
   {
     "name": "Bath-Naylor Funeral Home and Crematory",
@@ -5302,17 +4488,6 @@
     "place_id": "ChIJOZHUzUiHo4cRpFqQCdB_dL4"
   },
   {
-    "name": "Central Kansas Monuments Inc",
-    "city": "Hoisington",
-    "state": "Kansas",
-    "address": "415 N Main St, Hoisington, KS 67544",
-    "phone": "+1 620-653-4165",
-    "website": "https://www.bryantfh.net/page/monuments",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJL_A7iUOSo4cR2PwZIVZ-kI0"
-  },
-  {
     "name": "Bath-Forbes-Hoffman Funeral Home",
     "city": "Chetopa",
     "state": "Kansas",
@@ -5333,28 +4508,6 @@
     "rating": 4.8,
     "reviews": 17,
     "place_id": "ChIJ3emOdrWhx4cRx78kBkc_s_0"
-  },
-  {
-    "name": "Downs Memorial Hall",
-    "city": "Downs",
-    "state": "Kansas",
-    "address": "500 Morgan Ave, Downs, KS 67437",
-    "phone": "+1 785-454-6622",
-    "website": "https://www.downsks.net/businesses",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJPSyFfzNjoocR1x2Ngo_yqYw"
-  },
-  {
-    "name": "Trego County Lemke Memorial Hospital",
-    "city": "WaKeeney",
-    "state": "Kansas",
-    "address": "320 N 13th St, WaKeeney, KS 67672",
-    "phone": "+1 785-743-2182",
-    "website": "http://tclmh.org/",
-    "rating": 3.4,
-    "reviews": 10,
-    "place_id": "ChIJi51Xcx2toYcR5e3KW0jcrWc"
   },
   {
     "name": "Swaim Funeral Chapel",
@@ -5423,17 +4576,6 @@
     "place_id": "ChIJC2NVhjD6u4cRem7yp9P4p70"
   },
   {
-    "name": "Cornerstone Memorial",
-    "city": "Independence",
-    "state": "Kansas",
-    "address": "Independence, KS 67301",
-    "phone": "+1 620-779-1841",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJhxadrWoruIcR9uSHSVBaOJk"
-  },
-  {
     "name": "Potts Chapel",
     "city": "Cherryvale",
     "state": "Kansas",
@@ -5443,83 +4585,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ5bJux_AluIcRNUaQGc54mRw"
-  },
-  {
-    "name": "Williams Monuments",
-    "city": "Iola",
-    "state": "Kansas",
-    "address": "1889 US-54, Iola, KS 66749",
-    "phone": "+1 620-365-3741",
-    "website": "http://www.williams-monuments.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJTQgcJ7j0uIcRWHr1fLKxWIM"
-  },
-  {
-    "name": "Wise Cemetery",
-    "city": "Winchester",
-    "state": "Kansas",
-    "address": "14413 Thomas Rd, Winchester, KS 66097",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJqbREEwCbv4cRVsRABXrsZJc"
-  },
-  {
-    "name": "Buffalo Soldier Monument",
-    "city": "Fort Leavenworth",
-    "state": "Kansas",
-    "address": "290 Stimson Ave, Fort Leavenworth, KS 66027",
-    "phone": "+1 479-466-4310",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 183,
-    "place_id": "ChIJ9V4eWuF6wIcRg-hPAScFHIg"
-  },
-  {
-    "name": "Memorial Hall",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "600 N 7th St Trfy, Kansas City, KS 66101",
-    "phone": "+1 913-371-7560",
-    "website": "https://m.facebook.com/pages/Memorial-Hall-Kansas-City-Kansas/135955243101462",
-    "rating": 4.4,
-    "reviews": 797,
-    "place_id": "ChIJkYne_3LxwIcR2F1diafsxnQ"
-  },
-  {
-    "name": "Bluhm Monument Works Inc",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "1612 N 13th St, Kansas City, KS 66102",
-    "phone": "+1 913-281-4230",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 25,
-    "place_id": "ChIJ_waTS2DxwIcRRt-WgDOJWns"
-  },
-  {
-    "name": "Dignity Memorial",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "701 N 94th St, Kansas City, KS 66112",
-    "phone": "+1 913-800-7575",
-    "website": "https://www.dignitymemorial.com/funeral-homes/kansas-city-mo",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ4-nj3TuMwIcRm_wTKyetGFs"
-  },
-  {
-    "name": "Mt. Calvary Catholic Cemetery",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "1150 N 38th St, Kansas City, KS 66102",
-    "phone": "+1 913-371-4040",
-    "website": "https://cathcemks.org/mt-calvary-cemetery/",
-    "rating": 4.9,
-    "reviews": 7,
-    "place_id": "ChIJ__h5VKPzwIcR1h5bSR6NcpA"
   },
   {
     "name": "Mary Butler Meyers Funeral Home",
@@ -5544,28 +4609,6 @@
     "place_id": "ChIJRaL9vy3uwIcRmFfT_mXP6B0"
   },
   {
-    "name": "Henson Memorial COGIC",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "901 Greeley Ave, Kansas City, KS 66101",
-    "phone": "+1 913-283-4227",
-    "website": "http://www.hmcogic.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJ__8vkETxwIcRt02dW6dsCkY"
-  },
-  {
-    "name": "Gate of Heaven Catholic Cemetery",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "12600 Parallel Pkwy, Kansas City, KS 66109",
-    "phone": "+1 913-371-4040",
-    "website": "https://cathcemks.org/gate-of-heaven-cemetery/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJVyY00EmPwIcRYF3uWsXf9FY"
-  },
-  {
     "name": "Rindt-Erdman Funeral Home and Crematory",
     "city": "Arkansas City",
     "state": "Kansas",
@@ -5575,17 +4618,6 @@
     "rating": 4.5,
     "reviews": 14,
     "place_id": "ChIJPc0mCNCBsIcRhBMq0UHaZAs"
-  },
-  {
-    "name": "Eagle Memorials",
-    "city": "Tonganoxie",
-    "state": "Kansas",
-    "address": "327 West St, Tonganoxie, KS 66086",
-    "phone": "+1 913-369-9453",
-    "website": "https://eaglememorials.com/",
-    "rating": 2.7,
-    "reviews": 43,
-    "place_id": "ChIJ6S7JtNp9v4cRx5rJckCMr-Q"
   },
   {
     "name": "SCI Funeral Services",
@@ -5599,17 +4631,6 @@
     "place_id": "ChIJBTbXbmDpwIcRGLlr0O3y1pY"
   },
   {
-    "name": "Corinth Cemetery",
-    "city": "Prairie Village",
-    "state": "Kansas",
-    "address": "3301 W 83rd St, Prairie Village, KS 66206",
-    "phone": "",
-    "website": "http://www.corinthcemetery.org/",
-    "rating": 4.6,
-    "reviews": 5,
-    "place_id": "ChIJD8yH3UrpwIcRHVH5JFpl8LY"
-  },
-  {
     "name": "Feery Funeral Home",
     "city": "Thayer",
     "state": "Kansas",
@@ -5619,17 +4640,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJXdyZ8Ms4uIcRtNQ49IywVig"
-  },
-  {
-    "name": "South Valley Chapel",
-    "city": "Chanute",
-    "state": "Kansas",
-    "address": "Chanute, KS 66720",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJEefJev9BuIcRyUQxyvyjNMY"
   },
   {
     "name": "Hatfield-Smith Funeral Home",
@@ -5643,28 +4653,6 @@
     "place_id": "ChIJE2VKnZaSuocRZ-WfbdWPF9I"
   },
   {
-    "name": "Bruce Memorials",
-    "city": "Parsons",
-    "state": "Kansas",
-    "address": "Parsons, KS 67357",
-    "phone": "+1 620-421-5021",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ3QddNxm7uIcRGjYXuZkQh8Y"
-  },
-  {
-    "name": "SI Memorials",
-    "city": "Parsons",
-    "state": "Kansas",
-    "address": "1609 Union Gas Rd, Parsons, KS 67357",
-    "phone": "+1 620-421-5021",
-    "website": "http://www.simemorials.com/",
-    "rating": 4.2,
-    "reviews": 13,
-    "place_id": "ChIJlQg_qYsQuIcRbdyV6SxHOtU"
-  },
-  {
     "name": "Brenner Mortuary",
     "city": "Frontenac",
     "state": "Kansas",
@@ -5674,17 +4662,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJq6oWoyzCx4cRScjSHvpOxRs"
-  },
-  {
-    "name": "Mt Carmel Catholic Cemetery",
-    "city": "Frontenac",
-    "state": "Kansas",
-    "address": "E McKay St, Frontenac, KS 66763",
-    "phone": "+1 620-231-7747",
-    "website": "https://www.sacredheartfrontenac.com/mt-carmel-cemetery",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq7HshSHCx4cR1aHba3-pdSQ"
   },
   {
     "name": "Murdock Funeral Home & Planning",
@@ -5698,83 +4675,6 @@
     "place_id": "ChIJhQIpW3L_t4cRfOh0t1quYXI"
   },
   {
-    "name": "Baxter Vaults & Monuments",
-    "city": "Baxter Springs",
-    "state": "Kansas",
-    "address": "1325 Grant Ave, Baxter Springs, KS 66713",
-    "phone": "+1 620-856-3441",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 9,
-    "place_id": "ChIJsazXaqUSyIcRVHXMONXnfuA"
-  },
-  {
-    "name": "Robbins Cemetery",
-    "city": "Coffeyville",
-    "state": "Kansas",
-    "address": "Coffeyville, KS 67337",
-    "phone": "",
-    "website": "",
-    "rating": 3.8,
-    "reviews": 12,
-    "place_id": "ChIJdzbJMmOCt4cRmuDlPfV58n4"
-  },
-  {
-    "name": "Uniontown Cemetery",
-    "city": "Uniontown",
-    "state": "Kansas",
-    "address": "771 Maple Rd, Uniontown, KS 66779",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ7aT6VwCDx4cRNpBIzhO06PY"
-  },
-  {
-    "name": "Reeble Monuments",
-    "city": "Emporia",
-    "state": "Kansas",
-    "address": "1 S Commercial St, Emporia, KS 66801",
-    "phone": "+1 620-342-5573",
-    "website": "http://www.millergranitememorials.com/reeble-monuments-llc-second-location",
-    "rating": 4.2,
-    "reviews": 0,
-    "place_id": "ChIJa6hER5pOuYcRCEcmTKjytBU"
-  },
-  {
-    "name": "Memorial Trust Plan",
-    "city": "Salina",
-    "state": "Kansas",
-    "address": "137 N 8th St, Salina, KS 67401",
-    "phone": "+1 785-825-4248",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ9S94hV_PvIcRTFGtVJo4FdM"
-  },
-  {
-    "name": "Memorial Art Company",
-    "city": "Salina",
-    "state": "Kansas",
-    "address": "1608 S 9th St, Salina, KS 67401",
-    "phone": "+1 785-823-2981",
-    "website": "http://www.memorialartcompany.com/",
-    "rating": 4.9,
-    "reviews": 9,
-    "place_id": "ChIJDzFVR6jIvIcRSHfrJXxexh4"
-  },
-  {
-    "name": "Roselawn Memorial Park",
-    "city": "Salina",
-    "state": "Kansas",
-    "address": "1920 E Crawford St, Salina, KS 67401",
-    "phone": "+1 785-404-1014",
-    "website": "http://roselawnsalina.com/",
-    "rating": 2.8,
-    "reviews": 16,
-    "place_id": "ChIJLfPTR9jFvIcRnV646Vd7WUs"
-  },
-  {
     "name": "Brown Memorial Home For the Aged",
     "city": "Abilene",
     "state": "Kansas",
@@ -5784,72 +4684,6 @@
     "rating": 5.0,
     "reviews": 0,
     "place_id": "ChIJRcWOvxnxvIcRSND6psQlvWg"
-  },
-  {
-    "name": "LeDuc Memorial Desing INC.",
-    "city": "Abilene",
-    "state": "Kansas",
-    "address": "110 NE 3rd St, Abilene, KS 67410",
-    "phone": "+1 785-263-3535",
-    "website": "http://www.leducmemorialdesign.org/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJB_6vbo7wvIcRxBcXlkqVSik"
-  },
-  {
-    "name": "LeDuc Memorial Design Inc",
-    "city": "Concordia",
-    "state": "Kansas",
-    "address": "701 Lincoln St, Concordia, KS 66901",
-    "phone": "+1 785-243-4660",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 7,
-    "place_id": "ChIJp1MTdtNRvYcRubcF6jUjVW4"
-  },
-  {
-    "name": "Click Cemetery",
-    "city": "Geneseo",
-    "state": "Kansas",
-    "address": "Geneseo, KS 67444",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6pq9OBco4cRVI_gEQvKrv8"
-  },
-  {
-    "name": "Woolsey Monument Co",
-    "city": "Hutchinson",
-    "state": "Kansas",
-    "address": "1200 N Main St, Hutchinson, KS 67501",
-    "phone": "+1 620-293-0058",
-    "website": "https://www.woolseymonumentco.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJkXlNz8a3pIcRjemLq5WaGYo"
-  },
-  {
-    "name": "Gypsum Hill Cemetery",
-    "city": "Salina",
-    "state": "Kansas",
-    "address": "2020 E Iron Ave, Salina, KS 67401",
-    "phone": "+1 785-826-7390",
-    "website": "http://www.salina-ks.gov/",
-    "rating": 3.0,
-    "reviews": 4,
-    "place_id": "ChIJDzQgWMXFvIcRRfUCsbZI0Ac"
-  },
-  {
-    "name": "Hutton Monuments",
-    "city": "Topeka",
-    "state": "Kansas",
-    "address": "201 SW Topeka Blvd, Topeka, KS 66603",
-    "phone": "+1 785-354-7005",
-    "website": "https://www.huttonmonuments.org/",
-    "rating": 1.8,
-    "reviews": 0,
-    "place_id": "ChIJN2kf_acDv4cRvBy0-p5-EpQ"
   },
   {
     "name": "Chapel Oaks Funeral Services",
@@ -5863,28 +4697,6 @@
     "place_id": "ChIJU-Ly_gcDv4cRWu_IpmdQrOY"
   },
   {
-    "name": "Rochester Cemetery",
-    "city": "Topeka",
-    "state": "Kansas",
-    "address": "1200 NW Menninger Rd, Topeka, KS 66618",
-    "phone": "+1 785-286-0291",
-    "website": "http://www.rochestercemetery.org/",
-    "rating": 3.8,
-    "reviews": 8,
-    "place_id": "ChIJqSsKZHwBv4cR9A7gMItWBT8"
-  },
-  {
-    "name": "Mt. Calvary Catholic Cemetery",
-    "city": "Topeka",
-    "state": "Kansas",
-    "address": "801 SW Westchester Rd, Topeka, KS 66606",
-    "phone": "+1 785-272-0820",
-    "website": "https://cathcemks.org/mt-calvary-cemetery-topeka/",
-    "rating": 4.1,
-    "reviews": 10,
-    "place_id": "ChIJm6eCWn_9vocRE1lGkP9T3GQ"
-  },
-  {
     "name": "Penwell-Gabel Funeral Homes & Crematory",
     "city": "Chanute",
     "state": "Kansas",
@@ -5894,83 +4706,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJ1bmrODVDuIcR9RQK3p5ZLGw"
-  },
-  {
-    "name": "Maplewood Memorial Lawn Cemetery",
-    "city": "Emporia",
-    "state": "Kansas",
-    "address": "2000 Prairie St, Emporia, KS 66801",
-    "phone": "+1 620-342-8317",
-    "website": "https://www.charterfunerals.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-prairie-st%26utm_id%3Dlocal%26utm_content%3Dprairie-st",
-    "rating": 3.1,
-    "reviews": 11,
-    "place_id": "ChIJ-7Fw2M5NuYcRC5OMjAZkWYY"
-  },
-  {
-    "name": "Memorial Union Services",
-    "city": "Emporia",
-    "state": "Kansas",
-    "address": "1331 Market St, Emporia, KS 66801",
-    "phone": "+1 620-341-5903",
-    "website": "https://www.emporia.edu/student-life/mem-union-rec-center/memorial-union/",
-    "rating": 4.1,
-    "reviews": 0,
-    "place_id": "ChIJcbxoZCRMuYcR5cjVtK_E9sY"
-  },
-  {
-    "name": "Buffalo Soldier Memorial",
-    "city": "Junction City",
-    "state": "Kansas",
-    "address": "1832 N Adams St, Junction City, KS 66441",
-    "phone": "+1 785-238-3103",
-    "website": "http://www.junctioncity-ks.gov/pview.aspx%3Fid%3D1613",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJVVVFOP9LvIcRsGuxwjkd1-E"
-  },
-  {
-    "name": "Enduring Love Memorials, Inc",
-    "city": "Newton",
-    "state": "Kansas",
-    "address": "325 N Meridian Rd, Newton, KS 67114",
-    "phone": "+1 866-511-0199",
-    "website": "http://www.enduringlovememorialsinc.com/",
-    "rating": 4.8,
-    "reviews": 8,
-    "place_id": "ChIJyQ8LLIsUu4cRhKJkEbDky74"
-  },
-  {
-    "name": "Quality Monuments",
-    "city": "Newton",
-    "state": "Kansas",
-    "address": "1100 W 1st St, Newton, KS 67114",
-    "phone": "+1 316-283-6280",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 4,
-    "place_id": "ChIJ5WZgt2IUu4cRTpny1UKCB5I"
-  },
-  {
-    "name": "Barnes Monuments",
-    "city": "El Dorado",
-    "state": "Kansas",
-    "address": "110 W Kansas Ave, El Dorado, KS 67042",
-    "phone": "+1 316-321-1063",
-    "website": "https://barnesmonuments.com/",
-    "rating": 4.9,
-    "reviews": 34,
-    "place_id": "ChIJR8RFGW6zu4cRCnaFShdrKEg"
-  },
-  {
-    "name": "Stoehr Elmdale Cemetery",
-    "city": "Elmdale",
-    "state": "Kansas",
-    "address": "1067 Middle Creek Rd, Elmdale, KS 66850",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJfywdAgDxu4cRML3TaqAPJEw"
   },
   {
     "name": "CVI Funeral Supply",
@@ -5984,28 +4719,6 @@
     "place_id": "ChIJi6hzGWUUu4cRjMMpUnuEL1E"
   },
   {
-    "name": "White Memorial Camp and Retreat Center",
-    "city": "Council Grove",
-    "state": "Kansas",
-    "address": "1271 S 1050 Rd, Council Grove, KS 66846",
-    "phone": "+1 620-767-5165",
-    "website": "https://whitememorialcamp.com/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJ67bWB74bvIcRECEqPitEQzI"
-  },
-  {
-    "name": "Memorial Park Cemetery",
-    "city": "Chanute",
-    "state": "Kansas",
-    "address": "1400 S Katy Rd, Chanute, KS 66720",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ76BOdQBDuIcRTaSilQ8jXyU"
-  },
-  {
     "name": "Wilson Funeral Home",
     "city": "Madison",
     "state": "Kansas",
@@ -6015,72 +4728,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJb0h1rxVquYcRcUK8cW4qfhY"
-  },
-  {
-    "name": "Matfield Green Cemetery",
-    "city": "Matfield Green",
-    "state": "Kansas",
-    "address": "5C2R+MP, Matfield Green, KS 66862",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJRet6CgDnu4cRv_65SdDJ9jQ"
-  },
-  {
-    "name": "Green Valley Cemetery",
-    "city": "Valley Center",
-    "state": "Kansas",
-    "address": "14500 E 109th St N, Valley Center, KS 67147",
-    "phone": "",
-    "website": "",
-    "rating": 3.6,
-    "reviews": 7,
-    "place_id": "ChIJiYYuSoYGu4cRId-jlAocjFY"
-  },
-  {
-    "name": "Knute Rockne Memorial",
-    "city": "Matfield Green",
-    "state": "Kansas",
-    "address": "Matfield Green, KS 66862",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJufijDF3vu4cRMQ5prA_6Msg"
-  },
-  {
-    "name": "Mount Sidney Cemetery",
-    "city": "Linwood",
-    "state": "Kansas",
-    "address": "Linwood, KS 66052",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVcamdwIcRKHiN229wzQ8"
-  },
-  {
-    "name": "Union Congregational Cemetery",
-    "city": "Linwood",
-    "state": "Kansas",
-    "address": "Linwood, KS 66052",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJFTCT2qedwIcR7y13zuQ9rbE"
-  },
-  {
-    "name": "Faith Chapel Assembly of God",
-    "city": "Louisburg",
-    "state": "Kansas",
-    "address": "840 N Metcalf Rd #4171, Louisburg, KS 66053",
-    "phone": "+1 913-837-2108",
-    "website": "http://www.myfaithchapel.com/",
-    "rating": 4.7,
-    "reviews": 24,
-    "place_id": "ChIJdUeAVcXLwIcR3VMpXPXRP1E"
   },
   {
     "name": "Swaim Funeral Chapels, LLC",
@@ -6127,17 +4774,6 @@
     "place_id": "ChIJd2HVxtu0C4cRGf8gAmtJL8w"
   },
   {
-    "name": "Memorial Art Company",
-    "city": "Great Bend",
-    "state": "Kansas",
-    "address": "2115 10th St, Great Bend, KS 67530",
-    "phone": "+1 620-796-2411",
-    "website": "http://www.memorialartcompany.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJjeZUmzaKo4cRApHFbNlqG9A"
-  },
-  {
     "name": "Minnis Chapel Inc-Macksville",
     "city": "Macksville",
     "state": "Kansas",
@@ -6147,116 +4783,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJRZUvDp49pIcR_irAuFMXs0o"
-  },
-  {
-    "name": "Resurrection Cemetery",
-    "city": "Wichita",
-    "state": "Kansas",
-    "address": "1640 N Maize Rd, Wichita, KS 67212",
-    "phone": "+1 316-722-1971",
-    "website": "https://catholiccemeterieswichita.org/resurrection/",
-    "rating": 3.5,
-    "reviews": 13,
-    "place_id": "ChIJuyQzhLjfuocRQOTzakgiyYc"
-  },
-  {
-    "name": "Barnes Monuments",
-    "city": "Coffeyville",
-    "state": "Kansas",
-    "address": "1400 W 8th St, Coffeyville, KS 67337",
-    "phone": "+1 620-251-9797",
-    "website": "http://barnesmonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ6zRDmH2Et4cR7oevWAnN1vk"
-  },
-  {
-    "name": "Allen Monuments LLC",
-    "city": "Independence",
-    "state": "Kansas",
-    "address": "323 E Main St, Independence, KS 67301",
-    "phone": "+1 620-331-0079",
-    "website": "",
-    "rating": 2.3,
-    "reviews": 6,
-    "place_id": "ChIJF868e8kquIcReopvqv_xung"
-  },
-  {
-    "name": "Calvary Chapel of Elk Falls",
-    "city": "Elk Falls",
-    "state": "Kansas",
-    "address": "Elk Falls, KS 67345",
-    "phone": "+1 620-642-2766",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqqi7suYcRJNIe7TqiQmQ"
-  },
-  {
-    "name": "Restlawn Memorial Park",
-    "city": "Coffeyville",
-    "state": "Kansas",
-    "address": "2000 Woodland Ave, Coffeyville, KS 67337",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 9,
-    "place_id": "ChIJDSUgIYqDt4cRJlTKgGUgtws"
-  },
-  {
-    "name": "Stockton Memorials",
-    "city": "Augusta",
-    "state": "Kansas",
-    "address": "332 E Kelly Ave, Augusta, KS 67010",
-    "phone": "+1 316-775-5775",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJ14F4qtdTuocRYC5EnyhPokM"
-  },
-  {
-    "name": "Walnut Valley Memorial Park",
-    "city": "El Dorado",
-    "state": "Kansas",
-    "address": "545 SW Boyer Rd, El Dorado, KS 67042",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJkXiPOQCzu4cRBchtA3QFjSo"
-  },
-  {
-    "name": "Dawson Monument Company, LLC.",
-    "city": "Arkansas City",
-    "state": "Kansas",
-    "address": "907 S Summit St, Arkansas City, KS 67005",
-    "phone": "+1 620-442-1010",
-    "website": "http://www.dawsonmonumentcompany.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJPZyHYa-BsIcRGfpgB2HujMA"
-  },
-  {
-    "name": "Memorial Art Company",
-    "city": "Minneapolis",
-    "state": "Kansas",
-    "address": "300 W 2nd St, Minneapolis, KS 67467",
-    "phone": "+1 785-392-3097",
-    "website": "http://www.memorialartcompany.com/",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJW2-pUNsrvYcRSAc1hevbMV4"
-  },
-  {
-    "name": "Faithful Friends Pet Cemetery",
-    "city": "Solomon",
-    "state": "Kansas",
-    "address": "1442 Barn Rd, Solomon, KS 67480",
-    "phone": "+1 785-819-4977",
-    "website": "https://www.facebook.com/Faithful-Friends-Pet-Cemetery-220247695074284/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJU4fBPofrvIcRmC0B6PXIi-A"
   },
   {
     "name": "Wakefield Funeral Home",
@@ -6270,160 +4796,6 @@
     "place_id": "ChIJMVBNljWpvYcRRaxU8nPR4lE"
   },
   {
-    "name": "Highland Cemetery",
-    "city": "Junction City",
-    "state": "Kansas",
-    "address": "703 W Ash St, Junction City, KS 66441",
-    "phone": "+1 785-238-6431",
-    "website": "",
-    "rating": 3.8,
-    "reviews": 6,
-    "place_id": "ChIJLXtOCslOvIcR-AiTLYm08Uk"
-  },
-  {
-    "name": "Memorial Art Company",
-    "city": "Abilene",
-    "state": "Kansas",
-    "address": "205 NE 3rd St, Abilene, KS 67410",
-    "phone": "+1 785-263-3062",
-    "website": "http://www.memorialartcompany.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJPcOlbo7wvIcR7LvC3BhRC9g"
-  },
-  {
-    "name": "Balch Cemetery",
-    "city": "Formoso",
-    "state": "Kansas",
-    "address": "Formoso, KS 66942",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJE3feZwAPmIcRHP_NE-4VSsg"
-  },
-  {
-    "name": "Johnson Monument & Trigard",
-    "city": "Belleville",
-    "state": "Kansas",
-    "address": "630 M St, Belleville, KS 66935",
-    "phone": "+1 785-527-5535",
-    "website": "http://www.johnson-monument.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJi7v1rz_7l4cRBnvMC49hGNc"
-  },
-  {
-    "name": "Gorrell Engraving LLC – Headstones & Monuments",
-    "city": "Minneapolis",
-    "state": "Kansas",
-    "address": "872 N 135th Rd, Minneapolis, KS 67467",
-    "phone": "+1 785-392-0100",
-    "website": "http://gorrellengraving.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJgQKimctUOwER-kWL5mOH1JI"
-  },
-  {
-    "name": "Center Monuments",
-    "city": "Smith Center",
-    "state": "Kansas",
-    "address": "717 US-36, Smith Center, KS 66967",
-    "phone": "+1 785-282-5246",
-    "website": "http://www.centermonuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJXzi5kK6ZmIcRPfvfc7hY1W4"
-  },
-  {
-    "name": "Wolf Memorial Co",
-    "city": "Ellis",
-    "state": "Kansas",
-    "address": "205 W 9th St, Ellis, KS 67637",
-    "phone": "+1 785-726-4430",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJZ2OKAA6goYcRI3IJvsU0IpE"
-  },
-  {
-    "name": "Bell Memorials",
-    "city": "Beloit",
-    "state": "Kansas",
-    "address": "301 River St, Beloit, KS 67420",
-    "phone": "+1 785-738-2257",
-    "website": "http://www.bellmemorials.us/memorial/index.html",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJM00cBNy9oocRtV6ox_tSkME"
-  },
-  {
-    "name": "Mahaska Cemetery",
-    "city": "Mahaska",
-    "state": "Kansas",
-    "address": "250 29th Rd, Mahaska, KS 66955",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJpWzSZgDFl4cR6HYV5NGJStA"
-  },
-  {
-    "name": "Kearn Monuments",
-    "city": "Morrowville",
-    "state": "Kansas",
-    "address": "1164 24th Rd, Morrowville, KS 66958",
-    "phone": "+1 785-265-3022",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJo_5TAwXSl4cRR_D8BlolewI"
-  },
-  {
-    "name": "Enduring Love Memorials",
-    "city": "Derby",
-    "state": "Kansas",
-    "address": "205 W Crestway Ave #200, Derby, KS 67037",
-    "phone": "+1 316-440-4479",
-    "website": "https://enduringlovememorialsinc.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJU60CDdrvuocRj44aAgU1OU0"
-  },
-  {
-    "name": "JMJ Memorial Care",
-    "city": "Goddard",
-    "state": "Kansas",
-    "address": "15222 Dora Cir, Goddard, KS 67052",
-    "phone": "+1 316-680-8477",
-    "website": "http://jmjmemorialcare.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ1WlKdHlp2g0RKQ2UWKxuJKA"
-  },
-  {
-    "name": "Eck Monument Co",
-    "city": "Goddard",
-    "state": "Kansas",
-    "address": "19864 W Kellogg Dr, Goddard, KS 67052",
-    "phone": "+1 316-794-8558",
-    "website": "http://www.eckmonument.com/",
-    "rating": 3.5,
-    "reviews": 0,
-    "place_id": "ChIJ52owmZ3ZuocRqLKEAQudv_s"
-  },
-  {
-    "name": "Lanterman Monument Co",
-    "city": "Cheney",
-    "state": "Kansas",
-    "address": "106 Shadybrook Dr, Cheney, KS 67025",
-    "phone": "+1 316-540-0088",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJncla4FXTuocR2SV4JtgYiy0"
-  },
-  {
     "name": "Ziegler Funeral Chapel",
     "city": "Cimarron",
     "state": "Kansas",
@@ -6433,193 +4805,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJu_HnO9hrp4cRfwUYTJ1obqU"
-  },
-  {
-    "name": "Pet Haven Cemetery & Crematory",
-    "city": "Spearville",
-    "state": "Kansas",
-    "address": "201 N Stafford St, Spearville, KS 67876",
-    "phone": "+1 620-338-1103",
-    "website": "http://pethavencrematory.com/",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJO1TAMl3mpocR5FjwhALV8cw"
-  },
-  {
-    "name": "Edwards County Monument",
-    "city": "Kinsley",
-    "state": "Kansas",
-    "address": "101 E 6th St, Kinsley, KS 67547",
-    "phone": "+1 800-711-1820",
-    "website": "http://edwardscountymonument.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJFZJZujSWpocR3cHOWIjFW5E"
-  },
-  {
-    "name": "Memorial Park Cemetery & Mausoleum",
-    "city": "Hutchinson",
-    "state": "Kansas",
-    "address": "5905 W 4th Ave, Hutchinson, KS 67501",
-    "phone": "+1 620-665-8269",
-    "website": "http://www.hutchinsonfc.com/",
-    "rating": 3.8,
-    "reviews": 16,
-    "place_id": "ChIJXSLRn5e4pIcRhygzWiu0UOY"
-  },
-  {
-    "name": "City of Lakin Veteran's Memorial Building",
-    "city": "Lakin",
-    "state": "Kansas",
-    "address": "207 N Main St, Lakin, KS 67860",
-    "phone": "",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJq6oaCKucCYcR619VBASMHSg"
-  },
-  {
-    "name": "Ragel Monument Co LLC",
-    "city": "Garden City",
-    "state": "Kansas",
-    "address": "1017 N 5th St, Garden City, KS 67846",
-    "phone": "+1 620-275-4547",
-    "website": "http://ragelmonument.us/",
-    "rating": 3.0,
-    "reviews": 0,
-    "place_id": "ChIJazDRoRjuCYcRyccNac2cmis"
-  },
-  {
-    "name": "Grisell Memorial Ri Suites",
-    "city": "Ransom",
-    "state": "Kansas",
-    "address": "210 Vermont Ave, Ransom, KS 67572",
-    "phone": "+1 785-731-2440",
-    "website": "",
-    "rating": 3.7,
-    "reviews": 0,
-    "place_id": "ChIJeTVuDpHhoIcRCbgeYxmuBH4"
-  },
-  {
-    "name": "Osborne Memorials",
-    "city": "Dodge City",
-    "state": "Kansas",
-    "address": "1701 N 14th Ave suite d, Dodge City, KS 67801",
-    "phone": "+1 620-255-2928",
-    "website": "https://www.osbornememorials.com/",
-    "rating": 3.0,
-    "reviews": 0,
-    "place_id": "ChIJZxNKwC4bp4cRZRUJlGPytWw"
-  },
-  {
-    "name": "Jones Monument Co",
-    "city": "Liberal",
-    "state": "Kansas",
-    "address": "810 N Kansas Ave, Liberal, KS 67901",
-    "phone": "+1 620-624-4711",
-    "website": "http://jonesmonument.com/",
-    "rating": 4.0,
-    "reviews": 0,
-    "place_id": "ChIJ2x7kRogTCIcRg-fwIv8RpHs"
-  },
-  {
-    "name": "Keithley Monuments",
-    "city": "Hays",
-    "state": "Kansas",
-    "address": "2509 Vine St, Hays, KS 67601",
-    "phone": "+1 785-625-3215",
-    "website": "https://keithley-monuments.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ01a1DnR5oYcR604kz_iAvsk"
-  },
-  {
-    "name": "Grisell Memorial Hospital",
-    "city": "Ransom",
-    "state": "Kansas",
-    "address": "210 Vermont Ave, Ransom, KS 67572",
-    "phone": "+1 785-731-2231",
-    "website": "http://www.grisellmemorialhospital.org/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJnwSkopHhoIcRkccydq8ZpSY"
-  },
-  {
-    "name": "Mound Cemetery",
-    "city": "Berryton",
-    "state": "Kansas",
-    "address": "244 N 1400 Rd, Berryton, KS 66409",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ41z7eQAVv4cR4zlb63e1gTM"
-  },
-  {
-    "name": "Topeka Cemetery",
-    "city": "Topeka",
-    "state": "Kansas",
-    "address": "1601 SE 10th Ave #1, Topeka, KS 66607",
-    "phone": "+1 785-233-4132",
-    "website": "https://www.topekacemetery.com/",
-    "rating": 4.1,
-    "reviews": 7,
-    "place_id": "ChIJt6CwDWcDv4cR4P_zZaMtvDE"
-  },
-  {
-    "name": "VFW Memorial Post 1367 / American Legion Post 44 / ALR Post 44",
-    "city": "Holton",
-    "state": "Kansas",
-    "address": "926 W 6th St, Holton, KS 66436",
-    "phone": "+1 785-364-3277",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 19,
-    "place_id": "ChIJP6IN3yBLvocR8Obx2uG3THM"
-  },
-  {
-    "name": "Victory Chapel",
-    "city": "Fort Riley",
-    "state": "Kansas",
-    "address": "2560 Trooper Dr, Fort Riley, KS 66442",
-    "phone": "+1 785-239-0834",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 36,
-    "place_id": "ChIJrzp1JI9LvIcRC1XxAc9UMik"
-  },
-  {
-    "name": "Post Chapel",
-    "city": "Fort Riley",
-    "state": "Kansas",
-    "address": "228 Beeman Pl, Fort Riley, KS 66442",
-    "phone": "+1 785-239-3359",
-    "website": "https://home.army.mil/riley/about/dir-staff/chaplain",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJBztnjEpKvIcRP45iU9XdM9A"
-  },
-  {
-    "name": "Ruth Dole Memorial Library",
-    "city": "Burrton",
-    "state": "Kansas",
-    "address": "121 N Burrton Ave, Burrton, KS 67020",
-    "phone": "+1 620-463-7902",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJG71eVl82u4cRzK2JHxcZoTc"
-  },
-  {
-    "name": "Pratt Monument Co",
-    "city": "Pratt",
-    "state": "Kansas",
-    "address": "1305 E 1st St, Pratt, KS 67124",
-    "phone": "+1 620-672-6241",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJi1nV7jezpYcRHxJkMTqEbEY"
   },
   {
     "name": "Wilson Family Funeral Home",
@@ -6930,17 +5115,6 @@
     "place_id": "ChIJa2RCqSbtwIcRcXY4OQiw8Bs"
   },
   {
-    "name": "Maple Hill Cemetery",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "2301 S 34th St, Kansas City, KS 66106",
-    "phone": "+1 913-262-6610",
-    "website": "https://www.maplehillfuneralhome.com/",
-    "rating": 4.9,
-    "reviews": 17,
-    "place_id": "ChIJv81d6vTtwIcRPBt84YC8gNQ"
-  },
-  {
     "name": "Porter Funeral Home",
     "city": "Lenexa",
     "state": "Kansas",
@@ -6996,17 +5170,6 @@
     "place_id": "ChIJpYlj9_q9wIcRsLPyDLQXWr4"
   },
   {
-    "name": "Highland Park Cemetery and Mausoleum",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "4101 State Ave, Kansas City, KS 66102",
-    "phone": "+1 913-371-0667",
-    "website": "http://www.highlandparkfh.com/",
-    "rating": 3.5,
-    "reviews": 11,
-    "place_id": "ChIJTSE4zunzwIcREQn7oiAJm4w"
-  },
-  {
     "name": "Bruce Funeral Home, Inc.",
     "city": "Gardner",
     "state": "Kansas",
@@ -7060,17 +5223,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJuYGeD3jBwIcRpXgCouuYHFc"
-  },
-  {
-    "name": "Memorial Sunset Gardens",
-    "city": "Kansas City",
-    "state": "Kansas",
-    "address": "3223 N 18th St, Kansas City, KS 66104",
-    "phone": "+1 913-321-5100",
-    "website": "http://memorialsunset.com/",
-    "rating": 3.2,
-    "reviews": 24,
-    "place_id": "ChIJK4YDQgD0wIcREupd2dgBDhk"
   },
   {
     "name": "RL Leintz Funeral Home",
@@ -7348,28 +5500,6 @@
     "place_id": "ChIJOZ6crsqhx4cRekqyyb33yRk"
   },
   {
-    "name": "KICKAPOO MEMORIAL CEMETERY",
-    "city": "Leavenworth",
-    "state": "Kansas",
-    "address": "16794 Kickapoo Rd, Leavenworth, KS 66048",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ6zVOXgBxwIcRGwidewMmbiA"
-  },
-  {
-    "name": "Louisburg Cemetery",
-    "city": "Louisburg",
-    "state": "Kansas",
-    "address": "865 W Amity St, Louisburg, KS 66053",
-    "phone": "",
-    "website": "https://louisburgkansas.gov/153/Cemetery",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJL6_YFLXLwIcRSh7uwAD5RMg"
-  },
-  {
     "name": "Christie-Anderes Funeral Home",
     "city": "Waterville",
     "state": "Kansas",
@@ -7610,17 +5740,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ9_uTIp8MvocRqhIwzUgxtgQ"
-  },
-  {
-    "name": "Trigard Vaults",
-    "city": "Marysville",
-    "state": "Kansas",
-    "address": "603 Oak St, Marysville, KS 66508",
-    "phone": "+1 785-562-3291",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJd2yudzEclocR5_vWePt1KsQ"
   },
   {
     "name": "Chapel Oaks Funeral Home",
@@ -8006,17 +6125,6 @@
     "rating": 5.0,
     "reviews": 7,
     "place_id": "ChIJW99B4SL9t4cRftyHEr_3FvY"
-  },
-  {
-    "name": "Barnes Monuments",
-    "city": "Coffeyville",
-    "state": "Kansas",
-    "address": "1400 W 8th St, Coffeyville, KS 67337",
-    "phone": "+1 620-251-9797",
-    "website": "http://barnesmonuments.com/",
-    "rating": 5.0,
-    "reviews": 24,
-    "place_id": "ChIJ6zRDmH2Et4cR7oevWAnN1vk"
   },
   {
     "name": "Brenneman Funeral Home",

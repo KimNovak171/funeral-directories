@@ -22,17 +22,6 @@
     "place_id": "ChIJ54J-kE2GyIkRuTkZUbFUA_Y"
   },
   {
-    "name": "Noga Memorials",
-    "city": "New Castle",
-    "state": "Pennsylvania",
-    "address": "1142 S Mill St, New Castle, PA 16101",
-    "phone": "+1 724-652-6700",
-    "website": "https://www.nogafuneralhome.com/",
-    "rating": 4.4,
-    "reviews": 5,
-    "place_id": "ChIJBzwHSY2OM4gRfIaw7g62qWM"
-  },
-  {
     "name": "J. Bradley McGonigle Funeral Home and Crematory Inc",
     "city": "New Castle",
     "state": "Pennsylvania",
@@ -1309,17 +1298,6 @@
     "place_id": "ChIJUe025_SDyYkRkXxZ8LxmExw"
   },
   {
-    "name": "Bowser Minich Pet Crematory",
-    "city": "Indiana",
-    "state": "Pennsylvania",
-    "address": "498 S Ben Franklin Rd, Indiana, PA 15701",
-    "phone": "+1 724-349-3100",
-    "website": "http://www.bowserminichpet.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ3TxysFJFy4kRXmU3MoZXRLA"
-  },
-  {
     "name": "Snyder Robert L Funeral Home and Crematory, Inc.",
     "city": "Fredonia",
     "state": "Pennsylvania",
@@ -1824,17 +1802,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJnxAafPVvNIgRnyAugi6DhZs"
-  },
-  {
-    "name": "Noga Memorials",
-    "city": "New Castle",
-    "state": "Pennsylvania",
-    "address": "1142 S Mill St, New Castle, PA 16101",
-    "phone": "+1 724-652-6700",
-    "website": "https://www.nogafuneralhome.com/",
-    "rating": 4.4,
-    "reviews": 5,
-    "place_id": "ChIJBzwHSY2OM4gRfIaw7g62qWM"
   },
   {
     "name": "R Cunningham Funeral Home & Crematory, Inc.",
@@ -2451,17 +2418,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ2_P1Z_TNxIkRUOKwboRC2oo"
-  },
-  {
-    "name": "Gabriel Monuments",
-    "city": "Carbondale",
-    "state": "Pennsylvania",
-    "address": "74 N Main St, Carbondale, PA 18407",
-    "phone": "+1 570-282-1219",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJX81_nr7NxIkRWden4eUolEg"
   },
   {
     "name": "Hudak-O'Shea & Gabriel Funeral Home and Cremation Services, Inc.",
@@ -6402,17 +6358,6 @@
     "place_id": "ChIJg3M_fxbaxIkRchXoQScPM1g"
   },
   {
-    "name": "Gabriel Monuments",
-    "city": "Carbondale",
-    "state": "Pennsylvania",
-    "address": "74 N Main St, Carbondale, PA 18407",
-    "phone": "+1 570-282-1219",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJX81_nr7NxIkRWden4eUolEg"
-  },
-  {
     "name": "Visneski Funeral Home Inc.",
     "city": "Danville",
     "state": "Pennsylvania",
@@ -7051,28 +6996,6 @@
     "place_id": "ChIJVZWn3fqvyYkRiOgjE_0Z4Tg"
   },
   {
-    "name": "Bowersox Memorials",
-    "city": "Waynesboro",
-    "state": "Pennsylvania",
-    "address": "23 Walnut St, Waynesboro, PA 17268",
-    "phone": "+1 717-655-5985",
-    "website": "https://www.bowersoxfuneralhomes.com/helping-you/bowersox-memorials",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJE_EPQjCWyYkRbNj-ZAEkdYI"
-  },
-  {
-    "name": "Wagoner's Memorials",
-    "city": "Waynesboro",
-    "state": "Pennsylvania",
-    "address": "5851 Manheim Rd, Waynesboro, PA 17268",
-    "phone": "+1 717-749-7157",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 11,
-    "place_id": "ChIJXYaKxRSYyYkRDbfZJNCVUQE"
-  },
-  {
     "name": "Sipes Howard L Funeral Home",
     "city": "Mcconnellsburg",
     "state": "Pennsylvania",
@@ -7161,17 +7084,6 @@
     "place_id": "ChIJV6sw6ztayIkRF1t71MrQuMY"
   },
   {
-    "name": "Silbaugh Memorials",
-    "city": "Shrewsbury",
-    "state": "Pennsylvania",
-    "address": "248 S Main St, Shrewsbury, PA 17361",
-    "phone": "+1 800-235-1922",
-    "website": "https://www.silbaughmemorials.com/",
-    "rating": 4.2,
-    "reviews": 0,
-    "place_id": "ChIJHyu2I_NkyIkRu_U4ikq6phc"
-  },
-  {
     "name": "Etzweiler-Koller Funeral Home",
     "city": "York",
     "state": "Pennsylvania",
@@ -7214,17 +7126,6 @@
     "rating": 4.9,
     "reviews": 30,
     "place_id": "ChIJhVLA5CmPyIkRTulisRvXxpg"
-  },
-  {
-    "name": "Loyal Companion Pet Cremation, Inc.",
-    "city": "Hanover",
-    "state": "Pennsylvania",
-    "address": "43 Amy Way, Hanover, PA 17331",
-    "phone": "+1 717-698-1970",
-    "website": "http://www.loyalcompanionpetcremation.com/",
-    "rating": 5.0,
-    "reviews": 88,
-    "place_id": "ChIJQcv8nGVZyIkRQ9YmzboZdjw"
   },
   {
     "name": "Hugh B Hughes & Son, Inc. Funeral Home",
@@ -8380,17 +8281,6 @@
     "rating": 5.0,
     "reviews": 135,
     "place_id": "ChIJ99QOZGm0xokRRUwsk_fPgxg"
-  },
-  {
-    "name": "Pennsylvania Burial Co., Inc.",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "1327-31 S Broad St, Philadelphia, PA 19147",
-    "phone": "+1 215-334-1717",
-    "website": "http://www.pennsylvaniaburialcompany.com/",
-    "rating": 4.7,
-    "reviews": 30,
-    "place_id": "ChIJWze9lBDGxokRkZcWU3ZGYbo"
   },
   {
     "name": "Murphy Ruffenach Brian W. Donnelly Funeral Home",
@@ -9966,17 +9856,6 @@
     "place_id": "ChIJL_dZFqEaxYkRDB4-UPXqQTo"
   },
   {
-    "name": "Semian Monument Company",
-    "city": "Taylor",
-    "state": "Pennsylvania",
-    "address": "704 Union St, Taylor, PA 18517",
-    "phone": "+1 570-562-3530",
-    "website": "https://www.semiancares.com/page/monuments",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ6Uew-OAhxYkRLF-NXSzDWYA"
-  },
-  {
     "name": "Hoffman Funeral Home and Crematory",
     "city": "Carlisle",
     "state": "Pennsylvania",
@@ -10219,17 +10098,6 @@
     "place_id": "ChIJUfVptunzzIkRaWIvahQ82Gg"
   },
   {
-    "name": "Noga Memorials",
-    "city": "New Castle",
-    "state": "Pennsylvania",
-    "address": "1142 S Mill St, New Castle, PA 16101",
-    "phone": "+1 724-652-6700",
-    "website": "https://www.nogafuneralhome.com/",
-    "rating": 4.4,
-    "reviews": 5,
-    "place_id": "ChIJBzwHSY2OM4gRfIaw7g62qWM"
-  },
-  {
     "name": "Harold M Zimmerman & Son Funeral",
     "city": "Greencastle",
     "state": "Pennsylvania",
@@ -10250,17 +10118,6 @@
     "rating": 4.7,
     "reviews": 27,
     "place_id": "ChIJI8UKsFJFy4kRNKyOVGh4zws"
-  },
-  {
-    "name": "Bowser Minich Pet Crematory",
-    "city": "Indiana",
-    "state": "Pennsylvania",
-    "address": "498 S Ben Franklin Rd, Indiana, PA 15701",
-    "phone": "+1 724-349-3100",
-    "website": "http://www.bowserminichpet.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ3TxysFJFy4kRXmU3MoZXRLA"
   },
   {
     "name": "Rohland Funeral Home Inc.",
@@ -10538,17 +10395,6 @@
     "place_id": "ChIJY-OUQCjHxokRtN1rKQ840sc"
   },
   {
-    "name": "Pennsylvania Burial Co., Inc.",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "1327-31 S Broad St, Philadelphia, PA 19147",
-    "phone": "+1 215-334-1717",
-    "website": "http://www.pennsylvaniaburialcompany.com/",
-    "rating": 4.7,
-    "reviews": 30,
-    "place_id": "ChIJWze9lBDGxokRkZcWU3ZGYbo"
-  },
-  {
     "name": "Slabinski Funeral Home Inc",
     "city": "Philadelphia",
     "state": "Pennsylvania",
@@ -10712,17 +10558,6 @@
     "rating": 4.7,
     "reviews": 52,
     "place_id": "ChIJG_V1PQsixIkRuHngHEkOsGk"
-  },
-  {
-    "name": "Abbey Glen Pet Memorial Services",
-    "city": "Quakertown",
-    "state": "Pennsylvania",
-    "address": "80 Kelly Rd, Quakertown, PA 18951",
-    "phone": "+1 888-651-7555",
-    "website": "http://www.abbeyglen.com/",
-    "rating": 3.9,
-    "reviews": 106,
-    "place_id": "ChIJa3lJ12UixIkR103Jl4XXkfE"
   },
   {
     "name": "Holcombe Funeral Home Inc",
@@ -11803,17 +11638,6 @@
     "place_id": "ChIJ3ckR2hENzYkRfbXhtAQApG4"
   },
   {
-    "name": "Resting Acres Pet Cemetery",
-    "city": "Bradford",
-    "state": "Pennsylvania",
-    "address": "1353 South Ave, Bradford, PA 16701",
-    "phone": "+1 814-368-2200",
-    "website": "http://www.restingacres.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJpcG0S5x4zYkR2L3p23oqHp4"
-  },
-  {
     "name": "Watson Memorial Home",
     "city": "Warren",
     "state": "Pennsylvania",
@@ -12265,17 +12089,6 @@
     "place_id": "ChIJw1RUUvE_xokR53Wt5a9UQfk"
   },
   {
-    "name": "Anderson Memorials, LLC",
-    "city": "Port Allegany",
-    "state": "Pennsylvania",
-    "address": "3014 PA-155, Port Allegany, PA 16743",
-    "phone": "+1 814-203-8090",
-    "website": "https://www.facebook.com/AndersonMemorialsLLC/",
-    "rating": 4.6,
-    "reviews": 5,
-    "place_id": "ChIJlSi7YoTtzYkRPkwuSHLjoMU"
-  },
-  {
     "name": "Anthony F Ferragine Funeral Home and Cremation Services Inc.",
     "city": "Johnsonburg",
     "state": "Pennsylvania",
@@ -12384,17 +12197,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJRQllA1nrxYkRRceD5jC0UDc"
-  },
-  {
-    "name": "Pennsylvania Burial Co., Inc.",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "1327-31 S Broad St, Philadelphia, PA 19147",
-    "phone": "+1 215-334-1717",
-    "website": "http://www.pennsylvaniaburialcompany.com/",
-    "rating": 4.7,
-    "reviews": 30,
-    "place_id": "ChIJWze9lBDGxokRkZcWU3ZGYbo"
   },
   {
     "name": "Hancock Funeral Home Ltd",
@@ -13794,17 +13596,6 @@
     "place_id": "ChIJzcUPENdPyYkRfJkg8UmtxNk"
   },
   {
-    "name": "Foster's Monument Company",
-    "city": "Lewistown",
-    "state": "Pennsylvania",
-    "address": "702 W 4th St, Lewistown, PA 17044",
-    "phone": "+1 717-248-5322",
-    "website": "https://rymap.org/business/fosters-monument-company-omli15",
-    "rating": 4.4,
-    "reviews": 25,
-    "place_id": "ChIJB6N2NsJKyYkRkxQYA8m1-kw"
-  },
-  {
     "name": "Osborne-Williams Funeral Home and Cremation Services, Inc.",
     "city": "Greenville",
     "state": "Pennsylvania",
@@ -14124,17 +13915,6 @@
     "place_id": "ChIJbee_WGTAM4gRowb5jiA7Qc8"
   },
   {
-    "name": "Hillcrest-Flynn Pet Funeral Home & Crematory",
-    "city": "Hermitage",
-    "state": "Pennsylvania",
-    "address": "2619 E State St, Hermitage, PA 16148",
-    "phone": "+1 724-347-5100",
-    "website": "http://www.hillcrestflynn.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJmwkf-XDAM4gRJTQHWLC_bfo"
-  },
-  {
     "name": "Smith Funeral Home Ltd",
     "city": "New Wilmington",
     "state": "Pennsylvania",
@@ -14177,17 +13957,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJ39IFGPp3NIgRw_BcJxMPsxo"
-  },
-  {
-    "name": "Noga Memorials",
-    "city": "New Castle",
-    "state": "Pennsylvania",
-    "address": "1142 S Mill St, New Castle, PA 16101",
-    "phone": "+1 724-652-6700",
-    "website": "https://www.nogafuneralhome.com/",
-    "rating": 4.4,
-    "reviews": 5,
-    "place_id": "ChIJBzwHSY2OM4gRfIaw7g62qWM"
   },
   {
     "name": "Washington Sheffield Funeral Home, LLC",
@@ -14597,17 +14366,6 @@
     "place_id": "ChIJMzAUlBDGxokRTYgmY-BBh_A"
   },
   {
-    "name": "Pennsylvania Burial Co., Inc.",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "1327-31 S Broad St, Philadelphia, PA 19147",
-    "phone": "+1 215-334-1717",
-    "website": "http://www.pennsylvaniaburialcompany.com/",
-    "rating": 4.7,
-    "reviews": 30,
-    "place_id": "ChIJWze9lBDGxokRkZcWU3ZGYbo"
-  },
-  {
     "name": "Gaffney Parsons Funeral Home & Cremation Services, Inc.",
     "city": "Bangor",
     "state": "Pennsylvania",
@@ -14881,17 +14639,6 @@
     "rating": 5.0,
     "reviews": 13,
     "place_id": "ChIJ2xRiW-_DxokRgCJOm2Z4zZY"
-  },
-  {
-    "name": "Unionville Cemetery",
-    "city": "Kennett Square",
-    "state": "Pennsylvania",
-    "address": "Unionville Rd, Kennett Square, PA 19348",
-    "phone": "",
-    "website": "https://facebook.com/UnionvillePA/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJPa9xgnBXxokRPGoUpnSJup0"
   },
   {
     "name": "Edward L. Collins Funeral Home Inc.",
@@ -16005,28 +15752,6 @@
     "place_id": "ChIJZYcLs0qUxokRSUNSosAbuEs"
   },
   {
-    "name": "Valley Forge Memorial Gardens",
-    "city": "King of Prussia",
-    "state": "Pennsylvania",
-    "address": "352 S Gulph Rd, King of Prussia, PA 19406",
-    "phone": "+1 610-265-1660",
-    "website": "https://www.dignitymemorial.com/funeral-homes/pennsylvania/king-of-prussia/valley-forge-memorial-gardens/0356%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.3,
-    "reviews": 38,
-    "place_id": "ChIJNfSv7rmVxokRXp07VJ3QSJw"
-  },
-  {
-    "name": "National Memorial Arch",
-    "city": "King of Prussia",
-    "state": "Pennsylvania",
-    "address": "420 Gulph Rd, King of Prussia, PA 19406",
-    "phone": "+1 610-783-1000",
-    "website": "https://www.nps.gov/vafo/learn/historyculture/arch.htm",
-    "rating": 4.8,
-    "reviews": 911,
-    "place_id": "ChIJ_YR0vIuTxokR0-FpGfhtadU"
-  },
-  {
     "name": "R. L. Williams Jr. Funeral Home, Inc.",
     "city": "Cedars",
     "state": "Pennsylvania",
@@ -16214,17 +15939,6 @@
     "place_id": "ChIJzS__PRY_xIkRF_N7l-Wg92Y"
   },
   {
-    "name": "Troxel's Cemetery Vaults",
-    "city": "Collegeville",
-    "state": "Pennsylvania",
-    "address": "14 Old Crosskeys Rd, Collegeville, PA 19426",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJyyON-7OQxokRn3MqkN0173Q"
-  },
-  {
     "name": "Berschler and Shenberg Funeral Chapels, Inc.",
     "city": "Ambler",
     "state": "Pennsylvania",
@@ -16355,17 +16069,6 @@
     "rating": 4.6,
     "reviews": 44,
     "place_id": "ChIJYbR9A59RwYkR2xhe3AocQ_o"
-  },
-  {
-    "name": "Avida Pet Cremation",
-    "city": "Upper Merion Township",
-    "state": "Pennsylvania",
-    "address": "160 N Gulph Rd, Upper Merion Township, PA 19406",
-    "phone": "+1 267-354-7469",
-    "website": "https://avidapetcremation.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ-8aAvxGVxokRYbjT-4yU3uA"
   },
   {
     "name": "Goldsteins’ Rosenberg’s Funeral Directors Conshohocken",
@@ -16819,17 +16522,6 @@
     "place_id": "ChIJjTWoWp4nxIkRZNEWKsRjsqM"
   },
   {
-    "name": "Catholic Burial Society",
-    "city": "Media",
-    "state": "Pennsylvania",
-    "address": "15 E 4th St, Media, PA 19063",
-    "phone": "+1 610-890-3975",
-    "website": "https://catholicburialsociety.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJQZq4twfpxokRkeAJ1S-z9AI"
-  },
-  {
     "name": "Clauser Funeral Home Inc.",
     "city": "Schaefferstown",
     "state": "Pennsylvania",
@@ -16872,17 +16564,6 @@
     "rating": 5.0,
     "reviews": 33,
     "place_id": "ChIJ3Un7yOAlxokR6nzmNH8Mnus"
-  },
-  {
-    "name": "Calvary Chapel Chester Springs",
-    "city": "Exton",
-    "state": "Pennsylvania",
-    "address": "217 Dowlin Forge Rd, Exton, PA 19341",
-    "phone": "+1 610-524-5338",
-    "website": "https://cc-chestersprings.com/",
-    "rating": 4.8,
-    "reviews": 173,
-    "place_id": "ChIJxWk5itf0xokRpqeITGmuTZo"
   },
   {
     "name": "Blazosky Funeral Home",
@@ -16962,17 +16643,6 @@
     "place_id": "ChIJcU1j7FtCxIkRWhSlDdrhSfQ"
   },
   {
-    "name": "Main Line Memorials",
-    "city": "Frazer",
-    "state": "Pennsylvania",
-    "address": "420 Lancaster Ave, Frazer, PA 19355",
-    "phone": "+1 610-640-4006",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJa5ZFMMTyxokRmZQ93J3856k"
-  },
-  {
     "name": "Charles F Snyder Funeral Home & Crematory - Lititz Pike Chapel",
     "city": "Lititz",
     "state": "Pennsylvania",
@@ -17028,17 +16698,6 @@
     "place_id": "ChIJQcZ2PxkkxokRCQoibrArAs8"
   },
   {
-    "name": "Paw Prints Forever Pet Crematory",
-    "city": "Malvern",
-    "state": "Pennsylvania",
-    "address": "480 Lancaster Ave, Malvern, PA 19355",
-    "phone": "+1 484-320-8547",
-    "website": "http://www.pawprintsforevercrematory.com/",
-    "rating": 5.0,
-    "reviews": 41,
-    "place_id": "ChIJ9WfaOY7zxokR2EcD_vCFh74"
-  },
-  {
     "name": "J. Allen Hooper Funeral Chapel",
     "city": "Morrisville",
     "state": "Pennsylvania",
@@ -17072,17 +16731,6 @@
     "place_id": "ChIJeZKL-eokxokRteky4-nYQ-w"
   },
   {
-    "name": "Rolling Green Memorial Park",
-    "city": "West Chester",
-    "state": "Pennsylvania",
-    "address": "1008 West Chester Pike, West Chester, PA 19382",
-    "phone": "+1 610-843-1409",
-    "website": "https://www.rollinggreenmemorial.com/",
-    "rating": 3.8,
-    "reviews": 58,
-    "place_id": "ChIJNV56uHnxxokRg7XEWwyLaj8"
-  },
-  {
     "name": "Mann-Slonaker Funeral Home",
     "city": "East Greenville",
     "state": "Pennsylvania",
@@ -17114,17 +16762,6 @@
     "rating": 4.9,
     "reviews": 61,
     "place_id": "ChIJr85SOvc3xIkRCyggA6cl1V8"
-  },
-  {
-    "name": "Haym Salomon Memorial Park",
-    "city": "Malvern",
-    "state": "Pennsylvania",
-    "address": "200 Moores Rd, Malvern, PA 19355",
-    "phone": "+1 610-644-1100",
-    "website": "http://haymsalomonmemorialpark.com/",
-    "rating": 4.7,
-    "reviews": 21,
-    "place_id": "ChIJu3r8N9TyxokROIJpwx9_OuU"
   },
   {
     "name": "Frederick Funeral Home, Inc.",
@@ -17611,17 +17248,6 @@
     "place_id": "ChIJwcKCL4k-xYkRSdLucCwExWA"
   },
   {
-    "name": "Forest Hills/Shalom Memorial Park",
-    "city": "Huntingdon Valley",
-    "state": "Pennsylvania",
-    "address": "25 Byberry Rd, Huntingdon Valley, PA 19006",
-    "phone": "+1 215-673-5800",
-    "website": "https://www.dignitymemorial.com/funeral-homes/pennsylvania/huntingdon-valley/forest-hills-shalom-memorial-park/0355%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.3,
-    "reviews": 161,
-    "place_id": "ChIJmVfOJnCyxokRMfzkEUb2Bag"
-  },
-  {
     "name": "Thomas P. Kearney Funeral Home, Inc.",
     "city": "Old Forge",
     "state": "Pennsylvania",
@@ -17631,17 +17257,6 @@
     "rating": 5.0,
     "reviews": 59,
     "place_id": "ChIJC3LzT9AhxYkRCG24iwD7Xdc"
-  },
-  {
-    "name": "Forest Hills Memorial Park",
-    "city": "Reading",
-    "state": "Pennsylvania",
-    "address": "390 W Neversink Rd, Reading, PA 19606",
-    "phone": "+1 610-779-2550",
-    "website": "https://www.dignitymemorial.com/funeral-homes/pennsylvania/reading/forest-hills-memorial-park/0358%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.1,
-    "reviews": 38,
-    "place_id": "ChIJC2uVJhN6xokRXI2uBU3nW34"
   },
   {
     "name": "E. Franklin Griffiths Funeral Home & Cremation Services, Inc.",
@@ -18293,17 +17908,6 @@
     "place_id": "ChIJd0irgUBlz4kRE7zZHvIwaTo"
   },
   {
-    "name": "Schell Memorials",
-    "city": "East Greenville",
-    "state": "Pennsylvania",
-    "address": "127 3rd St, East Greenville, PA 18041",
-    "phone": "+1 215-679-7191",
-    "website": "http://www.schellmemorialsinc.com/",
-    "rating": 4.5,
-    "reviews": 10,
-    "place_id": "ChIJvy0fk0omxIkRX__Ki53IJ4A"
-  },
-  {
     "name": "Wiedeman Funeral Home & Cremation Services, Inc.",
     "city": "Oberlin",
     "state": "Pennsylvania",
@@ -18733,17 +18337,6 @@
     "place_id": "ChIJu8SnYvSxxYkROTnLxx4LYq0"
   },
   {
-    "name": "Blue Mountain Memorial",
-    "city": "Hamburg",
-    "state": "Pennsylvania",
-    "address": "1418 Mountain Rd, Hamburg, PA 19526",
-    "phone": "+1 610-562-3977",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJx31GcUXbxYkRqpQBJ8rE_Ns"
-  },
-  {
     "name": "George A. Strish, Inc. Funeral Home",
     "city": "Ashley",
     "state": "Pennsylvania",
@@ -18898,17 +18491,6 @@
     "place_id": "ChIJX9Zy2LdxxokRcH-0ouklDK0"
   },
   {
-    "name": "Sausser Harold D & Sons Memorials",
-    "city": "Schuylkill Haven",
-    "state": "Pennsylvania",
-    "address": "1608 Long Run Rd, Schuylkill Haven, PA 17972",
-    "phone": "+1 570-739-4803",
-    "website": "https://haroldsaussermemorials.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ0Xe39sTlxYkR-VCqeTCRqi4"
-  },
-  {
     "name": "Rothermel-Finkenbinder Funeral Home & Crematory, Inc.",
     "city": "Palmyra",
     "state": "Pennsylvania",
@@ -18940,28 +18522,6 @@
     "rating": 4.6,
     "reviews": 9,
     "place_id": "ChIJcyxIYdldz4kRCyYIcoibHxU"
-  },
-  {
-    "name": "Schuylkill Memorial Park",
-    "city": "Schuylkill Haven",
-    "state": "Pennsylvania",
-    "address": "82 Memorial Dr, Schuylkill Haven, PA 17972",
-    "phone": "+1 570-385-7350",
-    "website": "https://schuylkillmemorialpark.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJL_aznJbpxYkRVqTRkhtFJJQ"
-  },
-  {
-    "name": "Schuylkill Pet Cremation",
-    "city": "Schuylkill Haven",
-    "state": "Pennsylvania",
-    "address": "19 River St, Schuylkill Haven, PA 17972",
-    "phone": "+1 570-385-3382",
-    "website": "https://www.schuylkillpetcremation.com/",
-    "rating": 4.9,
-    "reviews": 10,
-    "place_id": "ChIJyeRQ8EvpxYkRBnBdXwUnw6w"
   },
   {
     "name": "Ronald C.L. Smith Funeral Home",
@@ -19006,28 +18566,6 @@
     "rating": 4.9,
     "reviews": 7,
     "place_id": "ChIJKxgyHJI5xIkRNecfGh1kwTg"
-  },
-  {
-    "name": "Weaver Memorials",
-    "city": "Strausstown",
-    "state": "Pennsylvania",
-    "address": "126 Main St, Strausstown, PA 19559",
-    "phone": "+1 610-488-6691",
-    "website": "https://weavermemorials.com/locations/strausstown/",
-    "rating": 3.4,
-    "reviews": 5,
-    "place_id": "ChIJNyYrBdTjxYkRe2wCfhcac-0"
-  },
-  {
-    "name": "Pennsylvania Burial Co., Inc.",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "1327-31 S Broad St, Philadelphia, PA 19147",
-    "phone": "+1 215-334-1717",
-    "website": "http://www.pennsylvaniaburialcompany.com/",
-    "rating": 4.7,
-    "reviews": 30,
-    "place_id": "ChIJWze9lBDGxokRkZcWU3ZGYbo"
   },
   {
     "name": "Buffington Reed Funeral Home",
@@ -19162,17 +18700,6 @@
     "place_id": "ChIJBW1SxICoyIkRDATBSW888V8"
   },
   {
-    "name": "Womer Memorials, LLC",
-    "city": "Kempton",
-    "state": "Pennsylvania",
-    "address": "8600 Kings Hwy, Kempton, PA 19529",
-    "phone": "+1 610-756-6033",
-    "website": "http://www.womermemorials.net/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJb67a4hTJxYkR1e0TmbTs4RM"
-  },
-  {
     "name": "Rodger T. Bunnell Funeral Home",
     "city": "Bloomsburg",
     "state": "Pennsylvania",
@@ -19217,17 +18744,6 @@
     "place_id": "ChIJxRIxSXATxokRUrGT-XU7KpY"
   },
   {
-    "name": "P.F. Eisenbrown Memorials",
-    "city": "Reading",
-    "state": "Pennsylvania",
-    "address": "1401 Lancaster Ave, Reading, PA 19607",
-    "phone": "+1 610-929-2711",
-    "website": "http://eisenbrownmemorials.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJPall-hxxxokRy0TB15e5Dzc"
-  },
-  {
     "name": "Gravenor Sipler Funeral & Cremation Centre, Inc.",
     "city": "Ephrata",
     "state": "Pennsylvania",
@@ -19248,17 +18764,6 @@
     "rating": 4.8,
     "reviews": 32,
     "place_id": "ChIJuw7cFio6xIkRBhlrdFnyi88"
-  },
-  {
-    "name": "Weaver Memorials",
-    "city": "Reading",
-    "state": "Pennsylvania",
-    "address": "4355 Pottsville Pike, Reading, PA 19605",
-    "phone": "+1 610-929-4900",
-    "website": "https://weavermemorials.com/locations/reading/",
-    "rating": 4.2,
-    "reviews": 29,
-    "place_id": "ChIJO6Zbi8h3xokRmt_2nkjGbo8"
   },
   {
     "name": "Funeral Data Management",
@@ -19347,17 +18852,6 @@
     "rating": 4.1,
     "reviews": 14,
     "place_id": "ChIJv50Uyw_qNIgRFehZ4OK3Lcs"
-  },
-  {
-    "name": "Schuylkill Haven Casket Co",
-    "city": "Monroeville",
-    "state": "Pennsylvania",
-    "address": "154 Dexter Dr, Monroeville, PA 15146",
-    "phone": "+1 412-793-7301",
-    "website": "http://www.havenline.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJpco2lF7qNIgRKIDyiavTBnY"
   },
   {
     "name": "Burket-Truby Funeral Home Inc",
@@ -19457,17 +18951,6 @@
     "rating": 5.0,
     "reviews": 13,
     "place_id": "ChIJnWTWpYHrNIgRbyEsziPumLU"
-  },
-  {
-    "name": "Wolfe Memorial, LLC",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "3600 Greensburg Pike, Pittsburgh, PA 15221",
-    "phone": "+1 412-731-5001",
-    "website": "http://www.wolfepgh.com/",
-    "rating": 5.0,
-    "reviews": 27,
-    "place_id": "ChIJ87VkAh_sNIgR84zRVn7cryo"
   },
   {
     "name": "Thomas M. Smith Funeral Home & Crematory, Ltd.",
@@ -19611,17 +19094,6 @@
     "rating": 4.8,
     "reviews": 25,
     "place_id": "ChIJ1YilJlLyNIgR7Qical_yIzw"
-  },
-  {
-    "name": "Penn Forest Natural Burial Park",
-    "city": "Verona",
-    "state": "Pennsylvania",
-    "address": "121 Colorado St, Verona, PA 15147 Mail:, 227 Kansas St, Verona, PA 15147",
-    "phone": "+1 412-265-4606",
-    "website": "http://www.pennforestcemetery.com/",
-    "rating": 4.9,
-    "reviews": 14,
-    "place_id": "ChIJP1d4FKyUNIgR6x7H-EjP4vs"
   },
   {
     "name": "Eloise B. Kyper Funeral Home, Inc.",
@@ -20768,17 +20240,6 @@
     "place_id": "ChIJFUeKRrbxNIgRjRi8G2tgpdA"
   },
   {
-    "name": "The Homewood Cemetery",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "1599 S Dallas Ave, Pittsburgh, PA 15217",
-    "phone": "+1 412-421-1822",
-    "website": "http://www.thehomewoodcemetery.com/",
-    "rating": 4.8,
-    "reviews": 57,
-    "place_id": "ChIJNSZItuTtNIgR3iq449X_6OA"
-  },
-  {
     "name": "King Funeral Home & Cremation Services, Inc.",
     "city": "Allison Park",
     "state": "Pennsylvania",
@@ -20801,28 +20262,6 @@
     "place_id": "ChIJGxUlA4flNIgRHj6SAQuR6rY"
   },
   {
-    "name": "Jefferson Memorial Cemetery",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "401 Curry Hollow Rd, Pittsburgh, PA 15236",
-    "phone": "+1 412-655-4500",
-    "website": "https://www.jeffersonmemorial.com/",
-    "rating": 3.9,
-    "reviews": 39,
-    "place_id": "ChIJG6V77FzwNIgRd8o2HFMCabQ"
-  },
-  {
-    "name": "The Winter Mausoleum",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "F392+CF, Pittsburgh, PA 15224",
-    "phone": "",
-    "website": "https://alleghenycemetery.com/",
-    "rating": 5.0,
-    "reviews": 23,
-    "place_id": "ChIJCVydYCjzNIgRffVi4RuaDw8"
-  },
-  {
     "name": "Robert A. Waters Funeral Home, Inc.",
     "city": "Clairton",
     "state": "Pennsylvania",
@@ -20832,17 +20271,6 @@
     "rating": 4.0,
     "reviews": 6,
     "place_id": "ChIJu_skFoblNIgRmTivw9W2Eng"
-  },
-  {
-    "name": "Westinghouse Memorial",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "W Circuit Rd, Pittsburgh, PA 15217",
-    "phone": "+1 412-682-7275",
-    "website": "https://pittsburghmuseums.org/southwestern-pennsylvania/allegheny/pittsburgh/george-westinghouse-memorial",
-    "rating": 4.7,
-    "reviews": 54,
-    "place_id": "ChIJJYQpCiDyNIgRjvU9IKyFEf4"
   },
   {
     "name": "Robert A Waters Funeral Home Inc: Christian Sandra A",
@@ -20878,17 +20306,6 @@
     "place_id": "ChIJnaYL99nlNIgRNzBU3DxhKpY"
   },
   {
-    "name": "Calvary Catholic Cemetery",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "718 Hazelwood Ave, Pittsburgh, PA 15217",
-    "phone": "+1 412-421-9959",
-    "website": "http://www.ccapgh.org/",
-    "rating": 4.3,
-    "reviews": 32,
-    "place_id": "ChIJdeTSxdzxNIgR7FSW2CHx-5s"
-  },
-  {
     "name": "Giunta-Bertucci Funeral Home, Inc.",
     "city": "Arnold",
     "state": "Pennsylvania",
@@ -20911,28 +20328,6 @@
     "place_id": "ChIJfUQk_mrvNIgRifi3VcYmZoU"
   },
   {
-    "name": "Jewish Cemetery and Burial Association",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "2000 Technology Dr, Pittsburgh, PA 15217",
-    "phone": "+1 412-553-6469",
-    "website": "https://jcbapgh.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJn0R40VDxNIgRnDvjbX4RyIU"
-  },
-  {
-    "name": "Lithuanian Cemetery",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "133 Bellevue Rd, Pittsburgh, PA 15229",
-    "phone": "+1 412-939-0343",
-    "website": "http://www.usgwarchives.net/pa/allegheny/tsphotos/lithuanian-ross.htm",
-    "rating": 3.5,
-    "reviews": 2,
-    "place_id": "ChIJDUc6k8b0NIgR9Qh7JWG9pDY"
-  },
-  {
     "name": "Devlin Funeral Home - Cranberry",
     "city": "Cranberry Twp",
     "state": "Pennsylvania",
@@ -20942,28 +20337,6 @@
     "rating": 4.9,
     "reviews": 29,
     "place_id": "ChIJOXwcxTJ9NIgRBbD7KUtiET4"
-  },
-  {
-    "name": "Gropelli Paul Memorial Company",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "129 Cemetery Ln, Pittsburgh, PA 15237",
-    "phone": "+1 412-931-0803",
-    "website": "http://www.gropellimemorial.com/",
-    "rating": 4.5,
-    "reviews": 6,
-    "place_id": "ChIJowMH95b0NIgRYajLQlnhTTQ"
-  },
-  {
-    "name": "Heinz Memorial Chapel",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "S Bellefield Ave, Pittsburgh, PA 15213",
-    "phone": "+1 412-624-4157",
-    "website": "http://www.heinzchapel.pitt.edu/",
-    "rating": 4.9,
-    "reviews": 286,
-    "place_id": "ChIJVb1SoSjyNIgRGoo7d0Rf1tA"
   },
   {
     "name": "Joseph F Ott Funeral Home",
@@ -20977,17 +20350,6 @@
     "place_id": "ChIJpa3_GzHdNIgRa0P3yrlsg3Y"
   },
   {
-    "name": "Allegheny Cemetery",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "4734 Butler St, Pittsburgh, PA 15201",
-    "phone": "+1 412-682-1624",
-    "website": "http://www.alleghenycemetery.com/",
-    "rating": 4.8,
-    "reviews": 111,
-    "place_id": "ChIJ3WER90PyNIgR52OGokXT6ZA"
-  },
-  {
     "name": "James W Shirley Funeral Home Inc",
     "city": "Irwin",
     "state": "Pennsylvania",
@@ -20999,17 +20361,6 @@
     "place_id": "ChIJDzRbWFjdNIgRpeGbe1lU2Pc"
   },
   {
-    "name": "Smithfield East End Cemetery",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "1599 S Dallas Ave, Pittsburgh, PA 15217",
-    "phone": "+1 412-421-1822",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 7,
-    "place_id": "ChIJ7WAXhv7tNIgRkpV_4t-6q7Y"
-  },
-  {
     "name": "Caldwell's Funeral Home Inc",
     "city": "Duquesne",
     "state": "Pennsylvania",
@@ -21019,17 +20370,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJdULh0TjvNIgRGoE4euSMrfY"
-  },
-  {
-    "name": "Precious Pets Memorial Center & Crematory",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "2717 Murray Ave, Pittsburgh, PA 15217",
-    "phone": "+1 412-224-4700",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJf9L-pfzxNIgRZqRmUzRjP8g"
   },
   {
     "name": "Marshall Marra Funeral Home",
@@ -21096,17 +20436,6 @@
     "rating": 5.0,
     "reviews": 57,
     "place_id": "ChIJ9WZa_PiJNIgR-aT-8o5iuHA"
-  },
-  {
-    "name": "Green Pet Funeral Home and Crematory",
-    "city": "Bellevue",
-    "state": "Pennsylvania",
-    "address": "4325 Ohio River Blvd, Bellevue, PA 15202",
-    "phone": "+1 412-430-7387",
-    "website": "http://www.greenpetfh.com/",
-    "rating": 4.7,
-    "reviews": 98,
-    "place_id": "ChIJrxHpWM_vNIgR2u6Dd9wx9mI"
   },
   {
     "name": "Coleman-Taylor Funeral Services",
@@ -21241,17 +20570,6 @@
     "place_id": "ChIJG5MnOdzoNIgRtuc8GVv8NnY"
   },
   {
-    "name": "Oak Crest Pet Crematory",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "143 Cemetery Ln, Pittsburgh, PA 15237",
-    "phone": "+1 412-939-3255",
-    "website": "https://freddonatellimemorials.com/oakcrest-pet-crematory/",
-    "rating": 4.9,
-    "reviews": 105,
-    "place_id": "ChIJnRNtvpf0NIgR7Ce7Vn_xrgU"
-  },
-  {
     "name": "Rusiewicz Funeral Homes, Inc.",
     "city": "Lower Burrell",
     "state": "Pennsylvania",
@@ -21296,17 +20614,6 @@
     "place_id": "ChIJuenmR2HlNIgRH4lzrVCN15I"
   },
   {
-    "name": "West View Cemetery",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "4720 Perry Hwy, Pittsburgh, PA 15229",
-    "phone": "+1 412-931-1600",
-    "website": "https://rodefshalom.org/westview-cemetery",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJPzGNC5f0NIgRZq0uCs9l4SA"
-  },
-  {
     "name": "Healy-Hahn Funeral Home, Inc.",
     "city": "Pittsburgh",
     "state": "Pennsylvania",
@@ -21318,17 +20625,6 @@
     "place_id": "ChIJa0Z_bqjzNIgRxeCEp0pnwlo"
   },
   {
-    "name": "Mount Lebanon Cemetery",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "509 Washington Rd, Pittsburgh, PA 15228",
-    "phone": "+1 412-871-4565",
-    "website": "https://www.mtlebanoncemetery.com/",
-    "rating": 4.0,
-    "reviews": 76,
-    "place_id": "ChIJiZzbQXL3NIgRqzsm8Bhw6eQ"
-  },
-  {
     "name": "Maloy-Schleifer Funeral Home",
     "city": "Duquesne",
     "state": "Pennsylvania",
@@ -21338,17 +20634,6 @@
     "rating": 4.7,
     "reviews": 14,
     "place_id": "ChIJ2WJpvGrvNIgRIkvFYu9T_C8"
-  },
-  {
-    "name": "Donatelli Monuments",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "1631 Brownsville Rd, Pittsburgh, PA 15210",
-    "phone": "+1 412-881-3100",
-    "website": "https://www.donatellimonuments.com/",
-    "rating": 4.7,
-    "reviews": 26,
-    "place_id": "ChIJD99kb97wNIgRUVtfPKxrwqg"
   },
   {
     "name": "Affordable Cremation Association",
@@ -21382,17 +20667,6 @@
     "rating": 5.0,
     "reviews": 14,
     "place_id": "ChIJs6gKnnvmNIgRrDvT3qctKFo"
-  },
-  {
-    "name": "Chartiers Custom Pet Cremation",
-    "city": "Bridgeville",
-    "state": "Pennsylvania",
-    "address": "442 Washington Ave, Bridgeville, PA 15017",
-    "phone": "+1 412-220-7800",
-    "website": "http://www.ccpc.ws/",
-    "rating": 4.6,
-    "reviews": 50,
-    "place_id": "ChIJqUhIJ-9XNIgROWv0vOzJ6AA"
   },
   {
     "name": "William R Taylor Funeral Home",
@@ -21503,17 +20777,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJff3ngMJPNIgRw8fT2QAdaHQ"
-  },
-  {
-    "name": "Pittsburgh Pet Cremation",
-    "city": "Carnegie",
-    "state": "Pennsylvania",
-    "address": "204 Margaretta St, Carnegie, PA 15106",
-    "phone": "+1 412-206-9266",
-    "website": "http://www.pittsburghpetcremation.com/",
-    "rating": 5.0,
-    "reviews": 101,
-    "place_id": "ChIJn48vYx33NIgRMN3zzLRatA4"
   },
   {
     "name": "Furman Home For Funerals",
@@ -21747,17 +21010,6 @@
     "place_id": "ChIJxSPnZjsaxokRYXnEfEUgXMo"
   },
   {
-    "name": "Eitnier Memorials",
-    "city": "Ephrata",
-    "state": "Pennsylvania",
-    "address": "531 N State St, Ephrata, PA 17522",
-    "phone": "+1 717-733-0808",
-    "website": "https://gingrichmemorials.com/ephrata",
-    "rating": 2.0,
-    "reviews": 6,
-    "place_id": "ChIJ81AsxSIUxokRtimsfGAk2Iw"
-  },
-  {
     "name": "Shivery Funeral Home",
     "city": "Paradise",
     "state": "Pennsylvania",
@@ -21780,17 +21032,6 @@
     "place_id": "ChIJO7X092M-xokReBPKnV5rToA"
   },
   {
-    "name": "Evans Eagle Burial Vaults Inc",
-    "city": "Leola",
-    "state": "Pennsylvania",
-    "address": "15 Graybill Rd, Leola, PA 17540",
-    "phone": "+1 717-656-2213",
-    "website": "https://www.evansburialvaults.com/%3Futm_source%3Dgoogle%26utm_medium%3Dwix_google_business_profile%26utm_campaign%3D3277757934811919813",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJJbX092M-xokReRmsPZ1Om94"
-  },
-  {
     "name": "Mary Dod Brown Memorial Chapel",
     "city": "Lincoln University",
     "state": "Pennsylvania",
@@ -21800,17 +21041,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJWcVBoAxNxokRKIfAnTI6Gm8"
-  },
-  {
-    "name": "Weaver Memorials",
-    "city": "New Holland",
-    "state": "Pennsylvania",
-    "address": "213 W Main St, New Holland, PA 17557",
-    "phone": "+1 717-354-4329",
-    "website": "https://weavermemorials.com/locations/new-holland/",
-    "rating": 4.6,
-    "reviews": 137,
-    "place_id": "ChIJfV2ifPE_xokRZPye-6PbygY"
   },
   {
     "name": "Pelzer Funeral Home Inc",
@@ -22088,17 +21318,6 @@
     "place_id": "ChIJlQ7VfTe4yIkReAMAFYuow_8"
   },
   {
-    "name": "White Rose Memorials",
-    "city": "Delta",
-    "state": "Pennsylvania",
-    "address": "123 Paper Mill Rd, Delta, PA 17314",
-    "phone": "+1 717-456-5256",
-    "website": "http://whiterosememorials.com/",
-    "rating": 4.8,
-    "reviews": 4,
-    "place_id": "ChIJ4Wc_Mq7Tx4kRF-4iC6TeMi4"
-  },
-  {
     "name": "Boyer Funeral Home Ltd",
     "city": "Elizabethtown",
     "state": "Pennsylvania",
@@ -22196,17 +21415,6 @@
     "rating": 4.1,
     "reviews": 13,
     "place_id": "ChIJVfIgKZjDxokRMlAKmSB8qRw"
-  },
-  {
-    "name": "Saint Josephs New Catholic Cemetery",
-    "city": "Lancaster",
-    "state": "Pennsylvania",
-    "address": "Lancaster, PA 17603",
-    "phone": "",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJVVVV6awlxokR1cdrN8GeMnc"
   },
   {
     "name": "William E. Little Funeral Homes Shiloh",
@@ -22506,28 +21714,6 @@
     "place_id": "ChIJfbfK4GT_zokRdKJCEG2m5Ds"
   },
   {
-    "name": "Miller Monuments, llc",
-    "city": "Leola",
-    "state": "Pennsylvania",
-    "address": "127 W Main St, Leola, PA 17540",
-    "phone": "+1 717-271-2920",
-    "website": "http://millermonuments.com/",
-    "rating": 5.0,
-    "reviews": 19,
-    "place_id": "ChIJF1S_bDM8xokRNk4Rye7_dCk"
-  },
-  {
-    "name": "Roth Cemetery Services",
-    "city": "Willow Street",
-    "state": "Pennsylvania",
-    "address": "195 Miller Rd, Willow Street, PA 17584",
-    "phone": "+1 717-823-0277",
-    "website": "https://www.rothcemeteryservices.com/",
-    "rating": 5.0,
-    "reviews": 22,
-    "place_id": "ChIJVbhyIGs7xokRlB-iBI6ujSw"
-  },
-  {
     "name": "Smedley-Finkenbinder Funeral Home & Crematory",
     "city": "Marietta",
     "state": "Pennsylvania",
@@ -22559,17 +21745,6 @@
     "rating": 4.3,
     "reviews": 22,
     "place_id": "ChIJdb-Sa_u9yIkRCWeGfpbWWUs"
-  },
-  {
-    "name": "Lloyd H Fuhrman Memorial Park",
-    "city": "Maytown",
-    "state": "Pennsylvania",
-    "address": "Maytown, PA 17547",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJt95rQ8GbyIkRji8a3GZlFvY"
   },
   {
     "name": "Boulding Mortuary Inc",
@@ -22638,17 +21813,6 @@
     "place_id": "ChIJmwDb5OLkxokRUeSL6PNGDEY"
   },
   {
-    "name": "Richards & Knauer Memorials",
-    "city": "Elverson",
-    "state": "Pennsylvania",
-    "address": "263 Warwick Rd, Elverson, PA 19520",
-    "phone": "+1 610-286-9351",
-    "website": "http://richardsandknauermemorials.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJvz402-NjxokRrR230h-duMg"
-  },
-  {
     "name": "Buse Funeral Home",
     "city": "Palmyra",
     "state": "Pennsylvania",
@@ -22658,17 +21822,6 @@
     "rating": 4.4,
     "reviews": 7,
     "place_id": "ChIJa7x0QqelyIkROItdE17nwA4"
-  },
-  {
-    "name": "Allied Veterinary Cremation",
-    "city": "Manheim",
-    "state": "Pennsylvania",
-    "address": "1966 Mastersonville Rd, Manheim, PA 17545",
-    "phone": "+1 717-665-1730",
-    "website": "http://www.alliedvc.com/",
-    "rating": 4.8,
-    "reviews": 28,
-    "place_id": "ChIJiSTtz2CgyIkRumZyP2wkOc8"
   },
   {
     "name": "Kovacs Lombardo Funeral Home",
@@ -22715,17 +21868,6 @@
     "place_id": "ChIJI5D4C0usxokRl4Xd8ZTJ1c4"
   },
   {
-    "name": "Haldy Keener Memorials",
-    "city": "Lancaster",
-    "state": "Pennsylvania",
-    "address": "2102 Willow Street Pike, Lancaster, PA 17602",
-    "phone": "+1 717-392-6312",
-    "website": "https://gingrichmemorials.com/lancaster-pa/",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJk9P_Lj4lxokRZul5ccBlB7Q"
-  },
-  {
     "name": "Grove-Bowersox Funeral Home",
     "city": "Waynesboro",
     "state": "Pennsylvania",
@@ -22757,17 +21899,6 @@
     "rating": 4.9,
     "reviews": 36,
     "place_id": "ChIJT6r_EG6eyYkR4F4EuAqMywY"
-  },
-  {
-    "name": "Bowersox Memorials",
-    "city": "Waynesboro",
-    "state": "Pennsylvania",
-    "address": "23 Walnut St, Waynesboro, PA 17268",
-    "phone": "+1 717-655-5985",
-    "website": "https://www.bowersoxfuneralhomes.com/helping-you/bowersox-memorials",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJE_EPQjCWyYkRbNj-ZAEkdYI"
   },
   {
     "name": "Thomas L Geisel Funeral Home & Cremation Center",
@@ -22856,17 +21987,6 @@
     "rating": 5.0,
     "reviews": 10,
     "place_id": "ChIJ37FIWxFTyIkRszK2jZvHLTQ"
-  },
-  {
-    "name": "Green Hill Cemetery",
-    "city": "Waynesboro",
-    "state": "Pennsylvania",
-    "address": "953 S Potomac St, Waynesboro, PA 17268",
-    "phone": "+1 717-762-2759",
-    "website": "http://greenhillcemetery.net/",
-    "rating": 3.8,
-    "reviews": 4,
-    "place_id": "ChIJ3TySqmmWyYkR-olXpIopf2s"
   },
   {
     "name": "Agett-Lakjer Funeral Home & Crematory, Inc.",
@@ -23197,17 +22317,6 @@
     "rating": 5.0,
     "reviews": 5,
     "place_id": "ChIJx2as8kRLyokRrUOfrvNQY0U"
-  },
-  {
-    "name": "Harper's Memorial Park",
-    "city": "Shade Gap",
-    "state": "Pennsylvania",
-    "address": "11880 Neelyton Rd, Shade Gap, PA 17255",
-    "phone": "+1 814-259-3252",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJLTCgoWxjyYkRx3TBZKO2B8A"
   },
   {
     "name": "Henderson-Bohn Funeral Home",
@@ -23639,17 +22748,6 @@
     "place_id": "ChIJ_2jFPZeRy4kREVsoBU7gGzE"
   },
   {
-    "name": "Creekside Pet Crematory and Aquamation",
-    "city": "Newburg",
-    "state": "Pennsylvania",
-    "address": "15 Pin Oak Ln, Newburg, PA 17240",
-    "phone": "+1 717-658-4608",
-    "website": "https://creeksidepetcrematory.com/",
-    "rating": 4.9,
-    "reviews": 40,
-    "place_id": "ChIJM9c_QVYNyYkRUR33FIgaJiE"
-  },
-  {
     "name": "Stiles John E Funeral Home",
     "city": "Huntingdon Valley",
     "state": "Pennsylvania",
@@ -23681,17 +22779,6 @@
     "rating": 4.8,
     "reviews": 16,
     "place_id": "ChIJiycpfQU5xIkRWej29Ua1uW4"
-  },
-  {
-    "name": "Parklawns Memorial Gardens & Mausoleum",
-    "city": "Chambersburg",
-    "state": "Pennsylvania",
-    "address": "3218 Philadelphia Ave, Chambersburg, PA 17201",
-    "phone": "+1 717-263-9125",
-    "website": "https://www.dignitymemorial.com/funeral-homes/pennsylvania/chambersburg/parklawns-memorial-gardens-mausoleum/0601%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.2,
-    "reviews": 5,
-    "place_id": "ChIJ4VXTWIx1yYkRKVm33onAYI8"
   },
   {
     "name": "John F Glinsky Funeral Home",
@@ -23879,17 +22966,6 @@
     "rating": 5.0,
     "reviews": 6,
     "place_id": "ChIJk0ogrLnAyIkReKvn5paEwNQ"
-  },
-  {
-    "name": "Thor's Pet Cremation & Keepsake",
-    "city": "Shippensburg",
-    "state": "Pennsylvania",
-    "address": "6802 Rice Rd, Shippensburg, PA 17257",
-    "phone": "+1 717-360-7887",
-    "website": "https://thorspetcremationandkeepsake.com/",
-    "rating": 5.0,
-    "reviews": 26,
-    "place_id": "ChIJ5YkJEY91yYkRZNphvJy23ew"
   },
   {
     "name": "Neill Funeral Home",
@@ -24123,17 +23199,6 @@
     "place_id": "ChIJe8_hvWpayIkRjWQv6JBlUss"
   },
   {
-    "name": "Wagoner's Memorials",
-    "city": "Waynesboro",
-    "state": "Pennsylvania",
-    "address": "5851 Manheim Rd, Waynesboro, PA 17268",
-    "phone": "+1 717-749-7157",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 11,
-    "place_id": "ChIJXYaKxRSYyYkRDbfZJNCVUQE"
-  },
-  {
     "name": "Geisel-Styer Funeral Home and Cremation Services, Inc",
     "city": "Schellsburg",
     "state": "Pennsylvania",
@@ -24332,17 +23397,6 @@
     "place_id": "ChIJ5UkxU5SMyIkRhAC1r8zQZ0g"
   },
   {
-    "name": "Codori Memorials",
-    "city": "Gettysburg",
-    "state": "Pennsylvania",
-    "address": "400 W Middle St, Gettysburg, PA 17325",
-    "phone": "+1 717-334-1413",
-    "website": "http://www.codorimemorials.com/",
-    "rating": 4.9,
-    "reviews": 13,
-    "place_id": "ChIJCS5CXoqsyYkRflAiOBF0_Oo"
-  },
-  {
     "name": "Kester Funeral Records",
     "city": "Hanover",
     "state": "Pennsylvania",
@@ -24387,28 +23441,6 @@
     "place_id": "ChIJ7eqITvHDyIkROUkWTrDoPMU"
   },
   {
-    "name": "Hollinger Pet Crematory, Inc.",
-    "city": "Carlisle",
-    "state": "Pennsylvania",
-    "address": "411 Zion Rd, Carlisle, PA 17015",
-    "phone": "+1 717-486-8986",
-    "website": "http://hollingerpetcrematory.com/",
-    "rating": 4.8,
-    "reviews": 26,
-    "place_id": "ChIJ_cTDX2biyIkRCLxMkWV_4Jg"
-  },
-  {
-    "name": "Rank's Battery, Horse Artillery Memorial A.O.P.",
-    "city": "Gettysburg",
-    "state": "Pennsylvania",
-    "address": "Hancock Ave, Gettysburg, PA 17325",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJRYFdDgCtyYkRipbrNV9XYEQ"
-  },
-  {
     "name": "Nelson Funeral Home and Cremation Services",
     "city": "Youngsville",
     "state": "Pennsylvania",
@@ -24418,17 +23450,6 @@
     "rating": 5.0,
     "reviews": 6,
     "place_id": "ChIJN3uN7UxMzYkR8ayy6FBGmyo"
-  },
-  {
-    "name": "Memorial to Colonel George H. Ward",
-    "city": "Gettysburg",
-    "state": "Pennsylvania",
-    "address": "Emmitsburg Rd, Gettysburg, PA 17325",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJ-Yp3xvisyYkRc9F7MQ-h6UU"
   },
   {
     "name": "Hoover-Boyer Funeral Home, Ltd. A Minnich Funeral Location",
@@ -24464,17 +23485,6 @@
     "place_id": "ChIJeUYCMlX7zYkRNeaJTKIsaVw"
   },
   {
-    "name": "Weaver Memorials",
-    "city": "Gettysburg",
-    "state": "Pennsylvania",
-    "address": "124 W High St, Gettysburg, PA 17325",
-    "phone": "+1 717-839-2587",
-    "website": "https://www.weavermemorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJvYaNmretyYkRTl0Tk0j32Uw"
-  },
-  {
     "name": "Kish-Fabry Funeral Home",
     "city": "Republic",
     "state": "Pennsylvania",
@@ -24506,61 +23516,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ___b-EZ5zIkRWKGv7_jJaHo"
-  },
-  {
-    "name": "Memorial Baptist Church SBC",
-    "city": "Gettysburg",
-    "state": "Pennsylvania",
-    "address": "1096 Biglerville Rd, Gettysburg, PA 17325",
-    "phone": "+1 717-334-2898",
-    "website": "https://www.memorialbaptistpa.org/",
-    "rating": 5.0,
-    "reviews": 20,
-    "place_id": "ChIJEWlDwnmryYkR_ey3ZbHAmFM"
-  },
-  {
-    "name": "Two Taverns Cemetery, LLC",
-    "city": "Gettysburg",
-    "state": "Pennsylvania",
-    "address": "3045 Baltimore Pike, Gettysburg, PA 17325",
-    "phone": "+1 717-345-5516",
-    "website": "https://www.gettysburgfunerals.com/cemetery-location",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJXymaIP1TyIkRKKFz0_Ao1Co"
-  },
-  {
-    "name": "Loyal Companion Pet Cremation, Inc.",
-    "city": "Hanover",
-    "state": "Pennsylvania",
-    "address": "43 Amy Way, Hanover, PA 17331",
-    "phone": "+1 717-698-1970",
-    "website": "http://www.loyalcompanionpetcremation.com/",
-    "rating": 5.0,
-    "reviews": 88,
-    "place_id": "ChIJQcv8nGVZyIkRQ9YmzboZdjw"
-  },
-  {
-    "name": "2nd United States Sharpshooters, Vermont, Companies E & H Memorial",
-    "city": "Gettysburg",
-    "state": "Pennsylvania",
-    "address": "Slyder Farm Ln, Gettysburg, PA 17325",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ-2GexFetyYkRGwpCBulRWDU"
-  },
-  {
-    "name": "Memorial Family Medicine at Brogue",
-    "city": "Brogue",
-    "state": "Pennsylvania",
-    "address": "2500 Delta Rd, Brogue, PA 17309",
-    "phone": "",
-    "website": "https://www.upmc.com/services/primary-care/locations/central-pa/brogue%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dbusiness-profile%26utm_content%3Dprimary-care-cpa-memorial-family-medicine-at-brogue",
-    "rating": 3.5,
-    "reviews": 11,
-    "place_id": "ChIJo7fY1TqAyIkRhNpLOUfkMB0"
   },
   {
     "name": "James J. Dougherty Funeral Home, Inc.",
@@ -24607,17 +23562,6 @@
     "place_id": "ChIJwT4HsY1NxYkRAZW3LetUxl8"
   },
   {
-    "name": "Dallastown Burial Vaults",
-    "city": "Dallastown",
-    "state": "Pennsylvania",
-    "address": "203 S Walnut St, Dallastown, PA 17313",
-    "phone": "+1 717-244-1185",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJUZjy936IyIkRgdrQ_aUWno0"
-  },
-  {
     "name": "Morning Hour Chapel",
     "city": "East Berlin",
     "state": "Pennsylvania",
@@ -24640,39 +23584,6 @@
     "place_id": "ChIJt1r7FuR-M4gR5GJ_Ts2UTbk"
   },
   {
-    "name": "Prospect Hill Cemetery",
-    "city": "York",
-    "state": "Pennsylvania",
-    "address": "700 N George St, York, PA 17404",
-    "phone": "+1 717-843-8006",
-    "website": "https://prospecthill.org/",
-    "rating": 4.9,
-    "reviews": 58,
-    "place_id": "ChIJEwqfQCGMyIkR3vaj9B5iuuE"
-  },
-  {
-    "name": "Susquehanna Memorial Gardens",
-    "city": "York",
-    "state": "Pennsylvania",
-    "address": "250 Chestnut Hill Rd, York, PA 17402",
-    "phone": "+1 717-244-7674",
-    "website": "https://www.dignitymemorial.com/funeral-homes/pennsylvania/york/susquehanna-memorial-gardens/0190%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 81,
-    "place_id": "ChIJk2ATFJeIyIkRqfYpLrkpJ28"
-  },
-  {
-    "name": "Mount Rose Cemetery",
-    "city": "York",
-    "state": "Pennsylvania",
-    "address": "1502 Mt Rose Ave, York, PA 17403",
-    "phone": "+1 717-845-6618",
-    "website": "https://www.dignitymemorial.com/funeral-homes/pennsylvania/york/mount-rose-cemetery/0645%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.4,
-    "reviews": 47,
-    "place_id": "ChIJj8QQ0dCOyIkRztwWo1KxONg"
-  },
-  {
     "name": "Thompson-Miller Funeral Home Inc",
     "city": "Butler",
     "state": "Pennsylvania",
@@ -24682,17 +23593,6 @@
     "rating": 4.6,
     "reviews": 10,
     "place_id": "ChIJ6eZzeeliM4gR2AE06iFfCUQ"
-  },
-  {
-    "name": "Baughman Memorial Works Red Lion",
-    "city": "Red Lion",
-    "state": "Pennsylvania",
-    "address": "2953 Cape Horn Rd, Red Lion, PA 17356",
-    "phone": "+1 717-244-1828",
-    "website": "https://baughmanmemorials.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJ-fZfC06GyIkR0xMUrCfiG2Y"
   },
   {
     "name": "Boylan Funeral Home & Cremation Services, Inc. - Zelienople",
@@ -24706,28 +23606,6 @@
     "place_id": "ChIJgZaCjWd-NIgR812UUyYtyDg"
   },
   {
-    "name": "Fairview Cemetery",
-    "city": "Wrightsville",
-    "state": "Pennsylvania",
-    "address": "600 Hellam St, Wrightsville, PA 17368",
-    "phone": "+1 717-818-1612",
-    "website": "https://www.wrightsvillecemetery.org/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJk0xHVbucyIkRVowEmBY0qaA"
-  },
-  {
-    "name": "Matthews Casket Division",
-    "city": "York",
-    "state": "Pennsylvania",
-    "address": "2880 Black Bridge Rd, York, PA 17406",
-    "phone": "+1 717-854-9566",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 11,
-    "place_id": "ChIJnycfnGuOyIkR1-8pYJtrKys"
-  },
-  {
     "name": "Central Pennsylvania Cremation Society",
     "city": "Harrisburg",
     "state": "Pennsylvania",
@@ -24737,28 +23615,6 @@
     "rating": 4.5,
     "reviews": 26,
     "place_id": "ChIJgbNkeLPAyIkRKFE7Gq_j1qI"
-  },
-  {
-    "name": "Weaver Memorials",
-    "city": "York",
-    "state": "Pennsylvania",
-    "address": "2261 Royal St, York, PA 17408",
-    "phone": "+1 717-430-8354",
-    "website": "https://weavermemorials.com/locations/york/",
-    "rating": 4.2,
-    "reviews": 22,
-    "place_id": "ChIJp-ddnMeMyIkRwjVTqlJaR54"
-  },
-  {
-    "name": "Memorial Family Medicine at Manchester",
-    "city": "Manchester",
-    "state": "Pennsylvania",
-    "address": "4314 N George Street Extension, Manchester, PA 17345",
-    "phone": "+1 717-266-0252",
-    "website": "https://www.upmc.com/services/primary-care/locations/central-pa/manchester%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dbusiness-profile%26utm_content%3Dprimary-care-cpa-memorial-family-medicine-at-manchester",
-    "rating": 3.8,
-    "reviews": 36,
-    "place_id": "ChIJsQzyCfORyIkRLwRhoRjpjQE"
   },
   {
     "name": "Hooper Memorial Home Inc",
@@ -24805,17 +23661,6 @@
     "place_id": "ChIJLVjsbljHyIkR-h30L803IEE"
   },
   {
-    "name": "Silbaugh Memorials",
-    "city": "Shrewsbury",
-    "state": "Pennsylvania",
-    "address": "248 S Main St, Shrewsbury, PA 17361",
-    "phone": "+1 800-235-1922",
-    "website": "https://www.silbaughmemorials.com/",
-    "rating": 4.2,
-    "reviews": 12,
-    "place_id": "ChIJHyu2I_NkyIkRu_U4ikq6phc"
-  },
-  {
     "name": "Faust Funeral Home, Inc.",
     "city": "Hulmeville",
     "state": "Pennsylvania",
@@ -24825,28 +23670,6 @@
     "rating": 5.0,
     "reviews": 6,
     "place_id": "ChIJvaGfhF1SwYkR3ygCwNZbCqk"
-  },
-  {
-    "name": "Marburg Memorial Gardens",
-    "city": "Hanover",
-    "state": "Pennsylvania",
-    "address": "2510 Grandview Rd, Hanover, PA 17331",
-    "phone": "+1 717-637-9590",
-    "website": "http://marburgmemorial.com/",
-    "rating": 4.8,
-    "reviews": 17,
-    "place_id": "ChIJkyeJAqVbyIkRJFRAN4CTFjU"
-  },
-  {
-    "name": "Rest Haven Cemetery",
-    "city": "Hanover",
-    "state": "Pennsylvania",
-    "address": "310-338 Westminster Rd, Hanover, PA 17331",
-    "phone": "+1 717-637-4160",
-    "website": "https://www.facebook.com/profile.php%3Fid%3D61559393172429",
-    "rating": 2.2,
-    "reviews": 6,
-    "place_id": "ChIJAaMYAmhayIkR2WYvFDDfRXQ"
   },
   {
     "name": "George E Mason Funeral Home Inc",
@@ -25364,17 +24187,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJFat2PgjGxokRBfuBP_eLARI"
-  },
-  {
-    "name": "Pet Cremation For All Pets",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "123 S Broad St, Philadelphia, PA 19109",
-    "phone": "+1 267-329-4639",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJSQgczKHHxokRp1_ifTUFNIs"
   },
   {
     "name": "Laurel Hill West & Laurel Hill Funeral Home",
@@ -26037,28 +24849,6 @@
     "place_id": "ChIJfyKbgDnBxokR_zIO83ZqBrQ"
   },
   {
-    "name": "Glen Run Cemetery",
-    "city": "Atglen",
-    "state": "Pennsylvania",
-    "address": "Glen Run Cemetery, Lantz Rd, Atglen, PA 19310",
-    "phone": "",
-    "website": "http://www.glenruncemetery.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJG8BWZ-pPxokR4IFvK60LxEY"
-  },
-  {
-    "name": "Edgewood Memorial Park",
-    "city": "Glen Mills",
-    "state": "Pennsylvania",
-    "address": "325 Baltimore Pike, Glen Mills, PA 19342",
-    "phone": "+1 610-459-2500",
-    "website": "https://dignitymemorial.com/funeral-homes/pennsylvania/glen-mills/edgewood-memorial-park/0359",
-    "rating": 4.5,
-    "reviews": 20,
-    "place_id": "ChIJR3heg5fvxokRbjlzidMS6NM"
-  },
-  {
     "name": "Johns Funeral Service LLC",
     "city": "Trainer",
     "state": "Pennsylvania",
@@ -26068,17 +24858,6 @@
     "rating": 4.6,
     "reviews": 40,
     "place_id": "ChIJa-yiVRjnxokR220-bZYL-YY"
-  },
-  {
-    "name": "Faith Bible Chapel",
-    "city": "Cochranville",
-    "state": "Pennsylvania",
-    "address": "140 Bernard Ave, Cochranville, PA 19330",
-    "phone": "+1 610-593-6333",
-    "website": "http://fbchapel.org/",
-    "rating": 4.8,
-    "reviews": 4,
-    "place_id": "ChIJ-cNFeTJOxokRynL_H0arvhs"
   },
   {
     "name": "Kendus D’Anjolell Memorial Home.",
@@ -26092,28 +24871,6 @@
     "place_id": "ChIJiyPsTADnxokRrl9S771DbYE"
   },
   {
-    "name": "All Souls Cemetery",
-    "city": "Coatesville",
-    "state": "Pennsylvania",
-    "address": "3215 Manor Rd, Coatesville, PA 19320",
-    "phone": "+1 484-288-6140",
-    "website": "http://archdioceseofphiladelphia.org/cemeteries/all-souls-cemetery/",
-    "rating": 4.0,
-    "reviews": 13,
-    "place_id": "ChIJD3GNQRhcxokRiXms07HEUj0"
-  },
-  {
-    "name": "Atkinson Memorial Community Services",
-    "city": "Coatesville",
-    "state": "Pennsylvania",
-    "address": "822 E Chestnut St, Coatesville, PA 19320",
-    "phone": "+1 610-380-6193",
-    "website": "https://wcatkinson.org/",
-    "rating": 4.6,
-    "reviews": 10,
-    "place_id": "ChIJx16FFuJbxokRiFtXqmpI7xA"
-  },
-  {
     "name": "Brower Funeral Home",
     "city": "Wallingford",
     "state": "Pennsylvania",
@@ -26123,28 +24880,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ5x59eBPoxokRbLBwgPKoyC0"
-  },
-  {
-    "name": "WC Atkinson Memorial Community Service Center, Inc.",
-    "city": "Coatesville",
-    "state": "Pennsylvania",
-    "address": "824 E Chestnut St, Coatesville, PA 19320",
-    "phone": "+1 610-380-6193",
-    "website": "https://wcatkinson.org/",
-    "rating": 3.4,
-    "reviews": 5,
-    "place_id": "ChIJA-S7EOJbxokRTr0tdt87em0"
-  },
-  {
-    "name": "Ever After Pets by Lombardo Funeral Homes",
-    "city": "Clifton Heights",
-    "state": "Pennsylvania",
-    "address": "33 W Baltimore Pike, Clifton Heights, PA 19018",
-    "phone": "+1 610-626-2110",
-    "website": "https://www.everafterpets.com/",
-    "rating": 4.7,
-    "reviews": 26,
-    "place_id": "ChIJL2lUsy3CxokRXJrYNfk7nI8"
   },
   {
     "name": "Williams Lombardo Funeral Home",
@@ -26167,28 +24902,6 @@
     "rating": 3.9,
     "reviews": 11,
     "place_id": "ChIJDVBOlRfBxokRGq9-KyHikQk"
-  },
-  {
-    "name": "Griffith Memorials & Bronze Co",
-    "city": "Media",
-    "state": "Pennsylvania",
-    "address": "11A W Knowlton Rd, Media, PA 19063",
-    "phone": "+1 610-494-9448",
-    "website": "https://www.griffithalberici.com/",
-    "rating": 1.8,
-    "reviews": 12,
-    "place_id": "ChIJs6m_qJPoxokRhgCagnOIgJc"
-  },
-  {
-    "name": "Elam Cemetery",
-    "city": "Glen Mills",
-    "state": "Pennsylvania",
-    "address": "1073 Smithbridge Rd, Glen Mills, PA 19342",
-    "phone": "+1 610-459-2911",
-    "website": "https://elamcemetery.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJtV8U2s_6xokRTxjuTla3kdM"
   },
   {
     "name": "Connell Funeral Home, Inc.",
@@ -26244,28 +24957,6 @@
     "rating": 4.0,
     "reviews": 8,
     "place_id": "ChIJe5gvolFWwYkRGGxD7OhL2-8"
-  },
-  {
-    "name": "Weaver Memorials",
-    "city": "Kennett Square",
-    "state": "Pennsylvania",
-    "address": "102 W Cedar St, Kennett Square, PA 19348",
-    "phone": "+1 610-444-3440",
-    "website": "https://www.weavermemorials.com/",
-    "rating": 5.0,
-    "reviews": 43,
-    "place_id": "ChIJ-S1zLjH5xokR4-zILBzt6CY"
-  },
-  {
-    "name": "Chardy Memorials",
-    "city": "Kennett Square",
-    "state": "Pennsylvania",
-    "address": "102 W Cedar St, Kennett Square, PA 19348",
-    "phone": "+1 610-444-3440",
-    "website": "http://www.weavermemorials.com/",
-    "rating": 4.5,
-    "reviews": 14,
-    "place_id": "ChIJwXU_J6f4xokRczDeD8YHjMA"
   },
   {
     "name": "James O. Bradley Funeral Home",
@@ -26334,17 +25025,6 @@
     "place_id": "ChIJX5sT_SS4xokRDbJb2ikf47g"
   },
   {
-    "name": "White Memorials Inc",
-    "city": "Honey Brook",
-    "state": "Pennsylvania",
-    "address": "120 Pequea Ave, Honey Brook, PA 19344",
-    "phone": "+1 610-273-9800",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 6,
-    "place_id": "ChIJh7xQPsdCxokRhfx4_SJckL0"
-  },
-  {
     "name": "Helen E Waite Funeral Services",
     "city": "Philadelphia",
     "state": "Pennsylvania",
@@ -26354,17 +25034,6 @@
     "rating": 4.0,
     "reviews": 11,
     "place_id": "ChIJm2fkQzPHxokRLBGkCSrIc6g"
-  },
-  {
-    "name": "Fred Donatelli & Son Cemetery Memorials",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "143 Cemetery Ln, Pittsburgh, PA 15237",
-    "phone": "+1 412-931-1317",
-    "website": "http://freddonatellimemorials.com/",
-    "rating": 3.4,
-    "reviews": 10,
-    "place_id": "ChIJnRNtvpf0NIgRXs4mZJZ37tg"
   },
   {
     "name": "Siwicki-Yanicko Funeral Home",
@@ -26398,39 +25067,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ3Rs2OhjmNIgRhIGj3fdjNPA"
-  },
-  {
-    "name": "Highwood Cemetery",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "2800 Brighton Rd, Pittsburgh, PA 15212",
-    "phone": "+1 412-766-6600",
-    "website": "",
-    "rating": 3.9,
-    "reviews": 15,
-    "place_id": "ChIJ8zsmlW70NIgR1qg0cDHkydg"
-  },
-  {
-    "name": "Media Casket Inc",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "3345 Evergreen Rd, Pittsburgh, PA 15237",
-    "phone": "+1 412-366-8120",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJGShmTFCLNIgRhSZDbi2yOHk"
-  },
-  {
-    "name": "Rome Monument and Donatelli Granite Company",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "2145 Brighton Rd, Pittsburgh, PA 15212",
-    "phone": "+1 412-321-2235",
-    "website": "http://www.romemonuments.com/donatelli_granite_co_showroom_pittsburgh_pa",
-    "rating": 5.0,
-    "reviews": 9,
-    "place_id": "ChIJxVJACxL0NIgRP_NjipC4zLw"
   },
   {
     "name": "Thomas-Little Funeral Service, Inc. and Crematory",
@@ -27104,28 +25740,6 @@
     "place_id": "ChIJfeWPNZMcNYgR391tjAiH0lA"
   },
   {
-    "name": "Peaceful Pastures Pet Cemetery",
-    "city": "Canonsburg",
-    "state": "Pennsylvania",
-    "address": "2095 Washington Rd, Canonsburg, PA 15317",
-    "phone": "+1 724-745-8502",
-    "website": "http://www.peacefulpasturespetcemetery.com/",
-    "rating": 4.4,
-    "reviews": 20,
-    "place_id": "ChIJYeoJAKNUNIgRpOaWNFZEprc"
-  },
-  {
-    "name": "D. Moore and Son Monuments, LLC",
-    "city": "Waynesburg",
-    "state": "Pennsylvania",
-    "address": "504 Washington Rd, Waynesburg, PA 15370",
-    "phone": "+1 724-255-3493",
-    "website": "https://www.mooremonument.com/",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJQUWKRCOiNYgRkEi7Xsrf_EI"
-  },
-  {
     "name": "Jerome A. Stefkovich Funeral Home, Inc",
     "city": "Avella",
     "state": "Pennsylvania",
@@ -27344,17 +25958,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJbx2aNTo-NYgRMLqOe_28EvU"
-  },
-  {
-    "name": "Woodruff Memorial Park",
-    "city": "Canonsburg",
-    "state": "Pennsylvania",
-    "address": "2095 Washington Rd, Canonsburg, PA 15317",
-    "phone": "+1 724-969-0200",
-    "website": "https://www.beinhauer.com/our-facilities/woodruff-memorial-park",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ7wSrbKf4NIgRQavc_pvVc38"
   },
   {
     "name": "Varcoe-Thomas Funeral Home of Doylestown, Inc.",
@@ -27577,28 +26180,6 @@
     "place_id": "ChIJ8WOCmW1OwYkRhZPg0_Sr6Ag"
   },
   {
-    "name": "Mechanicsville Cemetery",
-    "city": "Doylestown",
-    "state": "Pennsylvania",
-    "address": "Durham Rd, Doylestown, PA 18902",
-    "phone": "+1 215-794-8446",
-    "website": "http://www.mechanicsvillecemetery.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ5UtpaDMCxIkRXQcckD4EQ8M"
-  },
-  {
-    "name": "Christiansen Memorials",
-    "city": "Montgomeryville",
-    "state": "Pennsylvania",
-    "address": "697 Bethlehem Pike, Montgomeryville, PA 18936",
-    "phone": "+1 215-368-1001",
-    "website": "https://www.christiansenmemorials.com/",
-    "rating": 5.0,
-    "reviews": 9,
-    "place_id": "ChIJodY4WaqmxokRwKEYJxEpXYE"
-  },
-  {
     "name": "Baskwill Funeral Home",
     "city": "Hatboro",
     "state": "Pennsylvania",
@@ -27709,17 +26290,6 @@
     "place_id": "ChIJmwbN2-5LxYkRLaJAudY4wV8"
   },
   {
-    "name": "Beechwood Memorials",
-    "city": "Pipersville",
-    "state": "Pennsylvania",
-    "address": "5990 Anne Dr, Pipersville, PA 18947",
-    "phone": "+1 215-766-2946",
-    "website": "http://www.beechwoodmemorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJCXO0qlkDxIkRYXm8hxi-xkM"
-  },
-  {
     "name": "Stroyan Funeral Home Inc",
     "city": "Milford",
     "state": "Pennsylvania",
@@ -27729,17 +26299,6 @@
     "rating": 4.8,
     "reviews": 18,
     "place_id": "ChIJdazTQxRbw4kRfu4olX44Tz8"
-  },
-  {
-    "name": "White Monument Company",
-    "city": "Quakertown",
-    "state": "Pennsylvania",
-    "address": "1037 Spring Meadow Dr, Quakertown, PA 18951",
-    "phone": "+1 215-290-4036",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJHV-bw64YxIkR6wQVGnr5MEQ"
   },
   {
     "name": "J.S. Burkholder Funeral Home, Inc",
@@ -27786,39 +26345,6 @@
     "place_id": "ChIJt8NVJJBHxIkRDHJI7JpKXx8"
   },
   {
-    "name": "Washington Crossing National Cemetery",
-    "city": "Newtown",
-    "state": "Pennsylvania",
-    "address": "830 Highland Rd, Newtown, PA 18940",
-    "phone": "+1 215-504-5610",
-    "website": "https://www.cem.va.gov/cems/nchp/washingtoncrossing.asp",
-    "rating": 4.9,
-    "reviews": 196,
-    "place_id": "ChIJC7POOZZVwYkR5LlqPek06_8"
-  },
-  {
-    "name": "Washington Crossing National Cemetery",
-    "city": "Newtown",
-    "state": "Pennsylvania",
-    "address": "830 Highland Rd, Newtown, PA 18940",
-    "phone": "",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 231,
-    "place_id": "ChIJI9Ku5ydVwYkR5j7XDS_L82E"
-  },
-  {
-    "name": "Washington Crossing United Methodist Church Cemetery",
-    "city": "Washington Crossing",
-    "state": "Pennsylvania",
-    "address": "1081 River Rd, Washington Crossing, PA 18977",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJvZVL8Y_9w4kRWkGcrlCJ-Xs"
-  },
-  {
     "name": "Man's Best Friend Cremation",
     "city": "Forest Grove",
     "state": "Pennsylvania",
@@ -27861,17 +26387,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJVVVF5IfAxokRqfAaqDmPIJ0"
-  },
-  {
-    "name": "Merion Memorial Park",
-    "city": "Bala Cynwyd",
-    "state": "Pennsylvania",
-    "address": "59 W Rock Hill Rd, Bala Cynwyd, PA 19004",
-    "phone": "+1 610-664-6699",
-    "website": "https://www.merionmemorial.com/",
-    "rating": 4.4,
-    "reviews": 90,
-    "place_id": "ChIJhdvKn664xokR9r08Q3NkiMc"
   },
   {
     "name": "Galzerano Funeral Home",
@@ -27984,17 +26499,6 @@
     "place_id": "ChIJK5hK8Sm0xokRZLnU1O4KDbQ"
   },
   {
-    "name": "Chelten Hills Cemetery",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "1701 E Washington Ln, Philadelphia, PA 19138",
-    "phone": "+1 215-548-2400",
-    "website": "https://cheltenhillscemetery.wordpress.com/",
-    "rating": 4.3,
-    "reviews": 28,
-    "place_id": "ChIJn0QD2-W5xokRoQLi9D7SlIg"
-  },
-  {
     "name": "Kim-Park funeral home & Cremation Service 김기호 박성남 예의원",
     "city": "Philadelphia",
     "state": "Pennsylvania",
@@ -28004,28 +26508,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJJ2soXEa3xokRQB6h6dXzucM"
-  },
-  {
-    "name": "Montefiore Cemetery Company",
-    "city": "Jenkintown",
-    "state": "Pennsylvania",
-    "address": "600 Church Rd, Jenkintown, PA 19046",
-    "phone": "+1 215-663-1250",
-    "website": "http://montefiore.us/",
-    "rating": 3.6,
-    "reviews": 21,
-    "place_id": "ChIJC7nfuDGxxokRV4A9ixCXz6E"
-  },
-  {
-    "name": "North Cedar Hill Cemetery, Philadelphia, PA",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "E Cheltenham Ave, Philadelphia, PA 19135",
-    "phone": "",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 16,
-    "place_id": "ChIJX7IAU322xokR7GEnt8czx00"
   },
   {
     "name": "Hunt Irving Chapel",
@@ -28059,17 +26541,6 @@
     "rating": 4.7,
     "reviews": 77,
     "place_id": "ChIJ0x2L5flRwYkRkD2uDgyd_BM"
-  },
-  {
-    "name": "Chester Rural Cemetery",
-    "city": "Chester",
-    "state": "Pennsylvania",
-    "address": "441 W 21st St, Chester, PA 19013",
-    "phone": "+1 610-872-3121",
-    "website": "",
-    "rating": 4.1,
-    "reviews": 14,
-    "place_id": "ChIJUUm-fd7nxokR7uTXKWPkAeM"
   },
   {
     "name": "Chandler-Nugent-Phillips Funeral Home, Inc.",
@@ -28127,17 +26598,6 @@
     "place_id": "ChIJdSKdgDnBxokRKRRTJYhQ4w8"
   },
   {
-    "name": "Arlington Cemetery",
-    "city": "Drexel Hill",
-    "state": "Pennsylvania",
-    "address": "2900 State Rd, Drexel Hill, PA 19026",
-    "phone": "+1 610-259-5800",
-    "website": "http://www.arlingtoncemetery.us/",
-    "rating": 4.7,
-    "reviews": 35,
-    "place_id": "ChIJmdwww3TBxokRVFir3qFHb9s"
-  },
-  {
     "name": "Peacewell Cremations LLC",
     "city": "Philadelphia",
     "state": "Pennsylvania",
@@ -28147,39 +26607,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJ59zaFeC3xokRUfi9LfJcFkE"
-  },
-  {
-    "name": "Philip Jaisohn Memorial House",
-    "city": "Media",
-    "state": "Pennsylvania",
-    "address": "100 E Lincoln St, Media, PA 19063",
-    "phone": "+1 610-627-9768",
-    "website": "http://www.jaisohn.org/",
-    "rating": 5.0,
-    "reviews": 27,
-    "place_id": "ChIJHQa_66npxokRDIw5OYcuAg0"
-  },
-  {
-    "name": "DeChristopher Bros. Monuments & Memorials",
-    "city": "Broomall",
-    "state": "Pennsylvania",
-    "address": "2062 Sproul Rd, Broomall, PA 19008",
-    "phone": "+1 610-356-5173",
-    "website": "http://www.dechristopherbros.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJG9oReGvqxokR0Y95OVp5cTk"
-  },
-  {
-    "name": "Glenwood Memorial Gardens",
-    "city": "Broomall",
-    "state": "Pennsylvania",
-    "address": "2321 West Chester Pike, Broomall, PA 19008",
-    "phone": "+1 610-356-1144",
-    "website": "https://www.dignitymemorial.com/funeral-homes/pennsylvania/broomall/glenwood-memorial-gardens/0635%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 3.5,
-    "reviews": 31,
-    "place_id": "ChIJ75FH5nzqxokR5_N-sGqo8t4"
   },
   {
     "name": "Stigale Memorial Homes Inc",
@@ -28202,39 +26629,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJjcaOJEewxokRkVK3nrIRCjQ"
-  },
-  {
-    "name": "Whitemarsh Memorial Park",
-    "city": "Ambler",
-    "state": "Pennsylvania",
-    "address": "1169 Limekiln Pike, Ambler, PA 19002",
-    "phone": "+1 215-646-7500",
-    "website": "https://www.dignitymemorial.com/funeral-homes/pennsylvania/ambler/whitemarsh-memorial-park/0178%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.4,
-    "reviews": 112,
-    "place_id": "ChIJx1ejqLClxokRljJWbSAKsC8"
-  },
-  {
-    "name": "Gladwyne Jewish Memorial Cemetery",
-    "city": "Gladwyne",
-    "state": "Pennsylvania",
-    "address": "1130 Vaughan Ln, Gladwyne, PA 19035",
-    "phone": "+1 610-896-7485",
-    "website": "http://gladwynejewishcemetery.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ-Ui7SRS_xokRpqRjbRwzpK0"
-  },
-  {
-    "name": "Haven Memorial Cemetery",
-    "city": "Aston Township",
-    "state": "Pennsylvania",
-    "address": "2500 Concord Rd, Aston Township, PA 19014",
-    "phone": "+1 610-364-0300",
-    "website": "",
-    "rating": 2.6,
-    "reviews": 9,
-    "place_id": "ChIJtxECfknmxokRi_ApYmCO6Wg"
   },
   {
     "name": "Ruggiero Funeral Home, LLC",
@@ -28312,17 +26706,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJ7yYCy2YnzYkRfBJTjNLQcJg"
-  },
-  {
-    "name": "DeChristopher Brothers Monuments & Memorials",
-    "city": "Horsham",
-    "state": "Pennsylvania",
-    "address": "801 County Line Rd, Horsham, PA 19044",
-    "phone": "+1 215-343-4399",
-    "website": "http://www.dechristopherbros.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ34sL1mivxokR15Nab7Of7CE"
   },
   {
     "name": "Dampman Funeral Services",
@@ -28545,28 +26928,6 @@
     "place_id": "ChIJ6aH0_J3WyIkRgzf8xJ6J4AE"
   },
   {
-    "name": "Touchstone Memorials",
-    "city": "Mifflinburg",
-    "state": "Pennsylvania",
-    "address": "532 Rand Rd, Mifflinburg, PA 17844",
-    "phone": "+1 570-966-3845",
-    "website": "http://www.touchstonememorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJg0AzoTYZz4kRsvWzMoXN0XA"
-  },
-  {
-    "name": "True Companions Pet Cremation",
-    "city": "Elizabethville",
-    "state": "Pennsylvania",
-    "address": "103 W Main St, Elizabethville, PA 17023",
-    "phone": "+1 717-362-8522",
-    "website": "https://www.minnichfuneral.com/services/pet-services",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJOa5VFHNLz4kRlsFcosK6GXc"
-  },
-  {
     "name": "Maxwell Funeral Home",
     "city": "Renovo",
     "state": "Pennsylvania",
@@ -28587,17 +26948,6 @@
     "rating": 4.6,
     "reviews": 9,
     "place_id": "ChIJ1dz121CkzokRdbWOE-TEh9I"
-  },
-  {
-    "name": "Ever After Monuments, llc",
-    "city": "Middleburg",
-    "state": "Pennsylvania",
-    "address": "200 E Main St, Middleburg, PA 17842",
-    "phone": "+1 570-541-9063",
-    "website": "https://www.facebook.com/EverAfterMonumentsLLC",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJB8ggOjElz4kRc7tCccLijng"
   },
   {
     "name": "Pheasant Funeral Home",
@@ -28686,17 +27036,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJZ1kcHrfRz4kRNKMpBDYbj6M"
-  },
-  {
-    "name": "Heavenly Paws Pet Funeral Home & Crematory LLC",
-    "city": "Williamsport",
-    "state": "Pennsylvania",
-    "address": "316 Rose St suite 2, Williamsport, PA 17701",
-    "phone": "+1 272-236-1841",
-    "website": "https://heavenlypawspa.com/",
-    "rating": 5.0,
-    "reviews": 87,
-    "place_id": "ChIJHe5gFCCpz4kR7Mp2f9vxwxw"
   },
   {
     "name": "Grenoble Funeral Home",
@@ -28908,17 +27247,6 @@
     "place_id": "ChIJP7cS-ZFOxIkRO60JPpSPbj0"
   },
   {
-    "name": "Ringtown Wilbert Vault Works",
-    "city": "Ringtown",
-    "state": "Pennsylvania",
-    "address": "710 W Main St, Ringtown, PA 17967",
-    "phone": "+1 570-889-3153",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJWV063SCSxYkR7GwB4a25US8"
-  },
-  {
     "name": "Rosenberg Funeral Chapel, Inc",
     "city": "Wilkes-Barre",
     "state": "Pennsylvania",
@@ -28985,17 +27313,6 @@
     "place_id": "ChIJezWiuY8wxYkRqAYJ4My9u8M"
   },
   {
-    "name": "Sausser Monuments",
-    "city": "Ashland",
-    "state": "Pennsylvania",
-    "address": "400 S Hoffman Blvd, Ashland, PA 17921",
-    "phone": "+1 570-875-3070",
-    "website": "http://saussermonumentspa.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJj4GbrjfzxYkRsEHOMyU6htk"
-  },
-  {
     "name": "Frank Kapr Funeral Home, Inc.",
     "city": "Scottdale",
     "state": "Pennsylvania",
@@ -29016,28 +27333,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJ-7eR9p2tyIkRp-eUhlM7B2s"
-  },
-  {
-    "name": "Riverview Memorial Gardens",
-    "city": "Halifax",
-    "state": "Pennsylvania",
-    "address": "3776 Peters Mountain Rd, Halifax, PA 17032",
-    "phone": "+1 443-733-6675",
-    "website": "https://www.riverviewmemorial.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJpbAlrqnOyIkRUw8RZ2xAJhM"
-  },
-  {
-    "name": "Greenwood Memorial, LLC",
-    "city": "Tower City",
-    "state": "Pennsylvania",
-    "address": "350 Greenwood Rd, Tower City, PA 17980",
-    "phone": "+1 717-647-9382",
-    "website": "https://www.minnichfuneral.com/cemetery/greenwood-cemetery",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJGRFROOtNz4kR5y8IUvLNx68"
   },
   {
     "name": "Kruise-Spewock Funeral & Cremation Services, Inc",
@@ -29126,17 +27421,6 @@
     "rating": 5.0,
     "reviews": 38,
     "place_id": "ChIJhWebAIRCzIkRCqa781qLVik"
-  },
-  {
-    "name": "Fantini Monuments",
-    "city": "Mt Carmel",
-    "state": "Pennsylvania",
-    "address": "16 E 7th St, Mt Carmel, PA 17851",
-    "phone": "+1 570-339-2175",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 5,
-    "place_id": "ChIJxa7Viir1xYkRafEzzU17Wz4"
   },
   {
     "name": "J. Bradley McGonigle Funeral Home and Crematory Inc",
@@ -29249,17 +27533,6 @@
     "place_id": "ChIJqxoGR06vzokRDhLzmZTz-w0"
   },
   {
-    "name": "Mayes Memorial Inc",
-    "city": "Lemont",
-    "state": "Pennsylvania",
-    "address": "910 Pike St, Lemont, PA 16851",
-    "phone": "+1 814-237-2352",
-    "website": "http://mayesmemorials.com/",
-    "rating": 4.9,
-    "reviews": 78,
-    "place_id": "ChIJux7W167ky4kRyhDuYElL0xA"
-  },
-  {
     "name": "Kruise-Spewock Funeral & Cremation Services",
     "city": "Ramey",
     "state": "Pennsylvania",
@@ -29302,17 +27575,6 @@
     "rating": 4.3,
     "reviews": 29,
     "place_id": "ChIJpVBOgkyIxIkRsWJ19X__TJM"
-  },
-  {
-    "name": "Centre County Memorial Park",
-    "city": "State College",
-    "state": "Pennsylvania",
-    "address": "1032 Benner Pike, State College, PA 16801",
-    "phone": "+1 814-737-0986",
-    "website": "https://centrecomemorial.com/",
-    "rating": 3.0,
-    "reviews": 24,
-    "place_id": "ChIJtyUB2FOkzokR2nlvJVVXHPA"
   },
   {
     "name": "Axe & Santella Family Chapel",
@@ -29359,17 +27621,6 @@
     "place_id": "ChIJsdbsBIRCzIkRJNzpCAkgAJg"
   },
   {
-    "name": "Happy Valley Monuments",
-    "city": "Bellefonte",
-    "state": "Pennsylvania",
-    "address": "206 N Spring St, Bellefonte, PA 16823",
-    "phone": "+1 814-699-1577",
-    "website": "http://www.happyvalleymonuments.com/",
-    "rating": 5.0,
-    "reviews": 12,
-    "place_id": "ChIJ7YeA7umjzokRKmrqEv2Yn-4"
-  },
-  {
     "name": "Lynch-Radkowski Funeral Home and Cremation Services, Inc.",
     "city": "St Marys",
     "state": "Pennsylvania",
@@ -29414,28 +27665,6 @@
     "place_id": "ChIJR-7WY6quzYkR485r-IjHyuI"
   },
   {
-    "name": "Cuetara-Hile Memorial & Monument Center",
-    "city": "Clearfield",
-    "state": "Pennsylvania",
-    "address": "1313 Riverview Rd, Clearfield, PA 16830",
-    "phone": "+1 814-765-7776",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 24,
-    "place_id": "ChIJFTN4oxZozIkROBSTga9a1x4"
-  },
-  {
-    "name": "Pet Cremations, LLC",
-    "city": "Glen Richey",
-    "state": "Pennsylvania",
-    "address": "440 Lytle Rd, Glen Richey, PA 16837",
-    "phone": "+1 814-762-0020",
-    "website": "https://www.cremation-4-pets.com/",
-    "rating": 5.0,
-    "reviews": 43,
-    "place_id": "ChIJRxvuGqxpzIkRCh252ua7pD4"
-  },
-  {
     "name": "Faller Rupert Funeral Home and Cremation Service Inc.",
     "city": "Fryburg",
     "state": "Pennsylvania",
@@ -29445,17 +27674,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJT4xCNXcsM4gRqJGn4EDWUUo"
-  },
-  {
-    "name": "Weaver Memorials",
-    "city": "State College",
-    "state": "Pennsylvania",
-    "address": "2123 E College Ave STE 101, State College, PA 16801",
-    "phone": "+1 814-810-8603",
-    "website": "https://weavermemorials.com/locations/state-college/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJrZtFyUqpzokRuS_2rX-j5Ro"
   },
   {
     "name": "Bernard P. Snyder Funeral Home",
@@ -29667,17 +27885,6 @@
     "place_id": "ChIJIYLjdal5y4kRQm0SbKX1kiU"
   },
   {
-    "name": "Ray Burial Vault Co",
-    "city": "Tyrone",
-    "state": "Pennsylvania",
-    "address": "14499 S Eagle Valley Rd, Tyrone, PA 16686",
-    "phone": "+1 814-684-0104",
-    "website": "http://www.rayburialvault.com/",
-    "rating": 4.2,
-    "reviews": 0,
-    "place_id": "ChIJ5w0dFnIKzIkR6Sn_rRV_BJk"
-  },
-  {
     "name": "Gerald W Vickery Jr Funeral and Cremation Services, Inc.",
     "city": "Troy",
     "state": "Pennsylvania",
@@ -29876,17 +28083,6 @@
     "place_id": "ChIJmdqH24wJ0okR1765R5J6wpQ"
   },
   {
-    "name": "H Macdonald & Son Monuments",
-    "city": "Athens",
-    "state": "Pennsylvania",
-    "address": "802 N Main St, Athens, PA 18810",
-    "phone": "+1 570-888-2462",
-    "website": "http://www.macdonaldmonuments.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJQ03i-GoJ0IkRuVu4pR-MRc4"
-  },
-  {
     "name": "Hollenbeck-Cahill Funeral Homes",
     "city": "Bradford",
     "state": "Pennsylvania",
@@ -29909,17 +28105,6 @@
     "place_id": "ChIJhSNFMymAzYkRFo8eXtkuQ5A"
   },
   {
-    "name": "Personal Care Home-Memorial Hospital",
-    "city": "Towanda",
-    "state": "Pennsylvania",
-    "address": "603 William St, Towanda, PA 18848",
-    "phone": "+1 570-268-2424",
-    "website": "https://www.guthrie.org/locations/personal-care-home-guthrie-robert-packer-hospital-towanda-campus",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJq36mFoeq2okRATnRC6Sog5E"
-  },
-  {
     "name": "Mascho Funeral Home Inc",
     "city": "Bradford",
     "state": "Pennsylvania",
@@ -29940,17 +28125,6 @@
     "rating": 4.3,
     "reviews": 9,
     "place_id": "ChIJK3hCayORMogR8r3Ia7ajbUg"
-  },
-  {
-    "name": "Hillcrest Memorial Park",
-    "city": "Hermitage",
-    "state": "Pennsylvania",
-    "address": "2619 E State St, Hermitage, PA 16148",
-    "phone": "+1 724-346-3818",
-    "website": "http://hillcrestmemorialpark.com/",
-    "rating": 3.4,
-    "reviews": 13,
-    "place_id": "ChIJRWpd9XnAM4gR5e9py4GsBqY"
   },
   {
     "name": "Ryan M. Warren Funeral Home and Cremation Services, Inc.",
@@ -30140,17 +28314,6 @@
     "place_id": "ChIJ5evvhqLNxIkREZQOrvzUxuQ"
   },
   {
-    "name": "Ulysses Cemetery",
-    "city": "Ulysses",
-    "state": "Pennsylvania",
-    "address": "516 N Main St, Ulysses, PA 16948",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJr0oLcwD90YkRPu4yXiSD6oA"
-  },
-  {
     "name": "Hile Funeral Home",
     "city": "Karns City",
     "state": "Pennsylvania",
@@ -30239,17 +28402,6 @@
     "place_id": "ChIJlVB16fIwM4gR8nx6CBvcRe4"
   },
   {
-    "name": "Tioga County Memorial Gardens",
-    "city": "Mansfield",
-    "state": "Pennsylvania",
-    "address": "61 Memorial Gardens Rd, Mansfield, PA 16933",
-    "phone": "+1 570-909-1901",
-    "website": "https://www.tiogacountymemorial.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJhdiloIGgz4kRoQVG6eW_5Pg"
-  },
-  {
     "name": "Built Right Woodcrafters & Chapel Equipment",
     "city": "Knoxville",
     "state": "Pennsylvania",
@@ -30259,17 +28411,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJI4lzXcrb0YkRfVwJHszkXNo"
-  },
-  {
-    "name": "Pediatric Specialty Services at Soldiers & Sailors Memorial Hospital",
-    "city": "Wellsboro",
-    "state": "Pennsylvania",
-    "address": "32 - 36 Central Ave, Wellsboro, PA 16901",
-    "phone": "+1 800-275-6401",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJP8fSvQwvzokR2XcfAU5pgJw"
   },
   {
     "name": "Bernard J Piontek Funeral Home",
@@ -30283,50 +28424,6 @@
     "place_id": "ChIJTyFRGNYhxYkRMWVa4TMgkuA"
   },
   {
-    "name": "Noga Memorials",
-    "city": "New Castle",
-    "state": "Pennsylvania",
-    "address": "1142 S Mill St, New Castle, PA 16101",
-    "phone": "+1 724-652-6700",
-    "website": "https://www.nogafuneralhome.com/",
-    "rating": 4.4,
-    "reviews": 5,
-    "place_id": "ChIJBzwHSY2OM4gRfIaw7g62qWM"
-  },
-  {
-    "name": "Mourey Cemetery",
-    "city": "Lawrenceville",
-    "state": "Pennsylvania",
-    "address": "914 Thornbottom Rd, Lawrenceville, PA 16946",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJd0bnvODT0YkR5Njkf7FVTKs"
-  },
-  {
-    "name": "Wellsboro Cemetery",
-    "city": "Wellsboro",
-    "state": "Pennsylvania",
-    "address": "36 Nichols St, Wellsboro, PA 16901",
-    "phone": "+1 570-724-4622",
-    "website": "https://wellsborocemetery.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJL0deMrouzokRuCILxD6Hmvo"
-  },
-  {
-    "name": "Middlebury Union Cemetery",
-    "city": "Keeneyville",
-    "state": "Pennsylvania",
-    "address": "VM5M+82, Keeneyville, PA 16935",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJBy0pfQDX0YkRQkt8Q757qKs"
-  },
-  {
     "name": "T K Thomas Funeral Home, Inc.",
     "city": "Palmerton",
     "state": "Pennsylvania",
@@ -30336,39 +28433,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJK7sJTJlOxIkRVhAs3vrRFNk"
-  },
-  {
-    "name": "Shultz Memorials",
-    "city": "Montoursville",
-    "state": "Pennsylvania",
-    "address": "1295 Broad St, Montoursville, PA 17754",
-    "phone": "+1 570-368-8911",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJM1n3rFmhz4kRZu9sG1tR3vM"
-  },
-  {
-    "name": "Twin Hills Memorial Park and mausoleum corp.",
-    "city": "Pennsdale",
-    "state": "Pennsylvania",
-    "address": "3332 Lycoming Mall Dr, Pennsdale, PA 17756",
-    "phone": "+1 570-866-3960",
-    "website": "https://www.twinhillsmemorial.com/",
-    "rating": 4.4,
-    "reviews": 21,
-    "place_id": "ChIJY9isQQSiz4kR1bSXm4mufGo"
-  },
-  {
-    "name": "High Monument Company",
-    "city": "Williamsport",
-    "state": "Pennsylvania",
-    "address": "1914 Memorial Ave, Williamsport, PA 17701",
-    "phone": "+1 570-322-5441",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 1,
-    "place_id": "ChIJ8_nNTueoz4kRkTibw1b8Ah8"
   },
   {
     "name": "Adonizio Funeral Home LLC",
@@ -30503,17 +28567,6 @@
     "place_id": "ChIJgXCXTOc_y4kRVabHapSvFzk"
   },
   {
-    "name": "Heritage Monuments LLC",
-    "city": "Millersville",
-    "state": "Pennsylvania",
-    "address": "320 Old Blue Rock Rd, Millersville, PA 17551",
-    "phone": "+1 717-872-1750",
-    "website": "https://www.heritagemonuments.com/",
-    "rating": 5.0,
-    "reviews": 63,
-    "place_id": "ChIJ3Un7yOAlxokRLZjOyAPpqR4"
-  },
-  {
     "name": "Charles M. Noll Funeral Home",
     "city": "South Williamsport",
     "state": "Pennsylvania",
@@ -30602,28 +28655,6 @@
     "place_id": "ChIJ_x8YGucNxYkRC1-rjktFIqo"
   },
   {
-    "name": "Gibson Monument Co",
-    "city": "Mill Hall",
-    "state": "Pennsylvania",
-    "address": "6965 Nittany Valley Dr, Mill Hall, PA 17751",
-    "phone": "+1 570-726-3602",
-    "website": "http://gibsonmonumentco.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJh6SMy-rtzokR8CyyaZZ6OA0"
-  },
-  {
-    "name": "Sunset Memorial Community Church",
-    "city": "Renovo",
-    "state": "Pennsylvania",
-    "address": "22 Larsens Ln, Renovo, PA 17764",
-    "phone": "+1 570-923-1369",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJ2YbGKrR8zokRv1qJsbz1GQY"
-  },
-  {
     "name": "Olney-Foust Funeral Homes & Crematory, LLC",
     "city": "Port Allegany",
     "state": "Pennsylvania",
@@ -30655,39 +28686,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJReG4snZ0xYkRPY0wvXbWtt4"
-  },
-  {
-    "name": "McCarty-Thomas Memorials",
-    "city": "Hughesville",
-    "state": "Pennsylvania",
-    "address": "657 E Water St, Hughesville, PA 17737",
-    "phone": "+1 570-584-2981",
-    "website": "https://www.mccartythomas.com/merchandise/granite-memorials",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ3eXBg9ubz4kRiI9I2n7x2js"
-  },
-  {
-    "name": "Green Lawn Memorial Park",
-    "city": "Montgomery",
-    "state": "Pennsylvania",
-    "address": "62 PA-54, Montgomery, PA 17752",
-    "phone": "+1 570-796-7115",
-    "website": "https://www.greenlawnmemorial.com/",
-    "rating": 3.6,
-    "reviews": 7,
-    "place_id": "ChIJC99F84Cgz4kR3ZAFwb6SjwM"
-  },
-  {
-    "name": "Hayhurst Memorials",
-    "city": "Muncy",
-    "state": "Pennsylvania",
-    "address": "301 N Main St #1015, Muncy, PA 17756",
-    "phone": "+1 570-546-5022",
-    "website": "https://hayhurstmemorials.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJC6dG7hufz4kR1YlQw9Nnfh4"
   },
   {
     "name": "Montgomery County Crematory",
@@ -31185,17 +29183,6 @@
     "place_id": "ChIJx5KpKI1ZM4gRninHJs_7HPk"
   },
   {
-    "name": "A Walk In The Clouds Pet Cremation",
-    "city": "Butler",
-    "state": "Pennsylvania",
-    "address": "142 New Castle Rd, Butler, PA 16001",
-    "phone": "+1 724-991-1135",
-    "website": "https://awalkinthecloudspetcremation.com/",
-    "rating": 5.0,
-    "reviews": 22,
-    "place_id": "ChIJvSLHkY-OJSURA8h_rIq3Og4"
-  },
-  {
     "name": "D T Zidek Funeral Livery",
     "city": "Vandergrift",
     "state": "Pennsylvania",
@@ -31460,28 +29447,6 @@
     "place_id": "ChIJI3BLfTzUMogRam4GPCbNGbM"
   },
   {
-    "name": "Harrisville Memorials",
-    "city": "Harrisville",
-    "state": "Pennsylvania",
-    "address": "111 Kern Ln, Harrisville, PA 16038",
-    "phone": "+1 724-735-4422",
-    "website": "https://www.harrisvillememorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJixqs8p10M4gRDIo4GClcMUM"
-  },
-  {
-    "name": "Logue & Son Cemetery Memorials",
-    "city": "Sligo",
-    "state": "Pennsylvania",
-    "address": "438 Colerain St, Sligo, PA 16255",
-    "phone": "+1 814-745-2401",
-    "website": "https://logueandsonmemorials.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJK1IJw-tJM4gRBzC8cYwntZI"
-  },
-  {
     "name": "Leo N Hennes Funeral Home Inc",
     "city": "Titusville",
     "state": "Pennsylvania",
@@ -31491,17 +29456,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJo0Iot0DDMogRqeeUPHBnOB4"
-  },
-  {
-    "name": "Tri-City Monument",
-    "city": "Oil City",
-    "state": "Pennsylvania",
-    "address": "1526 Riverside Dr, Oil City, PA 16301",
-    "phone": "+1 814-676-6357",
-    "website": "",
-    "rating": 2.0,
-    "reviews": 0,
-    "place_id": "ChIJ6cUFqQchM4gRJmxFFvRpXFw"
   },
   {
     "name": "Mason-Gelder Funeral Home Inc",
@@ -31515,17 +29469,6 @@
     "place_id": "ChIJd7VasyzbNIgRzgi0f_0nDGg"
   },
   {
-    "name": "Crestview Memorial Park",
-    "city": "Grove City",
-    "state": "Pennsylvania",
-    "address": "887 N Broad St Ext, Grove City, PA 16127",
-    "phone": "+1 724-578-2055",
-    "website": "https://crestviewmemorial.com/",
-    "rating": 3.9,
-    "reviews": 17,
-    "place_id": "ChIJ85KdHEx1M4gRImiYOTt-Rjw"
-  },
-  {
     "name": "John V Graziano Funeral Home Inc.",
     "city": "Jeannette",
     "state": "Pennsylvania",
@@ -31535,17 +29478,6 @@
     "rating": 5.0,
     "reviews": 5,
     "place_id": "ChIJ12S_YNPENIgRJdWSrR6Y4oM"
-  },
-  {
-    "name": "Hillcrest-Flynn Pet Funeral Home & Crematory",
-    "city": "Hermitage",
-    "state": "Pennsylvania",
-    "address": "2619 E State St, Hermitage, PA 16148",
-    "phone": "+1 724-347-5100",
-    "website": "http://www.hillcrestflynn.com/",
-    "rating": 5.0,
-    "reviews": 54,
-    "place_id": "ChIJmwkf-XDAM4gRJTQHWLC_bfo"
   },
   {
     "name": "western pennsylvania funeral directors association",
@@ -31568,39 +29500,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJ2ZSFphPaxIkRUmeajA8HyHM"
-  },
-  {
-    "name": "Borland Memorials Inc.",
-    "city": "Leeper",
-    "state": "Pennsylvania",
-    "address": "32980 PA-66, Leeper, PA 16233",
-    "phone": "+1 814-744-8340",
-    "website": "http://www.borlandmemorials.com/",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJLUrzAzDUzIkR_wNTXB6B5j0"
-  },
-  {
-    "name": "Bowser Minich Pet Crematory",
-    "city": "Indiana",
-    "state": "Pennsylvania",
-    "address": "498 S Ben Franklin Rd, Indiana, PA 15701",
-    "phone": "+1 724-349-3100",
-    "website": "http://www.bowserminichpet.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ3TxysFJFy4kRXmU3MoZXRLA"
-  },
-  {
-    "name": "Memorial Stadium",
-    "city": "Clarion",
-    "state": "Pennsylvania",
-    "address": "23 W Main St, Clarion, PA 16214",
-    "phone": "",
-    "website": "http://www.clariongoldeneagles.com/sports/2010/6/29/GEN_0629101600.aspx%3Fid%3D27",
-    "rating": 4.4,
-    "reviews": 0,
-    "place_id": "ChIJz6Jm-zozM4gRR0bwmUs_TT4"
   },
   {
     "name": "R Cunningham Funeral Home & Crematory, Inc.",
@@ -31634,39 +29533,6 @@
     "rating": 3.7,
     "reviews": 3,
     "place_id": "ChIJaTN7wViOM4gRR8K3soqCC4Q"
-  },
-  {
-    "name": "Castleview Memorial Gardens",
-    "city": "New Castle",
-    "state": "Pennsylvania",
-    "address": "3010 Wilmington Rd, New Castle, PA 16105",
-    "phone": "+1 724-578-2109",
-    "website": "https://castleviewmemorial.com/",
-    "rating": 4.5,
-    "reviews": 13,
-    "place_id": "ChIJgXsL2eSRM4gRLQLijaKtQwE"
-  },
-  {
-    "name": "Parkside Cemetery & Mausoleum",
-    "city": "New Castle",
-    "state": "Pennsylvania",
-    "address": "941 S Mill St, New Castle, PA 16101",
-    "phone": "+1 724-658-4711",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJY2mZSvOOM4gRYZX9rULHC7w"
-  },
-  {
-    "name": "Faithful Friends Pet Crematory",
-    "city": "New Castle",
-    "state": "Pennsylvania",
-    "address": "2429 Wilmington Rd, New Castle, PA 16105",
-    "phone": "+1 724-658-4511",
-    "website": "http://www.cunninghamfh.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJJVb1yqqPM4gRTHtZr4dc6io"
   },
   {
     "name": "Smith Funeral Home Ltd",
@@ -31755,17 +29621,6 @@
     "rating": 5.0,
     "reviews": 11,
     "place_id": "ChIJG-IYzyMVNIgRH4Dwyy3n1YY"
-  },
-  {
-    "name": "F D Campbell Memorial Library",
-    "city": "Bessemer",
-    "state": "Pennsylvania",
-    "address": "209 Hillsville Rd, Bessemer, PA 16112",
-    "phone": "+1 724-667-7939",
-    "website": "https://fdclibrary.org/",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJAcdTeHnzM4gRmwU3-AuVmH4"
   },
   {
     "name": "Marshall Funeral Home Inc",
@@ -32065,17 +29920,6 @@
     "place_id": "ChIJidTuXCJvNIgR1MZQ9cpxmps"
   },
   {
-    "name": "Butler Burial Vault",
-    "city": "Butler",
-    "state": "Pennsylvania",
-    "address": "1004 Evans City Rd, Butler, PA 16001",
-    "phone": "+1 724-789-7003",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJfbf-HQmCNIgRs86IuhqXUks"
-  },
-  {
     "name": "Huntsman Inc Funeral Home",
     "city": "Rochester",
     "state": "Pennsylvania",
@@ -32085,17 +29929,6 @@
     "rating": 3.0,
     "reviews": 2,
     "place_id": "ChIJ4faDS_9vNIgRysIaqeeJgGE"
-  },
-  {
-    "name": "Gizzie Memorials",
-    "city": "Meadville",
-    "state": "Pennsylvania",
-    "address": "614 Baldwin St, Meadville, PA 16335",
-    "phone": "+1 814-333-2444",
-    "website": "http://www.meadvillememorials.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJP6HYUnpXMogRTbk4LdxDL9I"
   },
   {
     "name": "Stephen P Mizner Funeral Home",
@@ -32186,28 +30019,6 @@
     "place_id": "ChIJs0UpYwBTMogRrtqsw5_kGyE"
   },
   {
-    "name": "Gealy Memorials",
-    "city": "Hermitage",
-    "state": "Pennsylvania",
-    "address": "2850 E State St, Hermitage, PA 16148",
-    "phone": "+1 724-342-5186",
-    "website": "https://www.gealymemorialsinc.com/%3Futm_source%3Dcumulus%26utm_medium%3Donlinepresence%26utm_campaign%3Dgbp",
-    "rating": 3.7,
-    "reviews": 0,
-    "place_id": "ChIJxwb1pHfAM4gRy6KGTA5jcIk"
-  },
-  {
-    "name": "Sunset Memorials",
-    "city": "Cochranton",
-    "state": "Pennsylvania",
-    "address": "23032 US-322, Cochranton, PA 16314",
-    "phone": "+1 814-425-2433",
-    "website": "https://sunsetmemorials.net/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJHwREDYpVMogRU_yyFaaGGEA"
-  },
-  {
     "name": "Joseph P Brashen Funeral Services",
     "city": "Sharon",
     "state": "Pennsylvania",
@@ -32217,17 +30028,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJmfY4GLTBM4gRQ0032hqggtQ"
-  },
-  {
-    "name": "Roselawn Memorial Gardens",
-    "city": "Meadville",
-    "state": "Pennsylvania",
-    "address": "17045 Conneaut Lake Rd, Meadville, PA 16335",
-    "phone": "+1 814-738-8911",
-    "website": "https://www.roselawnmemorialgdns.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJB2ohSddQMogReZz-4LhfCB4"
   },
   {
     "name": "Jean H Kinley Funeral Home",
@@ -32250,17 +30050,6 @@
     "rating": 5.0,
     "reviews": 20,
     "place_id": "ChIJV_DlX60yy4kR8aX_dzxbwXA"
-  },
-  {
-    "name": "Shelly Memorials",
-    "city": "Greenville",
-    "state": "Pennsylvania",
-    "address": "289 Main St, Greenville, PA 16125",
-    "phone": "+1 724-588-5860",
-    "website": "http://www.shellymemorials.com/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJV3BHUdu2M4gRkmpGm8vG_LY"
   },
   {
     "name": "Huntsman Funeral Home",
@@ -32373,138 +30162,6 @@
     "place_id": "ChIJnxAafPVvNIgRnyAugi6DhZs"
   },
   {
-    "name": "McGuire Memorial",
-    "city": "New Brighton",
-    "state": "Pennsylvania",
-    "address": "2119 Mercer Rd, New Brighton, PA 15066",
-    "phone": "+1 724-843-3400",
-    "website": "http://www.mcguirememorial.org/",
-    "rating": 4.6,
-    "reviews": 21,
-    "place_id": "ChIJ2eHBLYpwNIgRZ6YvqYu62ls"
-  },
-  {
-    "name": "Grandview Memorial Associates Inc",
-    "city": "Beaver Falls",
-    "state": "Pennsylvania",
-    "address": "139 Norwood Dr, Beaver Falls, PA 15010",
-    "phone": "+1 724-846-6290",
-    "website": "",
-    "rating": 2.0,
-    "reviews": 6,
-    "place_id": "ChIJWcR0czFxNIgRTQRegp0-36I"
-  },
-  {
-    "name": "Beloved Pet Cremations, LLC",
-    "city": "Beaver Falls",
-    "state": "Pennsylvania",
-    "address": "2618 Darlington Rd Suite 2, Beaver Falls, PA 15010",
-    "phone": "+1 412-824-0092",
-    "website": "https://belovedpetservices.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJFeqOasNzNIgRElf2qAPB0gQ"
-  },
-  {
-    "name": "Grandview Cemetery",
-    "city": "Beaver Falls",
-    "state": "Pennsylvania",
-    "address": "139 Norwood Dr, Beaver Falls, PA 15010",
-    "phone": "",
-    "website": "https://www.grandviewcemeterybeaverfalls.com/",
-    "rating": 2.4,
-    "reviews": 5,
-    "place_id": "ChIJq6qqvjRxNIgRH4i9ut7VH-w"
-  },
-  {
-    "name": "Beaver Falls Cemetery & Memorial Park",
-    "city": "Beaver Falls",
-    "state": "Pennsylvania",
-    "address": "2045 Darlington Rd, Beaver Falls, PA 15010",
-    "phone": "+1 724-846-5370",
-    "website": "http://www.beaverfallscemetery.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJK5PIDXRxNIgRm25jlBOb6dg"
-  },
-  {
-    "name": "Grove Cemetery",
-    "city": "New Brighton",
-    "state": "Pennsylvania",
-    "address": "1750 Valley Ave, New Brighton, PA 15066",
-    "phone": "+1 724-843-2960",
-    "website": "http://www.grovecemetery.org/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJqdPJulxwNIgRju5O_-pEWf8"
-  },
-  {
-    "name": "Steckman's Memorial Studio Inc",
-    "city": "Beaver",
-    "state": "Pennsylvania",
-    "address": "381 PA-68, Beaver, PA 15009",
-    "phone": "+1 724-774-1169",
-    "website": "http://steckmansmemorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ85Fnc05uNIgRLqowxQWeJ2c"
-  },
-  {
-    "name": "Rome Monument",
-    "city": "Rochester",
-    "state": "Pennsylvania",
-    "address": "300 W Park St, Rochester, PA 15074",
-    "phone": "+1 724-770-0100",
-    "website": "https://www.romemonuments.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJeWhOm_pvNIgR9JNfi6IFRHU"
-  },
-  {
-    "name": "The Beaver Cemetery & Beaver Mausoleum",
-    "city": "Beaver",
-    "state": "Pennsylvania",
-    "address": "Buffalo St, Beaver, PA 15009",
-    "phone": "+1 724-774-8039",
-    "website": "http://www.beavercemetery.net/",
-    "rating": 4.6,
-    "reviews": 10,
-    "place_id": "ChIJ44DRxrVvNIgRS7Ux6P7E07U"
-  },
-  {
-    "name": "Medberry Monuments",
-    "city": "Stoneboro",
-    "state": "Pennsylvania",
-    "address": "35 Branch St, Stoneboro, PA 16153",
-    "phone": "+1 724-699-3377",
-    "website": "https://medberrymonuments.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJlbAPeiynM4gR_JPgQsKoZoQ"
-  },
-  {
-    "name": "Matthews Casket Division",
-    "city": "Harrisburg",
-    "state": "Pennsylvania",
-    "address": "3500 Industrial Rd, Harrisburg, PA 17110",
-    "phone": "+1 717-234-3933",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 6,
-    "place_id": "ChIJXfDWkcbGyIkRm_hDnp6KTXo"
-  },
-  {
-    "name": "Paxtang Cemetery",
-    "city": "Harrisburg",
-    "state": "Pennsylvania",
-    "address": "490 N Paxtang Ave, Harrisburg, PA 17111",
-    "phone": "+1 717-564-2110",
-    "website": "http://www.paxtangcemetery.com/",
-    "rating": 4.5,
-    "reviews": 10,
-    "place_id": "ChIJDRYHpJjAyIkRK4_u1p4_IY4"
-  },
-  {
     "name": "Hall & Stone Funeral Home",
     "city": "Steelton",
     "state": "Pennsylvania",
@@ -32516,28 +30173,6 @@
     "place_id": "ChIJw4Ze-2TAyIkRt-EEEhvlmJI"
   },
   {
-    "name": "Woodlawn Memorial Gardens",
-    "city": "Harrisburg",
-    "state": "Pennsylvania",
-    "address": "4855 Londonderry Rd, Harrisburg, PA 17109",
-    "phone": "+1 443-733-6930",
-    "website": "https://www.woodlawngardens.com/",
-    "rating": 2.8,
-    "reviews": 31,
-    "place_id": "ChIJVfnJvLW4yIkR5gCTSXtooJY"
-  },
-  {
-    "name": "Blue Ridge Memorial Gardens",
-    "city": "Harrisburg",
-    "state": "Pennsylvania",
-    "address": "6701 Jonestown Rd, Harrisburg, PA 17112",
-    "phone": "+1 223-895-9202",
-    "website": "https://blueridgememorial.com/",
-    "rating": 2.7,
-    "reviews": 22,
-    "place_id": "ChIJs3bWF6a5yIkRrnOzx3QHoG8"
-  },
-  {
     "name": "Boyer Family Funeral Homes & Cremation Services",
     "city": "Duncannon",
     "state": "Pennsylvania",
@@ -32547,17 +30182,6 @@
     "rating": 3.0,
     "reviews": 2,
     "place_id": "ChIJE38QbAzQyIkR-u4GIsoJHcY"
-  },
-  {
-    "name": "Brachendorf Memorials",
-    "city": "Harrisburg",
-    "state": "Pennsylvania",
-    "address": "2131 Herr St, Harrisburg, PA 17103",
-    "phone": "+1 717-234-7909",
-    "website": "http://www.brachendorfmemorials.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJM7f298_AyIkRS9Fn3Hobi5I"
   },
   {
     "name": "M Ray Leckemby Funeral Home",
@@ -32604,17 +30228,6 @@
     "place_id": "ChIJ2ZFY4B6vzIkRPo_GykhtbE0"
   },
   {
-    "name": "Hawley Memorial Presbyterian Church",
-    "city": "Blue Ridge Summit",
-    "state": "Pennsylvania",
-    "address": "14753 Charmian Rd, Blue Ridge Summit, PA 17214",
-    "phone": "+1 717-794-2637",
-    "website": "http://www.hawleymemorial.com/",
-    "rating": 4.9,
-    "reviews": 8,
-    "place_id": "ChIJfXlHa4a7yYkRUY8HUQMvfLE"
-  },
-  {
     "name": "Ferri & Gillette Funeral Home",
     "city": "Old Forge",
     "state": "Pennsylvania",
@@ -32659,17 +30272,6 @@
     "place_id": "ChIJ7W9i69jexIkRQgRMFmvWy1A"
   },
   {
-    "name": "Corporal William H. Rihl Monument",
-    "city": "Greencastle",
-    "state": "Pennsylvania",
-    "address": "Greencastle, PA 17225",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJO02xMeaRyYkRUTmw06jrZtY"
-  },
-  {
     "name": "Brubaker Funeral Home, Inc.",
     "city": "Coplay",
     "state": "Pennsylvania",
@@ -32679,39 +30281,6 @@
     "rating": 3.7,
     "reviews": 3,
     "place_id": "ChIJf4alQHA4xIkR7IpPLHchQNA"
-  },
-  {
-    "name": "Gordon's Memorials",
-    "city": "Mcconnellsburg",
-    "state": "Pennsylvania",
-    "address": "21830 Great Cove Rd A, Mcconnellsburg, PA 17233",
-    "phone": "+1 717-485-5952",
-    "website": "http://www.gordonsmemorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJPUmcjLgryokRuNUI2RG-K6g"
-  },
-  {
-    "name": "Shull-Koontz Memorials",
-    "city": "Chambersburg",
-    "state": "Pennsylvania",
-    "address": "130 E Queen St, Chambersburg, PA 17201",
-    "phone": "+1 717-264-6916",
-    "website": "http://www.shullkoontzmemorials.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJzTqRDNOdyYkRAuch6FUNZ-0"
-  },
-  {
-    "name": "Prayer Mountain Monuments",
-    "city": "Huntingdon",
-    "state": "Pennsylvania",
-    "address": "1318 Pennsylvania Ave, Huntingdon, PA 16652",
-    "phone": "+1 814-669-1316",
-    "website": "http://www.prayermountainmonuments.com/",
-    "rating": 4.4,
-    "reviews": 8,
-    "place_id": "ChIJ86H68Fvjy4kRZgmDBYwOE9M"
   },
   {
     "name": "Yanac Funeral & Cremation Service, Inc.",
@@ -32736,17 +30305,6 @@
     "place_id": "ChIJwWxpYAzLxIkR5FAOqPD1OXU"
   },
   {
-    "name": "Foster's Monument Company",
-    "city": "Lewistown",
-    "state": "Pennsylvania",
-    "address": "702 W 4th St, Lewistown, PA 17044",
-    "phone": "+1 717-248-5322",
-    "website": "https://rymap.org/business/fosters-monument-company-omli15",
-    "rating": 4.4,
-    "reviews": 0,
-    "place_id": "ChIJB6N2NsJKyYkRkxQYA8m1-kw"
-  },
-  {
     "name": "Hoffman Funeral Home & Cremation Services",
     "city": "Fayetteville",
     "state": "Pennsylvania",
@@ -32756,17 +30314,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJD3nNpusmy4kRY3ufTfNE4AI"
-  },
-  {
-    "name": "Irvine Memorial Chapel",
-    "city": "Mercersburg",
-    "state": "Pennsylvania",
-    "address": "Mercersburg, PA 17236",
-    "phone": "+1 717-328-6173",
-    "website": "https://www.mercersburg.edu/campus-life/chapel-and-spirituality",
-    "rating": 4.8,
-    "reviews": 20,
-    "place_id": "ChIJ4bgV1G2IyYkRX8P0bR48r-Y"
   },
   {
     "name": "Letterkenny Chapel",
@@ -32857,28 +30404,6 @@
     "place_id": "ChIJaQGBnDHfxIkRgcKMxpXFYms"
   },
   {
-    "name": "Peaceful Pets Cremation Services LLC",
-    "city": "Punxsutawney",
-    "state": "Pennsylvania",
-    "address": "1538 Young Rd, Punxsutawney, PA 15767",
-    "phone": "+1 814-591-0819",
-    "website": "https://www.peacefulpetscremationservices.com/",
-    "rating": 5.0,
-    "reviews": 12,
-    "place_id": "ChIJ80ZU8ayXzIkR4DNUiQOoFgY"
-  },
-  {
-    "name": "Punxsutawney Casket Co",
-    "city": "Punxsutawney",
-    "state": "Pennsylvania",
-    "address": "501 N Chestnut St, Punxsutawney, PA 15767",
-    "phone": "+1 814-938-9260",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJUVYncq6XzIkR1fvuYbLErsU"
-  },
-  {
     "name": "Borden Funeral Home",
     "city": "Sheffield",
     "state": "Pennsylvania",
@@ -32899,17 +30424,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ3ckR2hENzYkRfbXhtAQApG4"
-  },
-  {
-    "name": "Gelnett Memorial Church",
-    "city": "DuBois",
-    "state": "Pennsylvania",
-    "address": "5990 Home Camp Rd, DuBois, PA 15801",
-    "phone": "+1 814-371-6160",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 6,
-    "place_id": "ChIJIyvnr_rzzIkRLVx8aODyQTo"
   },
   {
     "name": "Matthew X Merlin Funeral Home, Inc.",
@@ -32965,28 +30479,6 @@
     "rating": 4.5,
     "reviews": 2,
     "place_id": "ChIJE1r5_2cfNYgRrDwVtkCBK7A"
-  },
-  {
-    "name": "Unity Memorials",
-    "city": "Latrobe",
-    "state": "Pennsylvania",
-    "address": "3672 US-30, Latrobe, PA 15650",
-    "phone": "+1 724-834-4006",
-    "website": "https://unitymemorialsonline.com/",
-    "rating": 5.0,
-    "reviews": 12,
-    "place_id": "ChIJzWamNTUty4kRXTeuQV7bg6A"
-  },
-  {
-    "name": "Korb Monuments",
-    "city": "DuBois",
-    "state": "Pennsylvania",
-    "address": "15 E Park Ave, DuBois, PA 15801",
-    "phone": "+1 800-752-1601",
-    "website": "https://korbmonuments.com/%3Fpage_id%3D8",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJy1Qp3u_zzIkRgDw2OLw6g3Q"
   },
   {
     "name": "Robinson-Lytle-Shoemaker Funeral Home",
@@ -33055,17 +30547,6 @@
     "place_id": "ChIJ7VwA1XaszYkRX4AXQOCjJpA"
   },
   {
-    "name": "Sherman Memorial Lighthouse",
-    "city": "Tionesta",
-    "state": "Pennsylvania",
-    "address": "5 Lighthouse Is Rd, Tionesta, PA 16353",
-    "phone": "",
-    "website": "https://www.e-clubhouse.org/sites/tionesta/page-6.php",
-    "rating": 4.7,
-    "reviews": 96,
-    "place_id": "ChIJdc1HpDzUMogRFn0ihFFDsFY"
-  },
-  {
     "name": "A J Kopicki Funeral Home",
     "city": "Kingston",
     "state": "Pennsylvania",
@@ -33088,28 +30569,6 @@
     "place_id": "ChIJ7X6fND5RNIgRmZp47MJ5DNU"
   },
   {
-    "name": "St. Marys Monuments",
-    "city": "St Marys",
-    "state": "Pennsylvania",
-    "address": "148 Timberline Rd, St Marys, PA 15857",
-    "phone": "+1 814-834-9848",
-    "website": "http://stmarysmonuments.com/",
-    "rating": 4.2,
-    "reviews": 5,
-    "place_id": "ChIJJf3LiTavzYkRwKFbfcpnCBE"
-  },
-  {
-    "name": "R D Brown Memorials",
-    "city": "Punxsutawney",
-    "state": "Pennsylvania",
-    "address": "314 N Findley St, Punxsutawney, PA 15767",
-    "phone": "+1 814-938-2100",
-    "website": "https://rdbrownmemorials.com/",
-    "rating": 4.6,
-    "reviews": 19,
-    "place_id": "ChIJG79qtACXzIkR3w4fFXXEQwQ"
-  },
-  {
     "name": "Fred Bartholme Memorial Chapel",
     "city": "Weedville",
     "state": "Pennsylvania",
@@ -33130,28 +30589,6 @@
     "rating": 4.0,
     "reviews": 8,
     "place_id": "ChIJ-Y5MBzFNzIkR8RaeHW70hSE"
-  },
-  {
-    "name": "Cowan Monuments",
-    "city": "DuBois",
-    "state": "Pennsylvania",
-    "address": "3081 Watson Hwy, DuBois, PA 15801",
-    "phone": "+1 814-371-4025",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJ9290LnDzzIkRLy6UjC8vePo"
-  },
-  {
-    "name": "Morningside Cemetery",
-    "city": "DuBois",
-    "state": "Pennsylvania",
-    "address": "1865 Bee Line Hwy, DuBois, PA 15801",
-    "phone": "+1 814-371-7130",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 9,
-    "place_id": "ChIJ6yBNxyD0zIkR9JGy5EvLt-M"
   },
   {
     "name": "Peterson-Blick Funeral Home",
@@ -33363,17 +30800,6 @@
     "place_id": "ChIJeY1N1X5Gy4kRo5z7WJ3lJ2A"
   },
   {
-    "name": "Allegheny Heartland Casket Co",
-    "city": "Tire Hill",
-    "state": "Pennsylvania",
-    "address": "1939 Kring St, Tire Hill, PA 15959",
-    "phone": "+1 814-288-3882",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJN4EI2KUQy4kRI9wy-3WI8AU"
-  },
-  {
     "name": "Leo M. Bacha Funeral Home Inc",
     "city": "Pleasant Unity",
     "state": "Pennsylvania",
@@ -33407,17 +30833,6 @@
     "place_id": "ChIJ212PDD_QNIgRHn5gIfbZ6t4"
   },
   {
-    "name": "Blairsville Wilbert Vault Co",
-    "city": "Blairsville",
-    "state": "Pennsylvania",
-    "address": "100 N East Ln, Blairsville, PA 15717",
-    "phone": "+1 724-459-8400",
-    "website": "",
-    "rating": 3.4,
-    "reviews": 0,
-    "place_id": "ChIJ6QcM9UM2y4kREsVAjXJC-ao"
-  },
-  {
     "name": "P. David Newhouse Funeral Home",
     "city": "New Alexandria",
     "state": "Pennsylvania",
@@ -33427,39 +30842,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJGzZ4KoDLNIgRGD9ccmt2Ilc"
-  },
-  {
-    "name": "American Casket Enterprises",
-    "city": "Latrobe",
-    "state": "Pennsylvania",
-    "address": "410 Unity St, Latrobe, PA 15650",
-    "phone": "+1 724-309-6055",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJpZJWNVfNNIgRlnB_2IMIjzw"
-  },
-  {
-    "name": "Beyond The Sunset Pet Crematory",
-    "city": "Indiana",
-    "state": "Pennsylvania",
-    "address": "498 S Ben Franklin Rd, Indiana, PA 15701",
-    "phone": "+1 724-349-3310",
-    "website": "https://www.beyondthesunsetpets.com/",
-    "rating": 5.0,
-    "reviews": 12,
-    "place_id": "ChIJy7_QaP5Fy4kRs-AQ4Bd6oP8"
-  },
-  {
-    "name": "Shaffer Memorial",
-    "city": "Mcchesneytown-Loyalhanna",
-    "state": "Pennsylvania",
-    "address": "920 Industrial Blvd, Mcchesneytown-Loyalhanna, PA 15661",
-    "phone": "+1 724-539-2926",
-    "website": "https://shaffermemorial.com/",
-    "rating": 3.9,
-    "reviews": 0,
-    "place_id": "ChIJ3WUWOb4yy4kRhaEN4xeIyXo"
   },
   {
     "name": "Deaner Funeral Home, Inc.",
@@ -33493,17 +30875,6 @@
     "rating": 5.0,
     "reviews": 5,
     "place_id": "ChIJz-DWQGjcyokRRhOcciYeJXE"
-  },
-  {
-    "name": "Cambria Wilbert Vault Co",
-    "city": "South Fork",
-    "state": "Pennsylvania",
-    "address": "430 Railroad St, South Fork, PA 15956",
-    "phone": "+1 814-495-5921",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJCUugM1MMy4kRaI2XTePfyiY"
   },
   {
     "name": "Varner Funeral Home",
@@ -33660,17 +31031,6 @@
     "place_id": "ChIJD4irTC_dNIgRf0M3aKjX6Mc"
   },
   {
-    "name": "EC Finney Funeral Home, Pet Care Division",
-    "city": "Glassport",
-    "state": "Pennsylvania",
-    "address": "235 Monongahela Ave, Glassport, PA 15045",
-    "phone": "+1 412-678-3900",
-    "website": "https://www.finneyfuneralhome.com/pet-services",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ9WKr-y3lNIgRyXgmm9nJ_U8"
-  },
-  {
     "name": "Paul G. Fink Funeral Home Inc.",
     "city": "Connellsville",
     "state": "Pennsylvania",
@@ -33726,28 +31086,6 @@
     "place_id": "ChIJfQSHXhjSNIgR7be8-expoFc"
   },
   {
-    "name": "Brush Valley Chapel",
-    "city": "Indiana",
-    "state": "Pennsylvania",
-    "address": "3021 PA-259, Indiana, PA 15701",
-    "phone": "+1 724-479-4043",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 3,
-    "place_id": "ChIJxbtG2DRCy4kRNvNW9vUwj9Y"
-  },
-  {
-    "name": "Shoemaker Monument Company",
-    "city": "Indiana",
-    "state": "Pennsylvania",
-    "address": "493 Philadelphia St, Indiana, PA 15701",
-    "phone": "+1 724-349-2399",
-    "website": "https://shoemakermonuments.com/locations/indiana/",
-    "rating": 4.3,
-    "reviews": 7,
-    "place_id": "ChIJOfuRDSRby4kRaXLnRtWKQbk"
-  },
-  {
     "name": "Rairigh-Bence Funeral Home & Crematory",
     "city": "Clymer",
     "state": "Pennsylvania",
@@ -33757,17 +31095,6 @@
     "rating": 5.0,
     "reviews": 10,
     "place_id": "ChIJaS1uw1Bny4kRQ3syGg4uX3Q"
-  },
-  {
-    "name": "Oakland Cemetery",
-    "city": "Indiana",
-    "state": "Pennsylvania",
-    "address": "845 Rose St, Indiana, PA 15701",
-    "phone": "+1 724-463-2251",
-    "website": "https://oaklandcemetery.us/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-indiana%26utm_id%3Dlocal%26utm_content%3Dindiana",
-    "rating": 4.9,
-    "reviews": 12,
-    "place_id": "ChIJL0fiZ8xay4kRpgwEkVGmSOE"
   },
   {
     "name": "Semian Funeral Home",
@@ -33924,17 +31251,6 @@
     "place_id": "ChIJb1hFfDEfxYkR9RhBzl5b70Q"
   },
   {
-    "name": "Mifflinville Cemetery",
-    "city": "Mifflinville",
-    "state": "Pennsylvania",
-    "address": "Market St, Mifflinville, PA 18631",
-    "phone": "+1 570-752-7588",
-    "website": "http://www.facebook.com/MifflinvilleCemetery",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJMf-ZEnCDxYkRGMShPhWHTnY"
-  },
-  {
     "name": "Joseph B Conahan Funeral Home",
     "city": "Hazleton",
     "state": "Pennsylvania",
@@ -33957,17 +31273,6 @@
     "place_id": "ChIJwywcNHSkxYkRrUe0-ZYZd7o"
   },
   {
-    "name": "Evan Owen Memorial Apartments",
-    "city": "Berwick",
-    "state": "Pennsylvania",
-    "address": "107 N Vine St, Berwick, PA 18603",
-    "phone": "+1 570-784-9373",
-    "website": "http://www.cchrapa.org/",
-    "rating": 4.8,
-    "reviews": 6,
-    "place_id": "ChIJJwY6OB2dxYkRDvFxr-S0suc"
-  },
-  {
     "name": "Fierro Funeral Services Inc",
     "city": "Hazleton",
     "state": "Pennsylvania",
@@ -33977,17 +31282,6 @@
     "rating": 3.7,
     "reviews": 3,
     "place_id": "ChIJm-hrHBWkxYkRqq1kauTA4sw"
-  },
-  {
-    "name": "Gay Monument Family Memorials",
-    "city": "Berwick",
-    "state": "Pennsylvania",
-    "address": "1801 W Front St, Berwick, PA 18603",
-    "phone": "+1 570-752-6631",
-    "website": "http://www.gaymonumentworks.com/",
-    "rating": 3.3,
-    "reviews": 0,
-    "place_id": "ChIJ3XH3tdOcxYkR3_phwwia4sw"
   },
   {
     "name": "Yeosock Funeral Home, Inc.",
@@ -34188,17 +31482,6 @@
     "place_id": "ChIJs3suOdQRxYkR_gfeH-nQ12c"
   },
   {
-    "name": "Sunlight Pet Crematory",
-    "city": "Wilkes-Barre",
-    "state": "Pennsylvania",
-    "address": "614 Nanticoke St, Wilkes-Barre, PA 18706",
-    "phone": "+1 570-239-0998",
-    "website": "https://sunlightpetcrematory.com/",
-    "rating": 5.0,
-    "reviews": 62,
-    "place_id": "ChIJX-7HNRERxYkRS18cFrh6tvo"
-  },
-  {
     "name": "Daniel J Hughes Funeral",
     "city": "Wilkes-Barre",
     "state": "Pennsylvania",
@@ -34265,28 +31548,6 @@
     "place_id": "ChIJ-3xEiTHfxIkRfwjPrs4zUs8"
   },
   {
-    "name": "Frank Grontkowski Monuments Inc",
-    "city": "Wilkes-Barre",
-    "state": "Pennsylvania",
-    "address": "78 West End Rd, Wilkes-Barre, PA 18706",
-    "phone": "+1 570-822-5574",
-    "website": "http://www.grontkowskimonuments.com/",
-    "rating": 4.9,
-    "reviews": 19,
-    "place_id": "ChIJZ1h0ekEQxYkRgH9PEksIAgE"
-  },
-  {
-    "name": "Butler Casket Co",
-    "city": "Wilkes-Barre",
-    "state": "Pennsylvania",
-    "address": "21 Academy St, Wilkes-Barre, PA 18702",
-    "phone": "+1 570-823-4312",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJeTbGcoQaxYkRrEXWDbbERJs"
-  },
-  {
     "name": "Charles A Battenberg Funeral",
     "city": "Jermyn",
     "state": "Pennsylvania",
@@ -34296,17 +31557,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJOfxfacjRxIkRujYu4CLflJ4"
-  },
-  {
-    "name": "Lehman Monument Co",
-    "city": "Wilkes-Barre",
-    "state": "Pennsylvania",
-    "address": "702 Hazle St, Wilkes-Barre, PA 18702",
-    "phone": "+1 570-822-5040",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 4,
-    "place_id": "ChIJUUUVMaEaxYkRXR36mugh95M"
   },
   {
     "name": "Shifler-Parise Funeral Home & Cremation Services",
@@ -34329,17 +31579,6 @@
     "rating": 5.0,
     "reviews": 8,
     "place_id": "ChIJ94zntL7NxIkRGRAN1_Rqre8"
-  },
-  {
-    "name": "Oak Lawn Cemetery",
-    "city": "Wilkes-Barre",
-    "state": "Pennsylvania",
-    "address": "1250 S Main St, Wilkes-Barre, PA 18706",
-    "phone": "+1 570-822-2800",
-    "website": "http://www.oaklawncemeterywb.com/",
-    "rating": 3.8,
-    "reviews": 5,
-    "place_id": "ChIJVXdnKhIQxYkRVufhc3-ekSg"
   },
   {
     "name": "Robert E Decker Funeral Home",
@@ -34452,28 +31691,6 @@
     "place_id": "ChIJVRbwElFmxIkRJCZoAHvsasM"
   },
   {
-    "name": "Mt Vernon Cemetery",
-    "city": "McKeesport",
-    "state": "Pennsylvania",
-    "address": "2300 Greenock Buena Vista Rd, McKeesport, PA 15135",
-    "phone": "+1 412-751-7683",
-    "website": "http://mtvernoncemeteryofelizabeth.com/",
-    "rating": 3.3,
-    "reviews": 4,
-    "place_id": "ChIJ6-pvmpHmNIgRX4yoUx2bEms"
-  },
-  {
-    "name": "Allegheny County Memorial Park",
-    "city": "Allison Park",
-    "state": "Pennsylvania",
-    "address": "1600 Duncan Ave, Allison Park, PA 15101",
-    "phone": "+1 412-871-4808",
-    "website": "https://www.alleghenycomemorial.com/",
-    "rating": 3.8,
-    "reviews": 101,
-    "place_id": "ChIJKbaQx4CMNIgRqEsGneQlqzc"
-  },
-  {
     "name": "Passavant Memorial Homes",
     "city": "Pittsburgh",
     "state": "Pennsylvania",
@@ -34485,17 +31702,6 @@
     "place_id": "ChIJgZFF3nqTNIgRmwpdG7HHg0E"
   },
   {
-    "name": "Lakewood Memorial Gardens",
-    "city": "Cheswick",
-    "state": "Pennsylvania",
-    "address": "943 PA-910, Cheswick, PA 15024",
-    "phone": "+1 412-871-4406",
-    "website": "https://www.lakewoodmemorial.com/",
-    "rating": 4.8,
-    "reviews": 29,
-    "place_id": "ChIJpcsjVTKSNIgRhXxONTPQWO0"
-  },
-  {
     "name": "Exquisite Funeral & Cremation Services Inc",
     "city": "Donora",
     "state": "Pennsylvania",
@@ -34505,50 +31711,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJ3xzzH6wdNYgR3OU9Oc7osTQ"
-  },
-  {
-    "name": "Buono Brothers Memorial",
-    "city": "Dravosburg",
-    "state": "Pennsylvania",
-    "address": "406 Richland Ave, Dravosburg, PA 15034",
-    "phone": "+1 412-466-4848",
-    "website": "https://www.buonobrothersmemorials.com/",
-    "rating": 4.6,
-    "reviews": 59,
-    "place_id": "ChIJNRGZO2HlNIgRsUmlkqYiiY8"
-  },
-  {
-    "name": "Willig Monument Co",
-    "city": "McKeesport",
-    "state": "Pennsylvania",
-    "address": "220 9th St, McKeesport, PA 15132",
-    "phone": "+1 412-664-9178",
-    "website": "http://www.willigfuneralcremationservices.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJP5todYblNIgRl1HDQRo5f4k"
-  },
-  {
-    "name": "Mc Keesport & Versailles Cemetery",
-    "city": "McKeesport",
-    "state": "Pennsylvania",
-    "address": "1608 5th Ave, McKeesport, PA 15132",
-    "phone": "+1 412-672-1176",
-    "website": "http://mckeesportcemetery.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJLbedEV_vNIgRMKj8h1sWYoM"
-  },
-  {
-    "name": "Design Monuments Company",
-    "city": "McKeesport",
-    "state": "Pennsylvania",
-    "address": "610 Market St, McKeesport, PA 15132",
-    "phone": "+1 412-824-0092",
-    "website": "http://designmonumentscompany.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJv3OcAYflNIgRDQ4EVcaRR2g"
   },
   {
     "name": "Advanced Cremation Services",
@@ -34595,17 +31757,6 @@
     "place_id": "ChIJ5Z2Hkfg9xIkRkXM0zXM5nYQ"
   },
   {
-    "name": "Holy Savior Cemetery",
-    "city": "Gibsonia",
-    "state": "Pennsylvania",
-    "address": "4629 Bakerstown Rd, Gibsonia, PA 15044",
-    "phone": "+1 724-625-3822",
-    "website": "https://ccapgh.org/cemeteries/holy-savior-cemetery/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJSe5YAxaPNIgRkLVisbGof4E"
-  },
-  {
     "name": "Passavant Memorial Homes",
     "city": "Latrobe",
     "state": "Pennsylvania",
@@ -34615,39 +31766,6 @@
     "rating": 3.7,
     "reviews": 3,
     "place_id": "ChIJNcsPLCPTNIgRQkLFRybhgao"
-  },
-  {
-    "name": "Wyse Cemetery Memorials",
-    "city": "Johnstown",
-    "state": "Pennsylvania",
-    "address": "596 Pike Rd, Johnstown, PA 15909",
-    "phone": "+1 814-749-8521",
-    "website": "https://m.facebook.com/pages/category/Cemetery/Wyse-Monuments-2209636622648263/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJhemQTJxyy4kRiV037zkS57I"
-  },
-  {
-    "name": "Shoemaker Monument Company",
-    "city": "Blairsville",
-    "state": "Pennsylvania",
-    "address": "49 N Walnut St, Blairsville, PA 15717",
-    "phone": "+1 724-459-9115",
-    "website": "https://shoemakermonuments.com/locations/blairsville/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJB2FaIYI3y4kRxtplTCAqiNs"
-  },
-  {
-    "name": "Twin Valley Memorial Park",
-    "city": "Delmont",
-    "state": "Pennsylvania",
-    "address": "483 Athena Dr, Delmont, PA 15626",
-    "phone": "+1 724-468-5184",
-    "website": "https://www.twinvalleymemorialpark.com/",
-    "rating": 4.4,
-    "reviews": 16,
-    "place_id": "ChIJk-wOpB7GNIgRWG8rYAbV4eI"
   },
   {
     "name": "Edward F. Melber Funeral Home",
@@ -34661,17 +31779,6 @@
     "place_id": "ChIJ5Q18zfutxYkRNpkzxk5jC5U"
   },
   {
-    "name": "F & G Monument Lettering",
-    "city": "Northern Cambria",
-    "state": "Pennsylvania",
-    "address": "1803 Bigler Ave, Northern Cambria, PA 15714",
-    "phone": "+1 814-421-2453",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJeUDLxDp7y4kRuIGZb_ezBHI"
-  },
-  {
     "name": "Lebanon County Cremation Society",
     "city": "Lebanon",
     "state": "Pennsylvania",
@@ -34683,28 +31790,6 @@
     "place_id": "ChIJTa9wI6kDxokRI-h-pbvE3vQ"
   },
   {
-    "name": "Horton Township Memorial",
-    "city": "Brockport",
-    "state": "Pennsylvania",
-    "address": "5225 US-219, Brockport, PA 15823",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJOYnZlWz5zIkR06N7HACDlr0"
-  },
-  {
-    "name": "Valley Forge Memorials",
-    "city": "Phoenixville",
-    "state": "Pennsylvania",
-    "address": "383 Schuylkill Rd, Phoenixville, PA 19460",
-    "phone": "+1 610-933-9000",
-    "website": "http://vfmemorials.com/",
-    "rating": 5.0,
-    "reviews": 35,
-    "place_id": "ChIJvx1M6q-PxokR7_5mI4l-jiU"
-  },
-  {
     "name": "Washington Memorial Chapel Cabin Shop",
     "city": "Valley Forge",
     "state": "Pennsylvania",
@@ -34714,17 +31799,6 @@
     "rating": 4.7,
     "reviews": 118,
     "place_id": "ChIJGVARz8CTxokRKUNMCHMrEjE"
-  },
-  {
-    "name": "Phoenixville Memorial Works",
-    "city": "Phoenixville",
-    "state": "Pennsylvania",
-    "address": "701 Valley Forge Rd, Phoenixville, PA 19460",
-    "phone": "+1 610-933-3138",
-    "website": "https://www.phoenixvillememorials.com/",
-    "rating": 3.0,
-    "reviews": 35,
-    "place_id": "ChIJ8XO01iGSxokRIMoygdBReQo"
   },
   {
     "name": "Nicos C. Elias Funeral Home, Inc.",
@@ -34782,50 +31856,6 @@
     "place_id": "ChIJLYGjRdA7xIkRXolNLi8xOeM"
   },
   {
-    "name": "Fairview Cemetery Association",
-    "city": "Boyertown",
-    "state": "Pennsylvania",
-    "address": "Boyertown, PA 19512",
-    "phone": "+1 610-367-2309",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 10,
-    "place_id": "ChIJXUYAnnSBxokRtaeoKTBw17Y"
-  },
-  {
-    "name": "Shepherd of the Hills Calvary Chapel",
-    "city": "Bechtelsville",
-    "state": "Pennsylvania",
-    "address": "527 Hoffmansville Rd, Bechtelsville, PA 19505",
-    "phone": "+1 610-754-6446",
-    "website": "https://soth.church/",
-    "rating": 4.7,
-    "reviews": 16,
-    "place_id": "ChIJEzFdEGmCxokR2bK482XUeIg"
-  },
-  {
-    "name": "Gofus Memorials Inc.",
-    "city": "Pottstown",
-    "state": "Pennsylvania",
-    "address": "2015 N Charlotte St, Pottstown, PA 19464",
-    "phone": "+1 610-323-3700",
-    "website": "http://www.gofusmemorialsinc.com/",
-    "rating": 4.7,
-    "reviews": 10,
-    "place_id": "ChIJ0XC_Tz2ExokRi27AedioLhM"
-  },
-  {
-    "name": "Berks County Memorial Gardens",
-    "city": "Fleetwood",
-    "state": "Pennsylvania",
-    "address": "201 Evansville Rd, Fleetwood, PA 19522",
-    "phone": "+1 610-926-2325",
-    "website": "https://www.dignitymemorial.com/funeral-homes/pennsylvania/fleetwood/berks-county-memorial-gardens/0227%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.5,
-    "reviews": 31,
-    "place_id": "ChIJT9q2Rl3XxYkRAKoI12Oja08"
-  },
-  {
     "name": "Mountain View Chapel",
     "city": "Douglassville",
     "state": "Pennsylvania",
@@ -34846,17 +31876,6 @@
     "rating": 1.0,
     "reviews": 1,
     "place_id": "ChIJ_cKmZwXByIkR0orVa-LBYH4"
-  },
-  {
-    "name": "Keystone Pet Cemetery, LLC",
-    "city": "Mertztown",
-    "state": "Pennsylvania",
-    "address": "537 Old Topton Rd, Mertztown, PA 19539",
-    "phone": "+1 610-587-9348",
-    "website": "http://www.keystonepetcemeteryllc.net/",
-    "rating": 4.9,
-    "reviews": 151,
-    "place_id": "ChIJ1zeRfRYtxIkRPpnFtmXYCRU"
   },
   {
     "name": "Robert C Weir Funeral Home in Allentown,, PA",
@@ -34881,50 +31900,6 @@
     "place_id": "ChIJQ57c0Gs5xIkRKfJd-tE9vuM"
   },
   {
-    "name": "Dohner Memorials",
-    "city": "Sinking Spring",
-    "state": "Pennsylvania",
-    "address": "100 Park Ave, Sinking Spring, PA 19608",
-    "phone": "+1 610-678-4530",
-    "website": "http://www.dohnermemorials.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJHTcJsqdzxokRXzphLMXon8w"
-  },
-  {
-    "name": "Gingrich Memorials",
-    "city": "Lebanon",
-    "state": "Pennsylvania",
-    "address": "424 Maple St, Lebanon, PA 17046",
-    "phone": "+1 717-272-0901",
-    "website": "https://gingrichmemorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJWaJFs_sCxokRgUJDKI9mb9E"
-  },
-  {
-    "name": "Weaver Memorials",
-    "city": "Lebanon",
-    "state": "Pennsylvania",
-    "address": "206 E Cumberland St, Lebanon, PA 17042",
-    "phone": "+1 717-272-6308",
-    "website": "https://weavermemorials.com/locations/lebanon/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJETIv0-ACxokRO7m-60JM81s"
-  },
-  {
-    "name": "Indiantown Gap National Cemetery",
-    "city": "Annville",
-    "state": "Pennsylvania",
-    "address": "60 Indiantown Gap Rd, Annville, PA 17003",
-    "phone": "+1 717-865-5254",
-    "website": "http://www.cem.va.gov/cems/nchp/indiantowngap.asp",
-    "rating": 4.8,
-    "reviews": 176,
-    "place_id": "ChIJEQH2GRmsyIkRtcsjDWnZ_zk"
-  },
-  {
     "name": "Lawrence A. Gabriel Funeral Home",
     "city": "Carbondale",
     "state": "Pennsylvania",
@@ -34947,17 +31922,6 @@
     "place_id": "ChIJpc5ku7axxIkRriiyRxj9b6M"
   },
   {
-    "name": "Starrucca Cemetery",
-    "city": "Starrucca",
-    "state": "Pennsylvania",
-    "address": "Starrucca Creek Rd, Starrucca, PA 18462",
-    "phone": "+1 570-677-3529",
-    "website": "http://www.starruccacemetery.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJM1FxG3Y924kRQjAOT8ruM_M"
-  },
-  {
     "name": "Louis M Margotta Funeral Home",
     "city": "Jessup",
     "state": "Pennsylvania",
@@ -34978,39 +31942,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJwa5x0LzNxIkRSp2CYLZ_5_U"
-  },
-  {
-    "name": "Bryant Monument Co",
-    "city": "Honesdale",
-    "state": "Pennsylvania",
-    "address": "1228 Main St, Honesdale, PA 18431",
-    "phone": "+1 570-253-0260",
-    "website": "https://bryantfuneralhome.com/37/Monuments.html",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJxaxUqKK0xIkRpb1hGlhP4w4"
-  },
-  {
-    "name": "Monuments By Parise",
-    "city": "Blakely",
-    "state": "Pennsylvania",
-    "address": "1975 Scranton Carbondale Hwy, Blakely, PA 18447",
-    "phone": "+1 570-382-3558",
-    "website": "http://www.monumentsbyparise.com/",
-    "rating": 5.0,
-    "reviews": 10,
-    "place_id": "ChIJR0EO4QPaxIkRZMcUAcj8eHs"
-  },
-  {
-    "name": "Gabriel Monuments",
-    "city": "Carbondale",
-    "state": "Pennsylvania",
-    "address": "74 N Main St, Carbondale, PA 18407",
-    "phone": "+1 570-282-1219",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJX81_nr7NxIkRWden4eUolEg"
   },
   {
     "name": "Eugene A Cusick Funeral Home",
@@ -35046,17 +31977,6 @@
     "place_id": "ChIJh4ayF0XZxIkRkX1IvX6b-dM"
   },
   {
-    "name": "Pesavento Monuments Inc",
-    "city": "Scranton",
-    "state": "Pennsylvania",
-    "address": "1701 Oram St, Scranton, PA 18504",
-    "phone": "+1 570-344-2613",
-    "website": "http://www.pesaventomonuments.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJcRxMJdDYxIkR8qb73kV5-ig"
-  },
-  {
     "name": "Joseph J. Lucas Funeral Home",
     "city": "Scranton",
     "state": "Pennsylvania",
@@ -35068,17 +31988,6 @@
     "place_id": "ChIJsRproRvZxIkRfWmcLv-nnCc"
   },
   {
-    "name": "Semian Monument Company",
-    "city": "Taylor",
-    "state": "Pennsylvania",
-    "address": "704 Union St, Taylor, PA 18517",
-    "phone": "+1 570-562-3530",
-    "website": "https://www.semiancares.com/page/monuments",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ6Uew-OAhxYkRLF-NXSzDWYA"
-  },
-  {
     "name": "Bomberger-Lesko Funeral Home",
     "city": "Scranton",
     "state": "Pennsylvania",
@@ -35088,28 +31997,6 @@
     "rating": 3.0,
     "reviews": 2,
     "place_id": "ChIJn-fV4xjZxIkRKb2XEdgZrno"
-  },
-  {
-    "name": "Cherished Companions Pet Memorial Center",
-    "city": "Pittston",
-    "state": "Pennsylvania",
-    "address": "10 Freeport Rd, Pittston, PA 18640",
-    "phone": "+1 570-655-1212",
-    "website": "http://www.cherishedcompanionspmc.com/",
-    "rating": 4.8,
-    "reviews": 54,
-    "place_id": "ChIJrfSDx8MfxYkRpCkiyacp_AM"
-  },
-  {
-    "name": "Rolling Green Pet Cemetery",
-    "city": "Wilkes-Barre",
-    "state": "Pennsylvania",
-    "address": "524 E Main St, Wilkes-Barre, PA 18702",
-    "phone": "+1 570-825-4111",
-    "website": "https://www.spcaluzernecounty.org/our-services/cemetery-services.html",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJSTHhSe8bxYkR4gQnDC8QgQQ"
   },
   {
     "name": "Chapel Lawn Memorial Park",
@@ -35354,72 +32241,6 @@
     "place_id": "ChIJm-ZEvR15zIkRuGVgNXh5Gf8"
   },
   {
-    "name": "Duncansville Memorial Park",
-    "city": "Duncansville",
-    "state": "Pennsylvania",
-    "address": "821 8th Ave, Duncansville, PA 16635",
-    "phone": "",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 111,
-    "place_id": "ChIJ4dJA-eKWy4kRHjMr0iEsaaw"
-  },
-  {
-    "name": "Everstone Monument Co",
-    "city": "Imler",
-    "state": "Pennsylvania",
-    "address": "3662 Burnt House Rd, Imler, PA 16655",
-    "phone": "+1 814-381-4833",
-    "website": "https://www.everstonemonument.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ_f___4-vy4kRqyBYOqBEhIs"
-  },
-  {
-    "name": "Altoona Memorial Studio",
-    "city": "Altoona",
-    "state": "Pennsylvania",
-    "address": "1006 Pleasant Valley Blvd, Altoona, PA 16602",
-    "phone": "+1 814-942-0101",
-    "website": "http://www.altoonamemorialstudio.com/",
-    "rating": 4.1,
-    "reviews": 15,
-    "place_id": "ChIJ12L--omRy4kRf1FVZ0Ygtk4"
-  },
-  {
-    "name": "Paws and Claws Pet Crematory",
-    "city": "Schellsburg",
-    "state": "Pennsylvania",
-    "address": "3771 Pitt St, Schellsburg, PA 15559",
-    "phone": "+1 814-733-2018",
-    "website": "https://www.pawsandclawspetcrematory.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ_3udGoZVyokRh2bjaIddUMw"
-  },
-  {
-    "name": "Davis Chapel United Methodist Church",
-    "city": "Zion Grove",
-    "state": "Pennsylvania",
-    "address": "2 Cranberry Run Rd, Zion Grove, PA 17985",
-    "phone": "+1 570-889-5278",
-    "website": "http://www.davischapelumc.org/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJQTiCUHaQxYkRfRbdPSG4ya4"
-  },
-  {
-    "name": "Pennsylvania Monument Company",
-    "city": "Hazle Township",
-    "state": "Pennsylvania",
-    "address": "626 Can Do Expy, Hazle Township, PA 18202",
-    "phone": "+1 570-454-2621",
-    "website": "http://www.pamonument.com/",
-    "rating": 4.7,
-    "reviews": 18,
-    "place_id": "ChIJddJX6uiixYkRxQG424qPckU"
-  },
-  {
     "name": "Downing Funeral Home Inc",
     "city": "Bethlehem",
     "state": "Pennsylvania",
@@ -35429,17 +32250,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJ_3dSoPs-xIkR24fumUh5NOs"
-  },
-  {
-    "name": "Lehigh Valley Animal Crematory Services, Inc.",
-    "city": "Hellertown",
-    "state": "Pennsylvania",
-    "address": "415 Front St, Hellertown, PA 18055",
-    "phone": "+1 610-838-3200",
-    "website": "http://www.petcremations4u.com/",
-    "rating": 4.9,
-    "reviews": 61,
-    "place_id": "ChIJJahLg7U9xIkRl_F1g_G3dSs"
   },
   {
     "name": "Arfan Inc Crematory",
@@ -35453,28 +32263,6 @@
     "place_id": "ChIJa-mI-pFOxIkRLU-ZQQ_fZoo"
   },
   {
-    "name": "Wonderspring Preschool at Smith Memorial Playground",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "3500 Reservoir Dr Lower Level - Rear Entrance, Philadelphia, PA 19121",
-    "phone": "+1 267-876-3800",
-    "website": "https://wonderspring.org/locations/wonderspring-smith/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJx73-I9nHxokR3ix8XWa56H8"
-  },
-  {
-    "name": "Bath Memorial Co",
-    "city": "Bath",
-    "state": "Pennsylvania",
-    "address": "536 E Northampton St, Bath, PA 18014",
-    "phone": "+1 610-837-1412",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 7,
-    "place_id": "ChIJE5ZWcp9BxIkR9MtD7hLL7D8"
-  },
-  {
     "name": "Mountainview Cremation Services, LLC",
     "city": "Bath",
     "state": "Pennsylvania",
@@ -35484,171 +32272,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJn4TcWw9DxIkRg-bDd2XRD8Y"
-  },
-  {
-    "name": "Northampton Memorial Company",
-    "city": "Northampton",
-    "state": "Pennsylvania",
-    "address": "342 Main St, Northampton, PA 18067",
-    "phone": "+1 610-262-5568",
-    "website": "http://northamptonmemorial.com/",
-    "rating": 4.9,
-    "reviews": 19,
-    "place_id": "ChIJ0dk5fH04xIkRetHjSYFin3w"
-  },
-  {
-    "name": "Northampton Memorial Shrine",
-    "city": "Easton",
-    "state": "Pennsylvania",
-    "address": "3051 Green Pond Rd, Easton, PA 18045",
-    "phone": "+1 610-253-2000",
-    "website": "http://www.northamptonmemorialshrine.com/",
-    "rating": 3.0,
-    "reviews": 26,
-    "place_id": "ChIJRxqHT3RrxIkRUptEQyOXs8M"
-  },
-  {
-    "name": "Erich Schlosser Memorials",
-    "city": "Whitehall Township",
-    "state": "Pennsylvania",
-    "address": "301 Fullerton Ave, Whitehall Township, PA 18052",
-    "phone": "+1 610-433-7012",
-    "website": "http://www.esmemorials.com/",
-    "rating": 4.7,
-    "reviews": 7,
-    "place_id": "ChIJswC0vRE5xIkRdKGAtsFRcFw"
-  },
-  {
-    "name": "Macungie Memorial Park",
-    "city": "Macungie",
-    "state": "Pennsylvania",
-    "address": "50 Poplar St, Macungie, PA 18062",
-    "phone": "+1 610-966-4289",
-    "website": "http://macungiepark.com/",
-    "rating": 4.7,
-    "reviews": 952,
-    "place_id": "ChIJdXNMy-kvxIkR5pSjwshPG2c"
-  },
-  {
-    "name": "Kalmbach Memorial Park",
-    "city": "Macungie",
-    "state": "Pennsylvania",
-    "address": "200 Cotton St, Macungie, PA 18062",
-    "phone": "+1 610-965-1140",
-    "website": "http://www.kalmbachpark.com/",
-    "rating": 4.8,
-    "reviews": 185,
-    "place_id": "ChIJZdNyccAvxIkRnyshrtI2B4U"
-  },
-  {
-    "name": "Keystone Memorial Co",
-    "city": "Allentown",
-    "state": "Pennsylvania",
-    "address": "24 Walbert Ave, Allentown, PA 18104",
-    "phone": "+1 610-435-9597",
-    "website": "http://www.keystonememorialcompany.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJiacJDeU5xIkRyB_qX1n9IAA"
-  },
-  {
-    "name": "Neffs Union Cemetery",
-    "city": "Schnecksville",
-    "state": "Pennsylvania",
-    "address": "Neffs Laurys Rd, Schnecksville, PA 18078",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJj54_sAQ2xIkR5R5ZZ7TltOc"
-  },
-  {
-    "name": "McColly Memorials",
-    "city": "Greensburg",
-    "state": "Pennsylvania",
-    "address": "759 S Main St, Greensburg, PA 15601",
-    "phone": "+1 724-834-0720",
-    "website": "http://www.mccollymemorials.com/",
-    "rating": 4.8,
-    "reviews": 16,
-    "place_id": "ChIJzUF0_2XQNIgRCxryNBHrUtA"
-  },
-  {
-    "name": "Sandzimier Memorials",
-    "city": "Scottdale",
-    "state": "Pennsylvania",
-    "address": "320 Porter Ave, Scottdale, PA 15683",
-    "phone": "+1 724-887-9260",
-    "website": "http://sandzimiermemorials.net/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJQYA8TzkmNYgRGUppBJlNw8U"
-  },
-  {
-    "name": "Davis Monuments, Inc.",
-    "city": "Scottdale",
-    "state": "Pennsylvania",
-    "address": "215 S Broadway St, Scottdale, PA 15683",
-    "phone": "+1 724-887-5080",
-    "website": "http://www.davismonumentsinc.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJdZksIGwmNYgR0rYm-3ZtPnI"
-  },
-  {
-    "name": "Westmoreland County Memorial Park",
-    "city": "Greensburg",
-    "state": "Pennsylvania",
-    "address": "150 East Side Dr, Greensburg, PA 15601",
-    "phone": "+1 724-834-5660",
-    "website": "https://liferemembered.com/memorial-parks/westmoreland-county-memorial-park",
-    "rating": 4.3,
-    "reviews": 9,
-    "place_id": "ChIJfW7SBpDaNIgR5dJGERdawbM"
-  },
-  {
-    "name": "Jeannette Memorial Park",
-    "city": "Jeannette",
-    "state": "Pennsylvania",
-    "address": "1000 Altman Rd, Jeannette, PA 15644",
-    "phone": "+1 724-834-5660",
-    "website": "",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJrUPdeZDaNIgRS2m6Q-UCJMM"
-  },
-  {
-    "name": "Greensburg Catholic Cemetery",
-    "city": "Greensburg",
-    "state": "Pennsylvania",
-    "address": "179 Greensburg-Donohoe Station Rd, Greensburg, PA 15601",
-    "phone": "+1 724-836-4384",
-    "website": "http://dioceseofgreensburg.org/",
-    "rating": 3.6,
-    "reviews": 8,
-    "place_id": "ChIJqXG8HNDRNIgRFtUS9nfZIWI"
-  },
-  {
-    "name": "St. Clair Cemetery",
-    "city": "Greensburg",
-    "state": "Pennsylvania",
-    "address": "944 St Clair Way, Greensburg, PA 15601",
-    "phone": "+1 724-837-2620",
-    "website": "https://cemeterylink.com/",
-    "rating": 3.9,
-    "reviews": 7,
-    "place_id": "ChIJQbjqarXRNIgRcw820REfhgQ"
-  },
-  {
-    "name": "Angel Memorials",
-    "city": "Rockwood",
-    "state": "Pennsylvania",
-    "address": "827 Main St, Rockwood, PA 15557",
-    "phone": "+1 814-926-2599",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJGRiraFTEyokRIBfbMqBJZy0"
   },
   {
     "name": "Delaware Valley Cremation Center",
@@ -35662,28 +32285,6 @@
     "place_id": "ChIJA5RTIky0xokR_J9ivq1-zoI"
   },
   {
-    "name": "H G Wilbert Smith Vault Co",
-    "city": "Stroudsburg",
-    "state": "Pennsylvania",
-    "address": "2120 N 5th St, Stroudsburg, PA 18360",
-    "phone": "+1 570-420-9599",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJaxaTPgOJxIkReQlYgJoA3Ag"
-  },
-  {
-    "name": "Abbey Glen Pet Memorial Services",
-    "city": "Quakertown",
-    "state": "Pennsylvania",
-    "address": "80 Kelly Rd, Quakertown, PA 18951",
-    "phone": "+1 888-651-7555",
-    "website": "http://www.abbeyglen.com/",
-    "rating": 3.9,
-    "reviews": 106,
-    "place_id": "ChIJa3lJ12UixIkR103Jl4XXkfE"
-  },
-  {
     "name": "Scranton Area Cremation Care",
     "city": "Clarks Summit",
     "state": "Pennsylvania",
@@ -35693,94 +32294,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJFwUmvsDZxIkR6ZRcqXksykI"
-  },
-  {
-    "name": "Parry Monuments",
-    "city": "Clarks Summit",
-    "state": "Pennsylvania",
-    "address": "253 Old Lackawanna Trail, Clarks Summit, PA 18411",
-    "phone": "+1 570-877-2355",
-    "website": "http://www.parrymonuments.com/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJhbHQuxzYxIkRjHrjNcwwY-Y"
-  },
-  {
-    "name": "Fairview Memorial Park",
-    "city": "Elmhurst Township",
-    "state": "Pennsylvania",
-    "address": "111 State Rte 435, Elmhurst Township, PA 18444",
-    "phone": "+1 570-842-4504",
-    "website": "https://liferemembered.com/memorial-parks/fairview-memorial-park",
-    "rating": 3.4,
-    "reviews": 21,
-    "place_id": "ChIJwfEYH8TcxIkRjIY0iDtfASs"
-  },
-  {
-    "name": "Fairview Monument Co",
-    "city": "Elmhurst Township",
-    "state": "Pennsylvania",
-    "address": "117 PA-435, Elmhurst Township, PA 18444",
-    "phone": "+1 570-344-2901",
-    "website": "http://www.fairviewmonument.com/",
-    "rating": 4.4,
-    "reviews": 13,
-    "place_id": "ChIJwfEYH8TcxIkRt89r2CkDzqA"
-  },
-  {
-    "name": "Butler Casket Co",
-    "city": "Scranton",
-    "state": "Pennsylvania",
-    "address": "716 Ash St, Scranton, PA 18510",
-    "phone": "+1 570-347-0900",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJTwbJhjPZxIkR8delpdfp39A"
-  },
-  {
-    "name": "Wayne Memorial Hospital",
-    "city": "Honesdale",
-    "state": "Pennsylvania",
-    "address": "601 Park St #1445, Honesdale, PA 18431",
-    "phone": "+1 570-253-8100",
-    "website": "https://www.wmh.org/",
-    "rating": 2.6,
-    "reviews": 287,
-    "place_id": "ChIJKaysk5e0xIkRg9VIjtvvP0w"
-  },
-  {
-    "name": "Ellen Memorial Rehabilitation and Healthcare Center",
-    "city": "Honesdale",
-    "state": "Pennsylvania",
-    "address": "23 Ellen Memorial Ln, Honesdale, PA 18431",
-    "phone": "+1 570-253-5690",
-    "website": "https://www.ellenmemorialrhc.com/",
-    "rating": 4.0,
-    "reviews": 32,
-    "place_id": "ChIJZX4ee8S0xIkRZ1kNrTJ6PRI"
-  },
-  {
-    "name": "Anderson Memorials, LLC",
-    "city": "Port Allegany",
-    "state": "Pennsylvania",
-    "address": "3014 PA-155, Port Allegany, PA 16743",
-    "phone": "+1 814-203-8090",
-    "website": "https://www.facebook.com/AndersonMemorialsLLC/",
-    "rating": 4.6,
-    "reviews": 5,
-    "place_id": "ChIJlSi7YoTtzYkRPkwuSHLjoMU"
-  },
-  {
-    "name": "Gibson Monuments & Clinton County Memorials",
-    "city": "Mill Hall",
-    "state": "Pennsylvania",
-    "address": "1061 Kryder Rd, Mill Hall, PA 17751",
-    "phone": "+1 570-726-3602",
-    "website": "http://gibsonmonumentco.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJG0wH3OrtzokRLuScAlTlfvU"
   },
   {
     "name": "Columbus Chapel & Boal Mansion Museum",
@@ -35805,94 +32318,6 @@
     "place_id": "ChIJD2s0uSaRMogRHleP5KrsZhk"
   },
   {
-    "name": "Chestnut Grove Church and Cemetery",
-    "city": "Grampian",
-    "state": "Pennsylvania",
-    "address": "4867 Chestnut Grove Hwy, Grampian, PA 16838",
-    "phone": "+1 814-205-3110",
-    "website": "https://historicchestnutgrovecemetery.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ941k0-thzIkROLt_vUZq7QQ"
-  },
-  {
-    "name": "Wallace Memorial Chapel",
-    "city": "New Wilmington",
-    "state": "Pennsylvania",
-    "address": "149 Maple St, New Wilmington, PA 16142",
-    "phone": "+1 724-946-7117",
-    "website": "https://www.westminster.edu/campus/spiritual-life/campus-worship.cfm",
-    "rating": 4.8,
-    "reviews": 8,
-    "place_id": "ChIJ-XSnAdKWM4gRHZMPp4m1inA"
-  },
-  {
-    "name": "Rupert Monuments",
-    "city": "New Bethlehem",
-    "state": "Pennsylvania",
-    "address": "408 Lafayette St, New Bethlehem, PA 16242",
-    "phone": "+1 814-275-1313",
-    "website": "http://rupertfuneralhomes.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJH5wE5ACzzIkR8-frcI8fxXk"
-  },
-  {
-    "name": "Custom Design Monuments, Inc.",
-    "city": "Kittanning",
-    "state": "Pennsylvania",
-    "address": "399 Butler Rd, Kittanning, PA 16201",
-    "phone": "",
-    "website": "http://www.customdesignmonuments.com/",
-    "rating": 4.6,
-    "reviews": 20,
-    "place_id": "ChIJ10wMUtxXM4gRpdasfS2i6xY"
-  },
-  {
-    "name": "Gumtown Memorial Park",
-    "city": "New Bethlehem",
-    "state": "Pennsylvania",
-    "address": "240 Water St, New Bethlehem, PA 16242",
-    "phone": "+1 814-275-2003",
-    "website": "http://newbethlehemboro.com/GumtownPark",
-    "rating": 4.5,
-    "reviews": 127,
-    "place_id": "ChIJE9Bt_gmzzIkRIv5Vlrsqx3E"
-  },
-  {
-    "name": "Ford City Memorial Park",
-    "city": "Ford City",
-    "state": "Pennsylvania",
-    "address": "Ford City, PA 16226",
-    "phone": "",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 206,
-    "place_id": "ChIJs43vp16oNIgRK3s50d37-UQ"
-  },
-  {
-    "name": "Lawn Haven Burial Estates",
-    "city": "Worthington",
-    "state": "Pennsylvania",
-    "address": "1290 Butler Rd, Worthington, PA 16262",
-    "phone": "+1 724-578-2605",
-    "website": "https://www.lawnhaven.com/",
-    "rating": 4.4,
-    "reviews": 7,
-    "place_id": "ChIJuZcqjF5YM4gR3txCXp_m7RU"
-  },
-  {
-    "name": "Montrose Memorials",
-    "city": "Upper Darby Township",
-    "state": "Pennsylvania",
-    "address": "8500 -8504 West Chester Pike, Upper Darby Township, PA 19082",
-    "phone": "+1 610-789-2988",
-    "website": "http://www.montrosememorials.com/",
-    "rating": 4.8,
-    "reviews": 165,
-    "place_id": "ChIJC-lmPgXBxokRIM28NLSxlHo"
-  },
-  {
     "name": "Comfort And Care Funeral & Janazahs Services",
     "city": "Philadelphia",
     "state": "Pennsylvania",
@@ -35904,28 +32329,6 @@
     "place_id": "ChIJ66Y1dlPHxokRTWzFqMvIQJ0"
   },
   {
-    "name": "Pet Cremation Services-Philadelphia/Pet Passages - Dignified Pet Cremation 24/7 Service Starting at $70",
-    "city": "Woodlyn",
-    "state": "Pennsylvania",
-    "address": "Shopping Ctr Located in Back of the Mall, 1330 MacDade Boulevard, Woodlyn, PA 19094",
-    "phone": "+1 610-455-4072",
-    "website": "https://philadelphia.pa.petpassages.com/",
-    "rating": 5.0,
-    "reviews": 222,
-    "place_id": "ChIJ4QATAk3pxokRttQm0-M3yo4"
-  },
-  {
-    "name": "Eastlawn Cemetery",
-    "city": "Swarthmore",
-    "state": "Pennsylvania",
-    "address": "7th ave and, Girard Ave, Swarthmore, PA 19081",
-    "phone": "+1 610-566-4279",
-    "website": "http://www.eastlawn.org/",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJSTLlDJ3CxokRXndZI_j9ntI"
-  },
-  {
     "name": "Marcel Dublin Funeral Service",
     "city": "Upper Darby Township",
     "state": "Pennsylvania",
@@ -35935,28 +32338,6 @@
     "rating": 3.0,
     "reviews": 4,
     "place_id": "ChIJ37QKCuK5xokRxcwoTohDB0A"
-  },
-  {
-    "name": "Calvary Cemetery of West Conshohocken",
-    "city": "Villanova",
-    "state": "Pennsylvania",
-    "address": "2025 Old Gulph Rd, Villanova, PA 19085",
-    "phone": "+1 610-843-1617",
-    "website": "http://archdioceseofphiladelphia.org/cemeteries/calvary-cemetery/",
-    "rating": 4.0,
-    "reviews": 65,
-    "place_id": "ChIJI9BrwNK_xokRUYcs0zZ7lMM"
-  },
-  {
-    "name": "St. George Hunt Memorial Veterinary Hospital",
-    "city": "Villanova",
-    "state": "Pennsylvania",
-    "address": "635 Conestoga Rd, Villanova, PA 19085",
-    "phone": "+1 610-688-1776",
-    "website": "https://www.stgeorgehunt.com/%3Futm_source%3Dgmb%26utm_medium%3Dorganic%26y_source%3D1_MTE2Njg2NDAtNzE1LWxvY2F0aW9uLndlYnNpdGU%253D",
-    "rating": 4.8,
-    "reviews": 223,
-    "place_id": "ChIJSyplfdqUxokRqU1mVDXJ77Q"
   },
   {
     "name": "Fortune F. Harris Funeral Home",
@@ -36036,17 +32417,6 @@
     "place_id": "ChIJyU2rZgDHxokR6SbN8K4qppo"
   },
   {
-    "name": "Greenmount Cemetery",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "4301 N Front St, Philadelphia, PA 19140",
-    "phone": "+1 215-329-4747",
-    "website": "http://www.greenmountcemetery.net/",
-    "rating": 3.9,
-    "reviews": 57,
-    "place_id": "ChIJEw2zsbm3xokR20BxxHo571A"
-  },
-  {
     "name": "White Chapel Memorial Park Inc",
     "city": "Philadelphia",
     "state": "Pennsylvania",
@@ -36056,17 +32426,6 @@
     "rating": 3.8,
     "reviews": 17,
     "place_id": "ChIJi9k4UePHxokRhzEsfsUWwes"
-  },
-  {
-    "name": "Easton Monument Studio",
-    "city": "Easton",
-    "state": "Pennsylvania",
-    "address": "203 N 7th St, Easton, PA 18042",
-    "phone": "+1 610-905-8523",
-    "website": "https://www.lvgranitestudio.com/easton-location",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJDQDyZltsxIkR9X1YzgE6fas"
   },
   {
     "name": "John J. Pusti Funeral Home, Inc.",
@@ -36091,50 +32450,6 @@
     "place_id": "ChIJme1LT2-kxYkRR6Szg5duTiM"
   },
   {
-    "name": "Dinkey Memorial Lutheran Church",
-    "city": "Lehighton",
-    "state": "Pennsylvania",
-    "address": "Lehighton, PA 18235",
-    "phone": "+1 610-377-4242",
-    "website": "https://www.dmlcashfield.com/",
-    "rating": 4.8,
-    "reviews": 17,
-    "place_id": "ChIJ61oR26q0xYkRVi1fTArcAD4"
-  },
-  {
-    "name": "Walters Monument Company",
-    "city": "Summit Hill",
-    "state": "Pennsylvania",
-    "address": "348 E White St, Summit Hill, PA 18250",
-    "phone": "+1 570-645-3415",
-    "website": "https://www.waltersmonument.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJ5yKNssKwxYkRLztdXuKAyxo"
-  },
-  {
-    "name": "Aspen Meadows Pet Aquamation & Memorial Services",
-    "city": "Clarks Summit",
-    "state": "Pennsylvania",
-    "address": "111 Colburn Ave, Clarks Summit, PA 18411",
-    "phone": "+1 570-586-0811",
-    "website": "https://www.aspenmeadowspetservices.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ2R8pDPTZxIkR7BNz1kEzsKM"
-  },
-  {
-    "name": "Catawissa Monument, Inc.",
-    "city": "Conyngham",
-    "state": "Pennsylvania",
-    "address": "669 PA-93 Unit 3, Conyngham, PA 18219",
-    "phone": "+1 570-708-2009",
-    "website": "http://www.monumentscatawissa.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJsVZtudGhxYkRlmtNvrduT3A"
-  },
-  {
     "name": "Hilary J. Bonin Funeral Home",
     "city": "West Hazleton",
     "state": "Pennsylvania",
@@ -36157,39 +32472,6 @@
     "place_id": "ChIJ2xoPpuvoyokR5NU_v1GKSbY"
   },
   {
-    "name": "Forest Lawn Cemetery",
-    "city": "Johnstown",
-    "state": "Pennsylvania",
-    "address": "1530 Frankstown Rd, Johnstown, PA 15902",
-    "phone": "+1 814-535-8258",
-    "website": "",
-    "rating": 3.1,
-    "reviews": 18,
-    "place_id": "ChIJbyK1tJYRy4kRy5o-3IFRUX0"
-  },
-  {
-    "name": "Greenlawn Burial Estates & Mausoleum",
-    "city": "Butler",
-    "state": "Pennsylvania",
-    "address": "731 W Old Rte 422, Butler, PA 16001",
-    "phone": "+1 724-578-2627",
-    "website": "https://www.greenlawnburial.com/",
-    "rating": 3.3,
-    "reviews": 3,
-    "place_id": "ChIJL1U2sTd8M4gRxUGemTrUyW4"
-  },
-  {
-    "name": "Butler Pet Cremation",
-    "city": "Butler",
-    "state": "Pennsylvania",
-    "address": "300 E Jefferson St, Butler, PA 16001",
-    "phone": "+1 724-287-3707",
-    "website": "https://www.butlerpetcremation.com/",
-    "rating": 4.6,
-    "reviews": 10,
-    "place_id": "ChIJbyKsP-piM4gR7sRSDUqxw78"
-  },
-  {
     "name": "Steel City Cremations",
     "city": "Renfrew",
     "state": "Pennsylvania",
@@ -36199,17 +32481,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJAQCsVYt9M4gRJ4FcgLXExEM"
-  },
-  {
-    "name": "Rome Monument Butler",
-    "city": "Butler",
-    "state": "Pennsylvania",
-    "address": "602 Evans City Rd # 106, Butler, PA 16001",
-    "phone": "+1 724-601-6221",
-    "website": "http://www.romemonuments.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJR3fCiZl9M4gR12Q9SqKnHVk"
   },
   {
     "name": "Bauer-Hillis Funeral Home, Inc.",
@@ -36223,50 +32494,6 @@
     "place_id": "ChIJZX7aWItCM4gRKkRTRozsVbE"
   },
   {
-    "name": "C. K. Steckman Memorials",
-    "city": "Renfrew",
-    "state": "Pennsylvania",
-    "address": "1009 Evans City Rd, Renfrew, PA 16053",
-    "phone": "+1 724-789-7066",
-    "website": "http://www.butlerpaheadstones.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ9abgKg-CNIgRNSMoDUiZpbQ"
-  },
-  {
-    "name": "Memorial Church of Our Father",
-    "city": "Foxburg",
-    "state": "Pennsylvania",
-    "address": "110 Church St, Foxburg, PA 16036",
-    "phone": "+1 724-659-4541",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 5,
-    "place_id": "ChIJ17Dus2U_M4gRznSoGtZ3WG0"
-  },
-  {
-    "name": "Rome Monument",
-    "city": "Harmony",
-    "state": "Pennsylvania",
-    "address": "562 Main St #1, Harmony, PA 16037",
-    "phone": "+1 724-601-6221",
-    "website": "http://www.romemonuments.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJy3-OVXp-NIgRnL2i35-ryJA"
-  },
-  {
-    "name": "Steckman’s Memorial Studio Inc",
-    "city": "Ellwood City",
-    "state": "Pennsylvania",
-    "address": "1565 Brighton Rd, Ellwood City, PA 16117",
-    "phone": "+1 724-758-4278",
-    "website": "http://www.steckmansmemorials.com/",
-    "rating": 4.0,
-    "reviews": 14,
-    "place_id": "ChIJ5_vF9ZF3NIgRcbBzEdv3o40"
-  },
-  {
     "name": "Chapel Valley Estate",
     "city": "Ellwood City",
     "state": "Pennsylvania",
@@ -36276,50 +32503,6 @@
     "rating": 4.9,
     "reviews": 0,
     "place_id": "ChIJRXK3-LV5NIgRxaASrNTQqik"
-  },
-  {
-    "name": "Sechler Memorial Co",
-    "city": "Butler",
-    "state": "Pennsylvania",
-    "address": "219 W Jefferson St, Butler, PA 16001",
-    "phone": "+1 724-283-3900",
-    "website": "https://sechlermemorials.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJJSHsxcFiM4gRmPd1sLCRXYU"
-  },
-  {
-    "name": "Morrisons Cove Memorial Park",
-    "city": "Martinsburg",
-    "state": "Pennsylvania",
-    "address": "201 S Walnut St, Martinsburg, PA 16662",
-    "phone": "+1 814-793-2176",
-    "website": "http://www.morrisonscovememorialpark.org/",
-    "rating": 4.6,
-    "reviews": 701,
-    "place_id": "ChIJAaaQJRS_y4kRXS4GdJEy4yc"
-  },
-  {
-    "name": "W. H. Kelly & Son Monument C.O.",
-    "city": "Altoona",
-    "state": "Pennsylvania",
-    "address": "209 Union Ave, Altoona, PA 16602",
-    "phone": "+1 814-944-8572",
-    "website": "http://www.shoemakermonuments.com/",
-    "rating": 3.8,
-    "reviews": 0,
-    "place_id": "ChIJ7Uk-jm2Ry4kRpqrhd0Eu8A4"
-  },
-  {
-    "name": "Riverview Cemetery",
-    "city": "Huntingdon",
-    "state": "Pennsylvania",
-    "address": "245 Standing Stone Ave, Huntingdon, PA 16652",
-    "phone": "+1 814-643-1505",
-    "website": "https://huntingdonboro.com/cemetery/",
-    "rating": 3.8,
-    "reviews": 4,
-    "place_id": "ChIJDV7YAE_jy4kRYe-EmxwWJX8"
   },
   {
     "name": "Ronald McDonald II Funeral Home, Inc.",
@@ -36355,28 +32538,6 @@
     "place_id": "ChIJDR37ZjmezYkRlLBDoBloKZg"
   },
   {
-    "name": "Wright Monumental Works",
-    "city": "Bradford",
-    "state": "Pennsylvania",
-    "address": "212 E Main St, Bradford, PA 16701",
-    "phone": "+1 814-368-6836",
-    "website": "https://www.wrightmonumental.com/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJo9U-vjiAzYkRBoIROtq2JaY"
-  },
-  {
-    "name": "Resting Acres Pet Cemetery",
-    "city": "Bradford",
-    "state": "Pennsylvania",
-    "address": "1353 South Ave, Bradford, PA 16701",
-    "phone": "+1 814-368-2200",
-    "website": "http://www.restingacres.com/",
-    "rating": 5.0,
-    "reviews": 34,
-    "place_id": "ChIJpcG0S5x4zYkR2L3p23oqHp4"
-  },
-  {
     "name": "Watson Memorial Home",
     "city": "Warren",
     "state": "Pennsylvania",
@@ -36397,50 +32558,6 @@
     "rating": 4.0,
     "reviews": 4,
     "place_id": "ChIJpYKJ3f-JzYkRQVCIK8AbAwg"
-  },
-  {
-    "name": "Borland Memorials Inc",
-    "city": "Warren",
-    "state": "Pennsylvania",
-    "address": "28 Mohawk Ave, Warren, PA 16365",
-    "phone": "",
-    "website": "https://www.borlandmemorials.com/contact/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJlVsyhHlFzYkRBHTTdoZ1aPE"
-  },
-  {
-    "name": "McKean Memorial Park",
-    "city": "Lewis Run",
-    "state": "Pennsylvania",
-    "address": "7569 Mt Alton Rd, Lewis Run, PA 16738",
-    "phone": "+1 814-368-8575",
-    "website": "https://mckeanmemorialpark.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJRWLX5JV3zYkR_DHT2aFQpEs"
-  },
-  {
-    "name": "Mount Jewett Memorial Library",
-    "city": "Mt Jewett",
-    "state": "Pennsylvania",
-    "address": "7 E Main St, Mt Jewett, PA 16740",
-    "phone": "+1 814-778-5588",
-    "website": "http://www.mtjewettlibrary.org/",
-    "rating": 4.8,
-    "reviews": 5,
-    "place_id": "ChIJa75zaTmezYkRjv20bUHW4Ro"
-  },
-  {
-    "name": "Bridgeview cemetery.",
-    "city": "Mt Jewett",
-    "state": "Pennsylvania",
-    "address": "Mt Jewett, PA 16735",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJKVVEQgCfzYkRqeGQiRkV3UY"
   },
   {
     "name": "Donald R Crawford Funeral Home",
@@ -36465,94 +32582,6 @@
     "place_id": "ChIJFQLgS5RrNYgRGRDNIqIsD6g"
   },
   {
-    "name": "Kurtz Monument Co",
-    "city": "Washington",
-    "state": "Pennsylvania",
-    "address": "267 E Maiden St, Washington, PA 15301",
-    "phone": "+1 724-225-3940",
-    "website": "http://kurtzmonumentco.com/index.php%3Foption%3Dcom_contact%26view%3Dcontact%26id%3D9",
-    "rating": 3.5,
-    "reviews": 0,
-    "place_id": "ChIJ8eJ2QrGtNYgRHxJNSlr6f-I"
-  },
-  {
-    "name": "Waynesburg Memorial Sales",
-    "city": "Waynesburg",
-    "state": "Pennsylvania",
-    "address": "1040 E Greene St, Waynesburg, PA 15370",
-    "phone": "+1 724-852-1916",
-    "website": "http://www.waynesburgmemorialsales.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJMWxmw3SiNYgRskGtsRO5VvQ"
-  },
-  {
-    "name": "Gaydos Monument Company",
-    "city": "Canonsburg",
-    "state": "Pennsylvania",
-    "address": "407 Oak Spring Rd, Canonsburg, PA 15317",
-    "phone": "+1 724-745-4413",
-    "website": "http://gaydosmonument.com/",
-    "rating": 4.2,
-    "reviews": 10,
-    "place_id": "ChIJGW5ymplTNIgRJ4Ve3VSYV2g"
-  },
-  {
-    "name": "Means Meadow Pet Cremation Services",
-    "city": "Fayette City",
-    "state": "Pennsylvania",
-    "address": "326 Newell Rd a, Fayette City, PA 15438",
-    "phone": "+1 724-938-3008",
-    "website": "https://meansmeadowspetcremation.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJh0Dr4v8bNYgRZxakhoYIkXE"
-  },
-  {
-    "name": "Freeport Monumental Works",
-    "city": "Freeport",
-    "state": "Pennsylvania",
-    "address": "344 2nd St, Freeport, PA 16229",
-    "phone": "+1 724-295-2320",
-    "website": "https://www.freeportmonumentalworks.net/",
-    "rating": 4.6,
-    "reviews": 8,
-    "place_id": "ChIJEfW70COjNIgRWVFKRwCDiNY"
-  },
-  {
-    "name": "Lafayette Memorial Park",
-    "city": "Grindstone",
-    "state": "Pennsylvania",
-    "address": "132 Twin Hills Rd, Grindstone, PA 15442",
-    "phone": "+1 724-578-2754",
-    "website": "https://www.lafayettememorialpark.com/",
-    "rating": 4.0,
-    "reviews": 58,
-    "place_id": "ChIJF8Nz5tgQNYgRkN3xeWGqiK0"
-  },
-  {
-    "name": "Bianchi Monuments",
-    "city": "Monessen",
-    "state": "Pennsylvania",
-    "address": "173 Donner Ave, Monessen, PA 15062",
-    "phone": "+1 724-684-7224",
-    "website": "",
-    "rating": 3.7,
-    "reviews": 0,
-    "place_id": "ChIJ6UkjHQYdNYgR0CRjjYuEUh0"
-  },
-  {
-    "name": "Skylar Neese Memorial",
-    "city": "Spraggs",
-    "state": "Pennsylvania",
-    "address": "436 Morris Run Rd, Spraggs, PA 15362",
-    "phone": "",
-    "website": "http://skylarneesemurder.com/memorial.html",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJAygd_cyaNYgRJUDdnsbegXc"
-  },
-  {
     "name": "Direct Cremations Plus",
     "city": "Uniontown",
     "state": "Pennsylvania",
@@ -36562,171 +32591,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJWfWOqys-NYgRQ_dLIAbVOZQ"
-  },
-  {
-    "name": "Sylvan Heights Cemetery",
-    "city": "Uniontown",
-    "state": "Pennsylvania",
-    "address": "603 N Gallatin Ave Ext, Uniontown, PA 15401",
-    "phone": "+1 724-578-2236",
-    "website": "https://www.sylvanheightscemetery.com/",
-    "rating": 3.9,
-    "reviews": 49,
-    "place_id": "ChIJS5kYMGU-NYgRjJEcK8_DjQs"
-  },
-  {
-    "name": "Jefferson Memorials",
-    "city": "Smithfield",
-    "state": "Pennsylvania",
-    "address": "2886 Morgantown Rd, Smithfield, PA 15478",
-    "phone": "+1 724-564-2110",
-    "website": "http://www.jefferson-memorials.com/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJ9cOOyKprNYgRailEqXLSNLA"
-  },
-  {
-    "name": "Armagh Memorial Field",
-    "city": "Milroy",
-    "state": "Pennsylvania",
-    "address": "8620 E Back Mountain Rd, Milroy, PA 17063",
-    "phone": "+1 717-667-6413",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 13,
-    "place_id": "ChIJzblCOjvazokRc9iK2lC6aoM"
-  },
-  {
-    "name": "Clarence Schock Memorial Park",
-    "city": "Manheim",
-    "state": "Pennsylvania",
-    "address": "3283 Pinch Rd, Manheim, PA 17545",
-    "phone": "+1 717-964-3808",
-    "website": "http://www.parkatgovernordick.org/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJMRk1SKqgyIkROxW4hAED-3A"
-  },
-  {
-    "name": "Weaver Memorials",
-    "city": "Mount Joy",
-    "state": "Pennsylvania",
-    "address": "1854 W Main St, Mount Joy, PA 17552",
-    "phone": "+1 717-653-0380",
-    "website": "https://weavermemorials.com/locations/mount-joy/",
-    "rating": 4.4,
-    "reviews": 21,
-    "place_id": "ChIJiVX97iuZyIkRxl_oHgspihM"
-  },
-  {
-    "name": "Gingrich Memorials",
-    "city": "Mechanicsburg",
-    "state": "Pennsylvania",
-    "address": "5243 Simpson Ferry Rd, Mechanicsburg, PA 17050",
-    "phone": "+1 717-766-5622",
-    "website": "https://gingrichmemorials.com/",
-    "rating": 2.5,
-    "reviews": 2,
-    "place_id": "ChIJv5c-nSHoyIkR65lNF26jduk"
-  },
-  {
-    "name": "Golden Lake Memorials",
-    "city": "Mechanicsburg",
-    "state": "Pennsylvania",
-    "address": "210 Andersontown Rd, Mechanicsburg, PA 17055",
-    "phone": "+1 717-691-3294",
-    "website": "http://www.goldenlakememorials.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJA6Hdp0bpyIkR9ncm-yaAisI"
-  },
-  {
-    "name": "Millbach Community Cemetery",
-    "city": "Newmanstown",
-    "state": "Pennsylvania",
-    "address": "Millbach Rd, Newmanstown, PA 17073",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6rq0cAPxokRDTXlB2unLbM"
-  },
-  {
-    "name": "Rice Memorial Works",
-    "city": "New Bloomfield",
-    "state": "Pennsylvania",
-    "address": "421 W Main St, New Bloomfield, PA 17068",
-    "phone": "+1 717-582-2512",
-    "website": "https://gingrichmemorials.com/new-bloomfield-pa",
-    "rating": 4.0,
-    "reviews": 3,
-    "place_id": "ChIJW8oFDQMoyYkR21Za75H0LGo"
-  },
-  {
-    "name": "Lind Memorial Cemetery",
-    "city": "Lewistown",
-    "state": "Pennsylvania",
-    "address": "HCWQ+J8, Lewistown, PA 17044",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJKWVIFAA1yYkRV8MaFs2h4QE"
-  },
-  {
-    "name": "Newport Cemetery",
-    "city": "Newport",
-    "state": "Pennsylvania",
-    "address": "1125 Middle Ridge Rd, Newport, PA 17074",
-    "phone": "+1 717-567-3429",
-    "website": "http://newportcemetery.org/nc/about-us/",
-    "rating": 3.2,
-    "reviews": 5,
-    "place_id": "ChIJs-oFEofWyIkRBCRY0eL3KSc"
-  },
-  {
-    "name": "Basom Memorial Park",
-    "city": "Richfield",
-    "state": "Pennsylvania",
-    "address": "6972 Heister Valley Rd, Richfield, PA 17086",
-    "phone": "",
-    "website": "http://basompark.com/",
-    "rating": 4.5,
-    "reviews": 64,
-    "place_id": "ChIJ63aN28Qoz4kRzZMKd_Z3yyc"
-  },
-  {
-    "name": "Evans Eagle Burial Vault Co",
-    "city": "Schaefferstown",
-    "state": "Pennsylvania",
-    "address": "611 W Main St, Schaefferstown, PA 17088",
-    "phone": "+1 717-949-3280",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJQ1Xba8waxokRksy04PmfnhE"
-  },
-  {
-    "name": "Connellsville Memorials",
-    "city": "Connellsville",
-    "state": "Pennsylvania",
-    "address": "809 Blackstone Rd B, Connellsville, PA 15425",
-    "phone": "+1 724-628-9720",
-    "website": "https://connellsvillememorials.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJqWat3SslNYgRWo8VvlMQZd8"
-  },
-  {
-    "name": "Sylvania Hills Memorial Park",
-    "city": "Rochester",
-    "state": "Pennsylvania",
-    "address": "273 PA-68, Rochester, PA 15074",
-    "phone": "+1 724-775-6300",
-    "website": "https://www.dignitymemorial.com/funeral-homes/pennsylvania/rochester/saul-gabauer-funeral-home-inc/4115%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.1,
-    "reviews": 35,
-    "place_id": "ChIJeTq4ngNwNIgR_xzdoxF5OfM"
   },
   {
     "name": "Silbaugh Vault & Burial Service Inc.",
@@ -36740,28 +32604,6 @@
     "place_id": "ChIJf3MDdLI_NYgR259BVaZDGSs"
   },
   {
-    "name": "East Smithfield Union Cemetery",
-    "city": "Milan",
-    "state": "Pennsylvania",
-    "address": "205 Peas Hill Rd, Milan, PA 18831",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ37HJXAAF0IkRL6y81659VDk"
-  },
-  {
-    "name": "Birchard Monuments",
-    "city": "Montrose",
-    "state": "Pennsylvania",
-    "address": "116 Church St, Montrose, PA 18801",
-    "phone": "+1 570-278-3212",
-    "website": "http://www.birchardmonument.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJdWoOKJ7a2okRe-C2V88uXTc"
-  },
-  {
     "name": "Lawrence E. Young Funeral Home",
     "city": "Newton Township",
     "state": "Pennsylvania",
@@ -36773,138 +32615,6 @@
     "place_id": "ChIJO0XDRLInxYkR7E1lfnIRETQ"
   },
   {
-    "name": "Lunger Monument Designs LLC",
-    "city": "Tunkhannock",
-    "state": "Pennsylvania",
-    "address": "3735 US-6, Tunkhannock, PA 18657",
-    "phone": "+1 570-836-9777",
-    "website": "http://www.lungermonument.com/",
-    "rating": 4.9,
-    "reviews": 195,
-    "place_id": "ChIJB3mrsI8wxYkRycpaDX6-BIs"
-  },
-  {
-    "name": "Bradford County Memorial Park",
-    "city": "Towanda",
-    "state": "Pennsylvania",
-    "address": "20452 Rt 6, Towanda, PA 18848",
-    "phone": "+1 570-606-3329",
-    "website": "http://www.bradfordcemetery.com/",
-    "rating": 4.4,
-    "reviews": 24,
-    "place_id": "ChIJ-0-c9o8B0IkRX5POEy86uEY"
-  },
-  {
-    "name": "Pioneer Vault Inc",
-    "city": "Plumsteadville",
-    "state": "Pennsylvania",
-    "address": "5990 Anne Dr, Plumsteadville, PA 18949",
-    "phone": "+1 215-766-2943",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 8,
-    "place_id": "ChIJz4azqlkDxIkRyGnkKdDx9x4"
-  },
-  {
-    "name": "Nockamixon Union Cemetery",
-    "city": "Ferndale",
-    "state": "Pennsylvania",
-    "address": "Church Hill Rd, Ferndale, PA 18921",
-    "phone": "+1 610-847-5937",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ4bcTka0RxIkR2hyekszmIfo"
-  },
-  {
-    "name": "Fountainville Chapel Cemetery",
-    "city": "Doylestown",
-    "state": "Pennsylvania",
-    "address": "1324 Ferry Rd, Doylestown, PA 18901",
-    "phone": "+1 215-348-3911",
-    "website": "https://fountainvillecemetery.com/contact-information/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJQaa92kodxIkRxani_nQHDCo"
-  },
-  {
-    "name": "Marshalls Monuments",
-    "city": "Uniontown",
-    "state": "Pennsylvania",
-    "address": "50 E Fayette St, Uniontown, PA 15401",
-    "phone": "+1 724-438-5200",
-    "website": "https://marshallsmonuments.net/",
-    "rating": 4.7,
-    "reviews": 15,
-    "place_id": "ChIJySzd-jM-NYgR6QYPPHburEs"
-  },
-  {
-    "name": "Memorial Highway Chevrolet of Somerset",
-    "city": "Somerset",
-    "state": "Pennsylvania",
-    "address": "2006 N Ctr Ave, Somerset, PA 15501",
-    "phone": "+1 814-483-7015",
-    "website": "https://www.memorialchevrolet.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp_sales_websitelink",
-    "rating": 4.7,
-    "reviews": 487,
-    "place_id": "ChIJffF-167fyokRMDn7QeE4wcE"
-  },
-  {
-    "name": "Johnson Memorial Co",
-    "city": "Meyersdale",
-    "state": "Pennsylvania",
-    "address": "20 Salisbury St, Meyersdale, PA 15552",
-    "phone": "+1 814-634-0622",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 10,
-    "place_id": "ChIJdS83hCPAyokRFk4RHYG91UM"
-  },
-  {
-    "name": "Flight 93 National Memorial",
-    "city": "Stoystown",
-    "state": "Pennsylvania",
-    "address": "6424 Lincoln Hwy, Stoystown, PA 15563",
-    "phone": "+1 814-893-6322",
-    "website": "http://www.nps.gov/flni/index.htm",
-    "rating": 4.9,
-    "reviews": 11904,
-    "place_id": "ChIJQd8arWHiyokRKthBRHyXxw0"
-  },
-  {
-    "name": "All Faiths Chapel & Mausoleum",
-    "city": "Windber",
-    "state": "Pennsylvania",
-    "address": "226 Cemetery Dr, Windber, PA 15963",
-    "phone": "+1 814-467-4362",
-    "website": "http://allfaithsrichland.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ07mXQ_YFy4kRAd30CY39tiU"
-  },
-  {
-    "name": "Shetler Memorials",
-    "city": "Johnstown",
-    "state": "Pennsylvania",
-    "address": "935 Tire Hill Rd, Johnstown, PA 15905",
-    "phone": "+1 814-288-1087",
-    "website": "http://www.shetlermemorials.com/",
-    "rating": 4.9,
-    "reviews": 16,
-    "place_id": "ChIJvR-daQoay4kR55j9g6sCcSs"
-  },
-  {
-    "name": "Flight 93 National Memorial - Visitor Center",
-    "city": "Stoystown",
-    "state": "Pennsylvania",
-    "address": "6424 Lincoln Hwy, Stoystown, PA 15563",
-    "phone": "+1 814-893-6322",
-    "website": "https://www.nps.gov/flni/planyourvisit/vc.htm",
-    "rating": 5.0,
-    "reviews": 270,
-    "place_id": "ChIJXQi6nQ7jyokRYn_4fTYJSmo"
-  },
-  {
     "name": "Flight 93 Memorial Chapel",
     "city": "Friedens",
     "state": "Pennsylvania",
@@ -36914,39 +32624,6 @@
     "rating": 4.7,
     "reviews": 102,
     "place_id": "ChIJp6w_yMfmyokR2Yje50doAfg"
-  },
-  {
-    "name": "Friends of Flight 93 National Memorial",
-    "city": "Stoystown",
-    "state": "Pennsylvania",
-    "address": "6424 Lincoln Hwy, Stoystown, PA 15563",
-    "phone": "+1 814-893-6552",
-    "website": "https://www.flight93friends.org/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJC49u4MTgHkYRKPdzTjupK7g"
-  },
-  {
-    "name": "Memorial Plaza",
-    "city": "Stoystown",
-    "state": "Pennsylvania",
-    "address": "332V+XW, Stoystown, PA 15563",
-    "phone": "",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJmckRsqXjyokRpEi9K1mjpOk"
-  },
-  {
-    "name": "National Flight 93 Memorial - Boulder",
-    "city": "Stoystown",
-    "state": "Pennsylvania",
-    "address": "691 Skyline Rd, Stoystown, PA 15563",
-    "phone": "",
-    "website": "https://home.nps.gov/flni/index.htm",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJURlEEQDjyokR9DYu7y5qhIQ"
   },
   {
     "name": "Henderson Funeral Home",
@@ -36971,17 +32648,6 @@
     "place_id": "ChIJz5zQMGqPMogRTmT7zgUjWpU"
   },
   {
-    "name": "Juniata Memorial Park",
-    "city": "Lewistown",
-    "state": "Pennsylvania",
-    "address": "9010 US-522, Lewistown, PA 17044",
-    "phone": "+1 240-650-9532",
-    "website": "https://www.juniatamemorial.com/",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJxaqjbxJMyYkRw-xPatQBOik"
-  },
-  {
     "name": "Sell Chapel",
     "city": "Elizabethtown",
     "state": "Pennsylvania",
@@ -36993,94 +32659,6 @@
     "place_id": "ChIJ8znDa8uZyIkRdsJpuVKwmKA"
   },
   {
-    "name": "Thomas M. Clickett Memorials",
-    "city": "Union City",
-    "state": "Pennsylvania",
-    "address": "16729 State Hwy 8 #9155, Union City, PA 16438",
-    "phone": "+1 814-438-7349",
-    "website": "https://www.clickettmemorials.com/",
-    "rating": 4.7,
-    "reviews": 11,
-    "place_id": "ChIJ3yf-20WRMogR0RBnJtcaEWo"
-  },
-  {
-    "name": "Seeley Memorials",
-    "city": "Titusville",
-    "state": "Pennsylvania",
-    "address": "11664 Hydetown Rd, Titusville, PA 16354",
-    "phone": "+1 814-827-4281",
-    "website": "http://seeleymemorials.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ5b4SHd7CMogRYT9zq2UZflk"
-  },
-  {
-    "name": "Warren County Memorial Park",
-    "city": "Warren",
-    "state": "Pennsylvania",
-    "address": "20050 US-6, Warren, PA 16365",
-    "phone": "+1 814-723-1540",
-    "website": "http://www.wcmpark.org/",
-    "rating": 2.8,
-    "reviews": 8,
-    "place_id": "ChIJx_EFaZ1FzYkRBGCiuGpGUGQ"
-  },
-  {
-    "name": "Heath Memorials",
-    "city": "Seneca",
-    "state": "Pennsylvania",
-    "address": "3431 PA-257, Seneca, PA 16346",
-    "phone": "+1 814-677-4030",
-    "website": "http://www.franklingraniteworks.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJa0rT_IQhM4gRnC-kz6nF1u4"
-  },
-  {
-    "name": "Walter Dick Memorial Park",
-    "city": "Brookville",
-    "state": "Pennsylvania",
-    "address": "543 Water Plant Rd, Brookville, PA 15825",
-    "phone": "",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 0,
-    "place_id": "ChIJwR2_NtDDzIkRe1dSu-CzYKQ"
-  },
-  {
-    "name": "Clarion Cemetery",
-    "city": "Clarion",
-    "state": "Pennsylvania",
-    "address": "56 S 2nd Ave, Clarion, PA 16214",
-    "phone": "+1 814-319-6417",
-    "website": "http://www.clarioncemetery.org/",
-    "rating": 3.0,
-    "reviews": 5,
-    "place_id": "ChIJOa4ykjAzM4gRvx3RvyIQKo8"
-  },
-  {
-    "name": "Clarion Monuments",
-    "city": "Clarion",
-    "state": "Pennsylvania",
-    "address": "15760 Rte 322, Clarion, PA 16214",
-    "phone": "+1 814-764-3523",
-    "website": "http://www.clarionmonuments.com/",
-    "rating": 5.0,
-    "reviews": 18,
-    "place_id": "ChIJE1M_gpLMzIkR8y0bCekDwx0"
-  },
-  {
-    "name": "Sunset Hill Memorial Gardens",
-    "city": "Franklin",
-    "state": "Pennsylvania",
-    "address": "6615 US-322, Franklin, PA 16323",
-    "phone": "+1 814-923-0545",
-    "website": "https://www.sunsethillmemorial.com/",
-    "rating": 3.6,
-    "reviews": 7,
-    "place_id": "ChIJP7seykQiM4gRtMKi9ZUb9es"
-  },
-  {
     "name": "Mc Kinney Funeral Home",
     "city": "Sugar Grove",
     "state": "Pennsylvania",
@@ -37090,72 +32668,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ2_RcnoRUzYkRR5SZp2SIqu8"
-  },
-  {
-    "name": "Mitchell Memorials",
-    "city": "Cambridge Springs",
-    "state": "Pennsylvania",
-    "address": "26509 Old State Hwy 86, Cambridge Springs, PA 16403",
-    "phone": "+1 814-398-2652",
-    "website": "https://mitchellmemorials.com/",
-    "rating": 4.6,
-    "reviews": 5,
-    "place_id": "ChIJfzENSVOKMogRYi3zyUyAs5U"
-  },
-  {
-    "name": "Springfield Monument Co",
-    "city": "East Springfield",
-    "state": "Pennsylvania",
-    "address": "11885 E Main St, East Springfield, PA 16411",
-    "phone": "+1 814-922-3596",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJaWVrhaRtMogRBluprD0QEKE"
-  },
-  {
-    "name": "Clickett’s Star Memorials Erie, Pa and Star Memorial Gallery In Corry, Pa.",
-    "city": "Erie",
-    "state": "Pennsylvania",
-    "address": "2917 Pittsburgh Ave, Erie, PA 16508",
-    "phone": "+1 814-835-1163",
-    "website": "",
-    "rating": 2.0,
-    "reviews": 0,
-    "place_id": "ChIJYfH1AbZ_MogRJj78BQWNmV0"
-  },
-  {
-    "name": "Ericson Memorial Studios",
-    "city": "Erie",
-    "state": "Pennsylvania",
-    "address": "3803 W Ridge Rd, Erie, PA 16506",
-    "phone": "+1 814-833-7816",
-    "website": "http://www.ericsonmemorials.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJuyDpVe9-MogRMTvFStc11sw"
-  },
-  {
-    "name": "Dan Rice Monument",
-    "city": "Girard",
-    "state": "Pennsylvania",
-    "address": "45-61 Main St W, Girard, PA 16417",
-    "phone": "",
-    "website": "http://www.danricedays.com/who-is-dan-rice.php",
-    "rating": 4.2,
-    "reviews": 9,
-    "place_id": "ChIJs1YOQDRwMogRy8D0MChUEUY"
-  },
-  {
-    "name": "WINTERGREEN GORGE CEMETERY | Erie Cemetery Association",
-    "city": "Erie",
-    "state": "Pennsylvania",
-    "address": "2601 Norcross Rd, Erie, PA 16510",
-    "phone": "+1 814-825-5530",
-    "website": "http://www.eriecemeteryassoc.com/",
-    "rating": 4.1,
-    "reviews": 22,
-    "place_id": "ChIJb19H5QuCMogRZK_l2G-OM7w"
   },
   {
     "name": "Bracken Funeral Home Inc",
@@ -37213,160 +32725,6 @@
     "place_id": "ChIJDz6J7HKMyIkRNKe91uTCYk8"
   },
   {
-    "name": "Suburban Memorial Garden",
-    "city": "Dover",
-    "state": "Pennsylvania",
-    "address": "3825 Bull Rd, Dover, PA 17315",
-    "phone": "+1 717-543-0270",
-    "website": "https://www.suburbanmemorialgardens.com/",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJ_RPU2TeNyIkRVno-4annKkc"
-  },
-  {
-    "name": "Delp Monument Co",
-    "city": "Blue Ball",
-    "state": "Pennsylvania",
-    "address": "4256 Division Hwy, Blue Ball, PA 17506",
-    "phone": "+1 717-355-2830",
-    "website": "http://www.delpmonument.com/",
-    "rating": 4.6,
-    "reviews": 9,
-    "place_id": "ChIJEf2nJYRqxokRaeyg8hRHOAU"
-  },
-  {
-    "name": "Charles Evans Cemetery",
-    "city": "Reading",
-    "state": "Pennsylvania",
-    "address": "1119 Centre Ave, Reading, PA 19601",
-    "phone": "+1 610-372-1563",
-    "website": "http://www.charlesevanscemetery.org/",
-    "rating": 4.4,
-    "reviews": 20,
-    "place_id": "ChIJH2d8wD13xokR_MZjIqQILjc"
-  },
-  {
-    "name": "Laureldale Cemetery",
-    "city": "Reading",
-    "state": "Pennsylvania",
-    "address": "4631 Pottsville Pike, Reading, PA 19605",
-    "phone": "+1 610-921-2331",
-    "website": "http://www.laureldalecemeteryrhoadsmemorials.org/",
-    "rating": 4.9,
-    "reviews": 15,
-    "place_id": "ChIJva_Qs9p3xokR7uiPaCXVFW4"
-  },
-  {
-    "name": "Cedar Grove Cemetery",
-    "city": "Adamstown",
-    "state": "Pennsylvania",
-    "address": "Adamstown, PA 19501",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____0xBtxokR_oQT2WivhEY"
-  },
-  {
-    "name": "St. Mary's Cemetery",
-    "city": "Reading",
-    "state": "Pennsylvania",
-    "address": "679-699 Upland Ave, Reading, PA 19607",
-    "phone": "+1 610-929-2613",
-    "website": "http://gethcem.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJceraF-ZwxokRq3P_vDoR5Z8"
-  },
-  {
-    "name": "Catawissa Monument",
-    "city": "Catawissa",
-    "state": "Pennsylvania",
-    "address": "428 Mill St, Catawissa, PA 17820",
-    "phone": "+1 570-356-2305",
-    "website": "http://www.monumentscatawissa.com/",
-    "rating": 4.1,
-    "reviews": 9,
-    "place_id": "ChIJT49rjqhiz4kRGvqXAX7qfG8"
-  },
-  {
-    "name": "Hooded Grave Cemetery",
-    "city": "Catawissa",
-    "state": "Pennsylvania",
-    "address": "277 Longwoods Rd, Catawissa, PA 17820",
-    "phone": "",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 4,
-    "place_id": "ChIJ3TI2CpBiz4kRkbsCmR-Mac4"
-  },
-  {
-    "name": "Sunbury Monumental Works",
-    "city": "Sunbury",
-    "state": "Pennsylvania",
-    "address": "1310 Market St, Sunbury, PA 17801",
-    "phone": "+1 570-286-0781",
-    "website": "http://www.sunburymonuments.com/",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJ2Qfw3V9qz4kRcNPeKEPPX-E"
-  },
-  {
-    "name": "Campbell-Fantini Monument Company",
-    "city": "Mt Carmel",
-    "state": "Pennsylvania",
-    "address": "193 Front St, Mt Carmel, PA 17851",
-    "phone": "+1 570-373-3741",
-    "website": "https://campbellfantinimonuments.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJJUKprVCLxYkR5AUEq0H2NNM"
-  },
-  {
-    "name": "UPMC Memorial Emergency Department (ED)",
-    "city": "York",
-    "state": "Pennsylvania",
-    "address": "1701 Innovation Dr, York, PA 17408",
-    "phone": "+1 717-849-5730",
-    "website": "https://www.upmc.com/locations/hospitals/memorial/services/emergency%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dbusiness-profile%26utm_content%3Demergency-cpa-emergency-department-at-upmc-memorial",
-    "rating": 2.1,
-    "reviews": 63,
-    "place_id": "ChIJ2_OnuuCOyIkR4cNvE_rVY88"
-  },
-  {
-    "name": "Beaver Memorial United Methodist",
-    "city": "Lewisburg",
-    "state": "Pennsylvania",
-    "address": "42 S 3rd St, Lewisburg, PA 17837",
-    "phone": "+1 570-524-0809",
-    "website": "https://www.beavermethodist.org/",
-    "rating": 4.5,
-    "reviews": 11,
-    "place_id": "ChIJu2FTHq4Tz4kRMK6bhnTVRPA"
-  },
-  {
-    "name": "The Elizabethville Monument Company",
-    "city": "Elizabethville",
-    "state": "Pennsylvania",
-    "address": "26 E Broad St, Elizabethville, PA 17023",
-    "phone": "+1 717-362-1166",
-    "website": "http://monumentcompany.com/",
-    "rating": 4.8,
-    "reviews": 12,
-    "place_id": "ChIJ32YuApFKz4kR_MAbcAotYF0"
-  },
-  {
-    "name": "Round Hill Cemetery",
-    "city": "Elizabeth",
-    "state": "Pennsylvania",
-    "address": "2131 Round Hill Church Rd, Elizabeth, PA 15037",
-    "phone": "+1 412-384-8060",
-    "website": "http://roundhillcemetery.com/",
-    "rating": 2.7,
-    "reviews": 7,
-    "place_id": "ChIJRSs7v7vjNIgRyX_vFeV_xdc"
-  },
-  {
     "name": "S M Finney Funeral Home Inc",
     "city": "West Elizabeth",
     "state": "Pennsylvania",
@@ -37400,39 +32758,6 @@
     "place_id": "ChIJ1WrmgpliNIgRNDDEfi2ZuHw"
   },
   {
-    "name": "Lebanon Chapel Mausoleum",
-    "city": "West Mifflin",
-    "state": "Pennsylvania",
-    "address": "2701 Old Elizabeth Rd, West Mifflin, PA 15122",
-    "phone": "+1 412-672-6287",
-    "website": "http://lebanonmausoleum.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJK1hZVqX6NIgR7ytvrcu3z2w"
-  },
-  {
-    "name": "Memorial Highway Chevrolet of West Mifflin",
-    "city": "West Mifflin",
-    "state": "Pennsylvania",
-    "address": "2430 Lebanon Church Rd, West Mifflin, PA 15122",
-    "phone": "+1 412-466-9210",
-    "website": "https://www.memorialchevywestmifflin.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp",
-    "rating": 4.3,
-    "reviews": 1565,
-    "place_id": "ChIJlQrzO6P6NIgR3LVpzHG5ea8"
-  },
-  {
-    "name": "Ingomar M.E. Church Cemetery",
-    "city": "Pittsburgh",
-    "state": "Pennsylvania",
-    "address": "1501 W Ingomar Rd, Pittsburgh, PA 15237",
-    "phone": "+1 412-364-3613",
-    "website": "http://ingomarcemetery.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ6ZAaukWKNIgRK1PXfR9nO4Y"
-  },
-  {
     "name": "Hunter Funeral Home, Inc",
     "city": "McKeesport",
     "state": "Pennsylvania",
@@ -37442,182 +32767,6 @@
     "rating": 4.8,
     "reviews": 4,
     "place_id": "ChIJc1eWPozlNIgRDZb1e9kion8"
-  },
-  {
-    "name": "Rome Monument Nelson Branch",
-    "city": "North Versailles Township",
-    "state": "Pennsylvania",
-    "address": "630 Lincoln Hwy, North Versailles Township, PA 15137",
-    "phone": "+1 412-823-1900",
-    "website": "https://www.romemonuments.com/east_mcKeesport_pa_showroom",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJycCvFtXoNIgRZwxwmUlzf6k"
-  },
-  {
-    "name": "Good Shepherd Cemetery",
-    "city": "Monroeville",
-    "state": "Pennsylvania",
-    "address": "733 Patton St, Monroeville, PA 15146",
-    "phone": "+1 412-824-0355",
-    "website": "https://ccapgh.org/cemeteries/good-shepherd-cemetery/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJIwm4ET7pNIgRXjOCyEbRMhg"
-  },
-  {
-    "name": "Beloved Pet Cremations, LLC",
-    "city": "White Oak",
-    "state": "Pennsylvania",
-    "address": "2800 Oneil Blvd Suite 2, White Oak, PA 15131",
-    "phone": "+1 412-824-0092",
-    "website": "https://belovedpetservices.com/",
-    "rating": 4.5,
-    "reviews": 18,
-    "place_id": "ChIJH0LsAazoNIgRL72_CjAO7aY"
-  },
-  {
-    "name": "Grandview Cemetery",
-    "city": "North Versailles Township",
-    "state": "Pennsylvania",
-    "address": "1301 Lincoln Hwy, North Versailles Township, PA 15137",
-    "phone": "+1 412-823-7070",
-    "website": "http://cemeterypa.com/",
-    "rating": 3.8,
-    "reviews": 4,
-    "place_id": "ChIJk_iTzfroNIgRN36MnJWLOPM"
-  },
-  {
-    "name": "St Joseph Cemetery & Mausoleum",
-    "city": "North Versailles Township",
-    "state": "Pennsylvania",
-    "address": "1443 Lincoln Hwy, North Versailles Township, PA 15137",
-    "phone": "+1 412-823-9111",
-    "website": "https://ccapgh.org/cemeteries/st-joseph-cemetery/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJx2ABH_DoNIgRLzt7pKm0dB0"
-  },
-  {
-    "name": "Eastern Casket Inc",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "2215 W Hunting Park Ave, Philadelphia, PA 19140",
-    "phone": "+1 215-225-3300",
-    "website": "http://www.easterncasket.com/",
-    "rating": 4.5,
-    "reviews": 8,
-    "place_id": "ChIJZWq-lRq4xokRnh6tJMWsK_8"
-  },
-  {
-    "name": "Resting Rainbow Pet Cremation of Philadelphia",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "7000 Holstein Ave STE 6, Philadelphia, PA 19153",
-    "phone": "+1 267-969-3169",
-    "website": "https://www.restingrainbow.com/locations/philadelphia",
-    "rating": 5.0,
-    "reviews": 43,
-    "place_id": "ChIJDYRhpI7FxokR7OKz81h1tCo"
-  },
-  {
-    "name": "Lee Monument Co",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "908 W Godfrey Ave, Philadelphia, PA 19141",
-    "phone": "+1 215-927-9800",
-    "website": "http://leemonuments.com/",
-    "rating": 4.8,
-    "reviews": 110,
-    "place_id": "ChIJ58RAiW23xokRBhAC8d_KvGg"
-  },
-  {
-    "name": "Living Flame Memorial",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "Philadelphia, PA 19106",
-    "phone": "",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJLdgQ3iDJxokRfeGmtWN3kzU"
-  },
-  {
-    "name": "Hazleton Memorial Co",
-    "city": "Hazleton",
-    "state": "Pennsylvania",
-    "address": "731 S Church St, Hazleton, PA 18201",
-    "phone": "+1 570-455-4956",
-    "website": "",
-    "rating": 2.0,
-    "reviews": 2,
-    "place_id": "ChIJ0-cv8oCkxYkRV-rjNwBV060"
-  },
-  {
-    "name": "Saint John's Union Cemetery",
-    "city": "Whitehall Township",
-    "state": "Pennsylvania",
-    "address": "3756 Glenside Dr, Whitehall Township, PA 18052",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ4cYBME84xIkRXdaT6TWtAQw"
-  },
-  {
-    "name": "H G Wilbert Smith Vault Co",
-    "city": "East Stroudsburg",
-    "state": "Pennsylvania",
-    "address": "108 Marguerite St, East Stroudsburg, PA 18301",
-    "phone": "+1 570-421-9836",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJB1JZ1I6IxIkR1cpUD496MW0"
-  },
-  {
-    "name": "Eternal Monuments PA",
-    "city": "East Stroudsburg",
-    "state": "Pennsylvania",
-    "address": "104 Cobble Ln, East Stroudsburg, PA 18301",
-    "phone": "+1 862-367-3487",
-    "website": "https://eternalmonumentspa.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJb6Ms92-JxIkRIZ-fpIi7Q7g"
-  },
-  {
-    "name": "Pine Grove Cemetery",
-    "city": "Matamoras",
-    "state": "Pennsylvania",
-    "address": "Cemetery Rd, Matamoras, PA 18336",
-    "phone": "+1 570-491-5083",
-    "website": "https://www.pinegrovecemeterypa.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJi0hJH0BFw4kR_89IBl5UdUE"
-  },
-  {
-    "name": "Tri-States Monument",
-    "city": "Matamoras",
-    "state": "Pennsylvania",
-    "address": "I-84, Matamoras, PA 18336",
-    "phone": "+1 845-858-4000",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 391,
-    "place_id": "ChIJIWwwF_tFw4kRWzEmPXrpMxI"
-  },
-  {
-    "name": "Creekside Pet Crematory",
-    "city": "Stroudsburg",
-    "state": "Pennsylvania",
-    "address": "1073 Dreher Ave, Stroudsburg, PA 18360",
-    "phone": "+1 570-420-9599",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 62,
-    "place_id": "ChIJj5uXbbWJxIkRiWMhOezNVIQ"
   },
   {
     "name": "Frank F Gigler Funeral Home",
@@ -37948,17 +33097,6 @@
     "rating": 4.9,
     "reviews": 303,
     "place_id": "ChIJY-OUQCjHxokRtN1rKQ840sc"
-  },
-  {
-    "name": "Pennsylvania Burial Co., Inc.",
-    "city": "Philadelphia",
-    "state": "Pennsylvania",
-    "address": "1327-31 S Broad St, Philadelphia, PA 19147",
-    "phone": "+1 215-334-1717",
-    "website": "http://www.pennsylvaniaburialcompany.com/",
-    "rating": 4.7,
-    "reviews": 30,
-    "place_id": "ChIJWze9lBDGxokRkZcWU3ZGYbo"
   },
   {
     "name": "McIlvaine Mundy Funeral Home & Crematory, Inc.",
@@ -39136,17 +34274,6 @@
     "rating": 5.0,
     "reviews": 10,
     "place_id": "ChIJSTn0qEDvxYkRTavIl7Atxoo"
-  },
-  {
-    "name": "Noga Memorials",
-    "city": "New Castle",
-    "state": "Pennsylvania",
-    "address": "1142 S Mill St, New Castle, PA 16101",
-    "phone": "+1 724-652-6700",
-    "website": "https://www.nogafuneralhome.com/",
-    "rating": 4.4,
-    "reviews": 5,
-    "place_id": "ChIJBzwHSY2OM4gRfIaw7g62qWM"
   },
   {
     "name": "J. Bradley McGonigle Funeral Home and Crematory Inc",
@@ -40843,17 +35970,6 @@
     "place_id": "ChIJ5Vjf4owCy4kRe18iExlgTRo"
   },
   {
-    "name": "Johnson Memorial Co",
-    "city": "Meyersdale",
-    "state": "Pennsylvania",
-    "address": "20 Salisbury St, Meyersdale, PA 15552",
-    "phone": "+1 814-634-0622",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 10,
-    "place_id": "ChIJdS83hCPAyokRFk4RHYG91UM"
-  },
-  {
     "name": "Daniel K Regan Funeral Home",
     "city": "Montrose",
     "state": "Pennsylvania",
@@ -41028,17 +36144,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJeUOM5MQONYgRdCI0nVZK8tI"
-  },
-  {
-    "name": "Means Meadow Pet Cremation Services",
-    "city": "Fayette City",
-    "state": "Pennsylvania",
-    "address": "326 Newell Rd a, Fayette City, PA 15438",
-    "phone": "+1 724-938-3008",
-    "website": "https://meansmeadowspetcremation.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJh0Dr4v8bNYgRZxakhoYIkXE"
   },
   {
     "name": "James C. Stump Funeral Home",

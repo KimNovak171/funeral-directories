@@ -9,17 +9,17 @@ import { getDirectoryIndex, getStateSummary, getGlobalStats } from "@/lib/stateF
 
 export const metadata: Metadata = {
   title:
-    "Funeral Home Directory USA & Canada | Verified Funeral Homes & Cremation Services",
+    "Funeral Home Directory USA & Canada | Funeral Homes & Cremation Services",
   description:
-    "Browse verified funeral homes across the US and Canada. Funeral homes, mortuaries, cremation providers and memorial chapels — all rated 3 stars or higher on Google Maps.",
+    "Browse funeral homes across the US and Canada: funeral homes, mortuaries, cremation providers and memorial chapels, with contact details and Google ratings.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title:
-      "Funeral Home Directory USA & Canada | Verified Funeral Homes & Cremation Services",
+      "Funeral Home Directory USA & Canada | Funeral Homes & Cremation Services",
     description:
-      "Browse verified funeral homes across the US and Canada. Funeral homes, mortuaries, cremation providers and memorial chapels — all rated 3 stars or higher on Google Maps.",
+      "Browse funeral homes across the US and Canada: funeral homes, mortuaries, cremation providers and memorial chapels, with contact details and Google ratings.",
     url: "/",
     siteName: "FuneralDirectories.com",
     type: "website",
@@ -77,7 +77,7 @@ export default async function Home() {
               Find Trusted Funeral Homes — State by State
             </h1>
             <p className="max-w-2xl text-balance text-sm sm:text-base text-surface/80">
-              Verified funeral homes, mortuaries, and cremation providers
+              Funeral homes, mortuaries, and cremation providers
               across the US and Canada. Every listing rated 3★ or higher
               on Google Maps.
             </p>
@@ -87,7 +87,7 @@ export default async function Home() {
             <div className="grid max-w-6xl gap-4 py-8 sm:grid-cols-2 lg:grid-cols-4">
               <div className="rounded-xl border-2 border-teal/30 bg-surface p-4 text-center shadow-sm">
                 <p className="text-xs font-semibold uppercase tracking-wide text-teal">
-                  Verified Funeral Homes
+                  Funeral Homes Listed
                 </p>
                 <p className="mt-2 text-2xl font-semibold text-navy">
                   {globalStats.totalFacilities.toLocaleString()}
@@ -123,7 +123,7 @@ export default async function Home() {
               <span className="font-semibold text-navy">
                 {canadaNationwideStats.totalFacilities.toLocaleString()}
               </span>{" "}
-              verified listings across{" "}
+              listings across{" "}
               {canadaNationwideStats.provinceCount.toLocaleString()}{" "}
               provinces and territories and{" "}
               {canadaNationwideStats.totalCities.toLocaleString()} cities
@@ -139,7 +139,7 @@ export default async function Home() {
               Start with a state directory
             </h2>
             <p className="mt-2 text-sm text-white/90">
-              Browse verified funeral homes by state, then drill down by
+              Browse funeral homes by state, then drill down by
               city to compare options and contact details.
             </p>
 
@@ -174,7 +174,7 @@ export default async function Home() {
           Canadian Funeral Home Directories
         </h2>
         <p className="mt-2 text-sm text-slate-600">
-          Browse verified funeral homes by Canadian province. Same
+          Browse funeral homes by Canadian province. Same
           directory experience — province by province, then by city.{" "}
           <span className="font-medium text-navy">
             {canadaNationwideStats.totalFacilities.toLocaleString()} listings
@@ -212,7 +212,7 @@ export default async function Home() {
               Featured Funeral Homes
             </h2>
             <p className="mt-1 text-sm text-slate-600">
-              Selected funeral homes across our directories — verified
+              Selected funeral homes across our directories —
               listings for families comparing local providers.
             </p>
             <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -296,7 +296,7 @@ export default async function Home() {
           <div className="mt-6 grid gap-4 md:grid-cols-3">
             <article className="rounded-xl border-l-4 border-navy border border-surface-muted bg-surface p-5 shadow-sm">
               <h3 className="text-lg font-semibold text-navy">
-                Google Verified Data
+                Google Maps Data
               </h3>
               <p className="mt-2 text-sm text-slate-600">
                 All funeral homes sourced from Google Maps with real
@@ -305,11 +305,11 @@ export default async function Home() {
             </article>
             <article className="rounded-xl border-l-4 border-navy border border-surface-muted bg-surface p-5 shadow-sm">
               <h3 className="text-lg font-semibold text-navy">
-                Quality Filtered
+                Funeral Homes Only
               </h3>
               <p className="mt-2 text-sm text-slate-600">
-                Minimum 3-star rating and irrelevant businesses removed
-                from every listing.
+                Cemeteries, monument makers and unrelated businesses are
+                left out, so every listing is a funeral home.
               </p>
             </article>
             <article className="rounded-xl border-l-4 border-navy border border-surface-muted bg-surface p-5 shadow-sm">

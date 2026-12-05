@@ -1,16 +1,5 @@
 [
   {
-    "name": "St. Mary/Putnam Cemetery",
-    "city": "Greenwich",
-    "state": "Connecticut",
-    "address": "35 Parsonage Rd, Greenwich, CT 06830",
-    "phone": "+1 203-742-1510",
-    "website": "https://ctcemeteries.org/cemeteries/st-mary-putnam/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-greenwich%26utm_id%3Dlocal%26utm_content%3Dgreenwich",
-    "rating": 4.0,
-    "reviews": 11,
-    "place_id": "ChIJr-i7p4KiwokR-I6o4APOkpo"
-  },
-  {
     "name": "Danbury Memorial Funeral Home And Cremation Services",
     "city": "Danbury",
     "state": "Connecticut",
@@ -130,17 +119,6 @@
     "rating": 4.5,
     "reviews": 8,
     "place_id": "ChIJZ9ctoUAN5okRNRV7uAu-DVo"
-  },
-  {
-    "name": "Woodtick Memorial",
-    "city": "Wolcott",
-    "state": "Connecticut",
-    "address": "420 Woodtick Rd, Wolcott, CT 06716",
-    "phone": "+1 203-879-3918",
-    "website": "https://woodtickmemorial.com/",
-    "rating": 4.9,
-    "reviews": 22,
-    "place_id": "ChIJUTKEA1vH54kRSeeDhHSZtRQ"
   },
   {
     "name": "Duksa Family Funeral Homes at Newington Memorial",
@@ -438,17 +416,6 @@
     "rating": 5.0,
     "reviews": 11,
     "place_id": "ChIJ-4DsXDAc6IkRqxAUtZ55ZyM"
-  },
-  {
-    "name": "Naugatuck Valley Memorial",
-    "city": "Naugatuck",
-    "state": "Connecticut",
-    "address": "240 N Main St, Naugatuck, CT 06770",
-    "phone": "+1 203-729-4187",
-    "website": "http://www.naugatuckvalleymemorial.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJz67G5EjC54kRqvoVTGUX3UY"
   },
   {
     "name": "Galello-Luchansky Funeral Home",
@@ -891,17 +858,6 @@
     "place_id": "ChIJGSreXDwQ6IkRz9llXYWpejw"
   },
   {
-    "name": "Woodtick Memorial",
-    "city": "Wolcott",
-    "state": "Connecticut",
-    "address": "420 Woodtick Rd, Wolcott, CT 06716",
-    "phone": "+1 203-879-3918",
-    "website": "https://woodtickmemorial.com/",
-    "rating": 4.9,
-    "reviews": 22,
-    "place_id": "ChIJUTKEA1vH54kRSeeDhHSZtRQ"
-  },
-  {
     "name": "Della Vecchia Funeral Home",
     "city": "Wolcott",
     "state": "Connecticut",
@@ -1021,17 +977,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJn1GoTUL-5okRmZ3invRVaoM"
-  },
-  {
-    "name": "All Faith Memorial Chapel",
-    "city": "South Windsor",
-    "state": "Connecticut",
-    "address": "90 John Fitch Blvd, South Windsor, CT 06074",
-    "phone": "+1 860-757-3335",
-    "website": "https://www.allfaithmemorial.com/",
-    "rating": 3.6,
-    "reviews": 35,
-    "place_id": "ChIJBYgVySpU5okRLcShpIkFqMI"
   },
   {
     "name": "Samsel & Carmon Funeral Home",
@@ -1672,17 +1617,6 @@
     "place_id": "ChIJY7N0MZ-454kRhd-K9ThX2DI"
   },
   {
-    "name": "East Windsor Cemetery Association Inc",
-    "city": "Broad Brook",
-    "state": "Connecticut",
-    "address": "Broad Brook, CT 06016",
-    "phone": "+1 860-745-8464",
-    "website": "https://www.eastwindsor-ct.gov/home/pages/cemeteries",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ77l-ESL65okRWPQIn2sAFp0"
-  },
-  {
     "name": "Bergin Funeral Home",
     "city": "Waterbury",
     "state": "Connecticut",
@@ -1703,17 +1637,6 @@
     "rating": 5.0,
     "reviews": 42,
     "place_id": "ChIJoYgkidEJ6IkRgH-qVdhcxNw"
-  },
-  {
-    "name": "Naugatuck Valley Memorial",
-    "city": "Waterbury",
-    "state": "Connecticut",
-    "address": "Grand St @, S Main St, Waterbury, CT 06702",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJU_xZOQjB54kRwW9bQmaiIAk"
   },
   {
     "name": "Graves Medley Funeral Services, Inc.",
@@ -1945,17 +1868,6 @@
     "rating": 5.0,
     "reviews": 24,
     "place_id": "ChIJ90s5dPm354kRef6uwmR5S9U"
-  },
-  {
-    "name": "Woodtick Memorial",
-    "city": "Wolcott",
-    "state": "Connecticut",
-    "address": "420 Woodtick Rd, Wolcott, CT 06716",
-    "phone": "+1 203-879-3918",
-    "website": "https://woodtickmemorial.com/",
-    "rating": 4.9,
-    "reviews": 22,
-    "place_id": "ChIJUTKEA1vH54kRSeeDhHSZtRQ"
   },
   {
     "name": "Mulryan Funeral Home",
@@ -2299,17 +2211,6 @@
     "place_id": "ChIJ43RQs5Ss54kRlOx1aqRnY4c"
   },
   {
-    "name": "Bristol Memorial Works",
-    "city": "Middletown",
-    "state": "Connecticut",
-    "address": "10 Rapallo Ave, Middletown, CT 06457",
-    "phone": "+1 860-628-2998",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ68-FO1tK5okRo-jrOBRAKDU"
-  },
-  {
     "name": "Woodbury Funeral Home",
     "city": "Woodbury",
     "state": "Connecticut",
@@ -2319,17 +2220,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ10_6tJju54kRp-u_B29FJ5I"
-  },
-  {
-    "name": "O'Donnell Monument Company",
-    "city": "Torrington",
-    "state": "Connecticut",
-    "address": "32 Spencer Rd, Torrington, CT 06790",
-    "phone": "+1 860-496-1827",
-    "website": "http://www.odonnellmonument.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJxWelkPCh54kR_8qCMH_Z-XE"
   },
   {
     "name": "W.S. Clancy Memorial Funeral Home",
@@ -2904,39 +2794,6 @@
     "place_id": "ChIJBTXeOWUO6IkRqWnqbAACTcw"
   },
   {
-    "name": "Gold Star Families Memorial Monument",
-    "city": "Berlin",
-    "state": "Connecticut",
-    "address": "68 Massirio Dr, Berlin, CT 06037",
-    "phone": "",
-    "website": "https://woodywilliams.org/monuments/ct-monument.html",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJZ4QMKL-154kRBqxQy-4OcbE"
-  },
-  {
-    "name": "Beth Alom Cemetery Association",
-    "city": "New Britain",
-    "state": "Connecticut",
-    "address": "48 Allen St, New Britain, CT 06053",
-    "phone": "+1 860-225-2817",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJm4MnYDey54kRE4e3q3ozFY4"
-  },
-  {
-    "name": "Beloved Companions, LLC. Pet Funeral & Cremation Services",
-    "city": "New Britain",
-    "state": "Connecticut",
-    "address": "155 John Downey Dr, New Britain, CT 06051",
-    "phone": "+1 860-438-7676",
-    "website": "http://belovedcompanions.com/",
-    "rating": 4.8,
-    "reviews": 96,
-    "place_id": "ChIJG5GJQNuo54kRFLbWl7t9TgU"
-  },
-  {
     "name": "Leo P. Gallagher & Son Funeral Home",
     "city": "Greenwich",
     "state": "Connecticut",
@@ -2957,17 +2814,6 @@
     "rating": 4.8,
     "reviews": 84,
     "place_id": "ChIJ9WzOwI2hwokRXCqvSLE3ThU"
-  },
-  {
-    "name": "Berlin-Peck Memorial Library",
-    "city": "Berlin",
-    "state": "Connecticut",
-    "address": "234 Kensington Rd, Berlin, CT 06037",
-    "phone": "+1 860-828-7125",
-    "website": "http://www.berlinpeck.org/",
-    "rating": 4.6,
-    "reviews": 49,
-    "place_id": "ChIJNYSDNne054kRbXSz1AhwdDs"
   },
   {
     "name": "East Haven Memorial Funeral Home",
@@ -3001,17 +2847,6 @@
     "rating": 4.8,
     "reviews": 156,
     "place_id": "ChIJd6wR7qzZ54kR5_nmQAv8WeI"
-  },
-  {
-    "name": "The Lodge Community Chapel & Reception Hall",
-    "city": "Windsor",
-    "state": "Connecticut",
-    "address": "130 Deerfield Rd, Windsor, CT 06095",
-    "phone": "+1 888-688-8475",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 36,
-    "place_id": "ChIJy-LzDKhV5okRlXhlvo4TSXs"
   },
   {
     "name": "Mt Laurel Crematory",
@@ -3122,17 +2957,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJe3kWAxST54kRE-MGSOjHK2U"
-  },
-  {
-    "name": "Naugatuck Valley Memorial",
-    "city": "Naugatuck",
-    "state": "Connecticut",
-    "address": "240 N Main St, Naugatuck, CT 06770",
-    "phone": "+1 203-729-4187",
-    "website": "http://www.naugatuckvalleymemorial.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJz67G5EjC54kRqvoVTGUX3UY"
   },
   {
     "name": "Lillis Funeral Home",
@@ -3322,17 +3146,6 @@
     "place_id": "ChIJjaxmKsUN6IkRZu--Tiy0B4Y"
   },
   {
-    "name": "Stone Family Cremation Services & Pet Passages",
-    "city": "Southbury",
-    "state": "Connecticut",
-    "address": "125 Bullet Hill Rd North, Southbury, CT 06488",
-    "phone": "+1 203-263-2146",
-    "website": "http://munsonloveterefuneralhome.com/",
-    "rating": 4.3,
-    "reviews": 6,
-    "place_id": "ChIJyd0KKGXv54kRIR0ikMpnKeE"
-  },
-  {
     "name": "Collins Funeral Home",
     "city": "Norwalk",
     "state": "Connecticut",
@@ -3432,17 +3245,6 @@
     "place_id": "ChIJoVWlZudX5okR4CxDV2jdo6A"
   },
   {
-    "name": "St. Peter Cemetery",
-    "city": "Danbury",
-    "state": "Connecticut",
-    "address": "71 Lake Ave Ext, Danbury, CT 06810",
-    "phone": "+1 203-742-1504",
-    "website": "https://ctcemeteries.org/cemeteries/st-peter/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-danbury%26utm_id%3Dlocal%26utm_content%3Ddanbury",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJ9VtfG3hV3YkRAaosy92b3h4"
-  },
-  {
     "name": "New Britain Direct Burial and Cremation LLC",
     "city": "New Britain",
     "state": "Connecticut",
@@ -3452,17 +3254,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJATOgxbSz54kRe8h5t4ZpGmg"
-  },
-  {
-    "name": "Wooster Cemetery",
-    "city": "Danbury",
-    "state": "Connecticut",
-    "address": "20 Ellsworth Ave, Danbury, CT 06810",
-    "phone": "+1 203-748-8529",
-    "website": "http://www.wooster-cemetery.com/",
-    "rating": 4.9,
-    "reviews": 7,
-    "place_id": "ChIJLzsWkGj_54kR0Nr8oHd_ZPk"
   },
   {
     "name": "Giuliano-Sagarino Funeral Home",
@@ -3496,17 +3287,6 @@
     "rating": 4.4,
     "reviews": 23,
     "place_id": "ChIJT2w_6vdM5okRKfkozlest4w"
-  },
-  {
-    "name": "Beaverdale Memorial Park Inc",
-    "city": "New Haven",
-    "state": "Connecticut",
-    "address": "90 Pine Rock Ave, New Haven, CT 06514",
-    "phone": "+1 203-387-6601",
-    "website": "https://beaverdale.net/",
-    "rating": 4.2,
-    "reviews": 6,
-    "place_id": "ChIJkz7mEp3Z54kR7NOznGZo6OQ"
   },
   {
     "name": "Cremation Society Of New England",
@@ -3586,28 +3366,6 @@
     "place_id": "ChIJb64Hqc7B54kRZngHuIysUe4"
   },
   {
-    "name": "Norwalk Vault Co",
-    "city": "Watertown",
-    "state": "Connecticut",
-    "address": "760 Frost Bridge Rd, Watertown, CT 06779",
-    "phone": "+1 203-366-5678",
-    "website": "http://www.norwalkwilbert.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJm2WyumUO6IkRODBAfpKR2Ko"
-  },
-  {
-    "name": "Ciesco Memorials",
-    "city": "Torrington",
-    "state": "Connecticut",
-    "address": "199 Main St, Torrington, CT 06790",
-    "phone": "+1 860-482-3155",
-    "website": "https://ciescomemorials.com/",
-    "rating": 4.3,
-    "reviews": 6,
-    "place_id": "ChIJC_RXdfeY54kRBA8guU68pdo"
-  },
-  {
     "name": "O'Neill Funeral Home: Henebery Kevin M",
     "city": "Oakville",
     "state": "Connecticut",
@@ -3650,17 +3408,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJYSen0_Do54kRooyItZVSBAM"
-  },
-  {
-    "name": "Pet Passages of Southbury | Dignified Pet Cremation & Memorialialization",
-    "city": "Southbury",
-    "state": "Connecticut",
-    "address": "125 Bullet Hill Rd North, Southbury, CT 06488",
-    "phone": "+1 203-263-2146",
-    "website": "http://southbury.ct.petpassages.com/",
-    "rating": 5.0,
-    "reviews": 64,
-    "place_id": "ChIJR1jPx2Tv54kRd2Q1IiJz5bY"
   },
   {
     "name": "Warde-Chapel",
@@ -3718,17 +3465,6 @@
     "place_id": "ChIJR8d0HgCt54kR0Vwq71oyevI"
   },
   {
-    "name": "Cedar Hill Cemetery",
-    "city": "Hartford",
-    "state": "Connecticut",
-    "address": "453 Fairfield Ave, Hartford, CT 06114",
-    "phone": "+1 860-956-3311",
-    "website": "http://cedarhillcemetery.org/",
-    "rating": 4.5,
-    "reviews": 44,
-    "place_id": "ChIJLU5ku9xS5okRSkQGHRLgesU"
-  },
-  {
     "name": "Introvigne Funeral Home, Inc.",
     "city": "Stafford Springs",
     "state": "Connecticut",
@@ -3740,28 +3476,6 @@
     "place_id": "ChIJ5--VfZCS5okRZaDN_aU2-R4"
   },
   {
-    "name": "Daley-Connerton Memorial Co",
-    "city": "Bloomfield",
-    "state": "Connecticut",
-    "address": "855 Blue Hills Ave, Bloomfield, CT 06002",
-    "phone": "+1 860-242-4133",
-    "website": "http://www.daleyconnerton.com/",
-    "rating": 4.4,
-    "reviews": 20,
-    "place_id": "ChIJ4QS4p9lU5okRRs_VBrtYeCY"
-  },
-  {
-    "name": "Rogers Memorial Studio",
-    "city": "Enfield",
-    "state": "Connecticut",
-    "address": "724 Enfield St, Enfield, CT 06082",
-    "phone": "+1 860-745-2464",
-    "website": "https://rogersmemorialsct.com/%3Futm_source%3Dgbp%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 71,
-    "place_id": "ChIJbRCnjLjk5okRSfNUTzc_1FY"
-  },
-  {
     "name": "Godere Funeral Home",
     "city": "Taftville",
     "state": "Connecticut",
@@ -3771,61 +3485,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJBSGt88xw5okR0V3RKVTDgik"
-  },
-  {
-    "name": "Scoville Memorial Library",
-    "city": "Salisbury",
-    "state": "Connecticut",
-    "address": "38 Main St, Salisbury, CT 06068",
-    "phone": "+1 860-435-2838",
-    "website": "http://www.scovillelibrary.org/",
-    "rating": 5.0,
-    "reviews": 14,
-    "place_id": "ChIJ29VDOJ9_54kRR8xeffQ7vVI"
-  },
-  {
-    "name": "Memorial Hall",
-    "city": "Lakeville",
-    "state": "Connecticut",
-    "address": "11 Interlaken Rd, Lakeville, CT 06039",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ6ck5fEqB54kR6-FXmsjgB-E"
-  },
-  {
-    "name": "S.L. Zocco Memorials Inc",
-    "city": "Bloomfield",
-    "state": "Connecticut",
-    "address": "804 Blue Hills Ave, Bloomfield, CT 06002",
-    "phone": "+1 860-242-7371",
-    "website": "http://zoccomemorials.net/",
-    "rating": 4.0,
-    "reviews": 0,
-    "place_id": "ChIJKwExh9lU5okR2O_rw6MSFzw"
-  },
-  {
-    "name": "Saint Bernard's Cemetery",
-    "city": "Enfield",
-    "state": "Connecticut",
-    "address": "59 Park St, Enfield, CT 06082",
-    "phone": "+1 475-227-0206",
-    "website": "https://ccacem.org/cemeteries/saint-bernard-enfield/",
-    "rating": 3.9,
-    "reviews": 49,
-    "place_id": "ChIJT9DwqydV5okRcCyKONFaROw"
-  },
-  {
-    "name": "Rockville Monuments",
-    "city": "Tolland",
-    "state": "Connecticut",
-    "address": "144 Hartford Turnpike, Tolland, CT 06084",
-    "phone": "+1 860-870-9252",
-    "website": "http://rockvillemonumentsct.com/",
-    "rating": 3.6,
-    "reviews": 0,
-    "place_id": "ChIJcbipZyL05okRMoUIDf_S6wk"
   },
   {
     "name": "Bacon Funeral Home",
@@ -3850,17 +3509,6 @@
     "place_id": "ChIJe4-PqkMp5IkRo3LLcgRgIRU"
   },
   {
-    "name": "Angels Memorial",
-    "city": "Coventry",
-    "state": "Connecticut",
-    "address": "0008 0004 0007, Coventry, CT 06238",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJXQl4mNJf5okR5jiblPVTRJE"
-  },
-  {
     "name": "Tolland Memorial Funeral Home",
     "city": "Tolland",
     "state": "Connecticut",
@@ -3881,28 +3529,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJI0516pQr5okRwqRTj0gAC_E"
-  },
-  {
-    "name": "West Suffield Cemetery",
-    "city": "West Suffield",
-    "state": "Connecticut",
-    "address": "1120-1146 Mountain Rd, West Suffield, CT 06093",
-    "phone": "",
-    "website": "https://www.findagrave.com/cemetery/103819/west-suffield-cemetery",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJizvdGgD95okRbuip48ADeYU"
-  },
-  {
-    "name": "Kent Memorial Library",
-    "city": "Suffield",
-    "state": "Connecticut",
-    "address": "50 N Main St, Suffield, CT 06078",
-    "phone": "+1 860-668-3896",
-    "website": "http://www.suffield-library.org/",
-    "rating": 4.6,
-    "reviews": 26,
-    "place_id": "ChIJx5N3w-D85okRcDy0Cn7f_-0"
   },
   {
     "name": "Flatow Funeral Home",
@@ -3936,17 +3562,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJUwzCs_gw5okRkpnQFdDG7mc"
-  },
-  {
-    "name": "Rocky Hill Vault Inc",
-    "city": "Cromwell",
-    "state": "Connecticut",
-    "address": "225 Shunpike Rd, Cromwell, CT 06416",
-    "phone": "+1 860-529-2597",
-    "website": "",
-    "rating": 4.1,
-    "reviews": 9,
-    "place_id": "ChIJVWz_eJBM5okRy07NUaF7dBI"
   },
   {
     "name": "Shoreline Cremation",
@@ -4024,50 +3639,6 @@
     "rating": 4.7,
     "reviews": 12,
     "place_id": "ChIJm4Ta8k9x5okRXoLScqagZkE"
-  },
-  {
-    "name": "Serenity Sea Burials",
-    "city": "Niantic",
-    "state": "Connecticut",
-    "address": "22 N Pine St, Niantic, CT 06357",
-    "phone": "+1 860-885-8018",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJC2Br5lUQ5okRWs5VtA_Dhn4"
-  },
-  {
-    "name": "Wilbert Vault-E Connecticut",
-    "city": "Waterford",
-    "state": "Connecticut",
-    "address": "21 Industrial Dr, Waterford, CT 06385",
-    "phone": "+1 860-439-1439",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJIdkeHhUS5okRx62WfNbFyO8"
-  },
-  {
-    "name": "Hawley Lincoln Memorial",
-    "city": "New Haven",
-    "state": "Connecticut",
-    "address": "424 Elm St, New Haven, CT 06511",
-    "phone": "+1 203-787-4101",
-    "website": "http://www.hawleylincolnmemorial.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ-WkU-cHZ54kRvDRnab5-4Gk"
-  },
-  {
-    "name": "Shelley Brothers Monuments",
-    "city": "Guilford",
-    "state": "Connecticut",
-    "address": "724 Boston Post Rd, Guilford, CT 06437",
-    "phone": "+1 203-453-9129",
-    "website": "https://shelleybrothers.com/%3Fy_source%3D1_MTMyNzc0NDYtNzE1LWxvY2F0aW9uLndlYnNpdGU%253D",
-    "rating": 5.0,
-    "reviews": 306,
-    "place_id": "ChIJBZqw8nIr5okRTJ3Up41GwkA"
   },
   {
     "name": "West Haven Funeral Home",
@@ -4268,28 +3839,6 @@
     "place_id": "ChIJ03ioBZd06IkRpU1cSOt-_IU"
   },
   {
-    "name": "In Memoriam Cemetery Associates",
-    "city": "Wallingford",
-    "state": "Connecticut",
-    "address": "18 Maplewood Ave, Wallingford, CT 06492",
-    "phone": "+1 203-269-9840",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 7,
-    "place_id": "ChIJ8yeVlqbO54kRrltNQjeD10g"
-  },
-  {
-    "name": "Farmingdale Monument Co",
-    "city": "New Britain",
-    "state": "Connecticut",
-    "address": "764 Farmington Ave, New Britain, CT 06053",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJIVctUhey54kRlqf86sI1qt4"
-  },
-  {
     "name": "Baker Funeral Services Inc",
     "city": "Norwalk",
     "state": "Connecticut",
@@ -4310,105 +3859,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJhdGbXPcM6IkR8gq-4rRjexY"
-  },
-  {
-    "name": "Sons of Jacob Cemetery",
-    "city": "Torrington",
-    "state": "Connecticut",
-    "address": "1700 Winsted Rd, Torrington, CT 06790",
-    "phone": "+1 203-217-5596",
-    "website": "https://sites.google.com/view/sonsofjacobcemetery/home",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__8_Z1qf54kREQsbkdgdjAw"
-  },
-  {
-    "name": "Beloved Companions Pet Funeral & Cremation Services",
-    "city": "West Hartford",
-    "state": "Connecticut",
-    "address": "1123 New Britain Ave, West Hartford, CT 06110",
-    "phone": "+1 860-956-5050",
-    "website": "https://belovedcompanions.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJmRjCNkat54kRioi7qYnO3Xo"
-  },
-  {
-    "name": "Saint James Cemetery",
-    "city": "Manchester",
-    "state": "Connecticut",
-    "address": "368 Broad St, Manchester, CT 06040",
-    "phone": "+1 860-646-3772",
-    "website": "https://ccacem.org/",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJASc6a29X5okRUYif3PgO5sc"
-  },
-  {
-    "name": "Manchester Monument Co",
-    "city": "Manchester",
-    "state": "Connecticut",
-    "address": "157 Bissell St, Manchester, CT 06040",
-    "phone": "+1 860-649-5807",
-    "website": "http://kgkmemorials.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJIZJxuNtZ5okR6WYP90kTPek"
-  },
-  {
-    "name": "Final Gift Pet Memorial",
-    "city": "Manchester",
-    "state": "Connecticut",
-    "address": "540 N Main St, Manchester, CT 06042",
-    "phone": "+1 800-477-5044",
-    "website": "http://www.finalgift.com/",
-    "rating": 4.4,
-    "reviews": 78,
-    "place_id": "ChIJyeKTdZtX5okRXBXPLDuevDw"
-  },
-  {
-    "name": "Herrick Memorial Park",
-    "city": "Bolton",
-    "state": "Connecticut",
-    "address": "29 Hebron Rd, Bolton, CT 06043",
-    "phone": "",
-    "website": "https://www.boltonct.gov/services/town-parks",
-    "rating": 4.3,
-    "reviews": 3,
-    "place_id": "ChIJ2W9LUR5Z5okR6Y_osKS3Kno"
-  },
-  {
-    "name": "Bentley Memorial Library",
-    "city": "Bolton",
-    "state": "Connecticut",
-    "address": "206 Bolton Center Rd, Bolton, CT 06043",
-    "phone": "+1 860-646-7349",
-    "website": "https://town.boltonct.org/departments/bentley-memorial-library",
-    "rating": 4.6,
-    "reviews": 15,
-    "place_id": "ChIJZ_5CHSlZ5okRXfRB9RfXxgY"
-  },
-  {
-    "name": "Quarryville Cemetery",
-    "city": "Bolton",
-    "state": "Connecticut",
-    "address": "995 Boston Turnpike, Bolton, CT 06043",
-    "phone": "+1 860-832-8415",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJEy3x3MZY5okR94JFSqm8-ns"
-  },
-  {
-    "name": "Saint Mary Cemetery",
-    "city": "New Britain",
-    "state": "Connecticut",
-    "address": "1141 Stanley St, New Britain, CT 06051",
-    "phone": "+1 860-225-1938",
-    "website": "https://ccacem.org/cemeteries/saint-mary-cemetery/",
-    "rating": 5.0,
-    "reviews": 11,
-    "place_id": "ChIJSZz7T0yy54kR9lVsuGrJCYA"
   },
   {
     "name": "Pender Funeral Service",
@@ -4455,61 +3905,6 @@
     "place_id": "ChIJK-dV8ijZ54kRhrUw8NMkUhE"
   },
   {
-    "name": "Anthony Building Chapel",
-    "city": "New Haven",
-    "state": "Connecticut",
-    "address": "1441 Chapel St, New Haven, CT 06511",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJIc_P_qrZ54kRfPlpto-aRt8"
-  },
-  {
-    "name": "Richmond Memorial Library",
-    "city": "Marlborough",
-    "state": "Connecticut",
-    "address": "15 School Dr, Marlborough, CT 06447",
-    "phone": "+1 860-295-6210",
-    "website": "https://richmondlibrary.info/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJA-dmEgBF5okRx_NsfQtq5KM"
-  },
-  {
-    "name": "Marlboro Cemetery",
-    "city": "Marlborough",
-    "state": "Connecticut",
-    "address": "66 E Hampton Rd, Marlborough, CT 06447",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqu_BE5okRLdv42QnNFRI"
-  },
-  {
-    "name": "Middlefield Cemetery Association",
-    "city": "Middlefield",
-    "state": "Connecticut",
-    "address": "320 Main St, Middlefield, CT 06455",
-    "phone": "",
-    "website": "https://www.middlefieldcemetery.org/",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJydwIHDM15okRArT2IsD7OMk"
-  },
-  {
-    "name": "Mathieu Memorials",
-    "city": "Southington",
-    "state": "Connecticut",
-    "address": "346 Meriden Ave, Southington, CT 06489",
-    "phone": "+1 860-628-5188",
-    "website": "http://www.mathieumemorials.com/",
-    "rating": 4.7,
-    "reviews": 6,
-    "place_id": "ChIJz6Q-VMC354kRDJ-j3mgJrX0"
-  },
-  {
     "name": "Connecticut Cremation",
     "city": "Prospect",
     "state": "Connecticut",
@@ -4543,72 +3938,6 @@
     "place_id": "ChIJbcTQeija54kRBGmlgOahCHk"
   },
   {
-    "name": "All Saints Cemetery",
-    "city": "North Haven",
-    "state": "Connecticut",
-    "address": "700 Middletown Ave, North Haven, CT 06473",
-    "phone": "+1 203-239-2557",
-    "website": "https://ccacem.org/cemeteries/all-saints-cemetery/",
-    "rating": 4.5,
-    "reviews": 35,
-    "place_id": "ChIJJyGZTafR54kRVHX_2z0ZE1s"
-  },
-  {
-    "name": "Dominick & Sons Monument Works",
-    "city": "Colchester",
-    "state": "Connecticut",
-    "address": "215 Lebanon Ave, Colchester, CT 06415",
-    "phone": "+1 860-537-3289",
-    "website": "http://www.dominickandsons.com/",
-    "rating": 4.2,
-    "reviews": 5,
-    "place_id": "ChIJf_xT3AlC5okRe490f9bhw8w"
-  },
-  {
-    "name": "Carey Cemetery",
-    "city": "Canterbury",
-    "state": "Connecticut",
-    "address": "208 S Canterbury Rd, Canterbury, CT 06331",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__8_fkF_5okRL0lYfMfo4hg"
-  },
-  {
-    "name": "All Hallows Cemetery",
-    "city": "Moosup",
-    "state": "Connecticut",
-    "address": "Green Hollow Rd, Moosup, CT 06354",
-    "phone": "+1 860-887-1019",
-    "website": "https://www.norwichdiocese.org/Find/Full-Group-Directory/ID/41/Diocesan-Properties-Cemeteries",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ5x-BshMr5IkRN5Ekkx34Gqc"
-  },
-  {
-    "name": "Monument Preservation & Restoration PLLC",
-    "city": "Dayville",
-    "state": "Connecticut",
-    "address": "Stone Rd, Dayville, CT 06241",
-    "phone": "+1 959-231-0820",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJwcYLhvIl5IkRH4adUt9Zw4o"
-  },
-  {
-    "name": "Putnam Heights Cemetery",
-    "city": "Putnam",
-    "state": "Connecticut",
-    "address": "153 Liberty Hwy, Putnam, CT 06260",
-    "phone": "+1 860-963-0099",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJg50-Dg4m5IkRYsc-C9dDkJU"
-  },
-  {
     "name": "Dinoto Funeral Home",
     "city": "Mystic",
     "state": "Connecticut",
@@ -4618,83 +3947,6 @@
     "rating": 4.3,
     "reviews": 9,
     "place_id": "ChIJRSA5TxkK5okRPRMz672ygn8"
-  },
-  {
-    "name": "Tri-County Memorials",
-    "city": "Willimantic",
-    "state": "Connecticut",
-    "address": "366 Windham Rd, Willimantic, CT 06226",
-    "phone": "+1 860-456-8658",
-    "website": "https://www.tricountymemorials.com/",
-    "rating": 4.4,
-    "reviews": 16,
-    "place_id": "ChIJExVZkoRj5okRX5ZGWjeHo08"
-  },
-  {
-    "name": "Parker Memorials & Stone Co",
-    "city": "Putnam",
-    "state": "Connecticut",
-    "address": "248 Grove St, Putnam, CT 06260",
-    "phone": "+1 860-928-3008",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJdcn93lEm5IkR-iGwBaXR65A"
-  },
-  {
-    "name": "Westfield Cemetery Association",
-    "city": "Danielson",
-    "state": "Connecticut",
-    "address": "321 North St, Danielson, CT 06239",
-    "phone": "+1 860-774-8757",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJt80yym0p5IkRwLStiE9zh1I"
-  },
-  {
-    "name": "Nolan's Hamden Monument Co. Lichtenstein Monument",
-    "city": "Hamden",
-    "state": "Connecticut",
-    "address": "323 Washington Ave, Hamden, CT 06518",
-    "phone": "+1 203-288-8486",
-    "website": "http://www.nolanshamdenmonumentco.com/%3Futm_source%3DNext%26utm_medium%3DGoogle_Website",
-    "rating": 4.9,
-    "reviews": 57,
-    "place_id": "ChIJLQXrtHfQ54kRYwr4tc0tAmI"
-  },
-  {
-    "name": "Miller Casket Co-New England",
-    "city": "Hamden",
-    "state": "Connecticut",
-    "address": "131 Leeder Hill Dr, Hamden, CT 06517",
-    "phone": "+1 203-281-3343",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJsTCsFCDa54kRUcg6E4d_d2s"
-  },
-  {
-    "name": "Wilbert Vault of Connecticut",
-    "city": "Orange",
-    "state": "Connecticut",
-    "address": "80 Prindle Hill Rd, Orange, CT 06477",
-    "phone": "+1 203-799-2331",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJnR2RHwl26IkRf-AxeL6mapM"
-  },
-  {
-    "name": "East Lawn Cemetery Inc",
-    "city": "East Haven",
-    "state": "Connecticut",
-    "address": "58 River St, East Haven, CT 06512",
-    "phone": "+1 203-467-0851",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 7,
-    "place_id": "ChIJTbpxisbX54kRRM5k7dLXC60"
   },
   {
     "name": "Keyes Funeral Homes Inc",
@@ -4708,17 +3960,6 @@
     "place_id": "ChIJ3aQQS7DZ54kRccBjKiV77Mw"
   },
   {
-    "name": "Madison Ave Monuments",
-    "city": "Bridgeport",
-    "state": "Connecticut",
-    "address": "1219 Main St, Bridgeport, CT 06604",
-    "phone": "+1 203-586-4300",
-    "website": "http://madisonavemonuments.com/",
-    "rating": 4.9,
-    "reviews": 37,
-    "place_id": "ChIJ1zsMTQkP6IkR8koBd9Q0RzM"
-  },
-  {
     "name": "Bracken Donovan Spodnick Funeral",
     "city": "Bridgeport",
     "state": "Connecticut",
@@ -4728,17 +3969,6 @@
     "rating": 3.0,
     "reviews": 2,
     "place_id": "ChIJx7Z1XYIO6IkRLL2C3IHAMUQ"
-  },
-  {
-    "name": "Team Thomas Casket Company",
-    "city": "Bridgeport",
-    "state": "Connecticut",
-    "address": "955 Connecticut Ave, Bridgeport, CT 06607",
-    "phone": "+1 475-238-9382",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJLVOHVMoN6IkRxzPW5Qt8dvM"
   },
   {
     "name": "Harding Funeral Home",
@@ -4796,17 +4026,6 @@
     "place_id": "ChIJYaNAbNMD6IkRnf_HJRpMgUU"
   },
   {
-    "name": "Willowbrook Cemetery",
-    "city": "Westport",
-    "state": "Connecticut",
-    "address": "395 Main St, Westport, CT 06880",
-    "phone": "+1 203-222-8646",
-    "website": "https://willowbrookcemetery.com/",
-    "rating": 5.0,
-    "reviews": 12,
-    "place_id": "ChIJ2U33Dmcb6IkRJgWf5K77ymI"
-  },
-  {
     "name": "William R. McDonald Funeral Home",
     "city": "Stratford",
     "state": "Connecticut",
@@ -4827,28 +4046,6 @@
     "rating": 3.7,
     "reviews": 6,
     "place_id": "ChIJLYkc1ur25okRX_MnJAWTCeA"
-  },
-  {
-    "name": "Wequetequock Burial Ground",
-    "city": "Pawcatuck",
-    "state": "Connecticut",
-    "address": "21 Palmer Neck Rd, Pawcatuck, CT 06379",
-    "phone": "",
-    "website": "https://www.historicstonington.org/visit/the-richard-w-woolworth-library-research-center/",
-    "rating": 4.3,
-    "reviews": 18,
-    "place_id": "ChIJ_wfC6z7h5YkRZ56x8upa8FE"
-  },
-  {
-    "name": "Buzzi Memorials",
-    "city": "Pawcatuck",
-    "state": "Connecticut",
-    "address": "875 Stonington Rd, Pawcatuck, CT 06379",
-    "phone": "+1 860-599-5909",
-    "website": "https://www.buzzimemorials.com/",
-    "rating": 4.9,
-    "reviews": 30,
-    "place_id": "ChIJbSuUj27h5YkRdPNjfGhSQdM"
   },
   {
     "name": "Mystic Cremation Services",
@@ -4873,94 +4070,6 @@
     "place_id": "ChIJm4Ta8k9x5okRLoQWPxhI7qQ"
   },
   {
-    "name": "Mercer Monument Works",
-    "city": "Plainfield",
-    "state": "Connecticut",
-    "address": "124 Norwich Rd, Plainfield, CT 06374",
-    "phone": "+1 860-564-2469",
-    "website": "https://www.mercermonumentworks.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJMwC8gCDV5YkRH1-0vnYBGIo"
-  },
-  {
-    "name": "Petit Family Memorial Garden",
-    "city": "Cheshire",
-    "state": "Connecticut",
-    "address": "300 Sorghum Mill Dr, Cheshire, CT 06410",
-    "phone": "",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 15,
-    "place_id": "ChIJpRf0TFbF54kRKZLySP1QYB0"
-  },
-  {
-    "name": "Ciarlo Monumental Works LLC.",
-    "city": "Waterbury",
-    "state": "Connecticut",
-    "address": "2273 E Main St, Waterbury, CT 06705",
-    "phone": "+1 203-753-4997",
-    "website": "http://www.ciarlomonumental.com/",
-    "rating": 3.5,
-    "reviews": 0,
-    "place_id": "ChIJxbqGmC_B54kRqJHKHmGxvs4"
-  },
-  {
-    "name": "Mathieu Memorials",
-    "city": "Meriden",
-    "state": "Connecticut",
-    "address": "790 Old Colony Rd, Meriden, CT 06451",
-    "phone": "+1 203-440-9790",
-    "website": "http://www.mathieumemorials.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJ2eZXl3nJ54kR-oWn71fmUAA"
-  },
-  {
-    "name": "Calvary Cemetery",
-    "city": "Waterbury",
-    "state": "Connecticut",
-    "address": "2324 E Main St, Waterbury, CT 06705",
-    "phone": "+1 203-754-9105",
-    "website": "https://ccacem.org/cemeteries/calvary-cemetery/",
-    "rating": 3.9,
-    "reviews": 20,
-    "place_id": "ChIJLa4hEjDB54kRNNEEEn2VWnU"
-  },
-  {
-    "name": "Burton's Monument Shop Inc",
-    "city": "Waterbury",
-    "state": "Connecticut",
-    "address": "927 Meriden Rd, Waterbury, CT 06705",
-    "phone": "+1 203-753-0844",
-    "website": "https://www.burtonsmonuments.com/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJyW1tlSvH54kR6wO8ABaIv_o"
-  },
-  {
-    "name": "New Pine Grove Cemetery",
-    "city": "Waterbury",
-    "state": "Connecticut",
-    "address": "850 Meriden Rd, Waterbury, CT 06705",
-    "phone": "+1 203-753-0776",
-    "website": "",
-    "rating": 3.6,
-    "reviews": 11,
-    "place_id": "ChIJLdeSwyrH54kRjRr9fgMMJ4U"
-  },
-  {
-    "name": "White Memorial Conservation Center",
-    "city": "Litchfield",
-    "state": "Connecticut",
-    "address": "80 Whitehall Rd, Litchfield, CT 06759",
-    "phone": "+1 860-567-0857",
-    "website": "https://whitememorialcc.org/",
-    "rating": 4.8,
-    "reviews": 724,
-    "place_id": "ChIJd26qRBGR54kRktKWyCH6rT0"
-  },
-  {
     "name": "Funeral Consumer Alliance-Ct",
     "city": "Bridgewater",
     "state": "Connecticut",
@@ -4970,50 +4079,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJsdWBhPTx54kR9aH0KV3J2NI"
-  },
-  {
-    "name": "Major General John Sedgwick Memorial",
-    "city": "West Cornwall",
-    "state": "Connecticut",
-    "address": "400 Cornwall Hollow Rd, West Cornwall, CT 06796",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 13,
-    "place_id": "ChIJWbitmC6D54kR1RhEKdp8f6k"
-  },
-  {
-    "name": "New Saint Francis Cemetery",
-    "city": "Torrington",
-    "state": "Connecticut",
-    "address": "863 S Main St, Torrington, CT 06790",
-    "phone": "+1 860-482-4670",
-    "website": "https://ccacem.org/cemeteries/new-saint-francis-cemetery/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJB0g_-0CY54kRGDJF8hvUnFQ"
-  },
-  {
-    "name": "Mountainview Cemetery",
-    "city": "New Fairfield",
-    "state": "Connecticut",
-    "address": "188 CT-37, New Fairfield, CT 06812",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ9dFaFgBX3YkRPzejs_auOwo"
-  },
-  {
-    "name": "Rovelli Monuments LLC",
-    "city": "Danbury",
-    "state": "Connecticut",
-    "address": "80 North St B, Danbury, CT 06810",
-    "phone": "+1 203-743-2176",
-    "website": "http://rovellimonuments.com/",
-    "rating": 4.8,
-    "reviews": 20,
-    "place_id": "ChIJ58OZ-1z_54kRTORyGZ8nhRI"
   },
   {
     "name": "Murphy Funeral Home",
@@ -5027,39 +4092,6 @@
     "place_id": "ChIJuVrRXfTA54kRPEjraLX358g"
   },
   {
-    "name": "New Mansfield Center Cemetery",
-    "city": "Mansfield",
-    "state": "Connecticut",
-    "address": "Mansfield, CT 06250",
-    "phone": "",
-    "website": "https://www.mansfieldct.gov/1723/Cemeteries-in-Mansfield",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJZx6RWABj5okRfM0bd-LPDlo"
-  },
-  {
-    "name": "West Thompson Cemetery",
-    "city": "North Grosvenor Dale",
-    "state": "Connecticut",
-    "address": "37 Thompson Rd, North Grosvenor Dale, CT 06255",
-    "phone": "",
-    "website": "https://www.thompsonct.org/conservation-commission/pages/cemeteries",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJ3bg2RGEn5IkRJSD4dL3knlw"
-  },
-  {
-    "name": "Saint Joseph Cemetery",
-    "city": "North Grosvenor Dale",
-    "state": "Connecticut",
-    "address": "12-26 Main St, North Grosvenor Dale, CT 06255",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____IyAh5IkR2Knewea7nK4"
-  },
-  {
     "name": "Clark Memorial Chapel",
     "city": "Pomfret Center",
     "state": "Connecticut",
@@ -5069,50 +4101,6 @@
     "rating": 4.4,
     "reviews": 11,
     "place_id": "ChIJu3mzO66C5okRiPUlbrZll-A"
-  },
-  {
-    "name": "St. Thomas Aquinas Chapel",
-    "city": "Storrs",
-    "state": "Connecticut",
-    "address": "46 N Eagleville Rd, Storrs, CT 06268",
-    "phone": "+1 860-429-6436",
-    "website": "https://www.stmary-stthomas.community/campus-ministry%23:~:text%3DCoventry%252C%2520Ct%252006238-,st.%2520thomas%2520aquinas,-Location",
-    "rating": 4.8,
-    "reviews": 23,
-    "place_id": "ChIJIYC3-DmK5okRovoY-KiCfHs"
-  },
-  {
-    "name": "Old Mansfield Center Cemetery",
-    "city": "Mansfield Center",
-    "state": "Connecticut",
-    "address": "Mansfield Center, CT 06250",
-    "phone": "",
-    "website": "https://www.mansfieldct.gov/1723/Cemeteries-in-Mansfield",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJ_U1xfWRi5okRkWuvXYR5mAQ"
-  },
-  {
-    "name": "Tolland Cemetery",
-    "city": "Tolland",
-    "state": "Connecticut",
-    "address": "Cider Mill Rd, Tolland, CT 06084",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAZ-705okRx0bI1T1Omyc"
-  },
-  {
-    "name": "Hicks Memorial Municipal Offices",
-    "city": "Tolland",
-    "state": "Connecticut",
-    "address": "21 Tolland Grn, Tolland, CT 06084",
-    "phone": "+1 860-871-3600",
-    "website": "https://www.tolland.org/departments",
-    "rating": 4.4,
-    "reviews": 5,
-    "place_id": "ChIJAQAwZoX05okRfO7uypJLalI"
   },
   {
     "name": "MortuaryMall.com",
@@ -5181,61 +4169,6 @@
     "place_id": "ChIJ9WzOwI2hwokRMPciMFnwp00"
   },
   {
-    "name": "Fairview Cemetery",
-    "city": "West Hartford",
-    "state": "Connecticut",
-    "address": "200 Whitman Ave, West Hartford, CT 06107",
-    "phone": "+1 860-561-8136",
-    "website": "https://www.westhartfordct.gov/town-departments/fairview-cemetery",
-    "rating": 4.3,
-    "reviews": 11,
-    "place_id": "ChIJ35mUb_Ws54kRdpvk1Ju7Ygs"
-  },
-  {
-    "name": "St Mary Cemetery",
-    "city": "East Hartford",
-    "state": "Connecticut",
-    "address": "930 Burnside Ave, East Hartford, CT 06108",
-    "phone": "+1 860-646-3772",
-    "website": "https://ccacem.org/",
-    "rating": 3.5,
-    "reviews": 2,
-    "place_id": "ChIJ4wM99ShX5okRM8-d5XV6ZVI"
-  },
-  {
-    "name": "Pachaug Cemetery",
-    "city": "Griswold",
-    "state": "Connecticut",
-    "address": "999 Voluntown Rd, Griswold, CT 06351",
-    "phone": "+1 860-376-0038",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 4,
-    "place_id": "ChIJp_r2Oo7X5YkRx54UnGCwZiw"
-  },
-  {
-    "name": "R H Snow Memorial Works",
-    "city": "Norwich",
-    "state": "Connecticut",
-    "address": "8 Huntington Ave, Norwich, CT 06360",
-    "phone": "+1 860-887-4524",
-    "website": "https://www.rhsnowmemorials.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJLevOoLpx5okRHcr-ZjA1imk"
-  },
-  {
-    "name": "Plainfield Memorial School",
-    "city": "Plainfield",
-    "state": "Connecticut",
-    "address": "95 Canterbury Rd, Plainfield, CT 06374",
-    "phone": "+1 860-564-6440",
-    "website": "https://pms.plainfieldschools.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJfZ71CpfV5YkRrQt8727kUc8"
-  },
-  {
     "name": "Eliza Huntington Memorial Home",
     "city": "Norwich",
     "state": "Connecticut",
@@ -5245,149 +4178,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJW10pjmJx5okRlD15513409E"
-  },
-  {
-    "name": "Senator Thomas J Dodd Memorial Stadium",
-    "city": "Norwich",
-    "state": "Connecticut",
-    "address": "14 Stott Ave, Norwich, CT 06360",
-    "phone": "+1 860-887-7962",
-    "website": "https://www.milb.com/norwich",
-    "rating": 4.5,
-    "reviews": 511,
-    "place_id": "ChIJK8OLMU5w5okRScnT1SHRnBg"
-  },
-  {
-    "name": "Tri-County Memorials",
-    "city": "Waterford",
-    "state": "Connecticut",
-    "address": "231 Boston Post Rd, Waterford, CT 06385",
-    "phone": "+1 860-443-8744",
-    "website": "https://www.tricountymemorials.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJA6afsikO5okRyl5Y97-ovVg"
-  },
-  {
-    "name": "Stonington Cemetery",
-    "city": "Stonington",
-    "state": "Connecticut",
-    "address": "345 N Main St, Stonington, CT 06378",
-    "phone": "+1 860-535-1706",
-    "website": "https://www.stoningtoncemetery.org/",
-    "rating": 3.8,
-    "reviews": 6,
-    "place_id": "ChIJ7eIaY3fh5YkR0d_6ulNyurE"
-  },
-  {
-    "name": "Westford Hill Cemetery",
-    "city": "Ashford",
-    "state": "Connecticut",
-    "address": "1796 Westford Hill Rd, Ashford, CT 06278",
-    "phone": "",
-    "website": "http://www.ashfordtownhall.org/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJha1VkbSP5okRyq8lT_p2kr4"
-  },
-  {
-    "name": "Hall Memorial School",
-    "city": "Willington",
-    "state": "Connecticut",
-    "address": "111 River Rd, Willington, CT 06279",
-    "phone": "+1 860-429-9391",
-    "website": "http://www.willingtonpublicschools.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJsWFte2uL5okR3qKvRXeS9yU"
-  },
-  {
-    "name": "Tri-County Memorials",
-    "city": "Norwich",
-    "state": "Connecticut",
-    "address": "402 W Main St, Norwich, CT 06360",
-    "phone": "+1 860-886-6200",
-    "website": "https://www.tricountymemorials.com/",
-    "rating": 4.9,
-    "reviews": 7,
-    "place_id": "ChIJ-2UNZtNz5okRgVlOOjdkgaE"
-  },
-  {
-    "name": "Fields Memorial School",
-    "city": "Bozrah",
-    "state": "Connecticut",
-    "address": "8 Bozrah St Ext, Bozrah, CT 06334",
-    "phone": "+1 860-887-2561",
-    "website": "http://www.fmsbozrah.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJha70pTpu5okR3_GPv70YHt0"
-  },
-  {
-    "name": "Sacred Heart Cemetery",
-    "city": "Norwich",
-    "state": "Connecticut",
-    "address": "260 Harland Rd, Norwich, CT 06360",
-    "phone": "+1 860-887-1019",
-    "website": "https://www.dignitymemorial.com/funeral-homes/texas/rowlett/sacred-heart-cemetery/0986",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJf4TGsxtx5okRCIF13GEq31A"
-  },
-  {
-    "name": "Whitehall Cemetery",
-    "city": "Mystic",
-    "state": "Connecticut",
-    "address": "Mystic, CT 06355",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJI1rryLAL5okRl51udsoW-PA"
-  },
-  {
-    "name": "Elm Grove Cemetery",
-    "city": "Mystic",
-    "state": "Connecticut",
-    "address": "197 Greenmanville Ave, Mystic, CT 06355",
-    "phone": "+1 860-536-7834",
-    "website": "http://elmgrovecemetery.org/",
-    "rating": 4.7,
-    "reviews": 22,
-    "place_id": "ChIJOWbSqHIK5okR2zOCdWnfPO8"
-  },
-  {
-    "name": "St. Mary's & St. Joseph's Cemetery",
-    "city": "Norwich",
-    "state": "Connecticut",
-    "address": "815 Boswell Ave, Norwich, CT 06360",
-    "phone": "+1 860-887-1019",
-    "website": "https://www.norwichdiocese.org/Find/Full-Group-Directory/articleType/ArticleView/articleId/41/Diocesan-Properties-Cemeteries",
-    "rating": 3.8,
-    "reviews": 4,
-    "place_id": "ChIJm3tgDy5x5okR2I4BGh59tQ8"
-  },
-  {
-    "name": "Stonington Town Dock and Memorial",
-    "city": "Stonington",
-    "state": "Connecticut",
-    "address": "1 High St, Stonington, CT 06378",
-    "phone": "+1 860-535-3903",
-    "website": "http://www.stonington-ct.gov/public-works",
-    "rating": 4.8,
-    "reviews": 78,
-    "place_id": "ChIJYSnVcyzi5YkRCnP-Yt-GYYk"
-  },
-  {
-    "name": "Noank Valley Cemetery",
-    "city": "Groton",
-    "state": "Connecticut",
-    "address": "53 Elm St, Groton, CT 06340",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ-4IuCQAJ5okRzEjtkQSUHXk"
   },
   {
     "name": "Shaughnessey Banks Funeral Home",
@@ -6686,17 +5476,6 @@
     "rating": 4.8,
     "reviews": 88,
     "place_id": "ChIJ7z7NJjS654kRqGCV0UzMYbU"
-  },
-  {
-    "name": "Naugatuck Valley Memorial",
-    "city": "Waterbury",
-    "state": "Connecticut",
-    "address": "Grand St @, S Main St, Waterbury, CT 06702",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJU_xZOQjB54kRwW9bQmaiIAk"
   },
   {
     "name": "Alderson-Ford Funeral Home",
@@ -8173,17 +6952,6 @@
     "place_id": "ChIJt3TS9uqY54kRTFKl4iMYVjs"
   },
   {
-    "name": "All Faith Memorial Chapel",
-    "city": "South Windsor",
-    "state": "Connecticut",
-    "address": "90 John Fitch Blvd, South Windsor, CT 06074",
-    "phone": "+1 860-757-3335",
-    "website": "https://www.allfaithmemorial.com/",
-    "rating": 3.6,
-    "reviews": 35,
-    "place_id": "ChIJBYgVySpU5okRLcShpIkFqMI"
-  },
-  {
     "name": "Mystic Funeral Home",
     "city": "Mystic",
     "state": "Connecticut",
@@ -8479,17 +7247,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ__-PQLDZ54kRgdfFTsV2XVE"
-  },
-  {
-    "name": "Hawley Lincoln Memorial",
-    "city": "New Haven",
-    "state": "Connecticut",
-    "address": "424 Elm St, New Haven, CT 06511",
-    "phone": "+1 203-787-4101",
-    "website": "http://www.hawleylincolnmemorial.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ-WkU-cHZ54kRvDRnab5-4Gk"
   },
   {
     "name": "East Haven Memorial Funeral Home",
@@ -8910,17 +7667,6 @@
     "place_id": "ChIJ1YzUNnS054kR_KIedrqCgis"
   },
   {
-    "name": "All Faith Memorial Chapel",
-    "city": "South Windsor",
-    "state": "Connecticut",
-    "address": "90 John Fitch Blvd, South Windsor, CT 06074",
-    "phone": "+1 860-757-3335",
-    "website": "https://www.allfaithmemorial.com/",
-    "rating": 3.6,
-    "reviews": 35,
-    "place_id": "ChIJBYgVySpU5okRLcShpIkFqMI"
-  },
-  {
     "name": "Harding Funeral Home",
     "city": "Westport",
     "state": "Connecticut",
@@ -8930,17 +7676,6 @@
     "rating": 4.2,
     "reviews": 5,
     "place_id": "ChIJO1UGTXcb6IkRgu_HQPo48x4"
-  },
-  {
-    "name": "St. Mary/Putnam Cemetery",
-    "city": "Greenwich",
-    "state": "Connecticut",
-    "address": "35 Parsonage Rd, Greenwich, CT 06830",
-    "phone": "+1 203-742-1510",
-    "website": "https://ctcemeteries.org/cemeteries/st-mary-putnam/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-greenwich%26utm_id%3Dlocal%26utm_content%3Dgreenwich",
-    "rating": 4.0,
-    "reviews": 11,
-    "place_id": "ChIJr-i7p4KiwokR-I6o4APOkpo"
   },
   {
     "name": "Danbury Memorial Funeral Home And Cremation Services",
@@ -9073,17 +7808,6 @@
     "rating": 4.7,
     "reviews": 19,
     "place_id": "ChIJ1YaFHttX5okR_3IwjulrW7A"
-  },
-  {
-    "name": "All Faith Memorial Chapel",
-    "city": "South Windsor",
-    "state": "Connecticut",
-    "address": "90 John Fitch Blvd, South Windsor, CT 06074",
-    "phone": "+1 860-757-3335",
-    "website": "https://www.allfaithmemorial.com/",
-    "rating": 3.6,
-    "reviews": 35,
-    "place_id": "ChIJBYgVySpU5okRLcShpIkFqMI"
   },
   {
     "name": "Spadaccino and Leo P. Gallagher & Son Community Funeral Home",
@@ -9249,17 +7973,6 @@
     "rating": 4.8,
     "reviews": 32,
     "place_id": "ChIJfxHGXF1x5okRgzfOdNjsJWc"
-  },
-  {
-    "name": "All Faith Memorial Chapel",
-    "city": "South Windsor",
-    "state": "Connecticut",
-    "address": "90 John Fitch Blvd, South Windsor, CT 06074",
-    "phone": "+1 860-757-3335",
-    "website": "https://www.allfaithmemorial.com/",
-    "rating": 3.6,
-    "reviews": 35,
-    "place_id": "ChIJBYgVySpU5okRLcShpIkFqMI"
   },
   {
     "name": "Nicholson & Carmon Funeral Home",
@@ -9810,17 +8523,6 @@
     "rating": 5.0,
     "reviews": 25,
     "place_id": "ChIJN_LdNRT_54kR86c5KQHxqJs"
-  },
-  {
-    "name": "Naugatuck Valley Memorial",
-    "city": "Naugatuck",
-    "state": "Connecticut",
-    "address": "240 N Main St, Naugatuck, CT 06770",
-    "phone": "+1 203-729-4187",
-    "website": "http://www.naugatuckvalleymemorial.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJz67G5EjC54kRqvoVTGUX3UY"
   },
   {
     "name": "Buckmiller Ford Mengacci Funeral Home",

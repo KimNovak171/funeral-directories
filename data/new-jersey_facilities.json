@@ -1705,17 +1705,6 @@
     "place_id": "ChIJmXXqd0j8wokRPY7J4iNbEqY"
   },
   {
-    "name": "Caggiano Memorial-Home",
-    "city": "Montclair",
-    "state": "New Jersey",
-    "address": "62 Grove St, Montclair, NJ 07042",
-    "phone": "+1 973-744-6667",
-    "website": "https://caggianomemorial.com/",
-    "rating": 5.0,
-    "reviews": 17,
-    "place_id": "ChIJwVZ1sk5VwokRvvZzHm1vmI4"
-  },
-  {
     "name": "Hugh M. Moriarty Funeral Home",
     "city": "Montclair",
     "state": "New Jersey",
@@ -4257,17 +4246,6 @@
     "place_id": "ChIJ2c12sX7Kw4kRQ0jkKDQJ_Co"
   },
   {
-    "name": "Simplicity Memorial LLC",
-    "city": "Somerville",
-    "state": "New Jersey",
-    "address": "10 West End Ave, Somerville, NJ 08876",
-    "phone": "+1 908-722-4722",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJh_xS2DWVw4kR84jXFwnbNIM"
-  },
-  {
     "name": "Lester Memorial Home",
     "city": "Jamesburg",
     "state": "New Jersey",
@@ -4664,17 +4642,6 @@
     "place_id": "ChIJOeCzhbZZwokROHE6yeFbYxI"
   },
   {
-    "name": "James J. Braddock Memorial Statue - “Little Cinderella”",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "North Bergen, NJ 07047",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJD08sqiT3wokRBnvUdQ5GG2A"
-  },
-  {
     "name": "Barquin Funeral Home",
     "city": "Guttenberg",
     "state": "New Jersey",
@@ -4761,17 +4728,6 @@
     "rating": 1.0,
     "reviews": 1,
     "place_id": "ChIJ0VD4A6tSwokRxAUuf12gW6w"
-  },
-  {
-    "name": "Fairview Mausoleum Co.",
-    "city": "Fairview",
-    "state": "New Jersey",
-    "address": "501 Bergenwood Rd, Fairview, NJ 07022",
-    "phone": "+1 201-943-4750",
-    "website": "https://fairviewcemeterynj.org/",
-    "rating": 4.6,
-    "reviews": 14,
-    "place_id": "ChIJlVigkMH3wokRXhTmhvEHSKk"
   },
   {
     "name": "Vorhees-Ingwersen Funeral Home",
@@ -4926,28 +4882,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJi7RyLvNRwokRk8lkILxIyko"
-  },
-  {
-    "name": "Jaquan Smith Memorial Museum",
-    "city": "Hoboken",
-    "state": "New Jersey",
-    "address": "209 Willow Ave, Hoboken, NJ 07030",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJYWOcCABXwokRTY5lKIttdnQ"
-  },
-  {
-    "name": "PetsToRemember Pet Cremation Jersey City",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "67 Mercer St, Jersey City, NJ 07302",
-    "phone": "+1 973-885-2000",
-    "website": "https://petstoremember.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjw8g7KRRwokRsRur23EfnEg"
   },
   {
     "name": "Serenity Cremation Service of New Jersey, Inc.",
@@ -5148,17 +5082,6 @@
     "place_id": "ChIJY9cBxvS_w4kRDrkpn9d7tXM"
   },
   {
-    "name": "Fairview Cemetery",
-    "city": "Fairview",
-    "state": "New Jersey",
-    "address": "500 Fairview Ave, Fairview, NJ 07022",
-    "phone": "+1 201-943-6161",
-    "website": "https://fairviewcemeterynj.org/",
-    "rating": 3.5,
-    "reviews": 39,
-    "place_id": "ChIJvW8Qf-r3wokRvbwytgYv39U"
-  },
-  {
     "name": "Hunt-Stellato Funeral Home",
     "city": "Fort Lee",
     "state": "New Jersey",
@@ -5212,39 +5135,6 @@
     "rating": 4.5,
     "reviews": 11,
     "place_id": "ChIJUwPzMpdRwokRgbvxgbJk9Jk"
-  },
-  {
-    "name": "Pet Rest in Peace Memorial Center & Crematory",
-    "city": "Secaucus",
-    "state": "New Jersey",
-    "address": "900 Castle Rd, Secaucus, NJ 07094",
-    "phone": "+1 201-770-1550",
-    "website": "http://www.petrestinpeace.com/",
-    "rating": 5.0,
-    "reviews": 327,
-    "place_id": "ChIJy-g4x1ZWwokRgI5a-uYnX18"
-  },
-  {
-    "name": "Quimby Memorial",
-    "city": "Secaucus",
-    "state": "New Jersey",
-    "address": "174 Front St, Secaucus, NJ 07094",
-    "phone": "+1 201-223-1474",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJA4o_D8RXwokR7zfCe68YDPg"
-  },
-  {
-    "name": "A Monument Dealers",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "7208 Tonnelle Ave, North Bergen, NJ 07047",
-    "phone": "+1 888-633-2511",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 19,
-    "place_id": "ChIJ6RW4y4lXwokRiLldmazzVfY"
   },
   {
     "name": "Calhoun-Mania Funeral Home",
@@ -5324,17 +5214,6 @@
     "place_id": "ChIJr_GWZ4NXwokRDItQEqyFZFE"
   },
   {
-    "name": "N J Casket Co Inc",
-    "city": "Secaucus",
-    "state": "New Jersey",
-    "address": "900 Castle Rd, Secaucus, NJ 07094",
-    "phone": "+1 201-864-6640",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 4,
-    "place_id": "ChIJy-g4x1ZWwokRFr81bIOoI9s"
-  },
-  {
     "name": "축복장례식장 / Blessing Funeral Home",
     "city": "Ridgefield Park",
     "state": "New Jersey",
@@ -5344,17 +5223,6 @@
     "rating": 5.0,
     "reviews": 12,
     "place_id": "ChIJFzVDFWP3wokR9J-rVmwRPNI"
-  },
-  {
-    "name": "Empty Sky Memorial",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "1 Audrey Zapp Dr, Jersey City, NJ 07305",
-    "phone": "+1 908-209-3108",
-    "website": "https://www.nj.gov/dep/parksandforests/parks/libertystatepark.html",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJnxee-ahQwokRES1vof5OvGc"
   },
   {
     "name": "Hancliffe Home For Funerals",
@@ -7975,17 +7843,6 @@
     "place_id": "ChIJ8x323CElwokRuvfW57ivCZQ"
   },
   {
-    "name": "Paul Ippolito Summit Memorial",
-    "city": "Summit",
-    "state": "New Jersey",
-    "address": "7 Summit Ave, Summit, NJ 07901",
-    "phone": "+1 908-273-1367",
-    "website": "https://www.ippolitofuneralhomes.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-summit%26utm_id%3Dlocal%26utm_content%3Dsummit",
-    "rating": 4.9,
-    "reviews": 58,
-    "place_id": "ChIJeayVn0yuw4kRmvt3UGSGzcw"
-  },
-  {
     "name": "Boulevard Funeral Home and Cremation Service",
     "city": "New Milford",
     "state": "New Jersey",
@@ -8039,17 +7896,6 @@
     "rating": 4.8,
     "reviews": 19,
     "place_id": "ChIJwRwIvRr6wokRIXWBZTApl-A"
-  },
-  {
-    "name": "Michigan Memorial LLC",
-    "city": "Paterson",
-    "state": "New Jersey",
-    "address": "17 Michigan Ave, Paterson, NJ 07503",
-    "phone": "+1 973-925-4875",
-    "website": "http://www.michiganmemorialnj.com/",
-    "rating": 4.7,
-    "reviews": 12,
-    "place_id": "ChIJZQpzfJv-wokRGBxfi-X8n0I"
   },
   {
     "name": "Bailey Funeral Home",
@@ -10967,17 +10813,6 @@
     "place_id": "ChIJcZudjggNxIkRfqRWJ0HpYaU"
   },
   {
-    "name": "Michigan Memorial LLC",
-    "city": "Paterson",
-    "state": "New Jersey",
-    "address": "17 Michigan Ave, Paterson, NJ 07503",
-    "phone": "+1 973-925-4875",
-    "website": "http://www.michiganmemorialnj.com/",
-    "rating": 4.7,
-    "reviews": 12,
-    "place_id": "ChIJZQpzfJv-wokRGBxfi-X8n0I"
-  },
-  {
     "name": "Burroughs Kohr & Dangler Funeral Home",
     "city": "Madison",
     "state": "New Jersey",
@@ -11427,17 +11262,6 @@
     "rating": 4.6,
     "reviews": 29,
     "place_id": "ChIJc4OK20NXwokRBCh8PBv0Tnc"
-  },
-  {
-    "name": "Paul Ippolito Summit Memorial",
-    "city": "Summit",
-    "state": "New Jersey",
-    "address": "7 Summit Ave, Summit, NJ 07901",
-    "phone": "+1 908-273-1367",
-    "website": "https://www.ippolitofuneralhomes.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-summit%26utm_id%3Dlocal%26utm_content%3Dsummit",
-    "rating": 4.9,
-    "reviews": 58,
-    "place_id": "ChIJeayVn0yuw4kRmvt3UGSGzcw"
   },
   {
     "name": "Madison Memorial Home",
@@ -12505,17 +12329,6 @@
     "rating": 5.0,
     "reviews": 23,
     "place_id": "ChIJ51n5zMgEw4kRng8g9m7WH0o"
-  },
-  {
-    "name": "Fairview Cemetery",
-    "city": "Fairview",
-    "state": "New Jersey",
-    "address": "500 Fairview Ave, Fairview, NJ 07022",
-    "phone": "+1 201-943-6161",
-    "website": "https://fairviewcemeterynj.org/",
-    "rating": 3.5,
-    "reviews": 39,
-    "place_id": "ChIJvW8Qf-r3wokRvbwytgYv39U"
   },
   {
     "name": "Kenneth Focarino Funeral Director",
@@ -13849,17 +13662,6 @@
     "place_id": "ChIJ4ZIvyie9w4kRSHqntmcCLQI"
   },
   {
-    "name": "Fairview Mausoleum Co.",
-    "city": "Fairview",
-    "state": "New Jersey",
-    "address": "501 Bergenwood Rd, Fairview, NJ 07022",
-    "phone": "+1 201-943-4750",
-    "website": "https://fairviewcemeterynj.org/",
-    "rating": 4.6,
-    "reviews": 14,
-    "place_id": "ChIJlVigkMH3wokRXhTmhvEHSKk"
-  },
-  {
     "name": "McGee Celebration Creran Funeral Home",
     "city": "Oaklyn",
     "state": "New Jersey",
@@ -14399,17 +14201,6 @@
     "place_id": "ChIJE97ZxiHMxokRRmAQISgU6uM"
   },
   {
-    "name": "Reliable Miller Casket Co",
-    "city": "Runnemede",
-    "state": "New Jersey",
-    "address": "175 E 9th Ave, Runnemede, NJ 08078",
-    "phone": "+1 856-939-1867",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJqfUALnrOxokR8z7CH_QWeFw"
-  },
-  {
     "name": "The Family Funeral Home LLC",
     "city": "Jersey City",
     "state": "New Jersey",
@@ -14804,17 +14595,6 @@
     "rating": 4.9,
     "reviews": 24,
     "place_id": "ChIJhZR-YlnKxokRJwRZ03xsyh8"
-  },
-  {
-    "name": "Lake Park Cemetery",
-    "city": "Woolwich Township",
-    "state": "New Jersey",
-    "address": "701 Park Ave, Woolwich Township, NJ 08085",
-    "phone": "+1 856-467-5667",
-    "website": "",
-    "rating": 4.1,
-    "reviews": 8,
-    "place_id": "ChIJ3ab52E3exokRStzuOLWpmdQ"
   },
   {
     "name": "Calhoun-Mania Funeral Home",
@@ -15246,17 +15026,6 @@
     "place_id": "ChIJnTZtGDfKxokRfimKOD3n5w8"
   },
   {
-    "name": "Wenonah Cemetery",
-    "city": "Mantua Township",
-    "state": "New Jersey",
-    "address": "390 Wenonah Ave, Mantua Township, NJ 08051",
-    "phone": "+1 856-292-3855",
-    "website": "http://www.wenonahcemetery.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ0SNn3YbQxokRzMTbEcob4V0"
-  },
-  {
     "name": "May Funeral Home obotuaries",
     "city": "Camden",
     "state": "New Jersey",
@@ -15288,17 +15057,6 @@
     "rating": 4.8,
     "reviews": 41,
     "place_id": "ChIJpWq2e_pRwokRB3xbOwHr4Vw"
-  },
-  {
-    "name": "White Valley Memorials",
-    "city": "Berlin",
-    "state": "New Jersey",
-    "address": "292 W White Horse Pike, Berlin, NJ 08009",
-    "phone": "+1 856-767-3030",
-    "website": "https://www.monumentsofdistinction.com/white-valley-memorials",
-    "rating": 3.5,
-    "reviews": 15,
-    "place_id": "ChIJMxwRHlEtwYkRCfs36ykf1iQ"
   },
   {
     "name": "Hunt-Stellato Funeral Home",
@@ -15411,17 +15169,6 @@
     "place_id": "ChIJPeZ4tiG_wIkRh6qzYDZ3M0c"
   },
   {
-    "name": "Lighthouse Memorials, LLC",
-    "city": "Hammonton",
-    "state": "New Jersey",
-    "address": "102 N 3rd St A, Hammonton, NJ 08037",
-    "phone": "+1 609-412-0015",
-    "website": "https://www.lighthousememorials.net/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJM7Tzui0lTS0RnRMTCBs2Hrc"
-  },
-  {
     "name": "Davis & Wagner Funeral & Cremation Services",
     "city": "Woodbury",
     "state": "New Jersey",
@@ -15486,17 +15233,6 @@
     "rating": 4.9,
     "reviews": 125,
     "place_id": "ChIJr_GWZ4NXwokRDItQEqyFZFE"
-  },
-  {
-    "name": "New Saint Mary's Cemetery",
-    "city": "Bellmawr",
-    "state": "New Jersey",
-    "address": "515 W Browning Rd, Bellmawr, NJ 08031",
-    "phone": "+1 856-931-1570",
-    "website": "https://southjerseycatholiccemeteries.org/new-st-mary/",
-    "rating": 3.8,
-    "reviews": 33,
-    "place_id": "ChIJ0zmmO_jOxokR6Ss2ntxKZ5Y"
   },
   {
     "name": "Falco, Caruso & Leonard Funeral Home",
@@ -15574,17 +15310,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJVVVVVeHIxokR4hOqLUh0xSU"
-  },
-  {
-    "name": "Harleigh Cemetery",
-    "city": "Camden",
-    "state": "New Jersey",
-    "address": "1640 Haddon Ave, Camden, NJ 08103",
-    "phone": "+1 856-963-3500",
-    "website": "https://www.harleighcemetery.com/",
-    "rating": 4.3,
-    "reviews": 36,
-    "place_id": "ChIJZ_E2fj7JxokRrPcP2rkXf0Y"
   },
   {
     "name": "May Funeral Home",
@@ -15697,17 +15422,6 @@
     "place_id": "ChIJhf3o_nXLxokRQPMkOwNiO-E"
   },
   {
-    "name": "Chevra Kadisha of Cherry Hill- Jewish Burial Society of South Jersey",
-    "city": "Cherry Hill Township",
-    "state": "New Jersey",
-    "address": "720 Cooper Landing Rd, Cherry Hill Township, NJ 08002",
-    "phone": "+1 856-200-8170",
-    "website": "http://www.choosejewishburial.org/",
-    "rating": 2.0,
-    "reviews": 1,
-    "place_id": "ChIJObI98DPLxokRacx_4HFeq2Q"
-  },
-  {
     "name": "Meachem & Rowland Funeral Home, Inc.",
     "city": "Pennsauken",
     "state": "New Jersey",
@@ -15783,17 +15497,6 @@
     "rating": 3.4,
     "reviews": 21,
     "place_id": "ChIJH4zcdFihwYkRj-xzYmSmEFo"
-  },
-  {
-    "name": "Barnegat Monument Co",
-    "city": "Barnegat",
-    "state": "New Jersey",
-    "address": "335 S Main St, Barnegat, NJ 08005",
-    "phone": "+1 609-698-4281",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJeYGvrCwIwYkRu63MbJSpE1o"
   },
   {
     "name": "Garrett Family Mortuary",
@@ -15939,17 +15642,6 @@
     "place_id": "ChIJRUHDSwlRwokRm5IrFhxLQAo"
   },
   {
-    "name": "N J Casket Co Inc",
-    "city": "Secaucus",
-    "state": "New Jersey",
-    "address": "900 Castle Rd, Secaucus, NJ 07094",
-    "phone": "+1 201-864-6640",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 4,
-    "place_id": "ChIJy-g4x1ZWwokRFr81bIOoI9s"
-  },
-  {
     "name": "Riotto Funeral Home Parking Lot",
     "city": "Jersey City",
     "state": "New Jersey",
@@ -15970,28 +15662,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJE8ZUFzxXwokROj-0txxbrbo"
-  },
-  {
-    "name": "Jaquan Smith Memorial Museum",
-    "city": "Hoboken",
-    "state": "New Jersey",
-    "address": "209 Willow Ave, Hoboken, NJ 07030",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJYWOcCABXwokRTY5lKIttdnQ"
-  },
-  {
-    "name": "Pet Rest in Peace Memorial Center & Crematory",
-    "city": "Secaucus",
-    "state": "New Jersey",
-    "address": "900 Castle Rd, Secaucus, NJ 07094",
-    "phone": "+1 201-770-1550",
-    "website": "http://www.petrestinpeace.com/",
-    "rating": 5.0,
-    "reviews": 327,
-    "place_id": "ChIJy-g4x1ZWwokRgI5a-uYnX18"
   },
   {
     "name": "Bugbee-Riggs Funeral Home",
@@ -16027,39 +15697,6 @@
     "place_id": "ChIJJQCQifOewYkRv0NJNv_Wa8E"
   },
   {
-    "name": "Brown Memorial Church",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "154 Harrison Ave, Jersey City, NJ 07304",
-    "phone": "+1 201-433-7521",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 8,
-    "place_id": "ChIJ22m38tdQwokRAZqTsOkzHGc"
-  },
-  {
-    "name": "Empty Sky Memorial",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "1 Audrey Zapp Dr, Jersey City, NJ 07305",
-    "phone": "+1 908-209-3108",
-    "website": "https://www.nj.gov/dep/parksandforests/parks/libertystatepark.html",
-    "rating": 4.8,
-    "reviews": 3157,
-    "place_id": "ChIJnxee-ahQwokRES1vof5OvGc"
-  },
-  {
-    "name": "The Weehawken World War One Memorial",
-    "city": "Weehawken Township",
-    "state": "New Jersey",
-    "address": "Weehawken Township, NJ 07086",
-    "phone": "",
-    "website": "http://www.worldwar1centennial.org/",
-    "rating": 4.8,
-    "reviews": 748,
-    "place_id": "ChIJI5664jpYwokRbzuSHmg6DGQ"
-  },
-  {
     "name": "Quinn Hopping Funeral Home",
     "city": "Toms River",
     "state": "New Jersey",
@@ -16069,17 +15706,6 @@
     "rating": 4.9,
     "reviews": 177,
     "place_id": "ChIJi4-fQhN2wYkROsyd_evqe7Y"
-  },
-  {
-    "name": "Quimby Memorial",
-    "city": "Secaucus",
-    "state": "New Jersey",
-    "address": "174 Front St, Secaucus, NJ 07094",
-    "phone": "+1 201-223-1474",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJA4o_D8RXwokR7zfCe68YDPg"
   },
   {
     "name": "Island Memorial Funeral Home",
@@ -16599,17 +16225,6 @@
     "place_id": "ChIJW2EpyhWHwYkRqWW0NaPcmOA"
   },
   {
-    "name": "Restland Memorial Park",
-    "city": "East Hanover",
-    "state": "New Jersey",
-    "address": "77 Deforest Ave, East Hanover, NJ 07936",
-    "phone": "+1 973-887-2050",
-    "website": "https://www.restlandmemorialpark.org/",
-    "rating": 4.0,
-    "reviews": 35,
-    "place_id": "ChIJuVVq-FCow4kR4ObugIsnYi0"
-  },
-  {
     "name": "Browning-Forshay Funeral Home",
     "city": "Hawthorne",
     "state": "New Jersey",
@@ -16674,28 +16289,6 @@
     "rating": 5.0,
     "reviews": 0,
     "place_id": "ChIJSfzH7EpXwokRMig8_nBnw4Q"
-  },
-  {
-    "name": "Pet Lawn Memorial Park Inc",
-    "city": "West Berlin",
-    "state": "New Jersey",
-    "address": "591 NJ-73, West Berlin, NJ 08091",
-    "phone": "+1 856-767-1564",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJvWjTzIgywYkROFwQG5e-8I4"
-  },
-  {
-    "name": "Ravelli Memorials Inc",
-    "city": "Berlin",
-    "state": "New Jersey",
-    "address": "140 W White Horse Pike, Berlin, NJ 08009",
-    "phone": "+1 856-767-0170",
-    "website": "http://www.monumentsofdistinction.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJ446XhF0twYkRWicSsRTfeB0"
   },
   {
     "name": "The Family Funeral Home, LLC",
@@ -16773,17 +16366,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJWV6hSgD5wokRqjo9D0-K10U"
-  },
-  {
-    "name": "Resurrection of Christ Catholic Cemetery",
-    "city": "Bellmawr",
-    "state": "New Jersey",
-    "address": "Bell Road and, Anderson Ave, Bellmawr, NJ 08031",
-    "phone": "+1 856-963-3500",
-    "website": "http://ressurectioncatholiccemetery.com/",
-    "rating": 4.3,
-    "reviews": 4,
-    "place_id": "ChIJ07z3YOzPxokRvPjNl6nwzy4"
   },
   {
     "name": "Frech Mcknight Funeral Home",
@@ -16907,17 +16489,6 @@
     "place_id": "ChIJjRR42IDwwokRF1Om5sa9vzo"
   },
   {
-    "name": "Weehawken Cemetery",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "4000 Bergen Turnpike, North Bergen, NJ 07047",
-    "phone": "+1 201-867-0100",
-    "website": "https://www.weehawkencemetery.com/",
-    "rating": 2.7,
-    "reviews": 27,
-    "place_id": "ChIJsWLgeCBYwokRvWCAue3ZXeo"
-  },
-  {
     "name": "Beaugard Funeral Home",
     "city": "River Edge",
     "state": "New Jersey",
@@ -17039,17 +16610,6 @@
     "place_id": "ChIJGcKJ6s_-wokRS2lPUdepYEI"
   },
   {
-    "name": "Bergen Crest Mausoleum",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "4001 John F. Kennedy Blvd, North Bergen, NJ 07047",
-    "phone": "+1 201-867-0100",
-    "website": "",
-    "rating": 3.1,
-    "reviews": 11,
-    "place_id": "ChIJ7bWw7CBYwokRWSZQX3GyS1w"
-  },
-  {
     "name": "Vander Plaat-Vermeulen Memorial Home",
     "city": "Franklin Lakes",
     "state": "New Jersey",
@@ -17125,17 +16685,6 @@
     "rating": 4.8,
     "reviews": 12,
     "place_id": "ChIJu332BO_4wokRgHgJuA8rDds"
-  },
-  {
-    "name": "Firefighter's Memorial Park",
-    "city": "Union City",
-    "state": "New Jersey",
-    "address": "906 Palisade Ave, Union City, NJ 07087",
-    "phone": "+1 201-348-2205",
-    "website": "http://www.ucnj.com/",
-    "rating": 4.6,
-    "reviews": 513,
-    "place_id": "ChIJ040uCHxXwokR4Z98SAsBDN4"
   },
   {
     "name": "Patrick J. Conte Funeral Home, Inc.",
@@ -17270,17 +16819,6 @@
     "place_id": "ChIJTxJqaf8Dw4kRaHGS91d_2lw"
   },
   {
-    "name": "Katyń Memorial",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "Exchange Pl #2, Jersey City, NJ 07302",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 273,
-    "place_id": "ChIJ3cc_CqlQwokRQ6bS60P4qe0"
-  },
-  {
     "name": "Robert Spearing Funeral Home",
     "city": "Park Ridge",
     "state": "New Jersey",
@@ -17369,17 +16907,6 @@
     "place_id": "ChIJawobi1cCw4kRp6kRMbpX-9o"
   },
   {
-    "name": "Martinez Memorial LLC",
-    "city": "Paterson",
-    "state": "New Jersey",
-    "address": "747 Market St, Paterson, NJ 07513",
-    "phone": "+1 973-279-9516",
-    "website": "http://martinezmemorial.com/",
-    "rating": 2.8,
-    "reviews": 16,
-    "place_id": "ChIJ23VNSj38wokRaEypnYMRXjw"
-  },
-  {
     "name": "Robert Schoem's Menorah Chapel",
     "city": "Paramus",
     "state": "New Jersey",
@@ -17435,17 +16962,6 @@
     "place_id": "ChIJaSAbhr3uwokREstmeEJ3NCE"
   },
   {
-    "name": "James J. Braddock Memorial Statue - “Little Cinderella”",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "North Bergen, NJ 07047",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJD08sqiT3wokRBnvUdQ5GG2A"
-  },
-  {
     "name": "Harmony Hill Funeral Home & Cremations",
     "city": "Cliffside Park",
     "state": "New Jersey",
@@ -17455,28 +16971,6 @@
     "rating": 5.0,
     "reviews": 23,
     "place_id": "ChIJQxG50jL3wokRaD6i_kHQisA"
-  },
-  {
-    "name": "At Peace Memorials",
-    "city": "Bergenfield",
-    "state": "New Jersey",
-    "address": "61 Cameron Rd, Bergenfield, NJ 07621",
-    "phone": "+1 317-210-5810",
-    "website": "http://www.atpeacememorials.com/",
-    "rating": 5.0,
-    "reviews": 160,
-    "place_id": "ChIJF_x-87fwwokRmr1MX5Yw1a8"
-  },
-  {
-    "name": "Tear Drop Memorial",
-    "city": "Bayonne",
-    "state": "New Jersey",
-    "address": "51 Port Terminal Blvd, Bayonne, NJ 07002",
-    "phone": "+1 201-858-6070",
-    "website": "http://www.911monument.com/",
-    "rating": 4.8,
-    "reviews": 1135,
-    "place_id": "ChIJAzFnzDZQwokR6XNHQvApPzw"
   },
   {
     "name": "Kowalski Funeral Home",
@@ -17534,17 +17028,6 @@
     "place_id": "ChIJZ4JeRFrwwokRxPai5LPxTB0"
   },
   {
-    "name": "Jewish Memorials Inc",
-    "city": "Westwood",
-    "state": "New Jersey",
-    "address": "Westwood, NJ 07675",
-    "phone": "+1 201-664-4995",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJIx0lAX3lwokRfHLlTpY7wiw"
-  },
-  {
     "name": "Warren Hills Memorial Home",
     "city": "Washington",
     "state": "New Jersey",
@@ -17567,17 +17050,6 @@
     "place_id": "ChIJrUMuFRp3xIkRrCPD2vVhL0Y"
   },
   {
-    "name": "PetsToRemember Pet Cremation Jersey City",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "67 Mercer St, Jersey City, NJ 07302",
-    "phone": "+1 973-885-2000",
-    "website": "https://petstoremember.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjw8g7KRRwokRsRur23EfnEg"
-  },
-  {
     "name": "Quinn-Hopping Funeral Home",
     "city": "Livingston",
     "state": "New Jersey",
@@ -17598,17 +17070,6 @@
     "rating": 5.0,
     "reviews": 24,
     "place_id": "ChIJ7-oKYaD5wokRoiWqDj86Fks"
-  },
-  {
-    "name": "Batesville Casket Co",
-    "city": "Teterboro",
-    "state": "New Jersey",
-    "address": "RR 46, Teterboro, NJ 07608",
-    "phone": "+1 201-288-4850",
-    "website": "https://www.batesville.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJX2CMqr75wokR-NeCscNS8o8"
   },
   {
     "name": "Alvarez Memorial Home",
@@ -18634,17 +18095,6 @@
     "place_id": "ChIJCR3IjaCDw4kRXjtmJGIFvXs"
   },
   {
-    "name": "Quaker Memorial Works",
-    "city": "Pittstown",
-    "state": "New Jersey",
-    "address": "241 Quakertown Rd, Pittstown, NJ 08867",
-    "phone": "+1 908-735-7655",
-    "website": "https://quakermemorial.com/",
-    "rating": 3.7,
-    "reviews": 14,
-    "place_id": "ChIJ0Sp3eJ_1w4kRxF5kNJmJGNA"
-  },
-  {
     "name": "Barlow & Zimmer Funeral Home",
     "city": "Hightstown",
     "state": "New Jersey",
@@ -18720,17 +18170,6 @@
     "rating": 5.0,
     "reviews": 45,
     "place_id": "ChIJ1ZvC2TWVw4kRSpPBkTBgBoA"
-  },
-  {
-    "name": "Paul Ippolito Berkeley Memorial",
-    "city": "Berkeley Heights",
-    "state": "New Jersey",
-    "address": "646 Springfield Ave, Berkeley Heights, NJ 07922",
-    "phone": "+1 908-277-6446",
-    "website": "https://www.ippolitofuneralhomes.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-berkeley-heights%26utm_id%3Dlocal%26utm_content%3Dberkeley-heights",
-    "rating": 5.0,
-    "reviews": 72,
-    "place_id": "ChIJk0Q9r-C6w4kR6p56SVxV4Tg"
   },
   {
     "name": "Ketusky Funeral Home Inc",
@@ -18986,17 +18425,6 @@
     "place_id": "ChIJcyeBWlFzw4kRzEL_nit2JcA"
   },
   {
-    "name": "Greenbrook Memorials",
-    "city": "Middlesex",
-    "state": "New Jersey",
-    "address": "103 Bound Brook Rd, Middlesex, NJ 08846",
-    "phone": "+1 732-968-2543",
-    "website": "http://www.greenbrookmemorials.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJexEN_B-5w4kRFTYt0vApjoY"
-  },
-  {
     "name": "Funeral",
     "city": "Rahway",
     "state": "New Jersey",
@@ -19072,17 +18500,6 @@
     "rating": 5.0,
     "reviews": 12,
     "place_id": "ChIJoSh0ro2zw4kRtInQC6xN7Mw"
-  },
-  {
-    "name": "Simplicity Memorial LLC",
-    "city": "Somerville",
-    "state": "New Jersey",
-    "address": "10 West End Ave, Somerville, NJ 08876",
-    "phone": "+1 908-722-4722",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJh_xS2DWVw4kR84jXFwnbNIM"
   },
   {
     "name": "Jones Funeral Home",
@@ -19206,17 +18623,6 @@
     "place_id": "ChIJCYbIqkLNw4kRlisaBehf4dY"
   },
   {
-    "name": "Stewartsville Lutheran Cemetery",
-    "city": "Stewartsville",
-    "state": "New Jersey",
-    "address": "105 Willow Grove Rd, Stewartsville, NJ 08886",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ2-icMgBzxIkR4E6i8hhAwYw"
-  },
-  {
     "name": "Whigham Funeral Home",
     "city": "Newark",
     "state": "New Jersey",
@@ -19228,17 +18634,6 @@
     "place_id": "ChIJ7-GxeXBTwokRtgO2x21mGSM"
   },
   {
-    "name": "Holy Name Cemetery & Mausoleum",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "823 West Side Ave, Jersey City, NJ 07306",
-    "phone": "+1 201-433-0342",
-    "website": "https://www.rcancem.org/holy-name-cemetery-a-mausoleum/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-listing",
-    "rating": 4.5,
-    "reviews": 42,
-    "place_id": "ChIJq65KRtVQwokRjK70gdAid-I"
-  },
-  {
     "name": "Villa Americas Funeral Home",
     "city": "Newark",
     "state": "New Jersey",
@@ -19248,17 +18643,6 @@
     "rating": 4.6,
     "reviews": 87,
     "place_id": "ChIJd_ub9ZNUwokRoN-47f7c8xM"
-  },
-  {
-    "name": "Monumental Baptist Church",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "121 Lafayette St, Jersey City, NJ 07304",
-    "phone": "+1 201-332-1870",
-    "website": "https://www.wearemonumental.org/",
-    "rating": 4.3,
-    "reviews": 44,
-    "place_id": "ChIJTcaF7cRQwokRuzYBjaL7SxI"
   },
   {
     "name": "Jersey Cremation and Funeral Service",
@@ -19292,17 +18676,6 @@
     "rating": 4.9,
     "reviews": 45,
     "place_id": "ChIJHRjvp375wokRbUI1CrCHUxY"
-  },
-  {
-    "name": "Fair Lawn Memorial Cemetery & Mausoleum",
-    "city": "Fair Lawn",
-    "state": "New Jersey",
-    "address": "22-21 Maple Ave, Fair Lawn, NJ 07410",
-    "phone": "+1 201-796-1485",
-    "website": "https://www.fairlawnmemorialcemetery.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-fair-lawn%26utm_id%3Dlocal%26utm_content%3Dfair-lawn",
-    "rating": 4.0,
-    "reviews": 42,
-    "place_id": "ChIJ7T9SZ5D8wokRH2tq_n3Wuys"
   },
   {
     "name": "Cotton Funeral Services",
@@ -19402,17 +18775,6 @@
     "rating": 5.0,
     "reviews": 8,
     "place_id": "ChIJR_nf-vAQw4kRty2hxAs-4MA"
-  },
-  {
-    "name": "Michigan Memorial LLC",
-    "city": "Paterson",
-    "state": "New Jersey",
-    "address": "17 Michigan Ave, Paterson, NJ 07503",
-    "phone": "+1 973-925-4875",
-    "website": "http://www.michiganmemorialnj.com/",
-    "rating": 4.7,
-    "reviews": 12,
-    "place_id": "ChIJZQpzfJv-wokRGBxfi-X8n0I"
   },
   {
     "name": "Par-Troy Funeral Home",
@@ -19525,17 +18887,6 @@
     "place_id": "ChIJEyGXV_Klw4kRrl0W0Oq4vg8"
   },
   {
-    "name": "Paul Ippolito Summit Memorial",
-    "city": "Summit",
-    "state": "New Jersey",
-    "address": "7 Summit Ave, Summit, NJ 07901",
-    "phone": "+1 908-273-1367",
-    "website": "https://www.ippolitofuneralhomes.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-summit%26utm_id%3Dlocal%26utm_content%3Dsummit",
-    "rating": 4.9,
-    "reviews": 58,
-    "place_id": "ChIJeayVn0yuw4kRmvt3UGSGzcw"
-  },
-  {
     "name": "Dangler Funeral Home-W Orange",
     "city": "West Orange",
     "state": "New Jersey",
@@ -19556,28 +18907,6 @@
     "rating": 4.5,
     "reviews": 22,
     "place_id": "ChIJRad0t1x2wYkR4g-Qd202pas"
-  },
-  {
-    "name": "Christ the King Cemetery",
-    "city": "Franklin Lakes",
-    "state": "New Jersey",
-    "address": "980 Huron Rd, Franklin Lakes, NJ 07417",
-    "phone": "+1 201-891-9191",
-    "website": "",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJFVqBEKHiwokR9xVuqCsBDqs"
-  },
-  {
-    "name": "Maryrest Cemetery & Mausoleum",
-    "city": "Mahwah",
-    "state": "New Jersey",
-    "address": "770 Darlington Ave, Mahwah, NJ 07430",
-    "phone": "+1 201-327-7011",
-    "website": "https://www.rcancem.org/maryrest-cemetery-a-mausoleum/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-listing",
-    "rating": 4.5,
-    "reviews": 10,
-    "place_id": "ChIJ0VFvsJvhwokRgQn4HRqJibw"
   },
   {
     "name": "Cochran Funeral Home",
@@ -19690,17 +19019,6 @@
     "place_id": "ChIJD59Ezl_Gw4kRIeQTgsOm5sU"
   },
   {
-    "name": "Edison Casket Co",
-    "city": "Edison",
-    "state": "New Jersey",
-    "address": "21 Coral St, Edison, NJ 08837",
-    "phone": "+1 732-738-9566",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJxSA-Thm2w4kRyRRHWXekkJg"
-  },
-  {
     "name": "Hillsboro funeral home",
     "city": "Hillsborough Township",
     "state": "New Jersey",
@@ -19754,28 +19072,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJqUmQfOezw4kRW32cI9YsMV4"
-  },
-  {
-    "name": "Creter Vault Corp",
-    "city": "Flemington",
-    "state": "New Jersey",
-    "address": "417 US-202, Flemington, NJ 08822",
-    "phone": "+1 908-782-7771",
-    "website": "http://cretervault.com/",
-    "rating": 2.3,
-    "reviews": 3,
-    "place_id": "ChIJMdmgI3vxw4kRWCYquG6EZGo"
-  },
-  {
-    "name": "Franklin Memorial Park",
-    "city": "North Brunswick Township",
-    "state": "New Jersey",
-    "address": "1800 NJ-27, North Brunswick Township, NJ 08902",
-    "phone": "+1 732-545-4184",
-    "website": "http://www.franklinmemorialpark.org/",
-    "rating": 3.4,
-    "reviews": 32,
-    "place_id": "ChIJRwc-2PnDw4kR16NyC2acYl0"
   },
   {
     "name": "Aftercare Cremation Service",
@@ -19943,17 +19239,6 @@
     "place_id": "ChIJST6na4aww4kRLZz6sd_ZwxU"
   },
   {
-    "name": "Holy Cross Burial Park & MSLM- Holy Mass at 9.00AM every First Saturday.",
-    "city": "Jamesburg",
-    "state": "New Jersey",
-    "address": "840 Cranbury - South River Rd, Jamesburg, NJ 08831",
-    "phone": "+1 732-463-1424",
-    "website": "http://www.diometuchen.org/",
-    "rating": 3.8,
-    "reviews": 26,
-    "place_id": "ChIJr9p6PtTaw4kRU7bXPhg_ISY"
-  },
-  {
     "name": "Liberty Grove Memorial Mausoleum & Crematory",
     "city": "Old Bridge",
     "state": "New Jersey",
@@ -19974,17 +19259,6 @@
     "rating": 5.0,
     "reviews": 34,
     "place_id": "ChIJ57pO3R5YwYkRhrYfdH9Hf8g"
-  },
-  {
-    "name": "Memorial Properties LLC",
-    "city": "Marlboro Township",
-    "state": "New Jersey",
-    "address": "600 CR-520, Marlboro Township, NJ 07746",
-    "phone": "+1 732-820-0211",
-    "website": "https://www.memorialproperties.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJD7PLILHSw4kRW-i2r4UKdcY"
   },
   {
     "name": "Shaw-Buyus Funeral Home",
@@ -20152,28 +19426,6 @@
     "place_id": "ChIJwRwIvRr6wokRw6Y68DpW5D4"
   },
   {
-    "name": "Koch Monument",
-    "city": "Hackensack",
-    "state": "New Jersey",
-    "address": "76 Johnson Ave, Hackensack, NJ 07601",
-    "phone": "+1 201-342-2185",
-    "website": "http://www.kochmonument.com/",
-    "rating": 4.6,
-    "reviews": 44,
-    "place_id": "ChIJw7-aj3L6wokRJrRUfE3_bIQ"
-  },
-  {
-    "name": "Caggiano Memorial-Home",
-    "city": "Montclair",
-    "state": "New Jersey",
-    "address": "62 Grove St, Montclair, NJ 07042",
-    "phone": "+1 973-744-6667",
-    "website": "https://caggianomemorial.com/",
-    "rating": 5.0,
-    "reviews": 17,
-    "place_id": "ChIJwVZ1sk5VwokRvvZzHm1vmI4"
-  },
-  {
     "name": "Moritz Funeral Home",
     "city": "Closter",
     "state": "New Jersey",
@@ -20339,17 +19591,6 @@
     "place_id": "ChIJ1xzDD-Oyw4kRTMeK-McpN3g"
   },
   {
-    "name": "Hoboken Cemetery",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "5500 Tonnelle Ave, North Bergen, NJ 07047",
-    "phone": "+1 201-867-0635",
-    "website": "",
-    "rating": 3.2,
-    "reviews": 16,
-    "place_id": "ChIJoTrJ0hxYwokRgH4fuahom2A"
-  },
-  {
     "name": "Somerset Hills Memorial Park & Chapel Mausoleum",
     "city": "Basking Ridge",
     "state": "New Jersey",
@@ -20394,28 +19635,6 @@
     "place_id": "ChIJq26Y8LrLxokRabpxRGMkP_0"
   },
   {
-    "name": "Paws To Heaven Pet Crematory",
-    "city": "Pennsauken",
-    "state": "New Jersey",
-    "address": "9140 Pennsauken Hwy Ste B, Pennsauken, NJ 08110",
-    "phone": "+1 856-665-7221",
-    "website": "https://www.pawstoheaven.com/",
-    "rating": 4.7,
-    "reviews": 118,
-    "place_id": "ChIJ102nBnnKxokRmWRLgPLNlis"
-  },
-  {
-    "name": "Penn Monuments",
-    "city": "Pennsauken",
-    "state": "New Jersey",
-    "address": "5451 NJ-38, Pennsauken, NJ 08109",
-    "phone": "+1 856-662-0088",
-    "website": "http://www.pennmonuments.com/",
-    "rating": 4.3,
-    "reviews": 16,
-    "place_id": "ChIJAwAIs2LJxokR5-_WWZCI4Zk"
-  },
-  {
     "name": "Fennell & Blue Funeral Chapel",
     "city": "Palmyra",
     "state": "New Jersey",
@@ -20425,17 +19644,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJDUOs9Aq1xokRH_t84OWFJDs"
-  },
-  {
-    "name": "New Jersey Granite & Bronze Memorials",
-    "city": "Pennsauken",
-    "state": "New Jersey",
-    "address": "6500 Westfield Ave, Pennsauken, NJ 08110",
-    "phone": "+1 856-665-0060",
-    "website": "http://www.monuments-of-distinction.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJgxGwCqnLxokRTydjTElVo-Q"
   },
   {
     "name": "Parsels Funeral Home",
@@ -20625,28 +19833,6 @@
     "place_id": "ChIJlyFUeNbEwIkR3M_c2F_Xhlk"
   },
   {
-    "name": "Tomlin Monuments",
-    "city": "Cape May Court House",
-    "state": "New Jersey",
-    "address": "445 NJ-47 North, Cape May Court House, NJ 08210",
-    "phone": "+1 609-780-6628",
-    "website": "https://tomlinmonuments.com/",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJAQBMCrmrwIkRlrUmoerbnqU"
-  },
-  {
-    "name": "Douglass Monuments Inc",
-    "city": "Cape May Court House",
-    "state": "New Jersey",
-    "address": "116 Church St Cape May Ct, Cape May Court House, NJ 08210",
-    "phone": "+1 609-465-7307",
-    "website": "http://douglassmonumentsinc.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJ8QR_KyCvwIkRGjaSsXhPA1E"
-  },
-  {
     "name": "J.S. Goldstein Funeral Home and Monuments Inc.",
     "city": "Mays Landing",
     "state": "New Jersey",
@@ -20667,17 +19853,6 @@
     "rating": 4.4,
     "reviews": 5,
     "place_id": "ChIJFyOghnJMx4kRJC38rzb_8GA"
-  },
-  {
-    "name": "Calvary Chapel Cape May",
-    "city": "Cape May",
-    "state": "New Jersey",
-    "address": "596 Seashore Rd, Cape May, NJ 08204",
-    "phone": "+1 609-884-5821",
-    "website": "http://www.cccapemay.org/",
-    "rating": 4.9,
-    "reviews": 18,
-    "place_id": "ChIJ58MTaXWqwIkRyGkL1D5QpLM"
   },
   {
     "name": "Langley-Loveland Funeral Home",
@@ -20856,17 +20031,6 @@
     "place_id": "ChIJaTMN9-slwokR6fOX52XnOHY"
   },
   {
-    "name": "Saint Gertrude Cemetery & Mausoleum",
-    "city": "Colonia",
-    "state": "New Jersey",
-    "address": "53 Inman Ave, Colonia, NJ 07067",
-    "phone": "+1 732-388-0311",
-    "website": "https://rcancem.org/cemeteries/saint-gertrude/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-listing",
-    "rating": 3.8,
-    "reviews": 49,
-    "place_id": "ChIJQeY76AO0w4kRE-c6E_ABqXE"
-  },
-  {
     "name": "Direct Cremations LLC (Business Office)",
     "city": "Tinton Falls",
     "state": "New Jersey",
@@ -20876,28 +20040,6 @@
     "rating": 5.0,
     "reviews": 223,
     "place_id": "ChIJD3IyKQEpwokR22KLksqnfYk"
-  },
-  {
-    "name": "Rainbow Bridge Pet Crematory, LLC",
-    "city": "Mays Landing",
-    "state": "New Jersey",
-    "address": "301 Old River Rd, Mays Landing, NJ 08330",
-    "phone": "+1 609-837-0356",
-    "website": "http://www.rainbowbridgepetcrematory.com/",
-    "rating": 5.0,
-    "reviews": 69,
-    "place_id": "ChIJTT5rvsTEwIkR18Q7PzW7aAk"
-  },
-  {
-    "name": "Maplewood Monument Co",
-    "city": "Maplewood",
-    "state": "New Jersey",
-    "address": "2122 Millburn Ave, Maplewood, NJ 07040",
-    "phone": "+1 973-762-2200",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJH1f-QEysw4kRFR15zsRtFi0"
   },
   {
     "name": "Dennison Funeral Homes",
@@ -20988,17 +20130,6 @@
     "place_id": "ChIJ9_j_gaZewYkRUKcK1jeC828"
   },
   {
-    "name": "Seaside Cemetery Co",
-    "city": "Marmora",
-    "state": "New Jersey",
-    "address": "South Drive, 559 Rte Us 9 N, Marmora, NJ 08223",
-    "phone": "+1 609-390-3642",
-    "website": "http://seasidecemetery.com/",
-    "rating": 4.8,
-    "reviews": 13,
-    "place_id": "ChIJ865BHx-_wIkR9lLFBF90AE8"
-  },
-  {
     "name": "Brenna Funeral Home",
     "city": "Hamilton Township",
     "state": "New Jersey",
@@ -21008,28 +20139,6 @@
     "rating": 4.8,
     "reviews": 16,
     "place_id": "ChIJN5pil7BZwYkRTDB_5ms54Fk"
-  },
-  {
-    "name": "Miller Cemetery",
-    "city": "New Gretna",
-    "state": "New Jersey",
-    "address": "Cemetery Rd. @, N Maple Ave, New Gretna, NJ 08224",
-    "phone": "+1 609-915-1242",
-    "website": "http://www.millercemetery.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJBdqaGz0dwYkR1Fixi8C-yWg"
-  },
-  {
-    "name": "Beth Kehillah Cemetery Associates",
-    "city": "Egg Harbor Township",
-    "state": "New Jersey",
-    "address": "Egg Harbor Township, NJ 08234",
-    "phone": "+1 609-641-3946",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJu25NekfowIkRpQIOHT7l2lo"
   },
   {
     "name": "George H. Wimberg Funeral Home",
@@ -21219,17 +20328,6 @@
     "place_id": "ChIJweTlATpZwYkRP9g7evs63eY"
   },
   {
-    "name": "Congregation Sons of Israel Holocaust Memorial Chapel- Lakewood Chevra Kadisha",
-    "city": "Lakewood",
-    "state": "New Jersey",
-    "address": "613 Ramsey Ave, Lakewood, NJ 08701",
-    "phone": "+1 732-364-2230",
-    "website": "https://www.congregationbneiyisrael.com/",
-    "rating": 4.3,
-    "reviews": 3,
-    "place_id": "ChIJGe_ljq6DwYkR8dSP6OrJLOQ"
-  },
-  {
     "name": "Bloomfield-Cooper Jewish Funeral Chapels",
     "city": "Lakewood",
     "state": "New Jersey",
@@ -21340,28 +20438,6 @@
     "place_id": "ChIJsRClptZAwYkRtXuON6SLkmw"
   },
   {
-    "name": "Atlantic View Cemetery & Mausoleum",
-    "city": "Manasquan",
-    "state": "New Jersey",
-    "address": "Church Street and, Forest Ave, Manasquan, NJ 08736",
-    "phone": "+1 732-820-0211",
-    "website": "https://www.memorialproperties.com/cemeteries-nj/manasquan/%3Futm_source%3Dgbp%26utm_medium%3Dorganic%26utm_campaign%3DGBP%26utm_id%3DAVMP",
-    "rating": 4.5,
-    "reviews": 16,
-    "place_id": "ChIJSxA8kUuGwYkRN1aN9zFrUPo"
-  },
-  {
-    "name": "H T Hall Inc Burial Vaults",
-    "city": "Manasquan",
-    "state": "New Jersey",
-    "address": "Manasquan, NJ 08736",
-    "phone": "+1 732-223-2323",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJHR9zpOSHwYkRbgCXaA59Hps"
-  },
-  {
     "name": "Gray Funeral Home",
     "city": "Westfield",
     "state": "New Jersey",
@@ -21371,39 +20447,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJB7NX8KWxw4kR8MbBuMitlVA"
-  },
-  {
-    "name": "Pine Beach Chapel",
-    "city": "Pine Beach",
-    "state": "New Jersey",
-    "address": "401 Hillside Ave, Pine Beach, NJ 08741",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 10,
-    "place_id": "ChIJc8ums4eewYkRIHSarctCSBA"
-  },
-  {
-    "name": "St Catharine's Cemetery",
-    "city": "Sea Girt",
-    "state": "New Jersey",
-    "address": "1100 W Chicago Blvd, Sea Girt, NJ 08750",
-    "phone": "+1 732-681-6269",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 4,
-    "place_id": "ChIJOTVua8aHwYkR0Ad03UeaOHo"
-  },
-  {
-    "name": "Fire Fighters Memorial Fire Station",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "465 Marin Blvd, Jersey City, NJ 07302",
-    "phone": "+1 201-547-4239",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJi9ijYVJXwokR7OL7bdxrpMM"
   },
   {
     "name": "Tilghman Funeral Home",
@@ -21450,28 +20493,6 @@
     "place_id": "ChIJw2zPkVt2wYkRBFSncmls_Ek"
   },
   {
-    "name": "Ocean County Memorial Park Association",
-    "city": "Toms River",
-    "state": "New Jersey",
-    "address": "Silverton Rd, Toms River, NJ 08753",
-    "phone": "+1 848-480-1850",
-    "website": "https://tomsrivercemetery.com/",
-    "rating": 3.7,
-    "reviews": 36,
-    "place_id": "ChIJDdQRNSydwYkRypm6lN3DG8M"
-  },
-  {
-    "name": "St Joseph's Catholic Cemetery and Mausoleums",
-    "city": "Toms River",
-    "state": "New Jersey",
-    "address": "62 Cedar Grove Rd, Toms River, NJ 08753",
-    "phone": "+1 732-244-3008",
-    "website": "http://www.stjosephcemeterytr.org/",
-    "rating": 4.2,
-    "reviews": 17,
-    "place_id": "ChIJR7M_G8idwYkRthuis-81SSQ"
-  },
-  {
     "name": "Carmona-Bolen Home for Funerals LLC",
     "city": "Toms River",
     "state": "New Jersey",
@@ -21481,28 +20502,6 @@
     "rating": 4.7,
     "reviews": 26,
     "place_id": "ChIJm_qug-adwYkRnLPwsBaKRZc"
-  },
-  {
-    "name": "Hillside Cemetery Association",
-    "city": "Lyndhurst",
-    "state": "New Jersey",
-    "address": "742 Rutherford Ave, Lyndhurst, NJ 07071",
-    "phone": "+1 201-438-1612",
-    "website": "http://www.hillside-cemetery.com/",
-    "rating": 4.7,
-    "reviews": 35,
-    "place_id": "ChIJK5bnlR1WwokRO6-FTidJz7A"
-  },
-  {
-    "name": "Batesville Casket Co",
-    "city": "Moonachie",
-    "state": "New Jersey",
-    "address": "20 Oxford Dr, Moonachie, NJ 07074",
-    "phone": "+1 201-814-1815",
-    "website": "https://www.batesville.com/",
-    "rating": 2.0,
-    "reviews": 2,
-    "place_id": "ChIJrcrp4Mr5wokRdBgDd8AhJJg"
   },
   {
     "name": "Saint Stephen's Cemetery & The Chapel at Short Hills",
@@ -21525,17 +20524,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJb6ebsMStw4kRRNCWc1eEk1U"
-  },
-  {
-    "name": "Heights Vietnam Veterans Memorial Community Center",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "201 Central Ave, Jersey City, NJ 07307",
-    "phone": "",
-    "website": "",
-    "rating": 3.3,
-    "reviews": 3,
-    "place_id": "ChIJGbvlfD9XwokRpQ569O0cjIg"
   },
   {
     "name": "Hugh M. Moriarty Funeral Home",
@@ -21580,39 +20568,6 @@
     "rating": 3.5,
     "reviews": 43,
     "place_id": "ChIJL4syPMlSwokR61ULQ9dJaF4"
-  },
-  {
-    "name": "Flower Hill Cemetery",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "5433 John F. Kennedy Blvd, North Bergen, NJ 07047",
-    "phone": "+1 201-867-0013",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 12,
-    "place_id": "ChIJ9cgDUBxYwokR-M91_l4LXrU"
-  },
-  {
-    "name": "Chief Casket Co Inc",
-    "city": "Newark",
-    "state": "New Jersey",
-    "address": "12 Halsey St, Newark, NJ 07102",
-    "phone": "+1 973-693-0021",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJl96X-H9UwokRpBgz-nOOYq8"
-  },
-  {
-    "name": "Chief Casket Co",
-    "city": "Newark",
-    "state": "New Jersey",
-    "address": "95 William St, Newark, NJ 07102",
-    "phone": "+1 973-733-2293",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJp3RCPnpTwokRKeJ2cRc6tMA"
   },
   {
     "name": "A.L.P.H.A. Funeral Homes Newark",
@@ -21736,28 +20691,6 @@
     "place_id": "ChIJW1gOByD_wokRwxK_UjvK_H0"
   },
   {
-    "name": "East Ridgelawn Cemetery",
-    "city": "Clifton",
-    "state": "New Jersey",
-    "address": "255 Main Ave, Clifton, NJ 07014",
-    "phone": "+1 973-777-1920",
-    "website": "http://eastridgelawncemetery.com/",
-    "rating": 4.1,
-    "reviews": 37,
-    "place_id": "ChIJ4SopsDj_wokRCFVNwPLAu7s"
-  },
-  {
-    "name": "Crest Haven Memorial Park",
-    "city": "Clifton",
-    "state": "New Jersey",
-    "address": "750 Passaic Ave, Clifton, NJ 07012",
-    "phone": "+1 973-473-3270",
-    "website": "http://cresthaven.org/",
-    "rating": 3.1,
-    "reviews": 20,
-    "place_id": "ChIJ2_pnrGr_wokRsvwmc0ay_EE"
-  },
-  {
     "name": "Gardenhill Funeral Director Service, Inc.",
     "city": "City of Orange",
     "state": "New Jersey",
@@ -21791,17 +20724,6 @@
     "place_id": "ChIJvyVt_nL5wokRLJCixvskoDE"
   },
   {
-    "name": "Holmdel Cemetery & Mausoleum",
-    "city": "Holmdel",
-    "state": "New Jersey",
-    "address": "900 Holmdel Rd, Holmdel, NJ 07733",
-    "phone": "+1 732-820-0211",
-    "website": "https://www.memorialproperties.com/cemeteries-nj/holmdel/%3Futm_source%3Dgbp%26utm_medium%3Dorganic%26utm_campaign%3DGBP%26utm_id%3DHMDLMP",
-    "rating": 4.3,
-    "reviews": 11,
-    "place_id": "ChIJh3LRe5QywokR5Tas8fgIo8A"
-  },
-  {
     "name": "Holmdel Funeral home",
     "city": "Holmdel",
     "state": "New Jersey",
@@ -21813,83 +20735,6 @@
     "place_id": "ChIJ7X_n_8YywokRGmia8A2xfr8"
   },
   {
-    "name": "Woodbine Cemetery & Mausoleum",
-    "city": "Oceanport",
-    "state": "New Jersey",
-    "address": "14 Maple Ave, Oceanport, NJ 07757",
-    "phone": "+1 732-542-7632",
-    "website": "http://www.woodbinecemetery.com/",
-    "rating": 3.3,
-    "reviews": 4,
-    "place_id": "ChIJ75wjpWElwokRA63PhvPDn_g"
-  },
-  {
-    "name": "Shoreland Memorial Gardens",
-    "city": "Hazlet",
-    "state": "New Jersey",
-    "address": "County Rte 4, Hazlet, NJ 07730",
-    "phone": "+1 732-264-3630",
-    "website": "http://shorelandcemetery.com/",
-    "rating": 3.2,
-    "reviews": 5,
-    "place_id": "ChIJjbeKI2AzwokRr78njd4j8aQ"
-  },
-  {
-    "name": "Glenwood Cemetery",
-    "city": "West Long Branch",
-    "state": "New Jersey",
-    "address": "Monmouth Rd, West Long Branch, NJ 07764",
-    "phone": "+1 732-963-5318",
-    "website": "",
-    "rating": 3.6,
-    "reviews": 7,
-    "place_id": "ChIJ49u6aWUlwokRpdkWqEAg2Ms"
-  },
-  {
-    "name": "Fair View Cemetery",
-    "city": "Red Bank",
-    "state": "New Jersey",
-    "address": "State Highway 35 and, Oak Hill Rd, Red Bank, NJ 07701",
-    "phone": "+1 732-747-1710",
-    "website": "",
-    "rating": 3.9,
-    "reviews": 17,
-    "place_id": "ChIJcwPZhwgxwokRigjfCi2Rdwk"
-  },
-  {
-    "name": "Green Grove Cemetery",
-    "city": "Keyport",
-    "state": "New Jersey",
-    "address": "Hurley Street and, Green Grove Ave, Keyport, NJ 07735",
-    "phone": "+1 732-820-0211",
-    "website": "https://www.memorialproperties.com/cemeteries-nj/keyport/%3Futm_source%3Dgbp%26utm_medium%3Dorganic%26utm_campaign%3DGBP%26utm_id%3DGRNGVMP",
-    "rating": 2.5,
-    "reviews": 2,
-    "place_id": "ChIJFTR7ypg0wokR2NuUCBb84Mw"
-  },
-  {
-    "name": "St Gabriel's Mausoleum",
-    "city": "Marlboro Township",
-    "state": "New Jersey",
-    "address": "Newman Springs Rd, Marlboro Township, NJ 07746",
-    "phone": "+1 908-208-0786",
-    "website": "http://www.stgabrielsmausoleums.com/",
-    "rating": 4.6,
-    "reviews": 14,
-    "place_id": "ChIJq7G7A7nSw4kRMmMCkkqTOCw"
-  },
-  {
-    "name": "Rosedale Cemetery",
-    "city": "Linden",
-    "state": "New Jersey",
-    "address": "750 E Linden Ave, Linden, NJ 07036",
-    "phone": "+1 908-862-4990",
-    "website": "http://www.rosedale-rosehill.com/",
-    "rating": 4.0,
-    "reviews": 165,
-    "place_id": "ChIJa2CgCR6zw4kRP0teco4JkFA"
-  },
-  {
     "name": "Beth Shalom Chapels",
     "city": "Morganville",
     "state": "New Jersey",
@@ -21899,28 +20744,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJ_60VxQfNw4kROoNzpAWNSKs"
-  },
-  {
-    "name": "Burial At Sea Services",
-    "city": "Port Monmouth",
-    "state": "New Jersey",
-    "address": "200 Old Port Monmouth Rd, Port Monmouth, NJ 07758",
-    "phone": "+1 732-801-7472",
-    "website": "http://www.burialatseanj.com/",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJCenObZM2wokR1ojlBiQXp1I"
-  },
-  {
-    "name": "Old Tennent Cemetery & Memorial Building",
-    "city": "Tennent",
-    "state": "New Jersey",
-    "address": "454 Tennent Rd, Tennent, NJ 07763",
-    "phone": "+1 732-446-9238",
-    "website": "https://www.oldtennentcemetery.org/",
-    "rating": 4.8,
-    "reviews": 12,
-    "place_id": "ChIJZeVeWDnSw4kR8C1LfRUHyoE"
   },
   {
     "name": "Pancoast Funeral Home",
@@ -21943,17 +20766,6 @@
     "rating": 4.6,
     "reviews": 19,
     "place_id": "ChIJ3X1kPRkowYkRHTfXiPxzNdE"
-  },
-  {
-    "name": "Fairview Memorial Cemetery",
-    "city": "Cape May Court House",
-    "state": "New Jersey",
-    "address": "416 US-9, Cape May Court House, NJ 08210",
-    "phone": "",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJo8oD6xCvwIkRHeESN7x1yjU"
   },
   {
     "name": "Wainwright-Bernhardt Funeral",
@@ -21989,72 +20801,6 @@
     "place_id": "ChIJW7rxBncyx4kRQe0He-LiiWg"
   },
   {
-    "name": "Burdsall's West Side Memorials",
-    "city": "Bridgeton",
-    "state": "New Jersey",
-    "address": "130 West Ave S, Bridgeton, NJ 08302",
-    "phone": "+1 856-451-8499",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJa-lPX84wx4kRLcnr2lSDEfI"
-  },
-  {
-    "name": "Our Lady of Victories Cemetery",
-    "city": "Landisville",
-    "state": "New Jersey",
-    "address": "East Summer Avenue and, Clara St, Landisville, NJ 08326",
-    "phone": "+1 856-691-1290",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 3,
-    "place_id": "ChIJcTBp2_Uyx4kR0sVP-9GMflc"
-  },
-  {
-    "name": "The Union Cemetery of Mays Landing, NJ",
-    "city": "Mays Landing",
-    "state": "New Jersey",
-    "address": "5442 Somers Point Rd, Mays Landing, NJ 08330",
-    "phone": "+1 609-625-7571",
-    "website": "http://www.theunioncemetery.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJPeSYqL_EwIkRDgEcGYhg-2w"
-  },
-  {
-    "name": "Holy Cross Cemetery",
-    "city": "Mays Landing",
-    "state": "New Jersey",
-    "address": "5061 Harding Hwy, Mays Landing, NJ 08330",
-    "phone": "+1 609-625-2123",
-    "website": "http://southjerseycatholiccemeteries.org/",
-    "rating": 4.1,
-    "reviews": 9,
-    "place_id": "ChIJK9p6PVXDwIkRC5mnpPjLbR0"
-  },
-  {
-    "name": "DeChristopher Bros. Monuments & Memorials",
-    "city": "Williamstown",
-    "state": "New Jersey",
-    "address": "4126 Tuckahoe Rd, Williamstown, NJ 08094",
-    "phone": "+1 856-262-7720",
-    "website": "http://www.dechristopherbros.com/",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJ042fr4sqx4kRptYJ8oYs2rU"
-  },
-  {
-    "name": "American Monument Company",
-    "city": "Englewood",
-    "state": "New Jersey",
-    "address": "479 N Dean St, Englewood, NJ 07631",
-    "phone": "+1 201-569-4455",
-    "website": "http://www.800monument.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJIa-JywnxwokRtn_EF9c_edc"
-  },
-  {
     "name": "Higgins Memorial Home",
     "city": "Monroe Township",
     "state": "New Jersey",
@@ -22064,17 +20810,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJHyyDWpbaw4kRqwzU0WsgU6I"
-  },
-  {
-    "name": "Rosemount Memorial Park",
-    "city": "Elizabeth",
-    "state": "New Jersey",
-    "address": "1109 Neck Ln, Elizabeth, NJ 07201",
-    "phone": "+1 973-824-6871",
-    "website": "http://www.rosemountmemorialpark.com/",
-    "rating": 2.8,
-    "reviews": 55,
-    "place_id": "ChIJ6zpsDMBSwokRZwO8yxGSDbg"
   },
   {
     "name": "Gormley Funeral Home LLC",
@@ -22110,17 +20845,6 @@
     "place_id": "ChIJ_cs5DZlbwYkRhDlH4tcddRA"
   },
   {
-    "name": "Brigadier General William C. Doyle Memorial Cemetery",
-    "city": "Wrightstown",
-    "state": "New Jersey",
-    "address": "350 Province Line Rd, Wrightstown, NJ 08562",
-    "phone": "+1 609-738-2400",
-    "website": "http://www.nj.gov/military/cemetery/",
-    "rating": 4.6,
-    "reviews": 233,
-    "place_id": "ChIJJ9LyxsFnwYkRLkt_9y9J3_U"
-  },
-  {
     "name": "Kingston & Kemp Funeral Home",
     "city": "Hamilton Township",
     "state": "New Jersey",
@@ -22130,50 +20854,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJcbqQJkRZwYkROFoXEldWHvI"
-  },
-  {
-    "name": "Our Lady of Lourdes Cemetery",
-    "city": "Hamilton Township",
-    "state": "New Jersey",
-    "address": "400 Woolsey St, Hamilton Township, NJ 08610",
-    "phone": "+1 609-393-7089",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 28,
-    "place_id": "ChIJY8K6kglZwYkRTO8zbAPQfdc"
-  },
-  {
-    "name": "Greenwood Cemetery",
-    "city": "Hamilton Township",
-    "state": "New Jersey",
-    "address": "1800 Hamilton Ave, Hamilton Township, NJ 08619",
-    "phone": "+1 609-587-4993",
-    "website": "https://www.greenwoodcemetery.net/",
-    "rating": 3.9,
-    "reviews": 35,
-    "place_id": "ChIJVRNaS-RYwYkRvb8Mf4uuIW0"
-  },
-  {
-    "name": "Frost Woods Memorial Park",
-    "city": "East Brunswick",
-    "state": "New Jersey",
-    "address": "336 New Brunswick Ave, East Brunswick, NJ 08816",
-    "phone": "+1 732-820-0211",
-    "website": "https://www.memorialproperties.com/cemeteries-nj/east-brunswick/%3Futm_source%3Dgbp%26utm_medium%3Dorganic%26utm_campaign%3DGBP%26utm_id%3DFWMP",
-    "rating": 5.0,
-    "reviews": 20,
-    "place_id": "ChIJy4GNKnzFw4kRYB2Wx5i3CRE"
-  },
-  {
-    "name": "Bracoloni Memorials",
-    "city": "Trenton",
-    "state": "New Jersey",
-    "address": "1044 Cedar Ln, Trenton, NJ 08610",
-    "phone": "+1 609-393-9519",
-    "website": "http://www.bmemorials.com/",
-    "rating": 4.5,
-    "reviews": 86,
-    "place_id": "ChIJDwS_zg5ZwYkRfZNJ5rFdWQA"
   },
   {
     "name": "Dickerson's Funeral Chapel",
@@ -22198,28 +20878,6 @@
     "place_id": "ChIJKaBlFHtYwYkRd5tHt50Mx6I"
   },
   {
-    "name": "Friends Forever Pet Crematory",
-    "city": "Ewing Township",
-    "state": "New Jersey",
-    "address": "1879 Pennington Rd, Ewing Township, NJ 08618",
-    "phone": "+1 609-882-1800",
-    "website": "http://www.friends4everpetcrematory.com/",
-    "rating": 4.6,
-    "reviews": 187,
-    "place_id": "ChIJPzYywfhXwYkRTnxa2mCyPV8"
-  },
-  {
-    "name": "Jersey City 9/11 Memorial",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "Hudson River Waterfront Walkway, Jersey City, NJ 07302",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 747,
-    "place_id": "ChIJVxQL-ahQwokROd296V3LFtI"
-  },
-  {
     "name": "Cambridge Memorial Chapels",
     "city": "Bayonne",
     "state": "New Jersey",
@@ -22242,39 +20900,6 @@
     "place_id": "ChIJrQBR07wKw4kR_ImHgN29GRk"
   },
   {
-    "name": "Olde Forge Chapel, Picatinny Arsenal",
-    "city": "Dover",
-    "state": "New Jersey",
-    "address": "Main Rd, Dover, NJ 07801",
-    "phone": "+1 973-724-4139",
-    "website": "https://home.army.mil/picatinny/my-fort/all-services/chaplains-1",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJAWZn34ALw4kRLOV2DlqEYeU"
-  },
-  {
-    "name": "Highpoint Monuments-Sussex",
-    "city": "Sussex",
-    "state": "New Jersey",
-    "address": "31 Bank St, Sussex, NJ 07461",
-    "phone": "+1 973-875-3272",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJJfdjQxFAw4kRR7Yk8ul7wiY"
-  },
-  {
-    "name": "Sgobba's Monument Works",
-    "city": "Paterson",
-    "state": "New Jersey",
-    "address": "1 River Terrace, Paterson, NJ 07502",
-    "phone": "+1 973-595-8705",
-    "website": "https://www.sgobbasmonumentworks.com/",
-    "rating": 4.8,
-    "reviews": 67,
-    "place_id": "ChIJD6jq2eb9wokRSba4c0bxl_c"
-  },
-  {
     "name": "Soto Funeral Home",
     "city": "Passaic",
     "state": "New Jersey",
@@ -22284,39 +20909,6 @@
     "rating": 4.8,
     "reviews": 21,
     "place_id": "ChIJJdYA8Uv_wokRginfP8qcWos"
-  },
-  {
-    "name": "Stewart Memorial Park",
-    "city": "Harrisonville",
-    "state": "New Jersey",
-    "address": "67 Ferrell Rd, Harrisonville, NJ 08039",
-    "phone": "+1 856-769-9376",
-    "website": "",
-    "rating": 4.1,
-    "reviews": 42,
-    "place_id": "ChIJI02FvqUgx4kRYDOQat1b1VM"
-  },
-  {
-    "name": "Lincoln Monument Company",
-    "city": "Montclair",
-    "state": "New Jersey",
-    "address": "405 Orange Rd, Montclair, NJ 07042",
-    "phone": "+1 973-744-1800",
-    "website": "http://www.lincolnmonuments.com/",
-    "rating": 5.0,
-    "reviews": 13,
-    "place_id": "ChIJcXGX29Sqw4kRnSN-E5UCUcE"
-  },
-  {
-    "name": "Hollywood Memorial Park",
-    "city": "Union",
-    "state": "New Jersey",
-    "address": "1500 Stuyvesant Ave., Union, NJ 07083",
-    "phone": "+1 908-688-4300",
-    "website": "https://www.hollywoodmemorialpark.com/",
-    "rating": 3.2,
-    "reviews": 0,
-    "place_id": "ChIJy5_Ayamtw4kRHcmb_nHzdIU"
   },
   {
     "name": "South Jersey Cremation Company",
@@ -22363,17 +20955,6 @@
     "place_id": "ChIJ4bE0t-nmw4kR276cZw0cKfE"
   },
   {
-    "name": "A L Duryee & Son Memorials",
-    "city": "Hightstown",
-    "state": "New Jersey",
-    "address": "385 Mercer St, Hightstown, NJ 08520",
-    "phone": "+1 609-448-0050",
-    "website": "http://www.sutphenmemorials.com/",
-    "rating": 5.0,
-    "reviews": 12,
-    "place_id": "ChIJX_aBfRDfw4kRsAnPjqO20Nk"
-  },
-  {
     "name": "Wilson Apple Funeral Home",
     "city": "Pennington",
     "state": "New Jersey",
@@ -22418,17 +20999,6 @@
     "place_id": "ChIJezivpMDmw4kRqbEJT4w_ZvU"
   },
   {
-    "name": "Princeton Abbey & Cemetery",
-    "city": "Princeton",
-    "state": "New Jersey",
-    "address": "75 Mapleton Rd, Princeton, NJ 08540",
-    "phone": "+1 609-452-1600",
-    "website": "https://www.princetonabbey.com/",
-    "rating": 4.6,
-    "reviews": 8,
-    "place_id": "ChIJvSdP6A3nw4kRlgP_-4Af6AI"
-  },
-  {
     "name": "J C Fila Lexington Memorial Home",
     "city": "Clifton",
     "state": "New Jersey",
@@ -22438,17 +21008,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJBWprjMn-wokRzCwWR8aX7kU"
-  },
-  {
-    "name": "Princeton Memorial Park & Mausoleum",
-    "city": "Robbinsville Twp",
-    "state": "New Jersey",
-    "address": "403 Gordon Rd, Robbinsville Twp, NJ 08691",
-    "phone": "+1 732-820-0211",
-    "website": "https://www.princetonmemorialpark.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-robbinsville%26utm_id%3Dlocal%26utm_content%3Drobbinsville",
-    "rating": 3.7,
-    "reviews": 34,
-    "place_id": "ChIJbZNBg2VgwYkRr9OkxdeMuOs"
   },
   {
     "name": "Johnesee-Nutley Home-Funerals",
@@ -22528,17 +21087,6 @@
     "place_id": "ChIJBQGtn-inw4kRQ7r_BB19Coo"
   },
   {
-    "name": "Graceland Memorial Park & Mausoleum",
-    "city": "Kenilworth",
-    "state": "New Jersey",
-    "address": "1801 Galloping Hill Rd, Kenilworth, NJ 07033",
-    "phone": "+1 908-245-1607",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 81,
-    "place_id": "ChIJD84tiIatw4kRQj2uVbcPIUc"
-  },
-  {
     "name": "Paskas Funeral Service",
     "city": "Livingston",
     "state": "New Jersey",
@@ -22548,39 +21096,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJEWhrtNWrw4kRh6AWgHvNH_s"
-  },
-  {
-    "name": "Grove Church Cemetery",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "1132 46th St, North Bergen, NJ 07047",
-    "phone": "+1 201-863-0432",
-    "website": "",
-    "rating": 3.9,
-    "reviews": 12,
-    "place_id": "ChIJGeFKHR9YwokR551RbIA3QT0"
-  },
-  {
-    "name": "A Monument Dealers",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "7208 Tonnelle Ave, North Bergen, NJ 07047",
-    "phone": "+1 888-633-2511",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 19,
-    "place_id": "ChIJ6RW4y4lXwokRiLldmazzVfY"
-  },
-  {
-    "name": "Fairview Cemetery",
-    "city": "Fairview",
-    "state": "New Jersey",
-    "address": "500 Fairview Ave, Fairview, NJ 07022",
-    "phone": "+1 201-943-6161",
-    "website": "https://fairviewcemeterynj.org/",
-    "rating": 3.5,
-    "reviews": 39,
-    "place_id": "ChIJvW8Qf-r3wokRvbwytgYv39U"
   },
   {
     "name": "Marrocco Funeral Home",
@@ -22603,17 +21118,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJh0wX9eP_wokRYg_IjxDuoRc"
-  },
-  {
-    "name": "Hazelwood Cemetery",
-    "city": "Colonia",
-    "state": "New Jersey",
-    "address": "64 Lake Ave, Colonia, NJ 07067",
-    "phone": "+1 732-381-2200",
-    "website": "https://www.hazelwoodcemetery.org/",
-    "rating": 4.5,
-    "reviews": 13,
-    "place_id": "ChIJ7WD6IPSzw4kR4bGkvUdZR8g"
   },
   {
     "name": "Hillsborough Funeral Home",
@@ -23452,28 +21956,6 @@
     "place_id": "ChIJXXEY6kJXwokRkSCaeZCr9qs"
   },
   {
-    "name": "Pet Rest in Peace Memorial Center & Crematory",
-    "city": "Secaucus",
-    "state": "New Jersey",
-    "address": "900 Castle Rd, Secaucus, NJ 07094",
-    "phone": "+1 201-770-1550",
-    "website": "http://www.petrestinpeace.com/",
-    "rating": 5.0,
-    "reviews": 327,
-    "place_id": "ChIJy-g4x1ZWwokRgI5a-uYnX18"
-  },
-  {
-    "name": "Fairview Mausoleum Co.",
-    "city": "Fairview",
-    "state": "New Jersey",
-    "address": "501 Bergenwood Rd, Fairview, NJ 07022",
-    "phone": "+1 201-943-4750",
-    "website": "https://fairviewcemeterynj.org/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJlVigkMH3wokRXhTmhvEHSKk"
-  },
-  {
     "name": "Agra Cremation",
     "city": "Jersey City",
     "state": "New Jersey",
@@ -23549,28 +22031,6 @@
     "rating": 3.4,
     "reviews": 5,
     "place_id": "ChIJOeCzhbZZwokROHE6yeFbYxI"
-  },
-  {
-    "name": "Quimby Memorial",
-    "city": "Secaucus",
-    "state": "New Jersey",
-    "address": "174 Front St, Secaucus, NJ 07094",
-    "phone": "+1 201-223-1474",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJA4o_D8RXwokR7zfCe68YDPg"
-  },
-  {
-    "name": "Jaquan Smith Memorial Museum",
-    "city": "Hoboken",
-    "state": "New Jersey",
-    "address": "209 Willow Ave, Hoboken, NJ 07030",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJYWOcCABXwokRTY5lKIttdnQ"
   },
   {
     "name": "Jackson Funeral Residence of Jersey City",
@@ -23782,17 +22242,6 @@
     "place_id": "ChIJl4h97pr_wokRqXbUWLBbGDo"
   },
   {
-    "name": "PetsToRemember Pet Cremation Jersey City",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "67 Mercer St, Jersey City, NJ 07302",
-    "phone": "+1 973-885-2000",
-    "website": "https://petstoremember.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjw8g7KRRwokRsRur23EfnEg"
-  },
-  {
     "name": "Lawson Funeral Home & Cremation Services",
     "city": "Long Branch",
     "state": "New Jersey",
@@ -23824,28 +22273,6 @@
     "rating": 4.8,
     "reviews": 16,
     "place_id": "ChIJ8x323CElwokRuvfW57ivCZQ"
-  },
-  {
-    "name": "N J Casket Co Inc",
-    "city": "Secaucus",
-    "state": "New Jersey",
-    "address": "900 Castle Rd, Secaucus, NJ 07094",
-    "phone": "+1 201-864-6640",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 4,
-    "place_id": "ChIJy-g4x1ZWwokRFr81bIOoI9s"
-  },
-  {
-    "name": "Empty Sky Memorial",
-    "city": "Jersey City",
-    "state": "New Jersey",
-    "address": "1 Audrey Zapp Dr, Jersey City, NJ 07305",
-    "phone": "+1 908-209-3108",
-    "website": "https://www.nj.gov/dep/parksandforests/parks/libertystatepark.html",
-    "rating": 4.8,
-    "reviews": 3157,
-    "place_id": "ChIJnxee-ahQwokRES1vof5OvGc"
   },
   {
     "name": "김민호 장례원 / 金 殡仪馆 /Kimminho Funeral Home, Inc",
@@ -24066,17 +22493,6 @@
     "rating": 4.8,
     "reviews": 53,
     "place_id": "ChIJs5b16x7fw4kRGY8ePwvB_iM"
-  },
-  {
-    "name": "James J. Braddock Memorial Statue - “Little Cinderella”",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "North Bergen, NJ 07047",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 31,
-    "place_id": "ChIJD08sqiT3wokRBnvUdQ5GG2A"
   },
   {
     "name": "Pinkel Funeral Home, Inc.",
@@ -24618,28 +23034,6 @@
     "place_id": "ChIJDVq1QJT5wokRrJC2N4HChE8"
   },
   {
-    "name": "The Weehawken World War One Memorial",
-    "city": "Weehawken Township",
-    "state": "New Jersey",
-    "address": "Weehawken Township, NJ 07086",
-    "phone": "",
-    "website": "http://www.worldwar1centennial.org/",
-    "rating": 4.8,
-    "reviews": 748,
-    "place_id": "ChIJI5664jpYwokRbzuSHmg6DGQ"
-  },
-  {
-    "name": "A Monument Dealers",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "7208 Tonnelle Ave, North Bergen, NJ 07047",
-    "phone": "+1 888-633-2511",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 19,
-    "place_id": "ChIJ6RW4y4lXwokRiLldmazzVfY"
-  },
-  {
     "name": "Clayton & McGirr Funeral Home",
     "city": "Freehold Township",
     "state": "New Jersey",
@@ -24728,17 +23122,6 @@
     "place_id": "ChIJjRR42IDwwokRF1Om5sa9vzo"
   },
   {
-    "name": "Firefighter's Memorial Park",
-    "city": "Union City",
-    "state": "New Jersey",
-    "address": "906 Palisade Ave, Union City, NJ 07087",
-    "phone": "+1 201-348-2205",
-    "website": "http://www.ucnj.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJ040uCHxXwokR4Z98SAsBDN4"
-  },
-  {
     "name": "Farmer Funeral Home",
     "city": "Roseland",
     "state": "New Jersey",
@@ -24816,17 +23199,6 @@
     "place_id": "ChIJqUmQfOezw4kRY7Wrog-C-rE"
   },
   {
-    "name": "Paul Ippolito Summit Memorial",
-    "city": "Summit",
-    "state": "New Jersey",
-    "address": "7 Summit Ave, Summit, NJ 07901",
-    "phone": "+1 908-273-1367",
-    "website": "https://www.ippolitofuneralhomes.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-summit%26utm_id%3Dlocal%26utm_content%3Dsummit",
-    "rating": 4.9,
-    "reviews": 58,
-    "place_id": "ChIJeayVn0yuw4kRmvt3UGSGzcw"
-  },
-  {
     "name": "Dancy Funeral Home, LLC",
     "city": "Caldwell",
     "state": "New Jersey",
@@ -24836,17 +23208,6 @@
     "rating": 5.0,
     "reviews": 15,
     "place_id": "ChIJUdX8v3QBw4kR9QV4urbT_l0"
-  },
-  {
-    "name": "Paul Ippolito Berkeley Memorial",
-    "city": "Berkeley Heights",
-    "state": "New Jersey",
-    "address": "646 Springfield Ave, Berkeley Heights, NJ 07922",
-    "phone": "+1 908-277-6446",
-    "website": "https://www.ippolitofuneralhomes.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-berkeley-heights%26utm_id%3Dlocal%26utm_content%3Dberkeley-heights",
-    "rating": 5.0,
-    "reviews": 72,
-    "place_id": "ChIJk0Q9r-C6w4kR6p56SVxV4Tg"
   },
   {
     "name": "Nazare Memorial Home",
@@ -24948,17 +23309,6 @@
     "place_id": "ChIJ6TuairzxwokReOSOAUhqKT4"
   },
   {
-    "name": "Weehawken Cemetery",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "4000 Bergen Turnpike, North Bergen, NJ 07047",
-    "phone": "+1 201-867-0100",
-    "website": "https://www.weehawkencemetery.com/",
-    "rating": 2.7,
-    "reviews": 27,
-    "place_id": "ChIJsWLgeCBYwokRvWCAue3ZXeo"
-  },
-  {
     "name": "Volk Leber Funeral Home - Teaneck",
     "city": "Teaneck",
     "state": "New Jersey",
@@ -24979,17 +23329,6 @@
     "rating": 4.2,
     "reviews": 21,
     "place_id": "ChIJ2eKXKR7xwokRmKVN5NkBjl4"
-  },
-  {
-    "name": "Tear Drop Memorial",
-    "city": "Bayonne",
-    "state": "New Jersey",
-    "address": "51 Port Terminal Blvd, Bayonne, NJ 07002",
-    "phone": "+1 201-858-6070",
-    "website": "http://www.911monument.com/",
-    "rating": 4.8,
-    "reviews": 1135,
-    "place_id": "ChIJAzFnzDZQwokR6XNHQvApPzw"
   },
   {
     "name": "Mount Laurel Home For Funerals, Inc.",
@@ -25199,17 +23538,6 @@
     "rating": 4.7,
     "reviews": 14,
     "place_id": "ChIJERfm0x52w4kR4dDUMcUUQdY"
-  },
-  {
-    "name": "Maryrest Cemetery & Mausoleum",
-    "city": "Mahwah",
-    "state": "New Jersey",
-    "address": "770 Darlington Ave, Mahwah, NJ 07430",
-    "phone": "+1 201-327-7011",
-    "website": "https://www.rcancem.org/maryrest-cemetery-a-mausoleum/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-listing",
-    "rating": 4.5,
-    "reviews": 10,
-    "place_id": "ChIJ0VFvsJvhwokRgQn4HRqJibw"
   },
   {
     "name": "John F Pfleger Funeral Home",
@@ -26607,17 +24935,6 @@
     "rating": 5.0,
     "reviews": 9,
     "place_id": "ChIJ4bE0t-nmw4kR276cZw0cKfE"
-  },
-  {
-    "name": "Fairview Mausoleum Co.",
-    "city": "Fairview",
-    "state": "New Jersey",
-    "address": "501 Bergenwood Rd, Fairview, NJ 07022",
-    "phone": "+1 201-943-4750",
-    "website": "https://fairviewcemeterynj.org/",
-    "rating": 4.6,
-    "reviews": 14,
-    "place_id": "ChIJlVigkMH3wokRXhTmhvEHSKk"
   },
   {
     "name": "M.J. Murphy Funeral Home",
@@ -28435,17 +26752,6 @@
     "place_id": "ChIJt4oa2NpZwYkRZdpLiQMuIso"
   },
   {
-    "name": "Grove Church Cemetery",
-    "city": "North Bergen",
-    "state": "New Jersey",
-    "address": "1132 46th St, North Bergen, NJ 07047",
-    "phone": "+1 201-863-0432",
-    "website": "",
-    "rating": 3.9,
-    "reviews": 12,
-    "place_id": "ChIJGeFKHR9YwokR551RbIA3QT0"
-  },
-  {
     "name": "Shook's Cedar Grove Funeral Home",
     "city": "Cedar Grove",
     "state": "New Jersey",
@@ -28983,17 +27289,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJ-TwZEYWsw4kRDu61CLYtpkY"
-  },
-  {
-    "name": "Paul Ippolito Summit Memorial",
-    "city": "Summit",
-    "state": "New Jersey",
-    "address": "7 Summit Ave, Summit, NJ 07901",
-    "phone": "+1 908-273-1367",
-    "website": "https://www.ippolitofuneralhomes.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-summit%26utm_id%3Dlocal%26utm_content%3Dsummit",
-    "rating": 4.9,
-    "reviews": 58,
-    "place_id": "ChIJeayVn0yuw4kRmvt3UGSGzcw"
   },
   {
     "name": "Barquin Funeral Home",

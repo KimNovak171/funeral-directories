@@ -649,28 +649,6 @@
     "place_id": "ChIJ72UMLfoFyIkRCGF6VWJ1qVs"
   },
   {
-    "name": "Hillcrest Memorial Gardens",
-    "city": "Annapolis",
-    "state": "Maryland",
-    "address": "1911 Forest Dr, Annapolis, MD 21401",
-    "phone": "+1 410-267-7540",
-    "website": "",
-    "rating": 3.3,
-    "reviews": 18,
-    "place_id": "ChIJnfK7FMH2t4kRZZ99Ann_IJI"
-  },
-  {
-    "name": "Annapolis Neck Cemetery",
-    "city": "Annapolis",
-    "state": "Maryland",
-    "address": "Annapolis, MD 21403",
-    "phone": "+1 410-263-4125",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJX6LfCn72t4kRwflIt_ywIQM"
-  },
-  {
     "name": "Lemmon Funeral Home of Dulaney Valley Inc.",
     "city": "Timonium",
     "state": "Maryland",
@@ -2981,17 +2959,6 @@
     "place_id": "ChIJj6knCPlJuIkRhFBkjLhx3Fg"
   },
   {
-    "name": "Maryland Pet Crematory",
-    "city": "Bowie",
-    "state": "Maryland",
-    "address": "6512 NW Crain Hwy, Bowie, MD 20715",
-    "phone": "+1 301-805-4200",
-    "website": "https://mdpetcrematory.com/",
-    "rating": 4.2,
-    "reviews": 21,
-    "place_id": "ChIJuzLynf_vt4kRk0xTFLRL0C0"
-  },
-  {
     "name": "Boston - St. Fort Funeral & Cremation Service",
     "city": "Riverdale",
     "state": "Maryland",
@@ -3047,28 +3014,6 @@
     "place_id": "ChIJDZ-32o4fyIkRW2E-cLlV59c"
   },
   {
-    "name": "Maryland National Memorial",
-    "city": "Laurel",
-    "state": "Maryland",
-    "address": "13300 Baltimore Ave, Laurel, MD 20707",
-    "phone": "+1 301-210-6464",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/laurel/maryland-national-memorial/0523%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.2,
-    "reviews": 125,
-    "place_id": "ChIJnYNNxyrDt4kRN9t1-9gIKg8"
-  },
-  {
-    "name": "Washington Wilbert Vault Works, Inc.",
-    "city": "Laurel",
-    "state": "Maryland",
-    "address": "9939 Washington Blvd N, Laurel, MD 20723",
-    "phone": "+1 800-356-1404",
-    "website": "http://www.washingtonwilbert.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJP7W7PILdt4kRsCR_qdzYmJM"
-  },
-  {
     "name": "Heaven Gates Mortuary Transport",
     "city": "District Heights",
     "state": "Maryland",
@@ -3091,17 +3036,6 @@
     "place_id": "ChIJGXqI8SkFyIkRtsrWTqc-GWs"
   },
   {
-    "name": "Smoaks Memorials",
-    "city": "Capitol Heights",
-    "state": "Maryland",
-    "address": "305 Ritchie Rd, Capitol Heights, MD 20743",
-    "phone": "+1 301-278-5327",
-    "website": "http://smoaksmemorials.org/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJC06vhYG_t4kRHiHkw9DGy7s"
-  },
-  {
     "name": "Funeral",
     "city": "Suitland",
     "state": "Maryland",
@@ -3111,28 +3045,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJIaioAQC9t4kRUfCmPiAY-sc"
-  },
-  {
-    "name": "All Stone Memorials Inc.",
-    "city": "Suitland",
-    "state": "Maryland",
-    "address": "4302 Suitland Rd, Suitland, MD 20746",
-    "phone": "+1 301-880-6978",
-    "website": "http://www.allstoneinc.net/",
-    "rating": 3.8,
-    "reviews": 30,
-    "place_id": "ChIJMZyEpEC5t4kRuZTHiJgSoxs"
-  },
-  {
-    "name": "National Harmony Memorial Park",
-    "city": "Hyattsville",
-    "state": "Maryland",
-    "address": "7101 Sheriff Rd, Hyattsville, MD 20785",
-    "phone": "+1 301-772-0900",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/hyattsville/national-harmony-memorial-park/9735%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.6,
-    "reviews": 306,
-    "place_id": "ChIJQcHnDX2_t4kRBzi1GObDgHY"
   },
   {
     "name": "Exceptional Care Funeral Home, P.A.",
@@ -3190,17 +3102,6 @@
     "place_id": "ChIJzWKjgohAuIkRZmp-Afb_P48"
   },
   {
-    "name": "Chesapeake Highlands Memorial Gardens",
-    "city": "Port Republic",
-    "state": "Maryland",
-    "address": "3270 Broomes Island Rd, Port Republic, MD 20676",
-    "phone": "+1 410-257-0544",
-    "website": "http://www.chesapeakehighlands.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJnSb_3Np-t4kRHmRe3kmcOmQ"
-  },
-  {
     "name": "A. B. O'Donnell Cremation & Funeral Services, P.A.",
     "city": "Elkton",
     "state": "Maryland",
@@ -3256,28 +3157,6 @@
     "place_id": "ChIJbRrgHBgdyIkR8pgT3pTKERE"
   },
   {
-    "name": "Bestgate Memorial Park",
-    "city": "Annapolis",
-    "state": "Maryland",
-    "address": "814 Bestgate Rd, Annapolis, MD 21401",
-    "phone": "+1 410-841-6255",
-    "website": "https://bestgatememorialpark.com/home-page",
-    "rating": 4.5,
-    "reviews": 4,
-    "place_id": "ChIJPdnD4ij3t4kRSTjeTx7kLQM"
-  },
-  {
-    "name": "Hillcrest Memorial Gardens",
-    "city": "Annapolis",
-    "state": "Maryland",
-    "address": "1911 Forest Dr, Annapolis, MD 21401",
-    "phone": "+1 410-267-7540",
-    "website": "",
-    "rating": 3.3,
-    "reviews": 18,
-    "place_id": "ChIJnfK7FMH2t4kRZZ99Ann_IJI"
-  },
-  {
     "name": "Gonce Funeral Service P.A.",
     "city": "Linthicum Heights",
     "state": "Maryland",
@@ -3298,17 +3177,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJV3O5ap6Mt4kRoRE432q1Vio"
-  },
-  {
-    "name": "Resurrection Cemetery",
-    "city": "Clinton",
-    "state": "Maryland",
-    "address": "8000 Woodyard Rd, Clinton, MD 20735",
-    "phone": "+1 301-868-5141",
-    "website": "http://www.ccaw.org/",
-    "rating": 4.1,
-    "reviews": 45,
-    "place_id": "ChIJ7U1AFQm9t4kRnXoX8cOHJbg"
   },
   {
     "name": "DMV Cremation Service",
@@ -3333,28 +3201,6 @@
     "place_id": "ChIJi-_Xpd_Gt4kRBvb79VlszCs"
   },
   {
-    "name": "Memorial Chapel, University of Maryland",
-    "city": "College Park",
-    "state": "Maryland",
-    "address": "7600 Baltimore Ave, College Park, MD 20740",
-    "phone": "+1 301-314-9866",
-    "website": "https://stamp.umd.edu/centers/memorial_chapel",
-    "rating": 4.8,
-    "reviews": 4,
-    "place_id": "ChIJ81y5LrzGt4kRmVnDmUAk_P8"
-  },
-  {
-    "name": "Quality First Caskets",
-    "city": "Beltsville",
-    "state": "Maryland",
-    "address": "10744 Tucker St, Beltsville, MD 20705",
-    "phone": "+1 703-962-4710",
-    "website": "https://qualityfirstcaskets.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJsV2aTUZBtokRI2tekcbkY3E"
-  },
-  {
     "name": "Cole Funeral Services, P.A.",
     "city": "Rockville",
     "state": "Maryland",
@@ -3364,39 +3210,6 @@
     "rating": 4.9,
     "reviews": 26,
     "place_id": "ChIJLxDgzhXOt4kRXo5w_pPGByI"
-  },
-  {
-    "name": "Jim Henson Statue and Memorial Garden",
-    "city": "College Park",
-    "state": "Maryland",
-    "address": "2126 Campus Dr, College Park, MD 20740",
-    "phone": "+1 240-487-3501",
-    "website": "https://www.umd.edu/traditions/landmarks/",
-    "rating": 4.8,
-    "reviews": 32,
-    "place_id": "ChIJTQ90b5fGt4kRZLMv6MNKqLU"
-  },
-  {
-    "name": "Daisy Hill Pet Cremation Services",
-    "city": "Beltsville",
-    "state": "Maryland",
-    "address": "10771 Tucker St, Beltsville, MD 20705",
-    "phone": "+1 301-324-7944",
-    "website": "https://www.daisyhillpet.com/",
-    "rating": 4.8,
-    "reviews": 39,
-    "place_id": "ChIJq6p6Y4_Dt4kRBmZQLhdPbkA"
-  },
-  {
-    "name": "UMD Memorial Chapel",
-    "city": "College Park",
-    "state": "Maryland",
-    "address": "7744 Regents Dr, College Park, MD 20742",
-    "phone": "+1 301-314-9866",
-    "website": "https://weddings.umd.edu/",
-    "rating": 4.7,
-    "reviews": 107,
-    "place_id": "ChIJ-whgi73Gt4kReQN3IidXwWM"
   },
   {
     "name": "Arehart-Echols Funeral Home PA",
@@ -3432,17 +3245,6 @@
     "place_id": "ChIJMSWqPcOEx4kRi2wERQeFEXA"
   },
   {
-    "name": "Clagett Family Cemetery",
-    "city": "Accokeek",
-    "state": "Maryland",
-    "address": "Dyer Dr, Accokeek, MD 20607",
-    "phone": "",
-    "website": "https://www.findagrave.com/cemetery/2291667/clagett-family-cemetery",
-    "rating": 2.0,
-    "reviews": 1,
-    "place_id": "ChIJg01zN9Kpt4kRwArZwApJKrw"
-  },
-  {
     "name": "Hartzler Funeral Home PA",
     "city": "New Windsor",
     "state": "Maryland",
@@ -3474,17 +3276,6 @@
     "rating": 4.9,
     "reviews": 195,
     "place_id": "ChIJ8bjmQ64vyIkRldZtERHA-QE"
-  },
-  {
-    "name": "Saint Ignatius Catholic Church, Chapel Point",
-    "city": "Port Tobacco",
-    "state": "Maryland",
-    "address": "8855 Chapel Point Rd, Port Tobacco, MD 20677",
-    "phone": "+1 301-934-8245",
-    "website": "http://www.chapelpoint.org/",
-    "rating": 4.8,
-    "reviews": 144,
-    "place_id": "ChIJaw8ECn4Ft4kRO6aHJPVTpEg"
   },
   {
     "name": "Henry Funeral Home",
@@ -3542,39 +3333,6 @@
     "place_id": "ChIJI7ir14u6x4kRdXO8g3VxCsM"
   },
   {
-    "name": "Potomac Memorials",
-    "city": "Clements",
-    "state": "Maryland",
-    "address": "23640 Budds Creek Rd, Clements, MD 20624",
-    "phone": "+1 240-538-5343",
-    "website": "http://www.potomacmemorials.com/",
-    "rating": 5.0,
-    "reviews": 21,
-    "place_id": "ChIJk2_BAy0Jt4kRhrDEUofVJ3Q"
-  },
-  {
-    "name": "Sewell Memorial Gardens",
-    "city": "Prince Frederick",
-    "state": "Maryland",
-    "address": "134 Tobacco Ridge Rd, Prince Frederick, MD 20678",
-    "phone": "+1 410-535-1646",
-    "website": "https://www.sewellfuneralhome.com/cemetery/cemetery",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJUyEh6AWDt4kRqXTaWBfbs5U"
-  },
-  {
-    "name": "Cardinal Gibbons Memorial Park",
-    "city": "Ridge",
-    "state": "Maryland",
-    "address": "16922 St Peters Clavers Rd, Ridge, MD 20680",
-    "phone": "+1 301-475-4200",
-    "website": "https://www.stmarysmd.com/docs/cardinalgibbonspark.pdf",
-    "rating": 4.6,
-    "reviews": 37,
-    "place_id": "ChIJUSEdbD_huYkRDC05FG6SE_c"
-  },
-  {
     "name": "Mid Shore Cremation Center",
     "city": "Cambridge",
     "state": "Maryland",
@@ -3584,17 +3342,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJtwwrEOE1uIkRZYpS--ENy1c"
-  },
-  {
-    "name": "Waters Memorial United Methodist",
-    "city": "St Leonard",
-    "state": "Maryland",
-    "address": "5400 Mackall Rd, St Leonard, MD 20685",
-    "phone": "+1 410-586-1716",
-    "website": "http://watersmemorialumc.org/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJ-6tHgal-t4kR23E0FFP2orw"
   },
   {
     "name": "R.T. Foard Funeral Directors & Crematory",
@@ -3793,17 +3540,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJd6CpDP67yYkRWYaHivVQn-Q"
-  },
-  {
-    "name": "Southern Memorial Gardens",
-    "city": "Dunkirk",
-    "state": "Maryland",
-    "address": "10155 Ward Rd, Dunkirk, MD 20754",
-    "phone": "+1 410-257-4300",
-    "website": "http://southernmemorialgardensmd.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJGxmH4QeQt4kRx0sIj9yB1iM"
   },
   {
     "name": "Donald Edwin Thompson Funeral Home, Inc.",
@@ -4103,17 +3839,6 @@
     "place_id": "ChIJ7b1Gqs4FyIkRzKKJ4vQFvG8"
   },
   {
-    "name": "Aurora Casket Co",
-    "city": "Jessup",
-    "state": "Maryland",
-    "address": "8350 Bristol Ct # 114, Jessup, MD 20794",
-    "phone": "+1 240-568-6304",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJsVstXMngt4kRIVfqA_O2tO0"
-  },
-  {
     "name": "Pritts Funeral Home & Chapel",
     "city": "Westminster",
     "state": "Maryland",
@@ -4246,17 +3971,6 @@
     "place_id": "ChIJIzloKgUJyIkRWKoeeX1ZLt4"
   },
   {
-    "name": "Highview Memorial Gardens",
-    "city": "Fallston",
-    "state": "Maryland",
-    "address": "3433 Fallston Rd, Fallston, MD 21047",
-    "phone": "+1 410-557-9390",
-    "website": "http://www.highviewmemorial.com/",
-    "rating": 4.6,
-    "reviews": 44,
-    "place_id": "ChIJu4K4D7J1yIkRI8Dk3veU3XY"
-  },
-  {
     "name": "Mitchell Wiedefeld Funeral Home",
     "city": "Baltimore",
     "state": "Maryland",
@@ -4279,17 +3993,6 @@
     "place_id": "ChIJo3JusiUXyIkRd1Dm_-TU9Jk"
   },
   {
-    "name": "Pine Grove Memorial Church",
-    "city": "White Hall",
-    "state": "Maryland",
-    "address": "White Hall, MD 21161",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJswIVMJZwyIkR_md0p-NNmAQ"
-  },
-  {
     "name": "Brooks Clinton Funeral Service, P.A.",
     "city": "Baltimore",
     "state": "Maryland",
@@ -4310,17 +4013,6 @@
     "rating": 4.8,
     "reviews": 39,
     "place_id": "ChIJBWHEMjsWyIkRB-xikytLuqE"
-  },
-  {
-    "name": "Bel Air Memorial Gardens",
-    "city": "Bel Air",
-    "state": "Maryland",
-    "address": "809 Rock Spring Rd, Bel Air, MD 21014",
-    "phone": "+1 410-838-6667",
-    "website": "https://www.belairmemorialgardens.com/",
-    "rating": 4.6,
-    "reviews": 17,
-    "place_id": "ChIJOyREWSncx4kRijv1ANegFaY"
   },
   {
     "name": "Ruck Funeral Home Inc",
@@ -4400,17 +4092,6 @@
     "place_id": "ChIJFwFNvTUEyIkRYJsWdcOeKyw"
   },
   {
-    "name": "Holly Hill Memorial Gardens",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "10201 Bird River Rd, Baltimore, MD 21220",
-    "phone": "+1 410-335-5300",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/baltimore/holly-hill-memorial-gardens/0617%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.2,
-    "reviews": 105,
-    "place_id": "ChIJT2FfzcXix4kR_MZHYgyLgLc"
-  },
-  {
     "name": "Duda-Ruck Funeral Home-Dundalk",
     "city": "Baltimore",
     "state": "Maryland",
@@ -4442,17 +4123,6 @@
     "rating": 4.6,
     "reviews": 125,
     "place_id": "ChIJsf_9DHTFyYkRhxErnqrSug8"
-  },
-  {
-    "name": "Mountain View Cemetery",
-    "city": "Marriottsville",
-    "state": "Maryland",
-    "address": "2030 Mt View Rd, Marriottsville, MD 21104",
-    "phone": "+1 410-944-0300",
-    "website": "https://www.harrywitzkefuneralhome.com/cemeteries",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJVVVVsbwmyIkRV7FRizqKbiE"
   },
   {
     "name": "Joseph H Brown Funeral Home",
@@ -4653,17 +4323,6 @@
     "place_id": "ChIJawCehlcGyIkRLiJZy6LwdSo"
   },
   {
-    "name": "Gardens of Faith Memorial Gardens",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "5598 Trumps Mill Rd, Baltimore, MD 21206",
-    "phone": "+1 410-668-1086",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/baltimore/gardens-of-faith-memorial-gardens/0646%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.4,
-    "reviews": 130,
-    "place_id": "ChIJoSED-CoGyIkRRHsRoelRhPU"
-  },
-  {
     "name": "Heaven Bound Cremation Services of Baltimore",
     "city": "Baltimore",
     "state": "Maryland",
@@ -4684,50 +4343,6 @@
     "rating": 2.6,
     "reviews": 9,
     "place_id": "ChIJ8Q1AmaoGyIkRJoYsxe4THAU"
-  },
-  {
-    "name": "Loeblein Memorial",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "7205 Eastern Ave, Baltimore, MD 21224",
-    "phone": "+1 410-284-7404",
-    "website": "https://tegelermonument.com/loeblein-memorials",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJD_OztckHyIkRioc8a2AW-bM"
-  },
-  {
-    "name": "Most Holy Redeemer Cemetery",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "8CMP+4F, 4430 Belair Rd, Baltimore, MD 21206",
-    "phone": "+1 410-779-6572",
-    "website": "http://mostholyredeemercemeterybaltimore.com/",
-    "rating": 3.8,
-    "reviews": 16,
-    "place_id": "ChIJHaFg9cUFyIkRjSVc6SHaZPM"
-  },
-  {
-    "name": "Memorial Stadium Home Plate",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "900 E 33rd St, Baltimore, MD 21218",
-    "phone": "",
-    "website": "https://www.ballparksofbaseball.com/ballparks/memorial-stadium/",
-    "rating": 4.7,
-    "reviews": 10,
-    "place_id": "ChIJOxlP1hIFyIkRauLgPSHSdD4"
-  },
-  {
-    "name": "The Morgan State University Memorial Chapel",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "4307 Hillen Rd, Baltimore, MD 21239",
-    "phone": "+1 443-885-5105",
-    "website": "https://www.morgan.edu/universitychapel",
-    "rating": 4.9,
-    "reviews": 9,
-    "place_id": "ChIJKUVBnuwFyIkRZOasVMwRpH8"
   },
   {
     "name": "Hakim’s Islamic Funeral Home",
@@ -4785,17 +4400,6 @@
     "place_id": "ChIJO9hn8ZsFyIkRToa0cv4NZtI"
   },
   {
-    "name": "Memorial Programs by Shawnie O",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "1425 W Baltimore St, Baltimore, MD 21223",
-    "phone": "+1 410-844-9600",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJk_ZJ61kDyIkRAIudEa-44Gs"
-  },
-  {
     "name": "MICHAEL ZIGLIER FUNERAL SERVICE, PA",
     "city": "Baltimore",
     "state": "Maryland",
@@ -4840,28 +4444,6 @@
     "place_id": "ChIJSW0StiT9t4kRp2r3kas7J5Q"
   },
   {
-    "name": "Baldwin Memorial United Methodist",
-    "city": "Millersville",
-    "state": "Maryland",
-    "address": "921 Generals Hwy, Millersville, MD 21108",
-    "phone": "+1 410-923-1166",
-    "website": "https://www.baldwinmemorial.org/",
-    "rating": 4.9,
-    "reviews": 24,
-    "place_id": "ChIJowRhhrn6t4kR-SHQugZH1iM"
-  },
-  {
-    "name": "Duvall Family Cemetery",
-    "city": "Crofton",
-    "state": "Maryland",
-    "address": "3 Harrow Ave, Crofton, MD 21114",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJTXZ1Ipjvt4kRc7wLfysExec"
-  },
-  {
     "name": "Hardesty Funeral Home, P.A.",
     "city": "Gambrills",
     "state": "Maryland",
@@ -4884,17 +4466,6 @@
     "place_id": "ChIJ3_oLfrVByIkRGTL2mN2g1vw"
   },
   {
-    "name": "Dulaney Valley Memorial Gardens",
-    "city": "Timonium",
-    "state": "Maryland",
-    "address": "200 E Padonia Rd, Timonium, MD 21093",
-    "phone": "+1 410-666-0490",
-    "website": "https://www.dulaneyvalley.com/",
-    "rating": 4.3,
-    "reviews": 35,
-    "place_id": "ChIJZ8O6h90NyIkRQPawsRnyjYM"
-  },
-  {
     "name": "Hicks Home For Funerals, P.A.",
     "city": "Elkton",
     "state": "Maryland",
@@ -4904,17 +4475,6 @@
     "rating": 4.5,
     "reviews": 26,
     "place_id": "ChIJb4QCPGivx4kRYxFrDngT2p4"
-  },
-  {
-    "name": "Saint Marys Cemetery",
-    "city": "Pylesville",
-    "state": "Maryland",
-    "address": "Pylesville, MD 21132",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAArJjXx4kRSRA27O2cUn8"
   },
   {
     "name": "Eline Funeral Home",
@@ -4928,17 +4488,6 @@
     "place_id": "ChIJpRC5F5g-yIkR3-yTWNELwQw"
   },
   {
-    "name": "Riderwood Chapel",
-    "city": "Beltsville",
-    "state": "Maryland",
-    "address": "3148 Gracefield Rd, Beltsville, MD 20705",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJh2YtWADFt4kRjPczu0K-nNg"
-  },
-  {
     "name": "Compassionate Care Mortuary Transport Service LLC",
     "city": "Baltimore",
     "state": "Maryland",
@@ -4948,61 +4497,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJqRrrLCwFyIkRd8c5LukypIk"
-  },
-  {
-    "name": "Riderwood Chapel",
-    "city": "Beltsville",
-    "state": "Maryland",
-    "address": "3108 Gracefield Rd, Beltsville, MD 20705",
-    "phone": "",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 6,
-    "place_id": "ChIJox958-3Ft4kRwmbTmeuNdjE"
-  },
-  {
-    "name": "Druid Ridge Cemetery",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "7900 Park Heights Ave, Baltimore, MD 21208",
-    "phone": "+1 410-486-5300",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/baltimore/druid-ridge-cemetery/9711%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.3,
-    "reviews": 128,
-    "place_id": "ChIJMWfsKKgQyIkRMbV71SX2res"
-  },
-  {
-    "name": "Moreland Memorial Park Cemetery",
-    "city": "Parkville",
-    "state": "Maryland",
-    "address": "1601 Taylor Ave, Parkville, MD 21234",
-    "phone": "+1 410-665-6400",
-    "website": "http://morelandcemetery.com/",
-    "rating": 3.8,
-    "reviews": 19,
-    "place_id": "ChIJddOQzrMIyIkRlZFoUv3Xb6A"
-  },
-  {
-    "name": "Argonne Hills Chapel Center",
-    "city": "Fort Meade",
-    "state": "Maryland",
-    "address": "7100 Rockenbach Rd #7100, Fort Meade, MD 20755",
-    "phone": "+1 301-677-6035",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 11,
-    "place_id": "ChIJLyRRr-3mt4kRTQd6qfT9oVk"
-  },
-  {
-    "name": "Glen Haven Memorial Park",
-    "city": "Glen Burnie",
-    "state": "Maryland",
-    "address": "7231 Ritchie Hwy E, Glen Burnie, MD 21061",
-    "phone": "+1 223-895-9918",
-    "website": "https://glenhavenmemorial.com/",
-    "rating": 3.8,
-    "reviews": 135,
-    "place_id": "ChIJoRdPpxn9t4kRLBwXqKSaHQk"
   },
   {
     "name": "The Pavilion at Vaughn Greene Funeral Services",
@@ -5027,116 +4521,6 @@
     "place_id": "ChIJVYAB1vU3yIkRuDAuDnaBrX8"
   },
   {
-    "name": "Joseph L Mathias Monuments",
-    "city": "Westminster",
-    "state": "Maryland",
-    "address": "175 E Main St, Westminster, MD 21157",
-    "phone": "+1 410-848-4600",
-    "website": "http://jlmathiasmonuments.com/",
-    "rating": 3.8,
-    "reviews": 0,
-    "place_id": "ChIJPZwEjws4yIkRT4Wpob3Qc-g"
-  },
-  {
-    "name": "Serenity Ridge Natural Burial Cemetery",
-    "city": "Windsor Mill",
-    "state": "Maryland",
-    "address": "2406 Ridge Rd, Windsor Mill, MD 21244",
-    "phone": "+1 240-466-9296",
-    "website": "https://www.serenityridgemd.com/",
-    "rating": 4.7,
-    "reviews": 12,
-    "place_id": "ChIJH_WqXeoYyIkRdSbR6mv-rNE"
-  },
-  {
-    "name": "Meadow Branch Cemetery",
-    "city": "Westminster",
-    "state": "Maryland",
-    "address": "818 Old Taneytown Rd, Westminster, MD 21158",
-    "phone": "+1 410-871-4137",
-    "website": "https://meadowbranchcemetery.org/",
-    "rating": 4.7,
-    "reviews": 7,
-    "place_id": "ChIJvw6qgxlIyIkRg60K2wXE02o"
-  },
-  {
-    "name": "Babylon Vault Co",
-    "city": "New Windsor",
-    "state": "Maryland",
-    "address": "925 Wakefield Valley Rd, New Windsor, MD 21776",
-    "phone": "+1 410-848-0393",
-    "website": "https://babylonvaultcompany.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJOYqEPlk2yIkRQy0lLuyBq5Y"
-  },
-  {
-    "name": "Gardens of Eternal Hope Cemetery",
-    "city": "Finksburg",
-    "state": "Maryland",
-    "address": "Deer Park Rd, Finksburg, MD 21048",
-    "phone": "+1 443-920-4530",
-    "website": "",
-    "rating": 2.0,
-    "reviews": 1,
-    "place_id": "ChIJXWUJq0M5yIkR0SFLDltdUDU"
-  },
-  {
-    "name": "Forever Faithful Pet Cremation & Funeral Care by Value Choice, LLC",
-    "city": "Woodbine",
-    "state": "Maryland",
-    "address": "519 Mabe Dr, Woodbine, MD 21797",
-    "phone": "+1 410-552-0703",
-    "website": "https://www.foreverfaithfulcares.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-woodbine%26utm_id%3Dlocal%26utm_content%3Dwoodbine",
-    "rating": 4.9,
-    "reviews": 170,
-    "place_id": "ChIJ90xacAElyIkRF_6COfSR8NI"
-  },
-  {
-    "name": "Chesapeake Monuments",
-    "city": "Owings Mills",
-    "state": "Maryland",
-    "address": "11417 Reisterstown Rd, Owings Mills, MD 21117",
-    "phone": "+1 410-581-3707",
-    "website": "http://chesapeakemonumentsmd.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJmVyFOjYWyIkRkL-aXNItggE"
-  },
-  {
-    "name": "Crest Lawn Memorial Gardens",
-    "city": "Marriottsville",
-    "state": "Maryland",
-    "address": "2150 Mt View Rd, Marriottsville, MD 21104",
-    "phone": "+1 410-442-5700",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/marriottsville/crestlawn-memorial-gardens/9710%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.8,
-    "reviews": 124,
-    "place_id": "ChIJOzXL6rsmyIkRimAE3PzoNwQ"
-  },
-  {
-    "name": "Hughes Memorials Inc",
-    "city": "Abingdon",
-    "state": "Maryland",
-    "address": "2601 Laurel Bush Rd, Abingdon, MD 21009",
-    "phone": "+1 410-569-4040",
-    "website": "http://www.hughesmemorials.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJj7NDhoXnx4kRkkh3zlm23Qg"
-  },
-  {
-    "name": "Gate of Heaven Cemetery",
-    "city": "Silver Spring",
-    "state": "Maryland",
-    "address": "13801 Georgia Ave, Silver Spring, MD 20906",
-    "phone": "+1 301-871-6500",
-    "website": "https://ccaw.org/gate-of-heaven-cemetery",
-    "rating": 3.6,
-    "reviews": 86,
-    "place_id": "ChIJw34tPzvOt4kRk84zoZg2aeY"
-  },
-  {
     "name": "Celebracion de Vida Funerals & Cremations, P.A.",
     "city": "Rockville",
     "state": "Maryland",
@@ -5146,17 +4530,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJlYukTgDNt4kRYSkI6TbHOA0"
-  },
-  {
-    "name": "Bethlehem Cemetery",
-    "city": "Taylors Island",
-    "state": "Maryland",
-    "address": "Taylors Island, MD 21669",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__8_Qf3SuYkRKv8ZiEboywY"
   },
   {
     "name": "Bennie Smith Funeral Home",
@@ -5223,17 +4596,6 @@
     "rating": 5.0,
     "reviews": 58,
     "place_id": "ChIJ_TUSJr0DuYkR4fU991g3A5k"
-  },
-  {
-    "name": "Holloway Pet Cremation Services",
-    "city": "Salisbury",
-    "state": "Maryland",
-    "address": "604 S Schumaker Dr, Salisbury, MD 21804",
-    "phone": "+1 410-742-4440",
-    "website": "http://www.hollowaypets.com/",
-    "rating": 5.0,
-    "reviews": 366,
-    "place_id": "ChIJKzk0aBMDuYkRCDJOCbR4tdg"
   },
   {
     "name": "Holloway Funeral Home",
@@ -5324,39 +4686,6 @@
     "place_id": "ChIJM_8LXtwDuYkR4-Vim_l4VKo"
   },
   {
-    "name": "Green Acres Memorial Park",
-    "city": "Salisbury",
-    "state": "Maryland",
-    "address": "1618 West Rd, Salisbury, MD 21801",
-    "phone": "+1 410-341-6338",
-    "website": "http://www.lewisnwatsonfuneralhome.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJTUnl6igCuYkR9CDm1pMm5Zc"
-  },
-  {
-    "name": "Woodlawn Memorial Park, LLC",
-    "city": "Easton",
-    "state": "Maryland",
-    "address": "11365 Ocean Gateway, Easton, MD 21601",
-    "phone": "+1 410-822-4282",
-    "website": "http://www.woodlawneaston.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJO_sbBxlruIkRosoUhvfx5_k"
-  },
-  {
-    "name": "Shore Pet Cremation",
-    "city": "Easton",
-    "state": "Maryland",
-    "address": "200 S Harrison St, Easton, MD 21601",
-    "phone": "+1 410-822-2303",
-    "website": "https://www.shorepetcremation.com/",
-    "rating": 5.0,
-    "reviews": 13,
-    "place_id": "ChIJu3CwbH1BuIkR30CHG8HO1gI"
-  },
-  {
     "name": "Grove-Rogowski Funeral Home P A",
     "city": "Hancock",
     "state": "Maryland",
@@ -5390,50 +4719,6 @@
     "place_id": "ChIJ4U0AGYjHyYkRMaUXujvJqvc"
   },
   {
-    "name": "White Marsh Cemetery",
-    "city": "Trappe",
-    "state": "Maryland",
-    "address": "Manadier Rd, Trappe, MD 21673",
-    "phone": "+1 410-310-9316",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJqXIVVgxHuIkRbds5ntl3pIA"
-  },
-  {
-    "name": "Eastern Shore Veterans Cemetery",
-    "city": "Hurlock",
-    "state": "Maryland",
-    "address": "6827 E New Market Ellwood Rd, Hurlock, MD 21643",
-    "phone": "+1 410-943-3420",
-    "website": "http://veterans.maryland.gov/",
-    "rating": 4.4,
-    "reviews": 20,
-    "place_id": "ChIJ3eAogitbuIkRgpdTZATCDu0"
-  },
-  {
-    "name": "Oxford Cemetery",
-    "city": "Oxford",
-    "state": "Maryland",
-    "address": "MRQR+M6, Oxford, MD 21654",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAALJc5uIkR0Pf-7EQta_s"
-  },
-  {
-    "name": "Saints Peter & Paul Columbarium & Cemetery",
-    "city": "Easton",
-    "state": "Maryland",
-    "address": "1210 S Washington St, Easton, MD 21601",
-    "phone": "+1 410-822-2344",
-    "website": "https://ssppcemetery.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ6314CZ1BuIkRYR-xkNS9boQ"
-  },
-  {
     "name": "WILHELM - EAKIN FUNERAL HOME P.A.",
     "city": "Lonaconing",
     "state": "Maryland",
@@ -5443,50 +4728,6 @@
     "rating": 4.7,
     "reviews": 3,
     "place_id": "ChIJVVWZb-OYyokRM1LNDRpFft0"
-  },
-  {
-    "name": "Evergreen Memorial Gardens & Mausoleum",
-    "city": "Great Mills",
-    "state": "Maryland",
-    "address": "22020 Chancellors Run Rd, Great Mills, MD 20634",
-    "phone": "+1 301-862-1122",
-    "website": "https://www.evergreenmemorialgardens.com/",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJS94YOppht4kRp9MfqmJz7P4"
-  },
-  {
-    "name": "Timeless Tributes Monuments",
-    "city": "Cambridge",
-    "state": "Maryland",
-    "address": "510 Washington St, Cambridge, MD 21613",
-    "phone": "+1 877-841-2411",
-    "website": "https://www.timelesstributesmonuments.com/%3Futm_source%3Dgoogle%26utm_medium%3Dwix_google_business_profile%26utm_campaign%3D5122126355541676936",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJd7TVyjdLuIkRJRCkksCPM7w"
-  },
-  {
-    "name": "Wye Mills Cemetery",
-    "city": "Wye Mills",
-    "state": "Maryland",
-    "address": "14114 Old Wye Mills Rd, Wye Mills, MD 21679",
-    "phone": "",
-    "website": "https://wyeparish.org/cemetery/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__-_19VsuIkRyXY0XxZI0zQ"
-  },
-  {
-    "name": "Calvary Chapel of Chestertown",
-    "city": "Chestertown",
-    "state": "Maryland",
-    "address": "11015 Augustine Herman Hwy, Chestertown, MD 21620",
-    "phone": "+1 410-348-5702",
-    "website": "https://www.calvarychapelchestertown.net/",
-    "rating": 4.4,
-    "reviews": 7,
-    "place_id": "ChIJebY0A5aNx4kRJ3Er4Y2tJBI"
   },
   {
     "name": "Keeney and Basford Funeral Homes, P.A.",
@@ -5522,28 +4763,6 @@
     "place_id": "ChIJ8dCSD6PPyYkRny3H-5izGBw"
   },
   {
-    "name": "Mount Olivet Cemetery",
-    "city": "Frederick",
-    "state": "Maryland",
-    "address": "515 S Market St, Frederick, MD 21701",
-    "phone": "+1 301-662-1164",
-    "website": "http://www.mountolivetcemeteryinc.com/",
-    "rating": 4.7,
-    "reviews": 43,
-    "place_id": "ChIJX_J0aEnayYkRhXdSQW9Ohu0"
-  },
-  {
-    "name": "Lough Memorials",
-    "city": "Frederick",
-    "state": "Maryland",
-    "address": "500 S Market St, Frederick, MD 21701",
-    "phone": "+1 301-663-3441",
-    "website": "http://www.loughmemorials.com/",
-    "rating": 3.2,
-    "reviews": 0,
-    "place_id": "ChIJf8QNdkXayYkRF4R6ZcNW5AM"
-  },
-  {
     "name": "Stauffer Funeral Homes PA",
     "city": "Brunswick",
     "state": "Maryland",
@@ -5575,17 +4794,6 @@
     "rating": 4.7,
     "reviews": 15,
     "place_id": "ChIJjZIxRTftyYkRDqgb-6qKGcQ"
-  },
-  {
-    "name": "Thacker Caskets",
-    "city": "Monrovia",
-    "state": "Maryland",
-    "address": "5251 Intercoastal Dr, Monrovia, MD 21770",
-    "phone": "+1 301-241-0545",
-    "website": "http://thackercaskets.com/",
-    "rating": 3.2,
-    "reviews": 18,
-    "place_id": "ChIJOah2w_68t4kRy_msOa7CaDM"
   },
   {
     "name": "Thompson Harman Funeral Home",
@@ -5687,17 +4895,6 @@
     "place_id": "ChIJow5Cf0BLyIkRX_k4FwtMe3I"
   },
   {
-    "name": "Rest Haven Cemetery",
-    "city": "Hagerstown",
-    "state": "Maryland",
-    "address": "1601 Pennsylvania Ave, Hagerstown, MD 21742",
-    "phone": "+1 301-733-3575",
-    "website": "http://www.rsthvn.com/",
-    "rating": 4.3,
-    "reviews": 23,
-    "place_id": "ChIJp5i5hseSyYkR4EtVAZgetVo"
-  },
-  {
     "name": "Beltway Cremation Center",
     "city": "Gaithersburg",
     "state": "Maryland",
@@ -5729,17 +4926,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJdSUBDwAptokRWfKAI5vZCto"
-  },
-  {
-    "name": "Monocacy Cemetery",
-    "city": "Beallsville",
-    "state": "Maryland",
-    "address": "19801 W Hunter Rd, Beallsville, MD 20839",
-    "phone": "+1 301-349-5176",
-    "website": "http://www.monocacycemetery.com/",
-    "rating": 4.8,
-    "reviews": 4,
-    "place_id": "ChIJFSlnR68ltokR9msxnXcsHic"
   },
   {
     "name": "Scarpelli Funeral Home, P.A.",
@@ -5786,17 +4972,6 @@
     "place_id": "ChIJKZS415usSogRWhqGcwfhrIk"
   },
   {
-    "name": "Garden of Remembrance Memorial Park",
-    "city": "Clarksburg",
-    "state": "Maryland",
-    "address": "14321 Comus Rd, Clarksburg, MD 20871",
-    "phone": "+1 301-428-3000",
-    "website": "https://gardenofremembrance.org/",
-    "rating": 4.4,
-    "reviews": 29,
-    "place_id": "ChIJZ6upE5kptokRm-cPh2iaehs"
-  },
-  {
     "name": "Douglas A. Fiery Funeral Home",
     "city": "Hagerstown",
     "state": "Maryland",
@@ -5830,39 +5005,6 @@
     "place_id": "ChIJ7UHAKyIetokRRSkQNNCadNU"
   },
   {
-    "name": "Saint Katharine Drexel Memorial Garden At Bloomfield-Clemson",
-    "city": "Frederick",
-    "state": "Maryland",
-    "address": "8428 Opossumtown Pike, Frederick, MD 21702",
-    "phone": "+1 301-360-9581",
-    "website": "https://saintdrexel.org/memorial-gardens/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJxVmrf93FyYkRp0oHHmUSA3M"
-  },
-  {
-    "name": "Greenlawn Cemetery",
-    "city": "Williamsport",
-    "state": "Maryland",
-    "address": "127 Britner Ave, Williamsport, MD 21795",
-    "phone": "+1 301-223-4500",
-    "website": "http://greenlawnmemorialparkmd.com/",
-    "rating": 4.2,
-    "reviews": 10,
-    "place_id": "ChIJ24kOZOfzyYkRirOF6Az8khk"
-  },
-  {
-    "name": "Mumma Farm and Cemetery",
-    "city": "Sharpsburg",
-    "state": "Maryland",
-    "address": "5923 Mumma Ln, Sharpsburg, MD 21782",
-    "phone": "",
-    "website": "https://www.nps.gov/anti/learn/photosmultimedia/tour-stop-6.htm",
-    "rating": 4.7,
-    "reviews": 30,
-    "place_id": "ChIJ5QUzSkrlyYkRU1SQsDnm780"
-  },
-  {
     "name": "Wilhelm - Eakin Funeral Home",
     "city": "Midland",
     "state": "Maryland",
@@ -5872,17 +5014,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJjZmRWgCZyokRjnLAkMOkMHY"
-  },
-  {
-    "name": "All Souls Cemetery",
-    "city": "Germantown",
-    "state": "Maryland",
-    "address": "11401 Brink Rd, Germantown, MD 20876",
-    "phone": "+1 301-428-1995",
-    "website": "https://ccaw.org/all-souls-cemetery",
-    "rating": 4.2,
-    "reviews": 39,
-    "place_id": "ChIJy7QroXYrtokRTaSArUrf-_Q"
   },
   {
     "name": "Boal Funeral Home",
@@ -5896,72 +5027,6 @@
     "place_id": "ChIJ57B-XVifyokReaW9Jzp-mgo"
   },
   {
-    "name": "Montgomery Vault",
-    "city": "Woodsboro",
-    "state": "Maryland",
-    "address": "2 Council Dr, Woodsboro, MD 21798",
-    "phone": "+1 301-845-8876",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJB0ejqcrOyYkRycKYXR1kTiU"
-  },
-  {
-    "name": "Heritage Memorial Cemetery Llc",
-    "city": "Waldorf",
-    "state": "Maryland",
-    "address": "13472 Poplar Hill Rd, Waldorf, MD 20601",
-    "phone": "+1 301-932-5888",
-    "website": "https://heritagememorialcemetery.com/",
-    "rating": 4.5,
-    "reviews": 28,
-    "place_id": "ChIJOezV1Myht4kRjqYwCVe5r_4"
-  },
-  {
-    "name": "Cheltenham Veterans Cemetery",
-    "city": "Cheltenham",
-    "state": "Maryland",
-    "address": "11301 Crain Hwy, Cheltenham, MD 20623",
-    "phone": "+1 301-372-6398",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 60,
-    "place_id": "ChIJ13M55Kuit4kR3u-jvTBq-7k"
-  },
-  {
-    "name": "Trinity Memorial Gardens & Mausoleum",
-    "city": "Waldorf",
-    "state": "Maryland",
-    "address": "3221 Mattawoman Beantown Rd, Waldorf, MD 20601",
-    "phone": "+1 301-932-8900",
-    "website": "http://www.trinitymemorialgardens.com/",
-    "rating": 4.2,
-    "reviews": 55,
-    "place_id": "ChIJ26_qtAaht4kR3Ho7ExTY4HM"
-  },
-  {
-    "name": "Cheltenham Veterans Cemetery Chapel, Cheltenham, MD",
-    "city": "Brandywine",
-    "state": "Maryland",
-    "address": "Brandywine, MD 20613",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 28,
-    "place_id": "ChIJpyUYCqyjt4kRF7uLjzwzlCk"
-  },
-  {
-    "name": "Memorial Park",
-    "city": "Myersville",
-    "state": "Maryland",
-    "address": "309 MD-17, Myersville, MD 21773",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJq2j4zUHpyYkR6c5EUZ4tSXY"
-  },
-  {
     "name": "Chesapeake Cremations",
     "city": "Germantown",
     "state": "Maryland",
@@ -5971,72 +5036,6 @@
     "rating": 4.7,
     "reviews": 25,
     "place_id": "ChIJ-USKK2IttokRAPeuYPhY7sk"
-  },
-  {
-    "name": "Harbaugh's Memorials, LLC",
-    "city": "Smithsburg",
-    "state": "Maryland",
-    "address": "14350 Ridenour Rd, Smithsburg, MD 21783",
-    "phone": "+1 301-748-5116",
-    "website": "https://harbaughsmemorialsllc.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJCeyzrxnByYkRVs135QdQf6E"
-  },
-  {
-    "name": "Amvets Valley Memorial",
-    "city": "Middletown",
-    "state": "Maryland",
-    "address": "408 W Green St, Middletown, MD 21769",
-    "phone": "+1 301-371-5115",
-    "website": "https://www.amvetspost9.com/",
-    "rating": 4.7,
-    "reviews": 31,
-    "place_id": "ChIJeV_a7W_dyYkR_NZl-eutlR0"
-  },
-  {
-    "name": "Antietam National Cemetery",
-    "city": "Sharpsburg",
-    "state": "Maryland",
-    "address": "Antietam National Cemetery, 320 E Main St, Sharpsburg, MD 21782",
-    "phone": "",
-    "website": "https://www.nps.gov/anti/learn/historyculture/antietam-national-cemetery.htm",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJg-PydSzlyYkRmOQlQuPPal4"
-  },
-  {
-    "name": "St. John's Cemetery",
-    "city": "Frederick",
-    "state": "Maryland",
-    "address": "E 3rd St, Frederick, MD 21701",
-    "phone": "+1 301-917-3099",
-    "website": "https://www.stjohnscemetery-md.org/",
-    "rating": 4.6,
-    "reviews": 5,
-    "place_id": "ChIJDwcYYF_ayYkRgzR-jA5OnZ0"
-  },
-  {
-    "name": "Edward F. Fry Memorial Library at Point of Rocks",
-    "city": "Point of Rocks",
-    "state": "Maryland",
-    "address": "1635 Ballenger Creek Pike, Point of Rocks, MD 21777",
-    "phone": "+1 301-874-4560",
-    "website": "https://www.fcpl.org/branches-hours/edward-f-fry-memorial-library-point-rocks",
-    "rating": 4.9,
-    "reviews": 10,
-    "place_id": "ChIJE5N4JkggtokR3zhk2Fq41vs"
-  },
-  {
-    "name": "Hammaker & Darner Memorials",
-    "city": "Hagerstown",
-    "state": "Maryland",
-    "address": "Serving Your Area, 523 S Potomac St, Hagerstown, MD 21740",
-    "phone": "+1 301-733-1792",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 7,
-    "place_id": "ChIJn3H43DjtyYkRD6g6uJVZMbc"
   },
   {
     "name": "Sowers Funeral Home PA",
@@ -6072,61 +5071,6 @@
     "place_id": "ChIJl5fj1EGgyokRtnCxcqc8WUc"
   },
   {
-    "name": "Emmanuel Cemetery",
-    "city": "Huntingtown",
-    "state": "Maryland",
-    "address": "1260 Wilson Rd, Huntingtown, MD 20639",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qq63iBt4kRKkcrK1RuO8E"
-  },
-  {
-    "name": "Meadowridge Memorial Park",
-    "city": "Elkridge",
-    "state": "Maryland",
-    "address": "7250 Washington Blvd, Elkridge, MD 21075",
-    "phone": "",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/elkridge/gary-l-kaufman-funeral-home-at-meadowridge-memorial-park/2679%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJYd4GJwDht4kRzOhk_KYvpLM"
-  },
-  {
-    "name": "Cedar Hill Cemetery",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "5829 Ritchie Hwy, Baltimore, MD 21225",
-    "phone": "+1 410-789-0150",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/baltimore/cedar-hill-cemetery/9709%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.6,
-    "reviews": 195,
-    "place_id": "ChIJYXNOrZsCyIkR78lpOd16-ew"
-  },
-  {
-    "name": "Prospect Hill Cemetery",
-    "city": "Towson",
-    "state": "Maryland",
-    "address": "701 York Rd, Towson, MD 21204",
-    "phone": "+1 410-252-8462",
-    "website": "http://www.prospecthilltowson.org/",
-    "rating": 4.5,
-    "reviews": 11,
-    "place_id": "ChIJu5UCKKwPyIkRJ4MrltytKJ0"
-  },
-  {
-    "name": "Brown Memorial Park Avenue Presbyterian Church (USA)",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "1316 Park Ave, Baltimore, MD 21217",
-    "phone": "+1 410-523-1542",
-    "website": "http://www.browndowntown.org/",
-    "rating": 4.8,
-    "reviews": 33,
-    "place_id": "ChIJz5HL1b4EyIkRfR9YAs3w7Kk"
-  },
-  {
     "name": "Hardesty Funeral Home, P.A.",
     "city": "Annapolis",
     "state": "Maryland",
@@ -6149,28 +5093,6 @@
     "place_id": "ChIJddbtat2OyokRWGpfrlSn6wM"
   },
   {
-    "name": "Forever Faithful Pet Cremation & Funeral Care by Value Choice, LLC",
-    "city": "Rockville",
-    "state": "Maryland",
-    "address": "170 Rollins Ave Ste 500, Rockville, MD 20852",
-    "phone": "+1 240-428-1348",
-    "website": "https://www.foreverfaithfulcares.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-rockville%26utm_id%3Dlocal%26utm_content%3Drockville",
-    "rating": 4.9,
-    "reviews": 146,
-    "place_id": "ChIJBwx3TMHNt4kRbBrpjGYoK2o"
-  },
-  {
-    "name": "Cedar Hill Cemetery",
-    "city": "Suitland-Silver Hill",
-    "state": "Maryland",
-    "address": "4111 Pennsylvania Ave., Suitland-Silver Hill, MD 20746",
-    "phone": "+1 267-996-9794",
-    "website": "https://cedarhillfuneralhome.com/",
-    "rating": 3.1,
-    "reviews": 93,
-    "place_id": "ChIJuSeeBz65t4kRTFO0Eow7p10"
-  },
-  {
     "name": "Eichhorn-Mckenzie Funeral Home",
     "city": "Midland",
     "state": "Maryland",
@@ -6182,138 +5104,6 @@
     "place_id": "ChIJi6-9s5eZyokRwXBRqeOioN0"
   },
   {
-    "name": "Norbeck Memorial Park",
-    "city": "Olney",
-    "state": "Maryland",
-    "address": "16225 Batchellors Forest Rd, Olney, MD 20832",
-    "phone": "+1 301-384-1000",
-    "website": "http://www.norbeckmemorialpark.com/",
-    "rating": 3.9,
-    "reviews": 20,
-    "place_id": "ChIJ06qkVLrRt4kRW1M-OyZFZVw"
-  },
-  {
-    "name": "Judean Memorial Gardens / Cemetery",
-    "city": "Olney",
-    "state": "Maryland",
-    "address": "16225 Batchellors Forest Rd, Olney, MD 20832",
-    "phone": "+1 301-384-1000",
-    "website": "http://www.judeangardens.com/",
-    "rating": 4.2,
-    "reviews": 10,
-    "place_id": "ChIJ3R3FVLrRt4kROJhh88p_gV0"
-  },
-  {
-    "name": "Eastern Memorials, LLC",
-    "city": "Rockville",
-    "state": "Maryland",
-    "address": "1201 Seven Locks Rd #12-360, Rockville, MD 20854",
-    "phone": "+1 301-507-1230",
-    "website": "https://easternmemorials.com/",
-    "rating": 3.7,
-    "reviews": 0,
-    "place_id": "ChIJS8z4T4nNt4kRufAQ1WhkNBs"
-  },
-  {
-    "name": "Bowie Family Cemetery",
-    "city": "Olney",
-    "state": "Maryland",
-    "address": "18619 Olney Mill Rd, Olney, MD 20832",
-    "phone": "",
-    "website": "https://www.montgomeryplanning.org/historic/education/cemeteries_alphabetical.shtm",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJhwhwck_Rt4kRU37Ea2GpBBw"
-  },
-  {
-    "name": "Waters Family Cemetery (Private Property)",
-    "city": "Brookeville",
-    "state": "Maryland",
-    "address": "19022 Gold Mine Pl, Brookeville, MD 20833",
-    "phone": "",
-    "website": "https://www.findagrave.com/cemetery/2654621/waters-family-cemetery%3F",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJOfou1EPRt4kRyRg28sSw4zQ"
-  },
-  {
-    "name": "Salem United Methodist Church Cemetery",
-    "city": "Brookeville",
-    "state": "Maryland",
-    "address": "High St, Brookeville, MD 20833",
-    "phone": "+1 301-774-7772",
-    "website": "http://www.salemunitedmethodist.org/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJx-44kNXWt4kRORZRru02tHo"
-  },
-  {
-    "name": "Mutual Memorial Cemetery",
-    "city": "Sandy Spring",
-    "state": "Maryland",
-    "address": "18291 Brooke Rd, Sandy Spring, MD 20860",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJUQ2PagDRt4kRa8wh1jW1wPw"
-  },
-  {
-    "name": "Union Cemetery of Montgomery",
-    "city": "Burtonsville",
-    "state": "Maryland",
-    "address": "3001 Spencerville Rd, Burtonsville, MD 20866",
-    "phone": "+1 301-384-8559",
-    "website": "http://burtonsvilleunioncemetery.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJXVEoxhHbt4kRZgXXU4djho0"
-  },
-  {
-    "name": "Fram Monument Company",
-    "city": "Rockville",
-    "state": "Maryland",
-    "address": "822 Rockville Pike, Rockville, MD 20852",
-    "phone": "+1 301-605-8081",
-    "website": "https://frammonument.simplybook.me/",
-    "rating": 4.7,
-    "reviews": 154,
-    "place_id": "ChIJ9dgnXqPNt4kR0b6SYFClI98"
-  },
-  {
-    "name": "Ash Memorial Cemetery",
-    "city": "Sandy Spring",
-    "state": "Maryland",
-    "address": "18634 Chandlee Mill Rd, Sandy Spring, MD 20860",
-    "phone": "",
-    "website": "https://www.ashmemorialcemetery.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJAaAveQDRt4kRxAYiA9cWMKE"
-  },
-  {
-    "name": "Elijah United Methodist Church Cemetery",
-    "city": "Poolesville",
-    "state": "Maryland",
-    "address": "18024 Elgin Rd, Poolesville, MD 20837",
-    "phone": "",
-    "website": "https://www.montgomeryplanning.org/historic/education/cemeteries_alphabetical.shtm",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJtQkXdI4ltokR7CiNeeCpgkw"
-  },
-  {
-    "name": "Memorial United Methodist Church",
-    "city": "Poolesville",
-    "state": "Maryland",
-    "address": "17821 Elgin Rd, Poolesville, MD 20837",
-    "phone": "+1 301-349-2010",
-    "website": "http://www.pmumc.org/",
-    "rating": 4.9,
-    "reviews": 7,
-    "place_id": "ChIJNz9BoSQltokRMApONTKSOSQ"
-  },
-  {
     "name": "Our Lady of the Presentation Rectory, Office, and Chapel",
     "city": "Poolesville",
     "state": "Maryland",
@@ -6323,28 +5113,6 @@
     "rating": 4.9,
     "reviews": 14,
     "place_id": "ChIJK-9fjjQltokRZJjSGSv0F_w"
-  },
-  {
-    "name": "St. Paul Community Church Cemetery",
-    "city": "Poolesville",
-    "state": "Maryland",
-    "address": "Sugarland Rd, Poolesville, MD 20837",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJRzAHyo4xtokRXOXE6n0fXBc"
-  },
-  {
-    "name": "Parklawn Memorial Park and Menorah Gardens",
-    "city": "Rockville",
-    "state": "Maryland",
-    "address": "12800 Veirs Mill Rd, Rockville, MD 20853",
-    "phone": "+1 301-881-2151",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/rockville/parklawn-memorial-park-and-menorah-gardens/9736%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 298,
-    "place_id": "ChIJqxwdD9TNt4kRbl9i3K2lw30"
   },
   {
     "name": "Sagel Bloomfield Danzansky Goldberg Funeral Care Monument Division",
@@ -6367,28 +5135,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJNULRTQ3Nt4kREbxgPV8fqGY"
-  },
-  {
-    "name": "Mutual Memorial Cemetery",
-    "city": "Sandy Spring",
-    "state": "Maryland",
-    "address": "Sandy Spring, MD 20860",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJBSErXQDRt4kRkQrLeCcr6ek"
-  },
-  {
-    "name": "Washington National Cemetery",
-    "city": "Suitland-Silver Hill",
-    "state": "Maryland",
-    "address": "4101 Suitland Rd, Suitland-Silver Hill, MD 20746",
-    "phone": "+1 267-996-8123",
-    "website": "https://www.washingtonnationalcemetery.com/",
-    "rating": 3.5,
-    "reviews": 48,
-    "place_id": "ChIJJa8WqBW5t4kRvn3SdFTcvxU"
   },
   {
     "name": "Eternal Faith Funeral Services, Steven Napper PA",
@@ -6424,72 +5170,6 @@
     "place_id": "ChIJ7c6S9zsnuYkRC8SHDveaH2U"
   },
   {
-    "name": "Chesapeake Burial Vault",
-    "city": "Barclay",
-    "state": "Maryland",
-    "address": "114 Railroad Ave, Barclay, MD 21607",
-    "phone": "+1 410-438-3569",
-    "website": "http://chesapeakevault.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJo-Tbma-Hx4kRGB1T7VdjscQ"
-  },
-  {
-    "name": "Soper Family Cemetery",
-    "city": "Burtonsville",
-    "state": "Maryland",
-    "address": "Burtonsville, MD 20866",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJI-WI4eXbt4kRDfSov1Jmvsg"
-  },
-  {
-    "name": "Ward Family Cemetery",
-    "city": "Burtonsville",
-    "state": "Maryland",
-    "address": "15524 Kruhm Rd, Burtonsville, MD 20866",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJm7S-erHbt4kRM0m2xCutBKQ"
-  },
-  {
-    "name": "Carr Family Cemetery",
-    "city": "Burtonsville",
-    "state": "Maryland",
-    "address": "Burtonsville, MD 20866",
-    "phone": "",
-    "website": "https://labor.maryland.gov/license/cem/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJrX4bkVDbt4kR8BAI2sMTn54"
-  },
-  {
-    "name": "Maryland National Memorial Cemetery Entrance",
-    "city": "Laurel",
-    "state": "Maryland",
-    "address": "13300 Baltimore Ave, Laurel, MD 20707",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJl9YZWwDdt4kRI1U3LwXBiS8"
-  },
-  {
-    "name": "Purdum Family Cemetery",
-    "city": "Germantown",
-    "state": "Maryland",
-    "address": "#12, Germantown, MD 20876",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ9flPsTortokRjHRu2eHn90Q"
-  },
-  {
     "name": "Grief Pictured: Emily Karp, Funeral Celebrant/ Officiant, Non-Religious Celebration of Life Events; Memorial Slideshow Videos",
     "city": "Potomac",
     "state": "Maryland",
@@ -6499,28 +5179,6 @@
     "rating": 5.0,
     "reviews": 13,
     "place_id": "ChIJP4FYubPNt4kRIWgKWCU5sfI"
-  },
-  {
-    "name": "Wicomico Vault Co",
-    "city": "Salisbury",
-    "state": "Maryland",
-    "address": "709 Snow Hill Rd, Salisbury, MD 21804",
-    "phone": "+1 410-572-5750",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJQb-Pn5oDuYkRREEtIxzGRA8"
-  },
-  {
-    "name": "Allen Memorial Baptist Church",
-    "city": "Salisbury",
-    "state": "Maryland",
-    "address": "1303 Snow Hill Rd, Salisbury, MD 21804",
-    "phone": "+1 410-742-2659",
-    "website": "https://allenmemorial.org/",
-    "rating": 4.7,
-    "reviews": 56,
-    "place_id": "ChIJc_2yE4AEuYkRiW7NlGhqaWM"
   },
   {
     "name": "Newman Funeral Homes, P.A.",
@@ -6545,171 +5203,6 @@
     "place_id": "ChIJYdMQvGBNNYgRW3GRYsH2KkQ"
   },
   {
-    "name": "Barren Creek Springs Cemetery",
-    "city": "Mardela Springs",
-    "state": "Maryland",
-    "address": "Mardela Springs, MD 21837",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____QCZVuIkR-EOo2zEBNfo"
-  },
-  {
-    "name": "Saint Pauls Cemetery",
-    "city": "Marion Station",
-    "state": "Maryland",
-    "address": "Marion Station, MD 21838",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAnDecuYkRMwDeWT4jtls"
-  },
-  {
-    "name": "Sunny Ridge Memorial Park",
-    "city": "Crisfield",
-    "state": "Maryland",
-    "address": "St Peters Church Rd, Crisfield, MD 21817",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJVVVVaY2buYkREGnRi8DXB9Y"
-  },
-  {
-    "name": "Holland Island Cemetery",
-    "city": "US",
-    "state": "Maryland",
-    "address": "Maryland 21672",
-    "phone": "",
-    "website": "https://www.findagrave.com/cemetery/2149532",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJv0MzE1HruYkR1-MhSIDuBOo"
-  },
-  {
-    "name": "Church of God-Walker Memorial",
-    "city": "Princess Anne",
-    "state": "Maryland",
-    "address": "11429 Hayman Dr, Princess Anne, MD 21853",
-    "phone": "+1 410-651-9333",
-    "website": "https://www.walkermemorialcog.org/",
-    "rating": 4.8,
-    "reviews": 12,
-    "place_id": "ChIJ7Um0VBwKuYkRApMx1plXGpU"
-  },
-  {
-    "name": "John Walter Smith Memorial Park",
-    "city": "Snow Hill",
-    "state": "Maryland",
-    "address": "Snow Hill, MD 21863",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqGmcWuYkRUa4x8hmZVL0"
-  },
-  {
-    "name": "Sims-Bloodsworth Cemetery",
-    "city": "Princess Anne",
-    "state": "Maryland",
-    "address": "Princess Anne, MD 21853",
-    "phone": "",
-    "website": "https://www.findagrave.com/cemetery/2525801/sims-bloodsworth-cemetery",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjXZ1ZwCluYkRftLwY21ls3c"
-  },
-  {
-    "name": "Makemie Memorial Cemetery",
-    "city": "Snow Hill",
-    "state": "Maryland",
-    "address": "103 W Market St, Snow Hill, MD 21863",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQDAYfMWuYkRAVN72L4d9JM"
-  },
-  {
-    "name": "Quinton Cemetery",
-    "city": "Pocomoke City",
-    "state": "Maryland",
-    "address": "Pocomoke City, MD 21851",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVWVQk1zuYkRM7QPmviB7Dg"
-  },
-  {
-    "name": "Salisbury Monument",
-    "city": "Salisbury",
-    "state": "Maryland",
-    "address": "438 Mill St, Salisbury, MD 21801",
-    "phone": "+1 410-742-1821",
-    "website": "http://www.salisburymonument.com/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJGektMsEDuYkRn3gA0v8XQ_k"
-  },
-  {
-    "name": "Parsons Cemetery",
-    "city": "Salisbury",
-    "state": "Maryland",
-    "address": "912 N Division St, Salisbury, MD 21801",
-    "phone": "+1 410-749-6571",
-    "website": "http://www.parsonscemetery.com/",
-    "rating": 4.8,
-    "reviews": 22,
-    "place_id": "ChIJCzsjwrcDuYkR0eY7iYIXP4k"
-  },
-  {
-    "name": "Delmarva Pet Garden at Parsons Cemetery",
-    "city": "Salisbury",
-    "state": "Maryland",
-    "address": "912 N Division St, Salisbury, MD 21801",
-    "phone": "+1 410-749-6571",
-    "website": "https://parsonscemetery.com/delmarva-pet-garden/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJi32wlGYDuYkR5sj5UDlPoPI"
-  },
-  {
-    "name": "Farlows Cemetery",
-    "city": "Pittsville",
-    "state": "Maryland",
-    "address": "Pittsville, MD 21850",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__-_UMfhuIkRuYKtRtsJ5mM"
-  },
-  {
-    "name": "New Hope Cemetery",
-    "city": "Willards",
-    "state": "Maryland",
-    "address": "7527 New Hope Rd, Willards, MD 21874",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqEfffuIkRrPM1fvwSJys"
-  },
-  {
-    "name": "Wicomico Memorial Park",
-    "city": "Salisbury",
-    "state": "Maryland",
-    "address": "721 Snow Hill Rd, Salisbury, MD 21804",
-    "phone": "+1 223-240-5296",
-    "website": "https://www.wicomicomemorial.com/",
-    "rating": 1.9,
-    "reviews": 14,
-    "place_id": "ChIJcSy0oZoDuYkRH9O-UluPQtY"
-  },
-  {
     "name": "Linthicum Chapel Cemetery",
     "city": "Clarksville",
     "state": "Maryland",
@@ -6719,61 +5212,6 @@
     "rating": 4.5,
     "reviews": 2,
     "place_id": "ChIJT0SDnKPZt4kRe2oA89l5jh8"
-  },
-  {
-    "name": "Baltimore Humane Society Memorial Park",
-    "city": "Reisterstown",
-    "state": "Maryland",
-    "address": "1601 Nicodemus Rd, Reisterstown, MD 21136",
-    "phone": "+1 410-833-8848",
-    "website": "https://bmorehumane.org/cemetery-services/",
-    "rating": 4.8,
-    "reviews": 17,
-    "place_id": "ChIJNdQv8q49yIkRXg7T1TbffRA"
-  },
-  {
-    "name": "Maryland Veterans Cemetery Crownsville",
-    "city": "Crownsville",
-    "state": "Maryland",
-    "address": "1122 Sunrise Beach Rd, Crownsville, MD 21032",
-    "phone": "+1 410-987-6320",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 43,
-    "place_id": "ChIJ0USf4vX6t4kRazuRAzlKXdU"
-  },
-  {
-    "name": "Lakemont Memorial Gardens",
-    "city": "Davidsonville",
-    "state": "Maryland",
-    "address": "900 W Central Ave, Davidsonville, MD 21035",
-    "phone": "+1 410-269-0514",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/davidsonville/lakemont-memorial-gardens/0345%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.6,
-    "reviews": 74,
-    "place_id": "ChIJ78Ug0oDyt4kRxqTgM-DpQZQ"
-  },
-  {
-    "name": "Lakemont Pet Cemetery",
-    "city": "Davidsonville",
-    "state": "Maryland",
-    "address": "900 W Central Ave, Davidsonville, MD 21035",
-    "phone": "+1 301-261-4000",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/davidsonville/lakemont-memorial-gardens/0345",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJO6R_LIfyt4kR_GjSqJbUR4E"
-  },
-  {
-    "name": "Union Memorial United Methodist",
-    "city": "Davidsonville",
-    "state": "Maryland",
-    "address": "3328 Davidsonville Rd, Davidsonville, MD 21035",
-    "phone": "+1 410-798-0526",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 7,
-    "place_id": "ChIJ6cFeU3ryt4kR9uot3UUjz-I"
   },
   {
     "name": "Accident-Mchenry Funeral Home",
@@ -6798,116 +5236,6 @@
     "place_id": "ChIJPUoYg2CsyokRXztyaYC2A6s"
   },
   {
-    "name": "Rocky Gap Veterans Cemetery",
-    "city": "Flintstone",
-    "state": "Maryland",
-    "address": "14205 Pleasant Valley Rd NE, Flintstone, MD 21530",
-    "phone": "+1 301-777-2185",
-    "website": "http://veterans.maryland.gov/",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJ_-EJB91oyokRnNQz3ddNhg8"
-  },
-  {
-    "name": "Sharp's Cemetery",
-    "city": "Elkton",
-    "state": "Maryland",
-    "address": "226 Lewisville Rd, Elkton, MD 21921",
-    "phone": "",
-    "website": "http://sharpscemetery.org/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ2-wEAGStx4kRRs_CTT5kcRw"
-  },
-  {
-    "name": "Union Memorial Cemetery",
-    "city": "Goldsboro",
-    "state": "Maryland",
-    "address": "Goldsboro, MD 21636",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJP5DhUVh5uIkRn7ghrWNiJdM"
-  },
-  {
-    "name": "Moore Memorials Inc",
-    "city": "Denton",
-    "state": "Maryland",
-    "address": "24893 Meeting House Rd, Denton, MD 21629",
-    "phone": "+1 410-829-4437",
-    "website": "http://mooresmemorials.com/",
-    "rating": 5.0,
-    "reviews": 7,
-    "place_id": "ChIJw4aH8UdkuIkRbCuZMotxoBk"
-  },
-  {
-    "name": "Shore Memorials",
-    "city": "Centreville",
-    "state": "Maryland",
-    "address": "408 S Liberty St, Centreville, MD 21617",
-    "phone": "+1 410-778-0055",
-    "website": "https://www.shorememorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJVVXFs0dzuIkRQ7SSneZF2dM"
-  },
-  {
-    "name": "Grasonville Cemetery",
-    "city": "Grasonville",
-    "state": "Maryland",
-    "address": "Grasonville, MD 21638",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJi3K5QY8RuIkRDjjH5Nd6xEg"
-  },
-  {
-    "name": "R. S. Kinnaird Memorials",
-    "city": "Thurmont",
-    "state": "Maryland",
-    "address": "6 Boundary Ave, Thurmont, MD 21788",
-    "phone": "+1 301-271-2273",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 0,
-    "place_id": "ChIJ82QbEHe4yYkRTr-pqO4cJMk"
-  },
-  {
-    "name": "DaySet Memorials, LLC",
-    "city": "Clear Spring",
-    "state": "Maryland",
-    "address": "12635 Flying Duck Ln, Clear Spring, MD 21722",
-    "phone": "+1 301-800-1264",
-    "website": "https://dayset.memorial/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJqVjRXhX1yYkRmz4zo_WgjW4"
-  },
-  {
-    "name": "Luther Chapel at Petersville",
-    "city": "Knoxville",
-    "state": "Maryland",
-    "address": "1634 Jefferson Pike, Knoxville, MD 21758",
-    "phone": "+1 443-996-8922",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJMX0ZULLhyYkRvRFUNQohWSM"
-  },
-  {
-    "name": "Warfield-Rohr Casket Co Inc",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "901 W Patapsco Ave, Baltimore, MD 21230",
-    "phone": "+1 410-539-6907",
-    "website": "http://www.warfield-rohr.com/",
-    "rating": 4.8,
-    "reviews": 6,
-    "place_id": "ChIJ_VaM0dYCyIkRGDqp8rqNBvA"
-  },
-  {
     "name": "Maryland Mortuary Support Services",
     "city": "Lansdowne",
     "state": "Maryland",
@@ -6928,116 +5256,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ8wfmetsFyIkRFIDOo0NnKDA"
-  },
-  {
-    "name": "Heaven Sent Urns and Memorials",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "4000 Rexmere Rd, Baltimore, MD 21218",
-    "phone": "+1 443-488-2047",
-    "website": "http://www.heavensenturnsandmemorials.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJvYsGWzr_hYUR1EPbJhSQ3Xo"
-  },
-  {
-    "name": "King Memorial Park",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "8710 Dogwood Rd, Baltimore, MD 21244",
-    "phone": "+1 410-944-8300",
-    "website": "http://www.kingmemorialpark.com/",
-    "rating": 3.7,
-    "reviews": 80,
-    "place_id": "ChIJZSlcv70YyIkRfScCA-lVYBw"
-  },
-  {
-    "name": "Woodlawn Cemetery & Chapel",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "Woodlawn Cemetery, 2130 Woodlawn Dr, Baltimore, MD 21207",
-    "phone": "+1 410-944-2600",
-    "website": "https://labor.maryland.gov/license/cem/",
-    "rating": 2.6,
-    "reviews": 29,
-    "place_id": "ChIJb1g3S9wbyIkR1_3AylRzVKY"
-  },
-  {
-    "name": "Arlington Cemetery of Chizuk Amuno",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "4300 N Rogers Ave, Baltimore, MD 21215",
-    "phone": "+1 410-664-8210",
-    "website": "https://www.chizukamuno.org/bereavement-cemeteries",
-    "rating": 4.4,
-    "reviews": 7,
-    "place_id": "ChIJm-sGklEayIkR_-byao33SHM"
-  },
-  {
-    "name": "Baltimore National Cemetery",
-    "city": "Catonsville",
-    "state": "Maryland",
-    "address": "5501 Frederick Ave, Catonsville, MD 21228",
-    "phone": "+1 410-644-9696",
-    "website": "http://www.cem.va.gov/cems/nchp/baltimore.asp",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJIcmMbUEcyIkR-nAlnJGIrKI"
-  },
-  {
-    "name": "New Cathedral Cemetery",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "4300 Old Frederick Rd, Baltimore, MD 21229",
-    "phone": "+1 410-566-7770",
-    "website": "http://www.newcathedralcemetery.org/",
-    "rating": 4.8,
-    "reviews": 33,
-    "place_id": "ChIJi_ckioYcyIkRKsRp_p68xHw"
-  },
-  {
-    "name": "Loving Care Pet Funerals",
-    "city": "Catonsville",
-    "state": "Maryland",
-    "address": "800 Ingleside Ave, Catonsville, MD 21228",
-    "phone": "+1 240-935-8399",
-    "website": "https://lovingcarepetfunerals.com/contact",
-    "rating": 2.6,
-    "reviews": 42,
-    "place_id": "ChIJRd1_zB0cyIkRIfVbDQf8tSg"
-  },
-  {
-    "name": "Parkwood Cemetery",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "3310 Taylor Ave, Baltimore, MD 21234",
-    "phone": "+1 410-444-5474",
-    "website": "",
-    "rating": 3.2,
-    "reviews": 64,
-    "place_id": "ChIJM_nHt6QIyIkRAhwuHYOySFc"
-  },
-  {
-    "name": "Church Home and Hospital Memorial",
-    "city": "Baltimore",
-    "state": "Maryland",
-    "address": "3601 N Charles St, Baltimore, MD 21218",
-    "phone": "",
-    "website": "https://www.hmdb.org/m.asp%3Fm%3D102835",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJT6g4XgAFyIkRG9_HCwHGvWA"
-  },
-  {
-    "name": "Mason-Dixon Vault Co",
-    "city": "Manchester",
-    "state": "Maryland",
-    "address": "1900 Harvey Yingling Rd, Manchester, MD 21102",
-    "phone": "+1 410-374-5758",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ5wsHuslCyIkRhYyHP1urrcQ"
   },
   {
     "name": "Autumn Lake Healthcare at Waugh Chapel",
@@ -7106,83 +5324,6 @@
     "place_id": "ChIJrykIVZnvt4kRuhHnEPBxVIY"
   },
   {
-    "name": "Mount Pilgrim Baptist Church Cemetery",
-    "city": "Hanover",
-    "state": "Maryland",
-    "address": "Hanover, MD 21076",
-    "phone": "",
-    "website": "https://labor.maryland.gov/license/cem/",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJ8TcV5sPjt4kR6ZNyHMAX2xY"
-  },
-  {
-    "name": "St John's Cemetery of Howard County",
-    "city": "Ellicott City",
-    "state": "Maryland",
-    "address": "3480 St Johns Ln, Ellicott City, MD 21042",
-    "phone": "+1 410-465-1800",
-    "website": "https://www.stjohnsec.org/",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJD1yxCtUhyIkRRmnIzjRG_3Q"
-  },
-  {
-    "name": "Saint Peters Cemetery",
-    "city": "Queenstown",
-    "state": "Maryland",
-    "address": "Queenstown, MD 21658",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqn30SuIkR7aXIb1DiLCY"
-  },
-  {
-    "name": "John Wesley Church Cemetery",
-    "city": "Queenstown",
-    "state": "Maryland",
-    "address": "822 Arrington Rd, Queenstown, MD 21658",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__8_bvESuIkRQrYcSejm3qs"
-  },
-  {
-    "name": "Maryland Fire-Rescue Services Memorial",
-    "city": "Annapolis",
-    "state": "Maryland",
-    "address": "Annapolis, MD 21401",
-    "phone": "+1 888-528-6738",
-    "website": "http://www.mdfirerescuehero.org/",
-    "rating": 4.8,
-    "reviews": 24,
-    "place_id": "ChIJZWVMEFH2t4kR5j5D_QPUSck"
-  },
-  {
-    "name": "Ridgely Cemetery",
-    "city": "Ridgely",
-    "state": "Maryland",
-    "address": "Ridgely, MD 21660",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____AjhluIkRvXvaL78AXDw"
-  },
-  {
-    "name": "Aaron Chapel Cemetery",
-    "city": "Rock Hall",
-    "state": "Maryland",
-    "address": "Aaron Chapel Cemetery Rd, Rock Hall, MD 21661",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ4xX0egAJuIkRuiRUzPWU8Ww"
-  },
-  {
     "name": "Framptom Funeral Home",
     "city": "Easton",
     "state": "Maryland",
@@ -7194,39 +5335,6 @@
     "place_id": "ChIJadSO0lc8uIkRIqhUN2hA8z4"
   },
   {
-    "name": "Maryland National Memorial Office",
-    "city": "Laurel",
-    "state": "Maryland",
-    "address": "Carver Memorial Cemetery, 13300 Baltimore Ave, Laurel, MD 20707",
-    "phone": "",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/laurel/maryland-national-memorial/0523",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJy9ZhAADDt4kRAfyN5ytZc3A"
-  },
-  {
-    "name": "Harriet Tubman Memorial Garden",
-    "city": "Cambridge",
-    "state": "Maryland",
-    "address": "Route 50 and, Washington St Route 343, Cambridge, MD 21613",
-    "phone": "+1 410-228-1000",
-    "website": "https://harriettubmanbyway.org/harriet-tubman-memorial-garden/",
-    "rating": 4.7,
-    "reviews": 17,
-    "place_id": "ChIJib4pdSlLuIkRQaH_GVGF6_4"
-  },
-  {
-    "name": "Stevensville Cemetery",
-    "city": "Stevensville",
-    "state": "Maryland",
-    "address": "Stevensville, MD 21666",
-    "phone": "+1 410-643-2226",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJiWYN8O8auIkRGq14iq5hkAQ"
-  },
-  {
     "name": "Tatum Funeral & Consulting Services, LLC",
     "city": "Lake Shore",
     "state": "Maryland",
@@ -7236,39 +5344,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJY_A0AGX5t4kRKUCjWhtKARE"
-  },
-  {
-    "name": "Holden’s Chapel",
-    "city": "Sudlersville",
-    "state": "Maryland",
-    "address": "1011 Peters Corner Rd, Sudlersville, MD 21668",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJeaD8_A6Fx4kR8qFd0aJ0d8Y"
-  },
-  {
-    "name": "Sudlersville Memorial Library",
-    "city": "Sudlersville",
-    "state": "Maryland",
-    "address": "105 W Main St, Sudlersville, MD 21668",
-    "phone": "+1 410-438-3596",
-    "website": "http://www.sudlersvillelibrary.org/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJ382Rr2SGx4kRGyMVkJo_aDU"
-  },
-  {
-    "name": "Jeffers Chapel United Methodist Church",
-    "city": "Sudlersville",
-    "state": "Maryland",
-    "address": "2904 Sudlersville Rd, Sudlersville, MD 21668",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJN5ufCRmGx4kRFijW-erKkM0"
   },
   {
     "name": "Beall Funeral Home",
@@ -8756,17 +6831,6 @@
     "place_id": "ChIJMxOM7AztyYkR1-SdlY3obKE"
   },
   {
-    "name": "Rest Haven Cemetery",
-    "city": "Hagerstown",
-    "state": "Maryland",
-    "address": "1601 Pennsylvania Ave, Hagerstown, MD 21742",
-    "phone": "+1 301-733-3575",
-    "website": "http://www.rsthvn.com/",
-    "rating": 4.3,
-    "reviews": 23,
-    "place_id": "ChIJp5i5hseSyYkR4EtVAZgetVo"
-  },
-  {
     "name": "Scarpelli Funeral Home, P.A.",
     "city": "Cumberland",
     "state": "Maryland",
@@ -8932,17 +6996,6 @@
     "place_id": "ChIJJYa5Co7Bx4kRI3hEgMujmaE"
   },
   {
-    "name": "Highview Memorial Gardens",
-    "city": "Fallston",
-    "state": "Maryland",
-    "address": "3433 Fallston Rd, Fallston, MD 21047",
-    "phone": "+1 410-557-9390",
-    "website": "http://www.highviewmemorial.com/",
-    "rating": 4.6,
-    "reviews": 44,
-    "place_id": "ChIJu4K4D7J1yIkRI8Dk3veU3XY"
-  },
-  {
     "name": "Schimunek Funeral Home",
     "city": "Nottingham",
     "state": "Maryland",
@@ -9106,17 +7159,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJ3WokKLPNyYkRHhjKmDFrGEI"
-  },
-  {
-    "name": "DaySet Memorials, LLC",
-    "city": "Clear Spring",
-    "state": "Maryland",
-    "address": "12635 Flying Duck Ln, Clear Spring, MD 21722",
-    "phone": "+1 301-800-1264",
-    "website": "https://dayset.memorial/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJqVjRXhX1yYkRmz4zo_WgjW4"
   },
   {
     "name": "Candle Light Funeral Home by Craig Witzke",
@@ -9933,17 +7975,6 @@
     "place_id": "ChIJW7Juxm2ht4kRo26muAiVQFU"
   },
   {
-    "name": "Potomac Memorials",
-    "city": "Clements",
-    "state": "Maryland",
-    "address": "23640 Budds Creek Rd, Clements, MD 20624",
-    "phone": "+1 240-538-5343",
-    "website": "http://www.potomacmemorials.com/",
-    "rating": 5.0,
-    "reviews": 21,
-    "place_id": "ChIJk2_BAy0Jt4kRhrDEUofVJ3Q"
-  },
-  {
     "name": "Rausch Funeral Home",
     "city": "Lusby",
     "state": "Maryland",
@@ -10030,17 +8061,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJlYukTgDNt4kRYSkI6TbHOA0"
-  },
-  {
-    "name": "Parklawn Memorial Park and Menorah Gardens",
-    "city": "Rockville",
-    "state": "Maryland",
-    "address": "12800 Veirs Mill Rd, Rockville, MD 20853",
-    "phone": "+1 301-881-2151",
-    "website": "https://www.dignitymemorial.com/funeral-homes/maryland/rockville/parklawn-memorial-park-and-menorah-gardens/9736%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 298,
-    "place_id": "ChIJqxwdD9TNt4kRbl9i3K2lw30"
   },
   {
     "name": "Marshall-March Funeral Home Inc. - Suitland",
@@ -10274,17 +8294,6 @@
     "place_id": "ChIJFYctjsLayYkR_60_WjGFGCw"
   },
   {
-    "name": "Lough Memorials",
-    "city": "Frederick",
-    "state": "Maryland",
-    "address": "500 S Market St, Frederick, MD 21701",
-    "phone": "+1 301-663-3441",
-    "website": "http://www.loughmemorials.com/",
-    "rating": 3.2,
-    "reviews": 0,
-    "place_id": "ChIJf8QNdkXayYkRF4R6ZcNW5AM"
-  },
-  {
     "name": "Maryland Cremation Services",
     "city": "Millersville",
     "state": "Maryland",
@@ -10305,17 +8314,6 @@
     "rating": 4.1,
     "reviews": 45,
     "place_id": "ChIJ98rwfx0byIkRpO7kZOQ-tq8"
-  },
-  {
-    "name": "Mount Olivet Cemetery",
-    "city": "Frederick",
-    "state": "Maryland",
-    "address": "515 S Market St, Frederick, MD 21701",
-    "phone": "+1 301-662-1164",
-    "website": "http://www.mountolivetcemeteryinc.com/",
-    "rating": 4.7,
-    "reviews": 43,
-    "place_id": "ChIJX_J0aEnayYkRhXdSQW9Ohu0"
   },
   {
     "name": "DeVol Funeral Home",
@@ -10879,39 +8877,6 @@
     "place_id": "ChIJAW1HzijvyYkR_lTBIdFlpmA"
   },
   {
-    "name": "Rest Haven Cemetery",
-    "city": "Hagerstown",
-    "state": "Maryland",
-    "address": "1601 Pennsylvania Ave, Hagerstown, MD 21742",
-    "phone": "+1 301-733-3575",
-    "website": "http://www.rsthvn.com/",
-    "rating": 4.3,
-    "reviews": 23,
-    "place_id": "ChIJp5i5hseSyYkR4EtVAZgetVo"
-  },
-  {
-    "name": "Greenlawn Cemetery",
-    "city": "Williamsport",
-    "state": "Maryland",
-    "address": "127 Britner Ave, Williamsport, MD 21795",
-    "phone": "+1 301-223-4500",
-    "website": "http://greenlawnmemorialparkmd.com/",
-    "rating": 4.2,
-    "reviews": 10,
-    "place_id": "ChIJ24kOZOfzyYkRirOF6Az8khk"
-  },
-  {
-    "name": "Hammaker & Darner Memorials",
-    "city": "Hagerstown",
-    "state": "Maryland",
-    "address": "Serving Your Area, 523 S Potomac St, Hagerstown, MD 21740",
-    "phone": "+1 301-733-1792",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 7,
-    "place_id": "ChIJn3H43DjtyYkRD6g6uJVZMbc"
-  },
-  {
     "name": "Boal Funeral Services",
     "city": "Westernport",
     "state": "Maryland",
@@ -10978,17 +8943,6 @@
     "place_id": "ChIJKZS415usSogRWhqGcwfhrIk"
   },
   {
-    "name": "Garrett memorial hospital?",
-    "city": "Oakland",
-    "state": "Maryland",
-    "address": "888 Memorial Dr, Oakland, MD 21550",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjaajBgCrSogRsrbqX_lv090"
-  },
-  {
     "name": "Upchurch Funeral Home, P.A.",
     "city": "Cumberland",
     "state": "Maryland",
@@ -11020,17 +8974,6 @@
     "rating": 1.0,
     "reviews": 1,
     "place_id": "ChIJPUoYg2CsyokRXztyaYC2A6s"
-  },
-  {
-    "name": "Tri-State Memorial Co",
-    "city": "Oakland",
-    "state": "Maryland",
-    "address": "623 Tower St, Oakland, MD 21550",
-    "phone": "+1 301-334-1139",
-    "website": "http://www.tristatememorialcompany.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJYwdkLY6sSogRgVYRstjrjEw"
   },
   {
     "name": "Scarpelli Funeral Home, P.A. and Crematorium",
@@ -11119,28 +9062,6 @@
     "rating": 3.6,
     "reviews": 8,
     "place_id": "ChIJreel9tWWyokRBP3hduv7Eck"
-  },
-  {
-    "name": "Frostburg Memorials",
-    "city": "Frostburg",
-    "state": "Maryland",
-    "address": "19406 National Hwy NW, Frostburg, MD 21532",
-    "phone": "+1 301-689-1661",
-    "website": "http://www.frostburgmemorials.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJYa_Di8aWyokRYA12HUQ6qUM"
-  },
-  {
-    "name": "Frostburg Memorial Park",
-    "city": "Frostburg",
-    "state": "Maryland",
-    "address": "70 Green St, Frostburg, MD 21532",
-    "phone": "+1 301-689-6460",
-    "website": "",
-    "rating": 3.2,
-    "reviews": 6,
-    "place_id": "ChIJF3ZENNGQyokRCpy2HVZmLuU"
   },
   {
     "name": "Boal Funeral Services, Westernport",

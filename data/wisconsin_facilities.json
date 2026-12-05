@@ -1122,17 +1122,6 @@
     "place_id": "ChIJ1566bGtV-YcR8hgpD3uBCYM"
   },
   {
-    "name": "Oak Grove Cemetery",
-    "city": "La Crosse",
-    "state": "Wisconsin",
-    "address": "1407 La Crosse St, La Crosse, WI 54601",
-    "phone": "+1 608-782-6956",
-    "website": "http://www.oakgrovecemetery.com/",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJldGcQUXtrVIRoZ_83TBUVDA"
-  },
-  {
     "name": "Vosseteig Funeral Home",
     "city": "La Farge",
     "state": "Wisconsin",
@@ -1144,17 +1133,6 @@
     "place_id": "ChIJqUCPWnQz_IcRIS5cDY_iP_M"
   },
   {
-    "name": "Catholic Cemetery",
-    "city": "La Crosse",
-    "state": "Wisconsin",
-    "address": "519 Losey Blvd S, La Crosse, WI 54601",
-    "phone": "+1 608-782-0238",
-    "website": "https://lacrossecatholiccemeteries.com/locate-a-loved-one/",
-    "rating": 2.3,
-    "reviews": 3,
-    "place_id": "ChIJaT2BrDdV-YcRoWbRk4SQBy4"
-  },
-  {
     "name": "Larson Family Funeral Home",
     "city": "Fennimore",
     "state": "Wisconsin",
@@ -1164,17 +1142,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJU9FBRwnj_IcRazpgmEutzv4"
-  },
-  {
-    "name": "Mormon Coulee Memorial Park",
-    "city": "La Crosse",
-    "state": "Wisconsin",
-    "address": "N 1137 Bloomer Mill Rd, La Crosse, WI 54601",
-    "phone": "+1 608-414-4986",
-    "website": "https://www.mormoncoulee.com/",
-    "rating": 4.0,
-    "reviews": 10,
-    "place_id": "ChIJZdskB7kB_IcRqo2X44rXMnI"
   },
   {
     "name": "Ashland Crematory",
@@ -1782,17 +1749,6 @@
     "place_id": "ChIJ-eSjXMPcUk0RyWZ0eIFqxQ4"
   },
   {
-    "name": "Marinette Forest Home Cemetery",
-    "city": "Marinette",
-    "state": "Wisconsin",
-    "address": "2420 Mary St, Marinette, WI 54143",
-    "phone": "+1 715-732-5173",
-    "website": "http://www.marinette.wi.us/",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJCwwQlOKuUk0RTzoEVTHe6pc"
-  },
-  {
     "name": "Jacobs Funeral Home - Niagara Chapel",
     "city": "Niagara",
     "state": "Wisconsin",
@@ -1901,17 +1857,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJPYrArAEUqVIR_QYtkqSK8ys"
-  },
-  {
-    "name": "Forever Remembered Pet Crematory LLC",
-    "city": "Eagle River",
-    "state": "Wisconsin",
-    "address": "591 Commerce Loop, Eagle River, WI 54521",
-    "phone": "+1 815-482-9512",
-    "website": "http://www.foreverrememberedpetcrematory.com/",
-    "rating": 5.0,
-    "reviews": 15,
-    "place_id": "ChIJj1ArIdI3VE0Rwwyr-dsssyc"
   },
   {
     "name": "Bolger Cremation & Funeral Services",
@@ -2134,17 +2079,6 @@
     "place_id": "ChIJrQMABrRN-YcRAlzWlKl8jgo"
   },
   {
-    "name": "R. Walsh Memorial & Ornamental Iron",
-    "city": "Pepin",
-    "state": "Wisconsin",
-    "address": "306 Lake St, Pepin, WI 54759",
-    "phone": "+1 715-442-3102",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJY9B1iPY1-IcR9tt5c_onqEw"
-  },
-  {
     "name": "Talbot Family Funeral Home",
     "city": "Cochrane",
     "state": "Wisconsin",
@@ -2330,17 +2264,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJAYOzrheOrVIRcdGpZ5PwfaA"
-  },
-  {
-    "name": "Northwest Monument",
-    "city": "Superior",
-    "state": "Wisconsin",
-    "address": "1528 Ogden Ave, Superior, WI 54880",
-    "phone": "+1 715-394-4721",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJC2gEn_pRrlIRJCT4zJw1tz0"
   },
   {
     "name": "Schiefelbein Funeral Home",
@@ -3344,17 +3267,6 @@
     "place_id": "ChIJp3NbZhIKBYgR90hBmdbuIBM"
   },
   {
-    "name": "Steinhaus Caskets",
-    "city": "Muskego",
-    "state": "Wisconsin",
-    "address": "21231 8 Mile Rd, Muskego, WI 53150",
-    "phone": "+1 414-529-9420",
-    "website": "https://steinhauscaskets.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJjwpM-EtzBYgR_RpXeFw9vmM"
-  },
-  {
     "name": "Max A. Sass & Sons Funeral and Cremation Service",
     "city": "Franklin",
     "state": "Wisconsin",
@@ -3388,17 +3300,6 @@
     "place_id": "ChIJKdxjvMYIBYgRSm4SmizcKzs"
   },
   {
-    "name": "MISSION HILLS CHAPEL",
-    "city": "Franklin",
-    "state": "Wisconsin",
-    "address": "Franklin, WI 53132",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJBRsGe5MNBYgRP9Asgedldto"
-  },
-  {
     "name": "Krause Funeral Home & Cremation",
     "city": "New Berlin",
     "state": "Wisconsin",
@@ -3419,17 +3320,6 @@
     "rating": 4.9,
     "reviews": 17,
     "place_id": "ChIJHTzCfv4IBYgRmpcpdZfIqmw"
-  },
-  {
-    "name": "Ritter-Larsen Bros Chapel",
-    "city": "New Berlin",
-    "state": "Wisconsin",
-    "address": "15250 W National Ave, New Berlin, WI 53151",
-    "phone": "+1 262-549-0659",
-    "website": "https://www.churchandchapel.com/obituaries/obituary-listings",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJKdxjvMYIBYgRUlJRKSr7NQI"
   },
   {
     "name": "Bevsek-Verbick Funeral Home and Crematory",
@@ -3751,17 +3641,6 @@
     "place_id": "ChIJZW9UJuEYBYgRXI5Yz4mioyM"
   },
   {
-    "name": "Ketterhagen Memorials",
-    "city": "Burlington",
-    "state": "Wisconsin",
-    "address": "700 Milwaukee Ave, Burlington, WI 53105",
-    "phone": "+1 262-763-2535",
-    "website": "http://www.ketterhagenmemorials.com/",
-    "rating": 4.6,
-    "reviews": 32,
-    "place_id": "ChIJ1Ymfec-EBYgRYVQxKSAgw_0"
-  },
-  {
     "name": "Feerick Funeral Home",
     "city": "Shorewood",
     "state": "Wisconsin",
@@ -3859,17 +3738,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ9dRumihgBogRqnt5gZcsT2M"
-  },
-  {
-    "name": "Southern Wisconsin Veterans Memorial Cemetery | Wisconsin Department of Veterans Affairs",
-    "city": "Union Grove",
-    "state": "Wisconsin",
-    "address": "21731 Spring St, Union Grove, WI 53182",
-    "phone": "+1 262-878-5660",
-    "website": "https://dva.wi.gov/services/state-veterans-cemeteries/southern-wvmc/",
-    "rating": 4.7,
-    "reviews": 84,
-    "place_id": "ChIJzwQoYqxwBYgRmT75w3d9Ops"
   },
   {
     "name": "Ryan Funeral Home – North East Side",
@@ -4026,17 +3894,6 @@
     "place_id": "ChIJ8yZoppwVBYgRsb75WEbPn4Y"
   },
   {
-    "name": "Forest Hill Memorial Park",
-    "city": "Oak Creek",
-    "state": "Wisconsin",
-    "address": "3301 E Forest Hill Ave, Oak Creek, WI 53154",
-    "phone": "+1 414-762-4446",
-    "website": "https://www.dignitymemorial.com/funeral-homes/wisconsin/oak-creek/forest-hill-memorial-park/8158%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 67,
-    "place_id": "ChIJSxlf9JkVBYgRqMB8gJo-vjE"
-  },
-  {
     "name": "Heritage Funeral Home",
     "city": "Greenfield",
     "state": "Wisconsin",
@@ -4180,17 +4037,6 @@
     "place_id": "ChIJSXnj7kwXBYgRbzA_0-UWCUw"
   },
   {
-    "name": "Saint Josephs Cemetery",
-    "city": "Oak Creek",
-    "state": "Wisconsin",
-    "address": "6380 S Howell Ave, Oak Creek, WI 53154",
-    "phone": "",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJAQAA5JsWBYgRGwOKUFQA56w"
-  },
-  {
     "name": "Krause Funeral Home & Cremation",
     "city": "Milwaukee",
     "state": "Wisconsin",
@@ -4211,17 +4057,6 @@
     "rating": 3.7,
     "reviews": 3,
     "place_id": "ChIJAz_BR5gXBYgRBh12V3Kak9c"
-  },
-  {
-    "name": "Oakwood Rest Cemetery",
-    "city": "Oak Creek",
-    "state": "Wisconsin",
-    "address": "300 W Oakwood Rd, Oak Creek, WI 53154",
-    "phone": "",
-    "website": "http://www.oakwoodrest.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJG4-io_AVBYgRuMTH9L1VLUE"
   },
   {
     "name": "Claussen Funeral Home",
@@ -4277,17 +4112,6 @@
     "rating": 4.7,
     "reviews": 26,
     "place_id": "ChIJA7yD6Z0aBYgRAowyZpEavS8"
-  },
-  {
-    "name": "Ritter-Larsen Brothers Chapel",
-    "city": "Brookfield",
-    "state": "Wisconsin",
-    "address": "1875 N Calhoun Rd, Brookfield, WI 53005",
-    "phone": "+1 262-549-0659",
-    "website": "http://www.churchandchapel.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJxa0bTuIGBYgRcLJxVNDwoNA"
   },
   {
     "name": "The New Pitts Mortuary",
@@ -4367,17 +4191,6 @@
     "place_id": "ChIJO4bWOFAH-IcRtjXcsnWzaoU"
   },
   {
-    "name": "All Saints Cemetery",
-    "city": "Pleasant Prairie",
-    "state": "Wisconsin",
-    "address": "3300 Springbrook Rd, Pleasant Prairie, WI 53158",
-    "phone": "+1 262-694-2040",
-    "website": "http://www.cemeteries.org/",
-    "rating": 3.3,
-    "reviews": 3,
-    "place_id": "ChIJB_Hxz_5fBYgRpCPz3T5-rKw"
-  },
-  {
     "name": "Family Options Funeral & Cremations Services, LLC",
     "city": "Racine",
     "state": "Wisconsin",
@@ -4389,17 +4202,6 @@
     "place_id": "ChIJT4AElfhnBYgRerEDojNOluM"
   },
   {
-    "name": "Sunset Ridge Memorial Park",
-    "city": "Kenosha",
-    "state": "Wisconsin",
-    "address": "4300 Green Bay Rd, Kenosha, WI 53144",
-    "phone": "+1 262-652-7488",
-    "website": "https://www.dignitymemorial.com/funeral-homes/wisconsin/kenosha/sunset-ridge-memorial-park/8159%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 83,
-    "place_id": "ChIJ59Au489gBYgR6lAxRzWn4Bk"
-  },
-  {
     "name": "Purath-Strand Funeral Home and Crematory",
     "city": "Racine",
     "state": "Wisconsin",
@@ -4409,17 +4211,6 @@
     "rating": 5.0,
     "reviews": 46,
     "place_id": "ChIJHcgWjmNBBYgRvlqIgvN_Fl0"
-  },
-  {
-    "name": "Kenosha County Cemetery",
-    "city": "Pleasant Prairie",
-    "state": "Wisconsin",
-    "address": "Pleasant Prairie, WI 53158",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJH2z8xMFhBYgRb1SqNigG3Q8"
   },
   {
     "name": "Good Shepherd Funeral & Crmtn",
@@ -4532,28 +4323,6 @@
     "place_id": "ChIJN9fW1guv_ocRLkky_Qml6ZA"
   },
   {
-    "name": "Bosman Monuments",
-    "city": "Kenosha",
-    "state": "Wisconsin",
-    "address": "6511 52nd St, Kenosha, WI 53144",
-    "phone": "+1 262-657-3231",
-    "website": "http://www.bosmanmonuments.com/",
-    "rating": 4.2,
-    "reviews": 13,
-    "place_id": "ChIJeR46qedgBYgRttXqin-Tpv8"
-  },
-  {
-    "name": "Salem Mound Cemetery",
-    "city": "Salem Lakes",
-    "state": "Wisconsin",
-    "address": "28825 75th St, Salem Lakes, WI 53168",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAxJp_BYgRVwWH5JDvr0w"
-  },
-  {
     "name": "Northshore Funeral Services",
     "city": "Shorewood",
     "state": "Wisconsin",
@@ -4585,50 +4354,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJc8Ky0SMFBYgRK0ycNyQFT_g"
-  },
-  {
-    "name": "Liberty Cemetery",
-    "city": "Trevor",
-    "state": "Wisconsin",
-    "address": "11001 Antioch Rd, Trevor, WI 53179",
-    "phone": "",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 1,
-    "place_id": "ChIJVVVVqbeAD4gRDqGzedH1bWo"
-  },
-  {
-    "name": "Paris Pet Crematory",
-    "city": "Union Grove",
-    "state": "Wisconsin",
-    "address": "4627 Haag Dr, Union Grove, WI 53182",
-    "phone": "+1 262-878-9194",
-    "website": "http://www.paris-pet.com/",
-    "rating": 4.9,
-    "reviews": 64,
-    "place_id": "ChIJ-1Eof3Z6BYgRNinMSEF6O_Q"
-  },
-  {
-    "name": "Salem Cemetery",
-    "city": "Franksville",
-    "state": "Wisconsin",
-    "address": "108th St, Franksville, WI 53126",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVECpzBYgRr-CgFaXVsE4"
-  },
-  {
-    "name": "Ryczek-Larsen Brothers Chapel",
-    "city": "Cudahy",
-    "state": "Wisconsin",
-    "address": "3774 E Underwood Ave, Cudahy, WI 53110",
-    "phone": "+1 262-549-0659",
-    "website": "http://www.churchandchapel.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJtyXQ7ycWBYgRt_6Q6nZS4no"
   },
   {
     "name": "South Suburban Chapel",
@@ -4673,17 +4398,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJeTdxz55nBogRS2Zpyl52sUM"
-  },
-  {
-    "name": "Remembrance Pet Crematory",
-    "city": "Delavan",
-    "state": "Wisconsin",
-    "address": "W8790 County Rd A, Delavan, WI 53115",
-    "phone": "+1 262-749-8240",
-    "website": "https://remembrancepetcrematory.com/",
-    "rating": 5.0,
-    "reviews": 44,
-    "place_id": "ChIJQwisYz7jBYgRaC8dLcY8lY4"
   },
   {
     "name": "Nitardy Funeral Homes",
@@ -4840,17 +4554,6 @@
     "place_id": "ChIJweuhuUq-BIgR2OrPfEflBwI"
   },
   {
-    "name": "Prairie Home Cemetery",
-    "city": "Waukesha",
-    "state": "Wisconsin",
-    "address": "605 S Prairie Ave, Waukesha, WI 53186",
-    "phone": "+1 262-524-3540",
-    "website": "http://www.prairiehomecemetery.com/",
-    "rating": 4.6,
-    "reviews": 11,
-    "place_id": "ChIJEUS_QQ-mBYgRDwjHx2rla7Y"
-  },
-  {
     "name": "Humphrey Memorial Chapel",
     "city": "Waukesha",
     "state": "Wisconsin",
@@ -4893,17 +4596,6 @@
     "rating": 4.6,
     "reviews": 19,
     "place_id": "ChIJXRj_De4cBYgRtB_P2D8kQks"
-  },
-  {
-    "name": "Wisconsin Memorial Park Inc.",
-    "city": "Brookfield",
-    "state": "Wisconsin",
-    "address": "13235 W Capitol Dr, Brookfield, WI 53005",
-    "phone": "+1 262-781-7474",
-    "website": "https://www.dignitymemorial.com/funeral-homes/wisconsin/brookfield/wisconsin-memorial-park-inc/9704%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 363,
-    "place_id": "ChIJX07-tPYDBYgRugQXe-u0g3w"
   },
   {
     "name": "Berndt-Ledesma Funeral Home",
@@ -5027,17 +4719,6 @@
     "place_id": "ChIJB4U4pDm3BYgRox3hRYLss0k"
   },
   {
-    "name": "Les Paul Monument",
-    "city": "Waukesha",
-    "state": "Wisconsin",
-    "address": "605 S Prairie Ave, Waukesha, WI 53186",
-    "phone": "+1 262-524-3540",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 35,
-    "place_id": "ChIJa--UOg-mBYgRCAVKMby-n9c"
-  },
-  {
     "name": "Schramka Funeral Home | Menomonee Falls",
     "city": "Menomonee Falls",
     "state": "Wisconsin",
@@ -5047,28 +4728,6 @@
     "rating": 4.7,
     "reviews": 24,
     "place_id": "ChIJd4qin0P-BIgRT0dnxPH-Qfo"
-  },
-  {
-    "name": "St Joseph Cemetery",
-    "city": "Waukesha",
-    "state": "Wisconsin",
-    "address": "S22W22890 E Broadway, Waukesha, WI 53186",
-    "phone": "+1 262-547-4927",
-    "website": "http://www.cemeteries.org/",
-    "rating": 3.8,
-    "reviews": 10,
-    "place_id": "ChIJc6w93NWnBYgRp11cQxKlzB4"
-  },
-  {
-    "name": "ProHealth Waukesha Memorial Hospital Emergency Department",
-    "city": "Waukesha",
-    "state": "Wisconsin",
-    "address": "725 American Ave, Waukesha, WI 53188",
-    "phone": "+1 262-928-1000",
-    "website": "https://www.prohealthcare.org/locations/profile/%3Fid%3D255%26utm_medium%3Dlistings%26utm_source%3Dgmb%26utm_campaign%3Dcode-659",
-    "rating": 2.5,
-    "reviews": 48,
-    "place_id": "ChIJ-c3ieayoBYgRzdO3bs1pK2g"
   },
   {
     "name": "Peace of Mind Funeral and Cremation Services",
@@ -5126,17 +4785,6 @@
     "place_id": "ChIJr4_2X2cZBYgRQP95XMb9sm0"
   },
   {
-    "name": "Grace Memorial Family Service Center",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "6151 N Sherman Blvd, Milwaukee, WI 53209",
-    "phone": "+1 414-301-1900",
-    "website": "http://gracememorial.info/%3Futm_source%3Dgmb%26utm_medium%3Dreferral",
-    "rating": 4.5,
-    "reviews": 11,
-    "place_id": "ChIJM1ARm9QbBYgRDZQIfm-vky4"
-  },
-  {
     "name": "Ballhorn Chapels Funeral & Cremation Care Center",
     "city": "Sheboygan",
     "state": "Wisconsin",
@@ -5148,17 +4796,6 @@
     "place_id": "ChIJ02kg5O2nBIgRzYieYJIGnnc"
   },
   {
-    "name": "Treasured Tails Pet Memorial & Cremation Services",
-    "city": "Mukwonago",
-    "state": "Wisconsin",
-    "address": "225 Eagle Lk Ave, Mukwonago, WI 53149",
-    "phone": "+1 262-379-4585",
-    "website": "https://www.treasuredtailsmukwonago.com/",
-    "rating": 5.0,
-    "reviews": 13,
-    "place_id": "ChIJ-RKEaLa9BYgRD5r9HxopZFA"
-  },
-  {
     "name": "Blane Goodman Funeral Services LLC",
     "city": "Mequon",
     "state": "Wisconsin",
@@ -5168,28 +4805,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJxaTRnXDhBIgR9ITNggJBZJ8"
-  },
-  {
-    "name": "Rural Home Cemetery",
-    "city": "Big Bend",
-    "state": "Wisconsin",
-    "address": "Forest Home Ave, Big Bend, WI 53103",
-    "phone": "",
-    "website": "https://vbbwi.wordpress.com/rural-home-cemetery/",
-    "rating": 3.0,
-    "reviews": 4,
-    "place_id": "ChIJSXmjUrihBYgRNf7_ycqM2wk"
-  },
-  {
-    "name": "Wilmot Cemetery",
-    "city": "Twin Lakes",
-    "state": "Wisconsin",
-    "address": "Twin Lakes, WI 53181",
-    "phone": "",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJmVUlf9d_D4gRvujOkQwO5IE"
   },
   {
     "name": "Nitardy Funeral Homes",
@@ -5313,17 +4928,6 @@
     "place_id": "ChIJ4XPfvQEcBYgRFA8c_uxkIJE"
   },
   {
-    "name": "Forest Home Cemetery & Arboretum",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "2405 W Forest Home Ave, Milwaukee, WI 53215",
-    "phone": "+1 414-645-2632",
-    "website": "https://foresthomecemetery.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-milwaukee%26utm_id%3Dlocal%26utm_content%3Dmilwaukee",
-    "rating": 4.3,
-    "reviews": 66,
-    "place_id": "ChIJwZpMdqgQBYgRDx9Owy-IYE4"
-  },
-  {
     "name": "Northwest Cremation Services",
     "city": "Milwaukee",
     "state": "Wisconsin",
@@ -5335,39 +4939,6 @@
     "place_id": "ChIJ7V1No8McBYgRSQP4cVwpCBo"
   },
   {
-    "name": "Graceland Cemetery",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "6401 N 43rd St, Milwaukee, WI 53209",
-    "phone": "+1 414-353-8850",
-    "website": "http://gracelandcemeterywi.com/",
-    "rating": 3.7,
-    "reviews": 65,
-    "place_id": "ChIJUwR7LKAdBYgRO4WCrcTw0ns"
-  },
-  {
-    "name": "Abundant Casket & Monument",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "4109 W North Ave, Milwaukee, WI 53208",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJa1hwZJgbBYgRgCwcSZeT2mM"
-  },
-  {
-    "name": "Prairie Rest Green Burial",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "2405 W Forest Home Ave, Milwaukee, WI 53215",
-    "phone": "+1 414-645-2632",
-    "website": "https://foresthomecemetery.com/burial-services/green-burial/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJY2M4dqgQBYgRkhiVVwHKf6I"
-  },
-  {
     "name": "Unity Funeral Services, Inc.",
     "city": "Milwaukee",
     "state": "Wisconsin",
@@ -5377,17 +4948,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ7e_NdJAbBYgRUFYPtDN9qMc"
-  },
-  {
-    "name": "Green Burial Society-Wi",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "Milwaukee, WI 53215",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqqroQBYgRt0j908SZ5Iw"
   },
   {
     "name": "Rozga Funeral & Cremation Services",
@@ -5443,17 +5003,6 @@
     "rating": 3.8,
     "reviews": 16,
     "place_id": "ChIJDZHdN38bBYgR4d1Wd6lA9Is"
-  },
-  {
-    "name": "Woodlawn Cemetery",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "614 E Howard Ave, Milwaukee, WI 53207",
-    "phone": "+1 414-744-4601",
-    "website": "https://www.dignitymemorial.com/funeral-homes/wisconsin/milwaukee/woodlawn-cemetery/8165%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 32,
-    "place_id": "ChIJkcqmhw4XBYgR5aSRB0ZU1rY"
   },
   {
     "name": "Funeral Consumers Alliance of Greater Milwaukee",
@@ -5731,17 +5280,6 @@
     "place_id": "ChIJryo7ApTIqlIRu8l2wnXDD1Q"
   },
   {
-    "name": "Loving Memory Pet Cremations",
-    "city": "Holcombe",
-    "state": "Wisconsin",
-    "address": "26353 WI-27 Suite E, Holcombe, WI 54745",
-    "phone": "+1 715-559-2428",
-    "website": "http://www.lovingmemorypetcremations.com/",
-    "rating": 4.4,
-    "reviews": 7,
-    "place_id": "ChIJ0SJBPVW2rFIRjfgN8QIWiJU"
-  },
-  {
     "name": "Dunlap Memorial Home",
     "city": "Fort Atkinson",
     "state": "Wisconsin",
@@ -5764,17 +5302,6 @@
     "place_id": "ChIJyUKFgQFzVU0R92N0uie7Obo"
   },
   {
-    "name": "Northwoods National Cemetery",
-    "city": "Harshaw",
-    "state": "Wisconsin",
-    "address": "4520 Lakewood Rd, Harshaw, WI 54529",
-    "phone": "+1 906-396-9276",
-    "website": "https://www.cem.va.gov/cems/nchp/Northwoods.asp",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJ21P-ssGjVU0RWVc76aEJRdM"
-  },
-  {
     "name": "Carlson Funeral Home",
     "city": "Rhinelander",
     "state": "Wisconsin",
@@ -5786,17 +5313,6 @@
     "place_id": "ChIJWwayVByrVU0RiyJJhdd-rmw"
   },
   {
-    "name": "Forever Remembered Pet Crematory LLC",
-    "city": "Eagle River",
-    "state": "Wisconsin",
-    "address": "591 Commerce Loop, Eagle River, WI 54521",
-    "phone": "+1 815-482-9512",
-    "website": "http://www.foreverrememberedpetcrematory.com/",
-    "rating": 5.0,
-    "reviews": 15,
-    "place_id": "ChIJj1ArIdI3VE0Rwwyr-dsssyc"
-  },
-  {
     "name": "Taylor-Stine-Waid Funeral & Cremation - Eagle Drive",
     "city": "Merrill",
     "state": "Wisconsin",
@@ -5806,17 +5322,6 @@
     "rating": 4.8,
     "reviews": 18,
     "place_id": "ChIJe0umKqw5VU0RdgSoomCweJs"
-  },
-  {
-    "name": "Union Grove Cemetery & Veterans Memorial",
-    "city": "Harshaw",
-    "state": "Wisconsin",
-    "address": "4521 Lakewood Rd, Harshaw, WI 54529",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJkyggJQCjVU0RC51mLKDSbs4"
   },
   {
     "name": "Bradley Funeral Home",
@@ -5850,17 +5355,6 @@
     "rating": 3.8,
     "reviews": 8,
     "place_id": "ChIJy0WwWmM4VU0RI57toIC7bvM"
-  },
-  {
-    "name": "Tomahawk Monument Co",
-    "city": "Tomahawk",
-    "state": "Wisconsin",
-    "address": "20 N 2nd St, Tomahawk, WI 54487",
-    "phone": "+1 715-453-6523",
-    "website": "https://www.tomahawkmonument.com/",
-    "rating": 5.0,
-    "reviews": 9,
-    "place_id": "ChIJu6C_pPVyVU0R37zB9L_sSow"
   },
   {
     "name": "Maurina-Schilling Funeral Homes",
@@ -5916,17 +5410,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJqUCPWnQz_IcRIS5cDY_iP_M"
-  },
-  {
-    "name": "C.W. Caywood Memorial Shooting Range",
-    "city": "Woodruff",
-    "state": "Wisconsin",
-    "address": "2199-2173, US-51, Woodruff, WI 54568",
-    "phone": "",
-    "website": "https://dnr.wisconsin.gov/Education/OutdoorSkills/WisconsinShootingRanges",
-    "rating": 4.8,
-    "reviews": 22,
-    "place_id": "ChIJy-OP52_qVU0Rp_ZZRiIJEVE"
   },
   {
     "name": "Helke Funeral Home and Cremation Service",
@@ -6028,28 +5511,6 @@
     "place_id": "ChIJ55d3rmGDAYgR1S-lkp-klP0"
   },
   {
-    "name": "Restlawn Memorial Park",
-    "city": "Wausau",
-    "state": "Wisconsin",
-    "address": "235962 N Troy St, Wausau, WI 54403",
-    "phone": "+1 715-675-3309",
-    "website": "http://www.restlawn.net/",
-    "rating": 4.6,
-    "reviews": 27,
-    "place_id": "ChIJeeSp3VEzVU0RILt20jKLzX8"
-  },
-  {
-    "name": "Medford Monuments",
-    "city": "Medford",
-    "state": "Wisconsin",
-    "address": "N3459 State Hwy 13, Medford, WI 54451",
-    "phone": "+1 715-220-4228",
-    "website": "https://www.medfordmonumentswi.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJWWLlBenPqlIRKAyYTYiBXgo"
-  },
-  {
     "name": "Wichmann Jansen Fargo Funeral Home",
     "city": "Kimberly",
     "state": "Wisconsin",
@@ -6059,17 +5520,6 @@
     "rating": 5.0,
     "reviews": 4,
     "place_id": "ChIJNV15Zy2wA4gRFqmkRjvh0SA"
-  },
-  {
-    "name": "Iron County Memorial Building",
-    "city": "Hurley",
-    "state": "Wisconsin",
-    "address": "201 Iron St, Hurley, WI 54534",
-    "phone": "",
-    "website": "https://www.facebook.com/Iron-County-Memorial-Building-1661835097390800/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJt-3h4mvpqVIRRmjxwOU7hu0"
   },
   {
     "name": "Conway Picha Funeral Home",
@@ -6886,17 +6336,6 @@
     "place_id": "ChIJs-TtpXp8-IcRU_9HWBByrVM"
   },
   {
-    "name": "Ely Memorial Church",
-    "city": "Land O' Lakes",
-    "state": "Wisconsin",
-    "address": "4302 County Rd B, Land O' Lakes, WI 54540",
-    "phone": "+1 715-547-3890",
-    "website": "https://elyucc.org/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJO-M8QIQoVE0R2osymNuUk-A"
-  },
-  {
     "name": "Seland Funeral Home",
     "city": "Coon Valley",
     "state": "Wisconsin",
@@ -7203,17 +6642,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJr__YY2fIU00RkkNoph872es"
-  },
-  {
-    "name": "Saint Michael Chapel",
-    "city": "Suring",
-    "state": "Wisconsin",
-    "address": "12494 WI-32, Suring, WI 54174",
-    "phone": "",
-    "website": "http://www.stjohnstmichael.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJLz2Yqnk3U00RMjGBIYFetFo"
   },
   {
     "name": "Roubal Funeral Home",
@@ -7612,39 +7040,6 @@
     "place_id": "ChIJS1vDd0lfBIgR8hwUDMi0mdk"
   },
   {
-    "name": "Heindl Monuments",
-    "city": "Phillips",
-    "state": "Wisconsin",
-    "address": "W6083 County Hwy W H, Phillips, WI 54555",
-    "phone": "+1 715-820-1425",
-    "website": "https://www.sunburstmemorials.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJv9TJR3pbqlIRO7An7ITWXDU"
-  },
-  {
-    "name": "Paws At Rest Pet Cremations LLC",
-    "city": "Merrill",
-    "state": "Wisconsin",
-    "address": "810 E 1st St, Merrill, WI 54452",
-    "phone": "+1 715-218-0864",
-    "website": "http://pawsatrestpetcremations.com/",
-    "rating": 5.0,
-    "reviews": 20,
-    "place_id": "ChIJ_-UPlXc5VU0RuSncGBgZazI"
-  },
-  {
-    "name": "Newbold Memorial Cemetary",
-    "city": "Rhinelander",
-    "state": "Wisconsin",
-    "address": "6024 Black Lake Rd, Rhinelander, WI 54501",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJrV-mRwCxVU0RRjCeUEXKk_w"
-  },
-  {
     "name": "Pflanz Mendrala Funeral",
     "city": "Portage",
     "state": "Wisconsin",
@@ -7667,17 +7062,6 @@
     "place_id": "ChIJF1cafkeLqlIRg-JsW4U4MMs"
   },
   {
-    "name": "Lakeland Monuments LLC",
-    "city": "St Germain",
-    "state": "Wisconsin",
-    "address": "306 WI-70, St Germain, WI 54558",
-    "phone": "+1 920-420-4520",
-    "website": "https://www.lakelandmonumentsllc.com/",
-    "rating": 5.0,
-    "reviews": 9,
-    "place_id": "ChIJczlmWtfJVU0RNh76tjxXMNE"
-  },
-  {
     "name": "Strasser-Roller Funeral Home",
     "city": "Antigo",
     "state": "Wisconsin",
@@ -7687,39 +7071,6 @@
     "rating": 5.0,
     "reviews": 5,
     "place_id": "ChIJ23pReKXIVE0R2O3j7LWzSnA"
-  },
-  {
-    "name": "Demmer Memorial Library (Three Lakes public library)",
-    "city": "Three Lakes",
-    "state": "Wisconsin",
-    "address": "6961 W School St, Three Lakes, WI 54562",
-    "phone": "+1 715-546-3391",
-    "website": "http://www.demmerlibrary.org/",
-    "rating": 4.7,
-    "reviews": 23,
-    "place_id": "ChIJeSrsFF1EVE0R2eNoVdZthOY"
-  },
-  {
-    "name": "Sam Campbell Memorial Trail",
-    "city": "Three Lakes",
-    "state": "Wisconsin",
-    "address": "8223-8213 Co Rd 2207, Three Lakes, WI 54562",
-    "phone": "",
-    "website": "https://www.fs.usda.gov/recarea/cnnf/recreation/hiking/recarea/%3Frecid%3D27915%26actid%3D50",
-    "rating": 4.9,
-    "reviews": 39,
-    "place_id": "ChIJZ7BfoJRBVE0RfM1l6lTQZmo"
-  },
-  {
-    "name": "Three Lakes Veterans Memorial",
-    "city": "Three Lakes",
-    "state": "Wisconsin",
-    "address": "1655 Superior St, Three Lakes, WI 54562",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJWQXRWQBFVE0RWRGfnPkak0Q"
   },
   {
     "name": "Chapel in the Pines",
@@ -7832,17 +7183,6 @@
     "place_id": "ChIJ5-Hb0_meB4gR8SoN1ZCbAxo"
   },
   {
-    "name": "Spring Green Chapel",
-    "city": "Spring Green",
-    "state": "Wisconsin",
-    "address": "53588 US-14, Spring Green, WI 53588",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJs7eZTvKB_YcRpvyX5TQF0Hw"
-  },
-  {
     "name": "Picha Funeral Homes",
     "city": "Wisconsin Dells",
     "state": "Wisconsin",
@@ -7898,28 +7238,6 @@
     "place_id": "ChIJvf6wFODl_YcRw7FucY-51mc"
   },
   {
-    "name": "Cazenovia Chapel",
-    "city": "Cazenovia",
-    "state": "Wisconsin",
-    "address": "111 E Main St, Cazenovia, WI 53924",
-    "phone": "+1 608-983-2727",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJLw-_GpD1_YcRci3ROGkrdJ4"
-  },
-  {
-    "name": "Spellman Monument Company, Inc.",
-    "city": "Sauk City",
-    "state": "Wisconsin",
-    "address": "800 Community Dr, Sauk City, WI 53583",
-    "phone": "+1 608-643-8241",
-    "website": "https://www.spellmanmonument.com/",
-    "rating": 4.9,
-    "reviews": 17,
-    "place_id": "ChIJmYgtmnZzB4gR1TbdJU4zaBM"
-  },
-  {
     "name": "Melby Funeral Home & Crematory",
     "city": "Platteville",
     "state": "Wisconsin",
@@ -7931,17 +7249,6 @@
     "place_id": "ChIJf-7MniAl_YcRM6EF7oIrt5Q"
   },
   {
-    "name": "Pets Honored Pet Cremation Center",
-    "city": "Wisconsin Rapids",
-    "state": "Wisconsin",
-    "address": "2201 Chestnut St, Wisconsin Rapids, WI 54494",
-    "phone": "+1 715-423-7387",
-    "website": "http://www.petshonored.com/",
-    "rating": 5.0,
-    "reviews": 23,
-    "place_id": "ChIJRzCTMPeJAIgRE8km3XRQZd8"
-  },
-  {
     "name": "Carlson-Rowe Funeral Home",
     "city": "Frederic",
     "state": "Wisconsin",
@@ -7951,39 +7258,6 @@
     "rating": 3.0,
     "reviews": 2,
     "place_id": "ChIJLzh7i8OGrVIRVFDmacKsMyo"
-  },
-  {
-    "name": "Artistic Monuments",
-    "city": "Lyndon Station",
-    "state": "Wisconsin",
-    "address": "450 County Rd HH, Lyndon Station, WI 53944",
-    "phone": "+1 608-666-3313",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJh4eGytdTB4gRAOOa1b69BM8"
-  },
-  {
-    "name": "Rock Springs Memorial Pavilion",
-    "city": "Rock Springs",
-    "state": "Wisconsin",
-    "address": "Rock Springs, WI 53961",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJHeN-6lBnB4gRklkmocNRS64"
-  },
-  {
-    "name": "Gallery Art On 23 - Remains to be seen Memorials",
-    "city": "Spring Green",
-    "state": "Wisconsin",
-    "address": "355 S Winsted St, Spring Green, WI 53588",
-    "phone": "+1 608-588-7718",
-    "website": "http://www.galleryarton23.com/",
-    "rating": 4.7,
-    "reviews": 18,
-    "place_id": "ChIJLcupRFh__YcR7keBC2bY8k0"
   },
   {
     "name": "Eberhardt & Stevenson Funeral Home & Crematory",
@@ -8140,17 +7414,6 @@
     "place_id": "ChIJTx9WLpnd_IcRa50jfPsDP8k"
   },
   {
-    "name": "Steve's Memorial Design & Restoration",
-    "city": "Mauston",
-    "state": "Wisconsin",
-    "address": "N3289 WI-58, Mauston, WI 53948",
-    "phone": "+1 608-547-4048",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJfVha6d79_YcRKukjloL58n8"
-  },
-  {
     "name": "Steinhaus-Holly Funeral Home",
     "city": "Westfield",
     "state": "Wisconsin",
@@ -8237,17 +7500,6 @@
     "rating": 5.0,
     "reviews": 9,
     "place_id": "ChIJL60YpEGhB4gRGrL3objb1Bk"
-  },
-  {
-    "name": "Aurora Casket Co",
-    "city": "Lodi",
-    "state": "Wisconsin",
-    "address": "924 Development Dr, Lodi, WI 53555",
-    "phone": "+1 608-592-2450",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJNTiBf1EFB4gR3Z50gu2QQpc"
   },
   {
     "name": "Hooverson Funeral Home",
@@ -8349,17 +7601,6 @@
     "place_id": "ChIJAfK2Z0ILAYgRBcXBC2AwaGs"
   },
   {
-    "name": "Northwoods Casket Company",
-    "city": "Beaver Dam",
-    "state": "Wisconsin",
-    "address": "1000 Green Valley Rd Suite B, Beaver Dam, WI 53916",
-    "phone": "+1 920-631-7077",
-    "website": "https://northwoodscasket.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJo4GnLrWfBogROS1YvCcZz9w"
-  },
-  {
     "name": "Cress Funeral & Cremation Service",
     "city": "Madison",
     "state": "Wisconsin",
@@ -8369,17 +7610,6 @@
     "rating": 4.5,
     "reviews": 40,
     "place_id": "ChIJRz9vjPisB4gRetwZsVsnDws"
-  },
-  {
-    "name": "Randolph Memorials",
-    "city": "Randolph",
-    "state": "Wisconsin",
-    "address": "332 Williams St, Randolph, WI 53956",
-    "phone": "+1 920-326-5445",
-    "website": "https://randolphmemorials.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJP4HIRhG8BogRRoPi7yrZbko"
   },
   {
     "name": "Casey-McNett Funeral Home",
@@ -8426,17 +7656,6 @@
     "place_id": "ChIJqTEUyXLC94cR2hcN4lULvbU"
   },
   {
-    "name": "South Rush River Cemetery",
-    "city": "Beldenville",
-    "state": "Wisconsin",
-    "address": "6450 530th St, Beldenville, WI 54003",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVEWwc-IcRHKjzQBMV1wc"
-  },
-  {
     "name": "Rhiel Funeral & Cremation Services",
     "city": "Elmwood",
     "state": "Wisconsin",
@@ -8446,17 +7665,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJfw0NOzET-IcRuBR2175I0M4"
-  },
-  {
-    "name": "Melgard Monument Co Inc",
-    "city": "River Falls",
-    "state": "Wisconsin",
-    "address": "266 Melgard Ct, River Falls, WI 54022",
-    "phone": "+1 715-425-5656",
-    "website": "https://www.melgardmonument.com/",
-    "rating": 4.5,
-    "reviews": 44,
-    "place_id": "ChIJFV67Cnvj94cRHICCCUj1heU"
   },
   {
     "name": "Stahl Funeral Home",
@@ -8558,17 +7766,6 @@
     "place_id": "ChIJNa0YIbeaslIRrZwZMWE2gmE"
   },
   {
-    "name": "Bethesda Lutheran Church Cemetery",
-    "city": "Dresser",
-    "state": "Wisconsin",
-    "address": "1947 110th Ave, Dresser, WI 54009",
-    "phone": "+1 715-755-2562",
-    "website": "http://www.bethesdalutheran.ws/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJtwRj9GucslIRYY-X34UwWgY"
-  },
-  {
     "name": "Swedberg-Taylor Funeral Home",
     "city": "Grantsburg",
     "state": "Wisconsin",
@@ -8591,28 +7788,6 @@
     "place_id": "ChIJAYOzrheOrVIR8MIy0BDZhcQ"
   },
   {
-    "name": "Arnell Memorial Humane Society",
-    "city": "Amery",
-    "state": "Wisconsin",
-    "address": "185 Griffin St E, Amery, WI 54001",
-    "phone": "+1 715-268-7387",
-    "website": "http://arnellhumane.org/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJVUqQK6JnrVIRtnu5lvIO4TM"
-  },
-  {
-    "name": "Sand Lake Cemetery",
-    "city": "Dresser",
-    "state": "Wisconsin",
-    "address": "Dresser, WI 54009",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ_____mmcslIR0BUfj9n8cBU"
-  },
-  {
     "name": "Old Settlers Memorial Chapel & Cemetery",
     "city": "St Croix Falls",
     "state": "Wisconsin",
@@ -8622,17 +7797,6 @@
     "rating": 4.5,
     "reviews": 2,
     "place_id": "ChIJ0xTTGgBhslIRGl7MvuDc4yM"
-  },
-  {
-    "name": "R. Walsh Memorial & Ornamental Iron",
-    "city": "Pepin",
-    "state": "Wisconsin",
-    "address": "306 Lake St, Pepin, WI 54759",
-    "phone": "+1 715-442-3102",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJY9B1iPY1-IcR9tt5c_onqEw"
   },
   {
     "name": "Talbot Family Funeral Homes",
@@ -8646,28 +7810,6 @@
     "place_id": "ChIJpxHMogis-YcRvAWmeBCRet0"
   },
   {
-    "name": "Trenton Cemetery",
-    "city": "Hager City",
-    "state": "Wisconsin",
-    "address": "N1477 830th St, Hager City, WI 54014",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJAQAApa6O94cRxcbOplVfQek"
-  },
-  {
-    "name": "Hammond Monument",
-    "city": "Hammond",
-    "state": "Wisconsin",
-    "address": "1450 Ridgeway St, Hammond, WI 54015",
-    "phone": "+1 715-796-5213",
-    "website": "https://www.loveliveson.com/directory/listing/hammond-monument",
-    "rating": 3.7,
-    "reviews": 0,
-    "place_id": "ChIJKb-zjnQA-IcRqokkGqKbbZI"
-  },
-  {
     "name": "Bratley-Nelson Funeral Homes & Crematory - Solon Springs Funeral Home",
     "city": "Solon Springs",
     "state": "Wisconsin",
@@ -8679,28 +7821,6 @@
     "place_id": "ChIJs0_JyhqFrlIRP92a17dacys"
   },
   {
-    "name": "Northwest Monument",
-    "city": "Superior",
-    "state": "Wisconsin",
-    "address": "1528 Ogden Ave, Superior, WI 54880",
-    "phone": "+1 715-394-4721",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJC2gEn_pRrlIRJCT4zJw1tz0"
-  },
-  {
-    "name": "Lakehead Monument Co",
-    "city": "Superior",
-    "state": "Wisconsin",
-    "address": "1902 N 34th St, Superior, WI 54880",
-    "phone": "+1 715-394-7746",
-    "website": "https://www.downsfh.com/page/lakehead-monument-company",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJGfD2b-9RrlIROJlhduF9zgY"
-  },
-  {
     "name": "Cremation Service of Superior",
     "city": "Superior",
     "state": "Wisconsin",
@@ -8710,28 +7830,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJYWxJuoFRrlIRvmuczyZtDA0"
-  },
-  {
-    "name": "Mariner Monument Co",
-    "city": "Superior",
-    "state": "Wisconsin",
-    "address": "1209 E 5th St, Superior, WI 54880",
-    "phone": "+1 715-394-5112",
-    "website": "https://www.lenroot-maetzold.com/history",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJQYg803NRrlIRZzWgAfZRbzE"
-  },
-  {
-    "name": "Indian Cemetery",
-    "city": "La Pointe",
-    "state": "Wisconsin",
-    "address": "551 Chief Buffalo Ln, La Pointe, WI 54850",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJaaq2XwADqVIRk-KeJ_CaE1g"
   },
   {
     "name": "Lewin Funeral Home",
@@ -8767,17 +7865,6 @@
     "place_id": "ChIJg8ZGd8UQAogRQxdk2s3C-jw"
   },
   {
-    "name": "Rehab Services of Memorial Med Center",
-    "city": "Ashland",
-    "state": "Wisconsin",
-    "address": "1615 Maple Ln, Ashland, WI 54806",
-    "phone": "+1 715-685-5480",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 0,
-    "place_id": "ChIJd6yE6m0UqVIRv-ACEgDZ3Mw"
-  },
-  {
     "name": "Jones Funeral Service",
     "city": "Oconto Falls",
     "state": "Wisconsin",
@@ -8811,28 +7898,6 @@
     "place_id": "ChIJAYOzrheOrVIRcdGpZ5PwfaA"
   },
   {
-    "name": "Scalzo Granite & Memorials",
-    "city": "Spooner",
-    "state": "Wisconsin",
-    "address": "W7201 Cable Lake Rd, Spooner, WI 54801",
-    "phone": "+1 715-635-9122",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJd4P-uAC1rVIRb_Aen6MOwU0"
-  },
-  {
-    "name": "Lakeview Cemetery",
-    "city": "Chetek",
-    "state": "Wisconsin",
-    "address": "Chetek, WI 54728",
-    "phone": "+1 715-642-0052",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJ5YLAZAbprFIRnoDFEJYczw8"
-  },
-  {
     "name": "Dickinson Family Funeral Home",
     "city": "La Crosse",
     "state": "Wisconsin",
@@ -8842,28 +7907,6 @@
     "rating": 5.0,
     "reviews": 10,
     "place_id": "ChIJ1566bGtV-YcR6Bx-rYUe3W4"
-  },
-  {
-    "name": "Washburn County Veteran’s Peace Memorial Wayside",
-    "city": "Spooner",
-    "state": "Wisconsin",
-    "address": "N4004 Wildcat Rd, Spooner, WI 54801",
-    "phone": "",
-    "website": "http://www.co.washburn.wi.us/departments/veterans-service/other-services",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJqYuluWJNrFIRzvW2PWi1F2U"
-  },
-  {
-    "name": "Northern Wisconsin Veterans Memorial Cemetery",
-    "city": "Spooner",
-    "state": "Wisconsin",
-    "address": "N4063 Veterans Way, Spooner, WI 54801",
-    "phone": "+1 715-635-5360",
-    "website": "http://dva.state.wi.us/Pages/memorialsBurials/NWVMC.aspx",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJW2kPcLK0rVIRHCiD4vhor_A"
   },
   {
     "name": "Wieting Family Funeral Home",
@@ -9029,17 +8072,6 @@
     "rating": 3.9,
     "reviews": 17,
     "place_id": "ChIJq_E4U-BaAIgR9u_37eIPrrM"
-  },
-  {
-    "name": "Greenwood Cemetery",
-    "city": "Superior",
-    "state": "Wisconsin",
-    "address": "8402 Tower Ave, Superior, WI 54880",
-    "phone": "+1 715-392-2837",
-    "website": "http://superiorgreenwoodcemetery.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJkRzpPUtFrlIRbvD0zYXnCfc"
   },
   {
     "name": "Cremation Society Northwest",
@@ -9240,17 +8272,6 @@
     "place_id": "ChIJPwE8vi2uA4gRKtBYp1d2CD0"
   },
   {
-    "name": "Black Creek Veterans Memorial",
-    "city": "Black Creek",
-    "state": "Wisconsin",
-    "address": "212 N Main St, Black Creek, WI 54106",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJoxkxe5BJAogRl1SwrCEHstA"
-  },
-  {
     "name": "O'Connell Funeral Home",
     "city": "Little Chute",
     "state": "Wisconsin",
@@ -9405,17 +8426,6 @@
     "place_id": "ChIJB-I9Zy2wA4gRf65Wn_gcRcA"
   },
   {
-    "name": "Memorial Park",
-    "city": "Combined Locks",
-    "state": "Wisconsin",
-    "address": "405 Wallace St, Combined Locks, WI 54113",
-    "phone": "+1 920-788-7740",
-    "website": "https://www.combinedlocks.wi.gov/departments/recreation/",
-    "rating": 4.7,
-    "reviews": 89,
-    "place_id": "ChIJ7SZrDc-vA4gRMElH1Y_nSrE"
-  },
-  {
     "name": "Harrigan Parkside Funeral Home and Crematory",
     "city": "Manitowoc",
     "state": "Wisconsin",
@@ -9471,17 +8481,6 @@
     "place_id": "ChIJcagbVX0RA4gRbN_bo1QnLDg"
   },
   {
-    "name": "Aurora Casket Co",
-    "city": "Shawano",
-    "state": "Wisconsin",
-    "address": "280 E Richmond St, Shawano, WI 54166",
-    "phone": "+1 715-526-3142",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJwRyC088QAogR0eOg-RtUu8s"
-  },
-  {
     "name": "Reinke Funeral Home & Cremation Service",
     "city": "Green Bay",
     "state": "Wisconsin",
@@ -9502,17 +8501,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJbRvSaLFlU00RGQvqVq16UuY"
-  },
-  {
-    "name": "Saint Mary of the Lakes Cemetery",
-    "city": "Lakewood",
-    "state": "Wisconsin",
-    "address": "15232 Co Hwy F, Lakewood, WI 54138",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJl-6NY3drU00RydiMzdmA4VM"
   },
   {
     "name": "Schmidt Schulta Funeral Home",
@@ -9559,17 +8547,6 @@
     "place_id": "ChIJ-XvUje6MAYgR0dGRi7_gR9Y"
   },
   {
-    "name": "Riverside Pet Cremation",
-    "city": "Gresham",
-    "state": "Wisconsin",
-    "address": "W9896 Cherry Rd, Gresham, WI 54128",
-    "phone": "+1 715-304-9509",
-    "website": "http://riversidepetcremation.com/",
-    "rating": 5.0,
-    "reviews": 20,
-    "place_id": "ChIJ2-Kn-T8dAogRKoogsLDOBhE"
-  },
-  {
     "name": "Cuddie Funeral Home",
     "city": "Greenwood",
     "state": "Wisconsin",
@@ -9614,17 +8591,6 @@
     "place_id": "ChIJmyBVvMw8A4gR0LD8QKi0Ji8"
   },
   {
-    "name": "Lake Shore Burial Vault Co., Inc.",
-    "city": "Lannon",
-    "state": "Wisconsin",
-    "address": "21319 Good Hope Rd, Lannon, WI 53046",
-    "phone": "+1 262-781-6262",
-    "website": "http://lsburialvaults.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJGxbV1JIDBYgR_iXUM0kh1gU"
-  },
-  {
     "name": "Koepsell Funeral & Cremation Services",
     "city": "Mayville",
     "state": "Wisconsin",
@@ -9645,28 +8611,6 @@
     "rating": 3.3,
     "reviews": 3,
     "place_id": "ChIJgQtsqnx_A4gRp_x82jex4Os"
-  },
-  {
-    "name": "Calvary Cemetery Mausoleum",
-    "city": "Fond du Lac",
-    "state": "Wisconsin",
-    "address": "686 Fond du Lac Ave, Fond du Lac, WI 54935",
-    "phone": "+1 920-923-2202",
-    "website": "http://www.calvarycemeteryfdl.com/",
-    "rating": 3.9,
-    "reviews": 15,
-    "place_id": "ChIJ307pI751BIgRyM8LZZjUhRA"
-  },
-  {
-    "name": "Holy Cross Cemetery",
-    "city": "Mt Calvary",
-    "state": "Wisconsin",
-    "address": "Mt Calvary, WI 53057",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAGdKGA4gRcW9lCkmmSXM"
   },
   {
     "name": "Sippel Funeral Home",
@@ -9700,17 +8644,6 @@
     "rating": 4.7,
     "reviews": 11,
     "place_id": "ChIJ1bHyQgnlBIgRBf-6JV8cEYM"
-  },
-  {
-    "name": "Forest Cemetery",
-    "city": "Mt Calvary",
-    "state": "Wisconsin",
-    "address": "QPGF+HJ, Mt Calvary, WI 53057",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJB5D1HQB5BIgRCdk_ZxL5SSs"
   },
   {
     "name": "Twohig Funeral Home",
@@ -9768,39 +8701,6 @@
     "place_id": "ChIJedkjj_ycBIgRLh0SWDyRgxo"
   },
   {
-    "name": "Fond Du Lac Wilbert Vault",
-    "city": "Fond du Lac",
-    "state": "Wisconsin",
-    "address": "670 Martin Ave, Fond du Lac, WI 54935",
-    "phone": "+1 920-921-8380",
-    "website": "http://www.fonddulacwilbert.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJCerfjqJ1BIgRhgBJHeeuJUM"
-  },
-  {
-    "name": "Ledgeview Memorial Park",
-    "city": "Fond du Lac",
-    "state": "Wisconsin",
-    "address": "N 6250 Co Rd K, Fond du Lac, WI 54937",
-    "phone": "+1 920-399-3216",
-    "website": "https://www.ledgeviewmemorial.com/",
-    "rating": 4.6,
-    "reviews": 14,
-    "place_id": "ChIJ84ltIQ52BIgRPauYS3HLeTI"
-  },
-  {
-    "name": "Calvary Cemetery & Chapel",
-    "city": "Manitowoc",
-    "state": "Wisconsin",
-    "address": "2601 S 14th St, Manitowoc, WI 54220",
-    "phone": "+1 920-684-3646",
-    "website": "https://www.sfamanitowoc.org/cemetery",
-    "rating": 4.8,
-    "reviews": 5,
-    "place_id": "ChIJaSftzyhIA4gRt1HmSflzYBY"
-  },
-  {
     "name": "Olson Funeral Home & Cremation Service",
     "city": "Sheboygan",
     "state": "Wisconsin",
@@ -9810,94 +8710,6 @@
     "rating": 3.6,
     "reviews": 10,
     "place_id": "ChIJHUpU_YynBIgRa1pihiZgFwY"
-  },
-  {
-    "name": "Fond du Lac Memorials",
-    "city": "Fond du Lac",
-    "state": "Wisconsin",
-    "address": "651 Fond du Lac Ave, Fond du Lac, WI 54935",
-    "phone": "+1 920-922-5606",
-    "website": "http://www.fdlmemorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJy-qNVJR1BIgR7Dth3C_mqtE"
-  },
-  {
-    "name": "Quality Monuments",
-    "city": "Kiel",
-    "state": "Wisconsin",
-    "address": "228 Fremont St, Kiel, WI 53042",
-    "phone": "+1 920-894-3420",
-    "website": "https://www.qualitymonumentskiel.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJFYpFCZZ6A4gRszzcpXkK4fY"
-  },
-  {
-    "name": "Ebenezer Cemetery",
-    "city": "Lomira",
-    "state": "Wisconsin",
-    "address": "W517 Co Rd H, Lomira, WI 53048",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqy5JtBIgRDYCyb_kgtzw"
-  },
-  {
-    "name": "Lake View Memorial Park",
-    "city": "Oshkosh",
-    "state": "Wisconsin",
-    "address": "2786 Algoma Blvd, Oshkosh, WI 54901",
-    "phone": "+1 920-236-2828",
-    "website": "https://www.dignitymemorial.com/funeral-homes/wisconsin/oshkosh/lake-view-memorial-park/9836%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.9,
-    "reviews": 53,
-    "place_id": "ChIJgewnP5zpA4gRAA_OzgWdZhQ"
-  },
-  {
-    "name": "Saint Pauls Cemetery",
-    "city": "Cascade",
-    "state": "Wisconsin",
-    "address": "Cascade, WI 53011",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAddOEBIgRc4Iweg2xb-Y"
-  },
-  {
-    "name": "New Holstein City Cemetery",
-    "city": "New Holstein",
-    "state": "Wisconsin",
-    "address": "2220 Wisconsin Ave, New Holstein, WI 53061",
-    "phone": "",
-    "website": "https://www.findagrave.com/cemetery/2132563/new-holstein-city-cemetery",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJU-zp2zZ3A4gRcszjJvxOVvo"
-  },
-  {
-    "name": "Pagenkopf's Family Pet Cremation Services",
-    "city": "Oconomowoc",
-    "state": "Wisconsin",
-    "address": "2228 Silver Maple Ln, Oconomowoc, WI 53066",
-    "phone": "+1 262-505-2392",
-    "website": "https://www.pagenkopfpets.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJpxgO3Zu3BYgRCHJiSVgs_XE"
-  },
-  {
-    "name": "Nashotah House Cemetery",
-    "city": "Nashotah",
-    "state": "Wisconsin",
-    "address": "Nashotah, WI 53058",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqTpi2BYgRN0AFSTXgYcA"
   },
   {
     "name": "Cremation Society of Kettle Moraine | Cremation Services of Wisconsin",
@@ -9911,17 +8723,6 @@
     "place_id": "ChIJ1ca3TIlPBIgR3FSeywh1O-0"
   },
   {
-    "name": "St. Bartholomew Cemetery",
-    "city": "Neosho",
-    "state": "Wisconsin",
-    "address": "St Bartholomew Cemetery, Neosho, WI 53059",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJdTbkB6g5BIgRv_q6-NnVpMQ"
-  },
-  {
     "name": "DL Newcomer Funeral Home",
     "city": "Brodhead",
     "state": "Wisconsin",
@@ -9931,50 +8732,6 @@
     "rating": 4.9,
     "reviews": 21,
     "place_id": "ChIJf9NcYnorBogRitebjdv6A3I"
-  },
-  {
-    "name": "P. L. Gehl Memorial Co.",
-    "city": "Hartford",
-    "state": "Wisconsin",
-    "address": "555 W Sumner St, Hartford, WI 53027",
-    "phone": "+1 262-673-2460",
-    "website": "https://plgehl.com/",
-    "rating": 4.3,
-    "reviews": 11,
-    "place_id": "ChIJXZ56pVhPBIgR1Z9PUBU5qeQ"
-  },
-  {
-    "name": "Watertown Memorial Co Inc",
-    "city": "Watertown",
-    "state": "Wisconsin",
-    "address": "112 N 4th St, Watertown, WI 53094",
-    "phone": "+1 920-261-0914",
-    "website": "https://watertownmemorialcompany.com/",
-    "rating": 4.8,
-    "reviews": 17,
-    "place_id": "ChIJd7h3nG8rBIgRMCVyPh6JJRg"
-  },
-  {
-    "name": "Union Cemetery",
-    "city": "Slinger",
-    "state": "Wisconsin",
-    "address": "Slinger, WI 53086",
-    "phone": "",
-    "website": "https://cemeterylink.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJZZR84F5aBIgRl1Wod5Ki90g"
-  },
-  {
-    "name": "Saint Mary of the Hill Parish Cemetery",
-    "city": "Hubertus",
-    "state": "Wisconsin",
-    "address": "5295 WI-167, Hubertus, WI 53033",
-    "phone": "",
-    "website": "https://stmaryhh.org/contact/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJbazJSgBRBIgR7gN8VEDAtoU"
   },
   {
     "name": "Martin Schwartz Funeral Homes & Crematory",
@@ -9988,17 +8745,6 @@
     "place_id": "ChIJ5YjQHhu6_IcRta-JjvloBTc"
   },
   {
-    "name": "Glenview Memorial Gardens",
-    "city": "Ixonia",
-    "state": "Wisconsin",
-    "address": "W1219 Glenview Ave, Ixonia, WI 53036",
-    "phone": "+1 920-888-9796",
-    "website": "https://www.glenviewmemorial.com/",
-    "rating": 4.9,
-    "reviews": 10,
-    "place_id": "ChIJq1hvdODMBYgRtg_hUBDN4X8"
-  },
-  {
     "name": "Michael T Schramka Funeral Director",
     "city": "Cedarburg",
     "state": "Wisconsin",
@@ -10010,17 +8756,6 @@
     "place_id": "ChIJE3NPG_rvBIgR6A5Jol1c-uU"
   },
   {
-    "name": "Hilgendorf Memorials",
-    "city": "Grafton",
-    "state": "Wisconsin",
-    "address": "1657 Wisconsin Ave, Grafton, WI 53024",
-    "phone": "+1 262-377-4220",
-    "website": "http://www.hilgendorfmemorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJLUUFuWHvBIgRPSukCuqBCXM"
-  },
-  {
     "name": "Michael T Schramka Funeral Director",
     "city": "Port Washington",
     "state": "Wisconsin",
@@ -10030,17 +8765,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJebfw3tfrBIgRPblB6Bvyrw8"
-  },
-  {
-    "name": "Holy Trinity Cemetery",
-    "city": "West Bend",
-    "state": "Wisconsin",
-    "address": "301-, 359 Franklin St, West Bend, WI 53090",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJHbDSwP_yBIgRxWdkxT16pJw"
   },
   {
     "name": "Weight Funeral Home",
@@ -10076,17 +8800,6 @@
     "place_id": "ChIJ1cV9uUq-BIgRTVNfpdJTsNA"
   },
   {
-    "name": "Miller Monument Co.",
-    "city": "Jackson",
-    "state": "Wisconsin",
-    "address": "N168W20666 Main St, Jackson, WI 53037",
-    "phone": "+1 262-677-4884",
-    "website": "https://www.millermonument.com/",
-    "rating": 4.4,
-    "reviews": 22,
-    "place_id": "ChIJs1dF0fz3BIgRZWqU2ClG8yE"
-  },
-  {
     "name": "Schmidt & Bartelt Funeral & Cremation Services",
     "city": "Mequon",
     "state": "Wisconsin",
@@ -10109,28 +8822,6 @@
     "place_id": "ChIJsf_CtiHlBIgRUq_souhiHLU"
   },
   {
-    "name": "St Mary's cemetery",
-    "city": "Saukville",
-    "state": "Wisconsin",
-    "address": "Co Hwy O, Saukville, WI 53080",
-    "phone": "",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJaYFmA0TvBIgR4xVu1IuKM9U"
-  },
-  {
-    "name": "Hmong Casket Company",
-    "city": "Sheboygan",
-    "state": "Wisconsin",
-    "address": "1224 Weeden Creek Rd, Sheboygan, WI 53081",
-    "phone": "+1 920-889-2823",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJPccxtm2mBIgRbsd4Gvp9w3M"
-  },
-  {
     "name": "Simple Cremation of Wisconsin",
     "city": "Howards Grove",
     "state": "Wisconsin",
@@ -10142,17 +8833,6 @@
     "place_id": "ChIJh8O8iTtfA4gRX1vLt-2xvso"
   },
   {
-    "name": "Sunrise Memorial Gardens",
-    "city": "Sheboygan",
-    "state": "Wisconsin",
-    "address": "7411 Sauk Trail Rd, Sheboygan, WI 53081",
-    "phone": "+1 920-888-9397",
-    "website": "https://www.sunrisememorialwi.com/",
-    "rating": 3.3,
-    "reviews": 7,
-    "place_id": "ChIJS7iBkEGkBIgR-2R_e32WfT8"
-  },
-  {
     "name": "Taqwa Funeral Home",
     "city": "Milwaukee",
     "state": "Wisconsin",
@@ -10162,39 +8842,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ_30-We8bBYgRo6KQUkC1Udk"
-  },
-  {
-    "name": "General George Wood National Cemetery | Southern Section",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "1301, 5000 W National Ave, Milwaukee, WI 53295",
-    "phone": "+1 414-382-5300",
-    "website": "https://www.cem.va.gov/cems/nchp/wood.asp",
-    "rating": 4.9,
-    "reviews": 19,
-    "place_id": "ChIJq1C_vPEaBYgRs8yCGAyEhCk"
-  },
-  {
-    "name": "Second Home Cemetery",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "3705 S 43rd St, Milwaukee, WI 53220",
-    "phone": "+1 414-352-7310",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 4,
-    "place_id": "ChIJ27oEauIdBYgRajhcMk4vu38"
-  },
-  {
-    "name": "Rock of Ages Memorials",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "6339 W Appleton Ave, Milwaukee, WI 53210",
-    "phone": "+1 414-445-5330",
-    "website": "http://www.milwaukeememorials.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ7QPZqmAbBYgRadXL59vQfCk"
   },
   {
     "name": "Church and Chapel Funeral Homes",
@@ -10250,17 +8897,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ3_Oy3RNDBYgRCMSDKBTPxhs"
-  },
-  {
-    "name": "West Lawn Memorial Park",
-    "city": "Racine",
-    "state": "Wisconsin",
-    "address": "9000 Washington Ave, Racine, WI 53406",
-    "phone": "+1 262-886-2400",
-    "website": "https://www.dignitymemorial.com/funeral-homes/wisconsin/racine/west-lawn-memorial-park/9705%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.5,
-    "reviews": 76,
-    "place_id": "ChIJb7bXMfpoBYgRHv-UXwyIySc"
   },
   {
     "name": "Good Shepherd Funeral & Crmtn",
@@ -10329,39 +8965,6 @@
     "place_id": "ChIJVyD80RWV_IcRtUbCDLS2JkY"
   },
   {
-    "name": "Middlebury Chapel",
-    "city": "Barneveld",
-    "state": "Wisconsin",
-    "address": "2474 County Rd Hk, Barneveld, WI 53507",
-    "phone": "+1 608-924-2410",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJ2WeEni-MB4gR12sbMQOT5us"
-  },
-  {
-    "name": "West Blue Mounds Lutheran Cemetery",
-    "city": "Blue Mounds",
-    "state": "Wisconsin",
-    "address": "Blue Mounds, WI 53517",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____M3GQB4gR4LYgajAAVhc"
-  },
-  {
-    "name": "East Blue Mounds Lutheran Cemetery",
-    "city": "Mt Horeb",
-    "state": "Wisconsin",
-    "address": "9882 Barton Rd, Mt Horeb, WI 53572",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qq7eSWB4gREQowv8zje-c"
-  },
-  {
     "name": "Ryan Funeral Home – West Side",
     "city": "Madison",
     "state": "Wisconsin",
@@ -10428,28 +9031,6 @@
     "place_id": "ChIJnzfFwzfu-IcRsp9Uz7m51qU"
   },
   {
-    "name": "Archie Monuments Fennimore - Southwest",
-    "city": "Fennimore",
-    "state": "Wisconsin",
-    "address": "480 Lincoln Ave, Fennimore, WI 53809",
-    "phone": "+1 608-822-0387",
-    "website": "https://archiemonumentsandstone.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJxYcPswfj_IcRv180zjsKpwQ"
-  },
-  {
-    "name": "Mt. Hope Cemetery",
-    "city": "Brooklyn",
-    "state": "Wisconsin",
-    "address": "204 Church St, Brooklyn, WI 53521",
-    "phone": "+1 608-455-4201",
-    "website": "http://www.brooklynwi.gov/cemetery-info",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJY5Rpd3A1BogRZqG27uQq2Xk"
-  },
-  {
     "name": "Ward Hurtley Funeral Home",
     "city": "Evansville",
     "state": "Wisconsin",
@@ -10459,17 +9040,6 @@
     "rating": 4.0,
     "reviews": 5,
     "place_id": "ChIJJ4Rw-FExBogR3BqBK9QP6YE"
-  },
-  {
-    "name": "Jug Prairie Cemetery",
-    "city": "Brooklyn",
-    "state": "Wisconsin",
-    "address": "Smith Rd, W925 Yarwood Rd, Brooklyn, WI 53521",
-    "phone": "+1 608-438-5860",
-    "website": "http://jugprairie.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJy-iEVkXLB4gRUMd-T79rvqQ"
   },
   {
     "name": "Voegeli-Newcomer Funeral Home",
@@ -10505,17 +9075,6 @@
     "place_id": "ChIJo5_5MfYBBogRY5CFz74kNmI"
   },
   {
-    "name": "Phoebe Bakken Memorial Park",
-    "city": "Cottage Grove",
-    "state": "Wisconsin",
-    "address": "4064 Vilas Rd, Cottage Grove, WI 53527",
-    "phone": "+1 608-839-8968",
-    "website": "https://www.vi.cottagegrove.wi.gov/739/Phoebe-Bakken-Memorial-Park",
-    "rating": 4.8,
-    "reviews": 317,
-    "place_id": "ChIJkzkqmrVbBogRQmgy6HVLxt4"
-  },
-  {
     "name": "Cress Funeral & Cremation Service",
     "city": "Madison",
     "state": "Wisconsin",
@@ -10547,17 +9106,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJq9es6DhTBogRkAh3sjlwiys"
-  },
-  {
-    "name": "Dodgeville Monument Co Inc",
-    "city": "Dodgeville",
-    "state": "Wisconsin",
-    "address": "3556 WI-23 Trunk, Dodgeville, WI 53533",
-    "phone": "+1 608-935-3566",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJuxmrcXpl_YcRcki2yuM361Y"
   },
   {
     "name": "Huehns Funeral Home, Inc. & Door County Crematory LLC",
@@ -10637,17 +9185,6 @@
     "place_id": "ChIJeZ8gWWBXAIgR5dGs6lV8K3Y"
   },
   {
-    "name": "In Loving Memory Pet Funeral",
-    "city": "Wisconsin Rapids",
-    "state": "Wisconsin",
-    "address": "2321 Industrial Ct, Wisconsin Rapids, WI 54495",
-    "phone": "+1 715-421-2663",
-    "website": "",
-    "rating": 4.2,
-    "reviews": 5,
-    "place_id": "ChIJwW7tvFV9AIgR1-s2s4li0iw"
-  },
-  {
     "name": "Shuda Funeral Chapels",
     "city": "Stevens Point",
     "state": "Wisconsin",
@@ -10725,28 +9262,6 @@
     "place_id": "ChIJw4pWaSsnAIgR6O0EtPnv5TM"
   },
   {
-    "name": "Haertel Monuments",
-    "city": "Stevens Point",
-    "state": "Wisconsin",
-    "address": "2332 Main St Suite 3, Stevens Point, WI 54481",
-    "phone": "+1 715-344-6577",
-    "website": "http://www.haertelwisconsinrapids.com/",
-    "rating": 4.9,
-    "reviews": 14,
-    "place_id": "ChIJEcXijU9QAIgRytp8JQIV_10"
-  },
-  {
-    "name": "Jean M. Thomsen Memorial Library",
-    "city": "Stetsonville",
-    "state": "Wisconsin",
-    "address": "105 N Gershwin St, Stetsonville, WI 54480",
-    "phone": "+1 715-678-2892",
-    "website": "https://jmtmlibrary.com/",
-    "rating": 4.8,
-    "reviews": 6,
-    "place_id": "ChIJiSC64vbJqlIRcRZuJb3ZBiA"
-  },
-  {
     "name": "Kjentvet & Smith Funeral Home",
     "city": "Eleva",
     "state": "Wisconsin",
@@ -10791,17 +9306,6 @@
     "place_id": "ChIJwTYpQxy8-IcRKeVhTFJqs18"
   },
   {
-    "name": "Luthers Central Pet Cremation LLC",
-    "city": "Pittsville",
-    "state": "Wisconsin",
-    "address": "6883 Johnson Rd, Pittsville, WI 54466",
-    "phone": "+1 715-884-1092",
-    "website": "http://www.centralpetcremation.com/",
-    "rating": 5.0,
-    "reviews": 14,
-    "place_id": "ChIJI5H8LwTJ_4cRpjr49R_eIeM"
-  },
-  {
     "name": "Cuddie Funeral Home",
     "city": "Loyal",
     "state": "Wisconsin",
@@ -10811,28 +9315,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJu45kU_2Y_4cRtg_UrB5dhKA"
-  },
-  {
-    "name": "Unity Memorial Hall",
-    "city": "Unity",
-    "state": "Wisconsin",
-    "address": "202 W Clark St, Unity, WI 54488",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJtXgXvF-N_4cRADtuvsgaRVI"
-  },
-  {
-    "name": "Marshfield Monument - A Sunburst Memorials Store",
-    "city": "Marshfield",
-    "state": "Wisconsin",
-    "address": "421 S Central Ave, Marshfield, WI 54449",
-    "phone": "+1 715-384-5575",
-    "website": "https://sunburstmemorials.com/locations/marshfield-monument/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJlSGkmuLC_4cRKHfAvGKsnyY"
   },
   {
     "name": "Peterson Kraemer Funeral Home",
@@ -10846,28 +9328,6 @@
     "place_id": "ChIJWSKyfq8cAIgRY2NFZUJxU2U"
   },
   {
-    "name": "Nekoosa- Sunburst Memorials",
-    "city": "Wisconsin Rapids",
-    "state": "Wisconsin",
-    "address": "8811 State Hwy 13, Wisconsin Rapids, WI 54494",
-    "phone": "+1 715-886-5024",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJXXcL1MeFAIgRt0x1j9rYlXY"
-  },
-  {
-    "name": "Lifetime Memorials",
-    "city": "Wisconsin Rapids",
-    "state": "Wisconsin",
-    "address": "650 E Grand Ave, Wisconsin Rapids, WI 54494",
-    "phone": "",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 1,
-    "place_id": "ChIJ2ZGV8-aHAIgRgFC7x8PoImY"
-  },
-  {
     "name": "Funeral Home Rhinelander",
     "city": "Rhinelander",
     "state": "Wisconsin",
@@ -10877,17 +9337,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJo3TrOzurVU0RHq974nsavQk"
-  },
-  {
-    "name": "Cemetery of the Pines",
-    "city": "Boulder Junction",
-    "state": "Wisconsin",
-    "address": "4-1667, Boulder Junction, WI 54512",
-    "phone": "",
-    "website": "https://townofboulderjunction.org/cemetery-of-the-pines/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ5fNGMeDdVU0R6o4poz7Fwug"
   },
   {
     "name": "Barbola Funeral Chapel",
@@ -10912,17 +9361,6 @@
     "place_id": "ChIJlXWECkOm-IcRz6RTCxpieQg"
   },
   {
-    "name": "Loyal Blu Pet Cremation",
-    "city": "Menomonie",
-    "state": "Wisconsin",
-    "address": "E4448 US-12, Menomonie, WI 54751",
-    "phone": "+1 715-235-3845",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJZ5CJmJ15-IcRY2l4BjJcv2c"
-  },
-  {
     "name": "Precious Companion Cremation Care",
     "city": "Mondovi",
     "state": "Wisconsin",
@@ -10945,72 +9383,6 @@
     "place_id": "ChIJDXyuUV28-IcRs7OxJffIhwA"
   },
   {
-    "name": "Lifetime Memorials",
-    "city": "Eau Claire",
-    "state": "Wisconsin",
-    "address": "2228 Eastridge Center, Eau Claire, WI 54701",
-    "phone": "+1 715-830-5099",
-    "website": "https://lifetimememorials.com/",
-    "rating": 4.6,
-    "reviews": 15,
-    "place_id": "ChIJmyIo-fa8-IcRfecKH2DZtsM"
-  },
-  {
-    "name": "Holden Lutheran Cemetery",
-    "city": "Colfax",
-    "state": "Wisconsin",
-    "address": "N10037 Co Rd M, Colfax, WI 54730",
-    "phone": "",
-    "website": "http://www.facebook.com/holdenlutheran",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ57aA9zXSrFIRycDk2Kexg6k"
-  },
-  {
-    "name": "McCombs Cemetery",
-    "city": "Elk Mound",
-    "state": "Wisconsin",
-    "address": "4284 20th Ave, Elk Mound, WI 54739",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVV-ZuZ-IcRNFhW6MEQpgo"
-  },
-  {
-    "name": "Big Elk Creek Lutheran Church Cemetery",
-    "city": "Elk Mound",
-    "state": "Wisconsin",
-    "address": "Elk Mound, WI 54739",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJRTtDOamd-IcRiKZhEU30oWs"
-  },
-  {
-    "name": "Calvary Catholic Cemetery",
-    "city": "Eau Claire",
-    "state": "Wisconsin",
-    "address": "Calvary Cemetery, 4100 S Hastings Way, Eau Claire, WI 54701",
-    "phone": "+1 715-831-2156",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJlauk1hmh-IcR_SV-LJGSTAs"
-  },
-  {
-    "name": "Old Orchard Cemetery / Eau Claire Asylum Cemetery",
-    "city": "Eau Claire",
-    "state": "Wisconsin",
-    "address": "Corner of W. Ridge and, Mesa Ridge Dr, Eau Claire, WI 54703",
-    "phone": "",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJvyqHcWKX-IcRnX1tVYAc_uI"
-  },
-  {
     "name": "Anderson Funeral Home",
     "city": "Augusta",
     "state": "Wisconsin",
@@ -11031,83 +9403,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ5yPZ9TDF-IcRcaVtYsxH9Yw"
-  },
-  {
-    "name": "Duncan Creek Cemetery",
-    "city": "New Auburn",
-    "state": "Wisconsin",
-    "address": "8748 County Hwy AA, New Auburn, WI 54757",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____kO64rFIR40KC9nBB5hE"
-  },
-  {
-    "name": "Johnson Monument",
-    "city": "Chippewa Falls",
-    "state": "Wisconsin",
-    "address": "3563 N Prairie View Rd, Chippewa Falls, WI 54729",
-    "phone": "+1 715-723-5576",
-    "website": "https://www.johnsonmonument.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJD8agQ0ak-IcRWhzgZtaLm3M"
-  },
-  {
-    "name": "Old Stockholm Cemetery",
-    "city": "Stockholm",
-    "state": "Wisconsin",
-    "address": "W12480 WI-35, Stockholm, WI 54769",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____g0ww-IcRyMNzn3THF_g"
-  },
-  {
-    "name": "Sabylund Cemetery",
-    "city": "Stockholm",
-    "state": "Wisconsin",
-    "address": "Stockholm, WI 54769",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVvpQw-IcRR8DPDZIoD5s"
-  },
-  {
-    "name": "Oakland Cemetery",
-    "city": "Stockholm",
-    "state": "Wisconsin",
-    "address": "Spring St, Stockholm, WI 54769",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ7Vj49psx-IcRb90SVveY1ro"
-  },
-  {
-    "name": "Mission Covenant Cemetery",
-    "city": "Stockholm",
-    "state": "Wisconsin",
-    "address": "W10899 County Rd CC, Stockholm, WI 54769",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____I8M5-IcRJAcnUT-fa0c"
-  },
-  {
-    "name": "Brion Memorial Airport-3WN9",
-    "city": "Strum",
-    "state": "Wisconsin",
-    "address": "Strum, WI 54770",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJVwGSA-zP-IcRqyB2dUaJGQM"
   },
   {
     "name": "Fredrickson Funeral Homes and Crematory",
@@ -11154,17 +9449,6 @@
     "place_id": "ChIJ4Rw5E2tV-YcRz4qmso0-geE"
   },
   {
-    "name": "Woodruff Chapel",
-    "city": "La Crosse",
-    "state": "Wisconsin",
-    "address": "La Crosse, WI 54601",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ-TOf3Pb_-4cRmZLfCDkXKrk"
-  },
-  {
     "name": "Adams County Cremation Society",
     "city": "Friendship",
     "state": "Wisconsin",
@@ -11198,17 +9482,6 @@
     "place_id": "ChIJHVZCXGU_AYgRDGIaMzzOrLo"
   },
   {
-    "name": "Haertel Monuments",
-    "city": "Wisconsin Rapids",
-    "state": "Wisconsin",
-    "address": "1915 Baker Dr, Wisconsin Rapids, WI 54494",
-    "phone": "+1 715-423-2370",
-    "website": "http://www.haertelmonuments.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJH9E-89mJAIgRvPuwb1Kv3lc"
-  },
-  {
     "name": "Torkelson Page Smith Funeral",
     "city": "Cashton",
     "state": "Wisconsin",
@@ -11218,17 +9491,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJq3nQPk4m_IcRZjsyROyqqUg"
-  },
-  {
-    "name": "Krause Monument Company",
-    "city": "Viroqua",
-    "state": "Wisconsin",
-    "address": "806 S Main St, Viroqua, WI 54665",
-    "phone": "+1 608-637-7726",
-    "website": "http://www.krausemonument.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ66noghI-_IcRkW_6QnkNZr4"
   },
   {
     "name": "Martin Schwartz Funeral Homes & Crematory",
@@ -11264,83 +9526,6 @@
     "place_id": "ChIJhw5Bye6wA4gRHY2xUo07r4g"
   },
   {
-    "name": "Appleton Highland Memorial Park",
-    "city": "Appleton",
-    "state": "Wisconsin",
-    "address": "3131 N Richmond St, Appleton, WI 54911",
-    "phone": "+1 920-733-6505",
-    "website": "https://www.dignitymemorial.com/funeral-homes/wisconsin/appleton/appleton-highland-memorial-park/9978%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 70,
-    "place_id": "ChIJMTNEyca2A4gRWbpqHnN5hsg"
-  },
-  {
-    "name": "Memorial Florists & Greenhouse, Inc.",
-    "city": "Appleton",
-    "state": "Wisconsin",
-    "address": "2320 S Memorial Dr, Appleton, WI 54915",
-    "phone": "+1 920-731-3136",
-    "website": "http://www.memorialflorists.com/",
-    "rating": 4.5,
-    "reviews": 231,
-    "place_id": "ChIJq6rqEF63A4gRmbIANPY7v1c"
-  },
-  {
-    "name": "Tony’s Cemetery Service",
-    "city": "New London",
-    "state": "Wisconsin",
-    "address": "500 Oak St, New London, WI 54961",
-    "phone": "+1 920-716-5526",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJNe_yzo3VA4gRbPRdhYL979U"
-  },
-  {
-    "name": "Central Wisconsin Veterans Memorial Cemetery",
-    "city": "Waupaca",
-    "state": "Wisconsin",
-    "address": "N 2665, County Rd QQ, Waupaca, WI 54981",
-    "phone": "+1 715-256-5000",
-    "website": "https://dva.wi.gov/services/state-veterans-cemeteries/central-wvmc/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJPStQo6ELAYgRSLo9HNPUlHs"
-  },
-  {
-    "name": "Graceland Cemetery",
-    "city": "Clintonville",
-    "state": "Wisconsin",
-    "address": "320 S Main St, Clintonville, WI 54929",
-    "phone": "+1 715-823-4951",
-    "website": "",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJ83uqqDknAogR7cNWi-svdf0"
-  },
-  {
-    "name": "Woodlawn Shawano City Cemetery",
-    "city": "Shawano",
-    "state": "Wisconsin",
-    "address": "1115 E Green Bay St, Shawano, WI 54166",
-    "phone": "+1 715-526-6171",
-    "website": "https://www.cityofshawano.com/179/Cemetery",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ_a2Q4CMRAogRl1CB4ed4cB4"
-  },
-  {
-    "name": "Mathewson Monuments",
-    "city": "New London",
-    "state": "Wisconsin",
-    "address": "750 Industrial Loop Rd, New London, WI 54961",
-    "phone": "+1 800-445-9334",
-    "website": "http://www.mathewsonmonuments.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJdZLViL7UA4gRs_bFuBxHH-U"
-  },
-  {
     "name": "Cady Memorial Home",
     "city": "Birnamwood",
     "state": "Wisconsin",
@@ -11361,116 +9546,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJi_syuHjOAogRD08ZRR0TRsE"
-  },
-  {
-    "name": "G. Reinke & Company Monuments",
-    "city": "Oshkosh",
-    "state": "Wisconsin",
-    "address": "900 S Main St, Oshkosh, WI 54902",
-    "phone": "+1 920-231-0650",
-    "website": "https://www.greinkeandco.com/",
-    "rating": 4.6,
-    "reviews": 16,
-    "place_id": "ChIJDdCfpgrsA4gRwES5wMPS5BM"
-  },
-  {
-    "name": "Timeless Tribute Memorials LLC",
-    "city": "Oshkosh",
-    "state": "Wisconsin",
-    "address": "922 Oregon St, Oshkosh, WI 54902",
-    "phone": "+1 920-267-1140",
-    "website": "https://www.timelesstributememorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJAWkyebztA4gRqiK0luv6T30"
-  },
-  {
-    "name": "Trails End Pet Crematory",
-    "city": "Redgranite",
-    "state": "Wisconsin",
-    "address": "W4391 Cumberland Rd, Redgranite, WI 54970",
-    "phone": "+1 920-566-2205",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJ44kGW0w_AYgR-uh1arHx2uY"
-  },
-  {
-    "name": "Luther Memorial Lutheran Church",
-    "city": "Gleason",
-    "state": "Wisconsin",
-    "address": "N5308 Town Hall Rd, Gleason, WI 54435",
-    "phone": "+1 715-873-4565",
-    "website": "https://www.facebook.com/Luther-Memorial-Lutheran-Church-125414970813695/",
-    "rating": 4.7,
-    "reviews": 9,
-    "place_id": "ChIJrZDD_30YVU0RkwD0R7LZ854"
-  },
-  {
-    "name": "Windfall Cemetery",
-    "city": "Granton",
-    "state": "Wisconsin",
-    "address": "n 4867 Romadka Ave, Granton, WI 54436",
-    "phone": "+1 715-238-7339",
-    "website": "https://villageofgranton.com/departments/windfall-cemetery.php",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ78KfcQCl_4cR2nDM067NmNY"
-  },
-  {
-    "name": "Peaceful Pines Pet Memorials",
-    "city": "Mosinee",
-    "state": "Wisconsin",
-    "address": "147988 Lois Ln, Mosinee, WI 54455",
-    "phone": "+1 715-693-0202",
-    "website": "http://www.pppmemorials.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJDyfyKfsXAIgRXgO8y1JO5c8"
-  },
-  {
-    "name": "Little Paws Cremation",
-    "city": "Plover",
-    "state": "Wisconsin",
-    "address": "1043 Meehan Dr, Plover, WI 54467",
-    "phone": "+1 715-570-9005",
-    "website": "https://littlepawscremation.com/",
-    "rating": 5.0,
-    "reviews": 43,
-    "place_id": "ChIJvauXYNlfAIgRQlI6CRO5yrI"
-  },
-  {
-    "name": "Veterans Memorial",
-    "city": "Ogema",
-    "state": "Wisconsin",
-    "address": "Ogema, WI 54459",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ0VhrMwCTqlIRXMZP6ypSW-k"
-  },
-  {
-    "name": "Trusted Journey Pet Memorial Services",
-    "city": "Madison",
-    "state": "Wisconsin",
-    "address": "2600 Todd Dr, Madison, WI 53713",
-    "phone": "+1 608-836-7297",
-    "website": "https://madison.trustedjourney.com/",
-    "rating": 4.4,
-    "reviews": 61,
-    "place_id": "ChIJ_XJBxtGlB4gRbybq_N28f64"
-  },
-  {
-    "name": "Pechmann Memorials Inc.",
-    "city": "Madison",
-    "state": "Wisconsin",
-    "address": "4238 Acker Rd, Madison, WI 53704",
-    "phone": "+1 608-249-8178",
-    "website": "http://www.pechmannmemorials.com/",
-    "rating": 4.7,
-    "reviews": 15,
-    "place_id": "ChIJg9dnMPxVBogRAiEO5wG-S2Y"
   },
   {
     "name": "Pure Cremation Wisconsin",
@@ -11495,61 +9570,6 @@
     "place_id": "ChIJP79xIUKtB4gR6kiPkdsc6lw"
   },
   {
-    "name": "Luther Memorial Church",
-    "city": "Madison",
-    "state": "Wisconsin",
-    "address": "1021 University Ave, Madison, WI 53715",
-    "phone": "+1 608-258-3160",
-    "website": "http://www.luthermem.org/",
-    "rating": 4.9,
-    "reviews": 36,
-    "place_id": "ChIJZ866Y8msB4gR2BMmkJQRGa8"
-  },
-  {
-    "name": "Resurrection Catholic Cemetery",
-    "city": "Madison",
-    "state": "Wisconsin",
-    "address": "2705 Regent St, Madison, WI 53705",
-    "phone": "+1 608-238-5561",
-    "website": "https://madisondiocese.org/cemeteries",
-    "rating": 4.9,
-    "reviews": 12,
-    "place_id": "ChIJY02q3fmsB4gRc7fUWeWw_x8"
-  },
-  {
-    "name": "McNett Pet Cremations",
-    "city": "Hazel Green",
-    "state": "Wisconsin",
-    "address": "1844 Old Hwy Rd, Hazel Green, WI 53811",
-    "phone": "+1 608-642-2314",
-    "website": "https://www.mcnettpetcremations.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJc3RHIYLV_IcRWyN3_2BhZsA"
-  },
-  {
-    "name": "Eternal Art Monument Co",
-    "city": "Woodman",
-    "state": "Wisconsin",
-    "address": "400 Main St, Woodman, WI 53827",
-    "phone": "+1 608-375-5551",
-    "website": "http://www.eternalartmonumentcompany.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJM17mq8T4_IcRy2sSL_P4cuU"
-  },
-  {
-    "name": "Brickl Memorial Library",
-    "city": "Dickeyville",
-    "state": "Wisconsin",
-    "address": "500 East Ave, Dickeyville, WI 53808",
-    "phone": "+1 608-568-3142",
-    "website": "https://www.dickeyville.com/brickl-memorial-library",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJp_8QdfYp_YcRQwyBPoMVx9o"
-  },
-  {
     "name": "Haudenshield Funeral Home",
     "city": "Kieler",
     "state": "Wisconsin",
@@ -11559,127 +9579,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJvVuYAnvV_IcRFwlrjknYpMs"
-  },
-  {
-    "name": "Lancaster Monument Company",
-    "city": "Lancaster",
-    "state": "Wisconsin",
-    "address": "334 W Elm St, Lancaster, WI 53813",
-    "phone": "+1 608-723-4537",
-    "website": "http://www.lancastermonumentcompany.com/Template.cfm",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJidAYA53d_IcRguzdMBuomU8"
-  },
-  {
-    "name": "Schreiner Memorial Library",
-    "city": "Lancaster",
-    "state": "Wisconsin",
-    "address": "Ryland Park, 113 W Elm St, Lancaster, WI 53813",
-    "phone": "+1 608-723-7304",
-    "website": "https://schreinermemoriallibrary.org/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJRQLGhJzd_IcRZMw-Na4pSFA"
-  },
-  {
-    "name": "British Hollow Cemetery",
-    "city": "Potosi",
-    "state": "Wisconsin",
-    "address": "Potosi, WI 53820",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAA7KfQ_IcRwfXsavoOIZs"
-  },
-  {
-    "name": "Dodge Cemetery",
-    "city": "Bloomington",
-    "state": "Wisconsin",
-    "address": "Bloomington, WI 53804",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ____G4y__IcRJTi85aOdsus"
-  },
-  {
-    "name": "Greenwood Cemetery",
-    "city": "Platteville",
-    "state": "Wisconsin",
-    "address": "Greenwood Ave, Platteville, WI 53818",
-    "phone": "+1 608-348-8828",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJLQ3kpaYl_YcRVHSsktGdh7M"
-  },
-  {
-    "name": "Montgomeryville Cemetery",
-    "city": "Soldiers Grove",
-    "state": "Wisconsin",
-    "address": "Soldiers Grove, WI 54655",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVboVP_IcR8iR8wgk38fI"
-  },
-  {
-    "name": "FENNIMORE MEMORIAL BUILDING",
-    "city": "Fennimore",
-    "state": "Wisconsin",
-    "address": "860 Lincoln Ave, Fennimore, WI 53809",
-    "phone": "+1 608-822-3599",
-    "website": "https://fennimore.com/venue/fennimore-memorial-building-2/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJq6pqhwzj_IcR2T3mwxfjqbM"
-  },
-  {
-    "name": "Hildebrand Memorial Library",
-    "city": "Boscobel",
-    "state": "Wisconsin",
-    "address": "1033 Wisconsin Ave, Boscobel, WI 53805",
-    "phone": "+1 608-375-5723",
-    "website": "http://www.boscolibrary.wordpress.com/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJh7K7suL4_IcRBdnW8hdBPpw"
-  },
-  {
-    "name": "Krause Monument",
-    "city": "Richland Center",
-    "state": "Wisconsin",
-    "address": "208 S Church St, Richland Center, WI 53581",
-    "phone": "+1 608-647-8314",
-    "website": "http://www.krausemonument.com/",
-    "rating": 5.0,
-    "reviews": 52,
-    "place_id": "ChIJRdf_fU27_YcRfIWPx17HMdc"
-  },
-  {
-    "name": "Saint Leo's Cemetery",
-    "city": "Pound",
-    "state": "Wisconsin",
-    "address": "Pound, WI 54161",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJCQEXJwDRUk0RRhuwbPPP61E"
-  },
-  {
-    "name": "Forrest Run Pet Cremation Service & Cemetery",
-    "city": "Sherwood",
-    "state": "Wisconsin",
-    "address": "W5123 Natures Way Dr, Sherwood, WI 54169",
-    "phone": "+1 920-989-2600",
-    "website": "http://www.forrestrunpettributes.com/",
-    "rating": 4.8,
-    "reviews": 49,
-    "place_id": "ChIJq2qEaO2kA4gR6t2P2cr3tmk"
   },
   {
     "name": "Cotter Funeral & Cremation Care - Wrightstown Chapel",
@@ -11704,28 +9603,6 @@
     "place_id": "ChIJ3W88vLI2HYgRjaRuFuZj4kA"
   },
   {
-    "name": "Wiese Memorials & Burial Vault",
-    "city": "Algoma",
-    "state": "Wisconsin",
-    "address": "1801 Flora Ave, Algoma, WI 54201",
-    "phone": "+1 920-487-5524",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJhcH7TE0xHYgRD13_3_U2hck"
-  },
-  {
-    "name": "Baileys Harbor Cemetery",
-    "city": "Baileys Harbor",
-    "state": "Wisconsin",
-    "address": "8185 Enchanted Dr, Baileys Harbor, WI 54202",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJExc3Uvo3TU0RtsRpEf1bzFQ"
-  },
-  {
     "name": "Mortuary Davis",
     "city": "Sturgeon Bay",
     "state": "Wisconsin",
@@ -11748,28 +9625,6 @@
     "place_id": "ChIJV5udBj4tHYgRruJLdprNhAs"
   },
   {
-    "name": "Memorial Day Weekend Available at this Gorgeous Door County Waterfront Home",
-    "city": "Egg Harbor",
-    "state": "Wisconsin",
-    "address": "Egg Harbor, WI 54235",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJleEHaR9YHYgRjpxHAxCplj4"
-  },
-  {
-    "name": "Forestville Town Cemetery",
-    "city": "Sturgeon Bay",
-    "state": "Wisconsin",
-    "address": "7491 Co Rd H, Sturgeon Bay, WI 54235",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJd8ObBaZNHYgRBEgeFCQP6cs"
-  },
-  {
     "name": "Cotter Funeral & Cremation Care - Denmark Chapel",
     "city": "Denmark",
     "state": "Wisconsin",
@@ -11779,138 +9634,6 @@
     "rating": 4.3,
     "reviews": 3,
     "place_id": "ChIJAzetqDcgA4gRCx7qiMIuxmU"
-  },
-  {
-    "name": "White Star Cemetery",
-    "city": "Brussels",
-    "state": "Wisconsin",
-    "address": "9775 Co Rd K, Brussels, WI 54204",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6pqZGexAogRPJNDGXrwCFE"
-  },
-  {
-    "name": "Schram Monuments",
-    "city": "Sturgeon Bay",
-    "state": "Wisconsin",
-    "address": "3785 Egg Harbor Rd, Sturgeon Bay, WI 54235",
-    "phone": "+1 920-743-3254",
-    "website": "http://www.schrammonuments.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJozhV1vZaHYgR6xmK88-WERo"
-  },
-  {
-    "name": "Schlaefer-Martin Memorials",
-    "city": "Green Bay",
-    "state": "Wisconsin",
-    "address": "1134 Velp Ave, Green Bay, WI 54303",
-    "phone": "+1 920-499-1737",
-    "website": "https://www.appletonmarbleandgraniteworks.com/schlaefer.html",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJVUyMznTwAogRWj5KGtFRfrA"
-  },
-  {
-    "name": "Forever Friends Pet Cremation",
-    "city": "Green Bay",
-    "state": "Wisconsin",
-    "address": "645 Heyrman St, Green Bay, WI 54302",
-    "phone": "+1 920-884-6060",
-    "website": "https://www.foreverfriendspets.com/",
-    "rating": 4.4,
-    "reviews": 44,
-    "place_id": "ChIJVwWSEB7lAogRjDFBBnt5sqU"
-  },
-  {
-    "name": "Nicolet Memorial Park",
-    "city": "Green Bay",
-    "state": "Wisconsin",
-    "address": "2770 Bay Settlement Rd, Green Bay, WI 54311",
-    "phone": "+1 920-468-0382",
-    "website": "https://www.dignitymemorial.com/funeral-homes/wisconsin/green-bay/nicolet-memorial-park/9979%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.8,
-    "reviews": 65,
-    "place_id": "ChIJI27cP4roAogRpgdD95CHd3I"
-  },
-  {
-    "name": "Ephraim Moravian Cemetery",
-    "city": "Ephraim",
-    "state": "Wisconsin",
-    "address": "Norway St S &, Willow St, Ephraim, WI 54211",
-    "phone": "",
-    "website": "https://ephraimmoravian.org/learn-more/ephraim-moravian-cemetery/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJGfdptf84TU0RXyWlkiUPUWg"
-  },
-  {
-    "name": "Blossomberg Cemetery",
-    "city": "Fish Creek",
-    "state": "Wisconsin",
-    "address": "4010 Mengelberg Ln, Fish Creek, WI 54212",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJVVVViLBHTU0RhGDigNtyvgI"
-  },
-  {
-    "name": "Church of the Atonement (Summer Chapel)",
-    "city": "Fish Creek",
-    "state": "Wisconsin",
-    "address": "9390 Cottage Row, Fish Creek, WI 54212",
-    "phone": "+1 920-868-2700",
-    "website": "http://www.atonementfishcreek.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJF504UzJGTU0RLKriMqzgnfs"
-  },
-  {
-    "name": "Pioneer Cemetery",
-    "city": "Fish Creek",
-    "state": "Wisconsin",
-    "address": "Fish Creek, WI 54212",
-    "phone": "",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 6,
-    "place_id": "ChIJh6MLlfBHTU0R6p_q_-O3ows"
-  },
-  {
-    "name": "St. Peter's Lutheran Cemetery",
-    "city": "Forestville",
-    "state": "Wisconsin",
-    "address": "Leo Ave, Forestville, WI 54213",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ5XZjyq9LHYgRldVplcEQH-w"
-  },
-  {
-    "name": "Brockhausen Cemetery",
-    "city": "Forestville",
-    "state": "Wisconsin",
-    "address": "7380 County Line Rd, Forestville, WI 54213",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJq6qqFQFKHYgRszVbDrrZzoc"
-  },
-  {
-    "name": "Legion Memorial Park",
-    "city": "Forestville",
-    "state": "Wisconsin",
-    "address": "113 Stub Avenue, Forestville, WI 54213",
-    "phone": "",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 0,
-    "place_id": "ChIJx0XKywRLHYgRZLU_fXQj6mw"
   },
   {
     "name": "Reinbold & Pfeffer Family Funeral Home",
@@ -11957,39 +9680,6 @@
     "place_id": "ChIJx0gnOMg3A4gRcnh7jrMwBd4"
   },
   {
-    "name": "Faithful Friends Pet Cremation",
-    "city": "Manitowoc",
-    "state": "Wisconsin",
-    "address": "925 S 14th St, Manitowoc, WI 54220",
-    "phone": "+1 920-769-0500",
-    "website": "http://jensreinboldandpfeffer.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJefQmrDQ2A4gRBolVm2XtW48"
-  },
-  {
-    "name": "Specialty Infusion Suite, Froedtert Holy Family Memorial Hospital",
-    "city": "Manitowoc",
-    "state": "Wisconsin",
-    "address": "2300 Western Ave, Manitowoc, WI 54220",
-    "phone": "+1 262-532-5040",
-    "website": "https://www.froedtert.com/locations/infusion-suite/specialty-infusion-suite-froedtert-holy-family-memorial-hospital",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJDRB0vTk3A4gR0_bMNGxPi5M"
-  },
-  {
-    "name": "Henry Vits Monument",
-    "city": "Manitowoc",
-    "state": "Wisconsin",
-    "address": "12TH South Rd, Manitowoc, WI 54220",
-    "phone": "",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 1,
-    "place_id": "ChIJZQ7AVwA3A4gRXsgTg-zuFBI"
-  },
-  {
     "name": "Camelot Cremation",
     "city": "Green Bay",
     "state": "Wisconsin",
@@ -11999,127 +9689,6 @@
     "rating": 4.6,
     "reviews": 30,
     "place_id": "ChIJpdS8A4v9AogR1lrRLagRw-I"
-  },
-  {
-    "name": "Batesville Casket Company",
-    "city": "Green Bay",
-    "state": "Wisconsin",
-    "address": "4667 WI-29, Green Bay, WI 54311",
-    "phone": "+1 920-863-2047",
-    "website": "https://www.batesville.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ02nI4RzeAogRqgznTAuOrpo"
-  },
-  {
-    "name": "Hofmann Monuments LLC",
-    "city": "Two Rivers",
-    "state": "Wisconsin",
-    "address": "3104 Memorial Dr, Two Rivers, WI 54241",
-    "phone": "+1 920-794-7541",
-    "website": "https://hofmann-monuments.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJBa4gi2w0A4gRthcdNi6E8CA"
-  },
-  {
-    "name": "Van Gemert Memorials Inc",
-    "city": "De Pere",
-    "state": "Wisconsin",
-    "address": "1041 N Broadway, De Pere, WI 54115",
-    "phone": "+1 920-336-8741",
-    "website": "https://www.vangemertmemorials.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJf0p-pXj7AogRmY3qzbSWjaI"
-  },
-  {
-    "name": "Welsh Congregational Cemetery",
-    "city": "Rockland",
-    "state": "Wisconsin",
-    "address": "Rockland, WI 54653",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAm2yi_ocRAbgA0WVinVc"
-  },
-  {
-    "name": "Saint Matthews Cemetery",
-    "city": "Stoddard",
-    "state": "Wisconsin",
-    "address": "Stoddard, WI 54658",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAfXgH_IcRn9CDhCuRpE8"
-  },
-  {
-    "name": "Shirley M Wright Memorial Library",
-    "city": "Trempealeau",
-    "state": "Wisconsin",
-    "address": "11455 Fremont St, Trempealeau, WI 54661",
-    "phone": "+1 608-534-6197",
-    "website": "https://www.swmlibrary.org/",
-    "rating": 5.0,
-    "reviews": 10,
-    "place_id": "ChIJP7c7phtE-YcR1ahnan9lTHs"
-  },
-  {
-    "name": "Trempealeau Cemetery Association",
-    "city": "Trempealeau",
-    "state": "Wisconsin",
-    "address": "11580 Jay St, Trempealeau, WI 54661",
-    "phone": "+1 608-534-6377",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJX1CvjgNE-YcRQtKUTzf5Diw"
-  },
-  {
-    "name": "McMullen Memorial County Park",
-    "city": "Warrens",
-    "state": "Wisconsin",
-    "address": "1703 Atlantic Rd, Warrens, WI 54666",
-    "phone": "+1 608-378-4913",
-    "website": "https://www.co.monroe.wi.us/departments/forestry-parks/mcmullen-memorial-county-park",
-    "rating": 4.6,
-    "reviews": 191,
-    "place_id": "ChIJZe8SDSJc_ocRbAZnn3jEajo"
-  },
-  {
-    "name": "Saint Josephs Cemetery",
-    "city": "Arkansaw",
-    "state": "Wisconsin",
-    "address": "Arkansaw, WI 54721",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVJEdC-IcRRqU9UeomA6w"
-  },
-  {
-    "name": "Tiffany Cemetery",
-    "city": "Boyceville",
-    "state": "Wisconsin",
-    "address": "190 Railroad Ave, Boyceville, WI 54725",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ2yTpZwAzrVIRKqazQHwmt1s"
-  },
-  {
-    "name": "Oakwood Cemetery Memorial",
-    "city": "Beaver Dam",
-    "state": "Wisconsin",
-    "address": "State Rd 33, Beaver Dam, WI 53916",
-    "phone": "+1 920-885-5372",
-    "website": "http://www.oakwoodcemeterybd.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJB_iR48-hBogRPmQziU5NpfI"
   },
   {
     "name": "Chapel of the Archangels",
@@ -12133,39 +9702,6 @@
     "place_id": "ChIJtSVyeSOfBogRn9yEW34iZpo"
   },
   {
-    "name": "Archie Monuments",
-    "city": "Reedsburg",
-    "state": "Wisconsin",
-    "address": "2225 E Main St, Reedsburg, WI 53959",
-    "phone": "+1 608-963-5748",
-    "website": "https://archiemonumentsreedsburg.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJTbDK_XPx_YcRSZHxCEtfSE0"
-  },
-  {
-    "name": "Plainfield Cemetery",
-    "city": "Plainfield",
-    "state": "Wisconsin",
-    "address": "n6590 5th Ave, Plainfield, WI 54966",
-    "phone": "",
-    "website": "https://popturf.com/page/2",
-    "rating": 4.9,
-    "reviews": 21,
-    "place_id": "ChIJo3U7YgXlAIgRrgl7VOnQkT8"
-  },
-  {
-    "name": "Saint Johns Cemetery",
-    "city": "Loganville",
-    "state": "Wisconsin",
-    "address": "Loganville, WI 53943",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ__8_fVqM_YcRcLwDPJ5pYLA"
-  },
-  {
     "name": "Hanson Funeral Home",
     "city": "South Wayne",
     "state": "Wisconsin",
@@ -12177,28 +9713,6 @@
     "place_id": "ChIJHzTK4G39B4gRfLEq8Ujs3IQ"
   },
   {
-    "name": "Blackhawk Memorial campground",
-    "city": "Woodford",
-    "state": "Wisconsin",
-    "address": "Co Rd Y, Woodford, WI 53504",
-    "phone": "",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 47,
-    "place_id": "ChIJcw1i8Nr7B4gRBdXKMF2L4e0"
-  },
-  {
-    "name": "Roselawn Memorial Park",
-    "city": "Monona",
-    "state": "Wisconsin",
-    "address": "401 Femrite Dr, Monona, WI 53716",
-    "phone": "+1 608-414-4597",
-    "website": "https://roselawnmemorialwi.com/",
-    "rating": 4.8,
-    "reviews": 178,
-    "place_id": "ChIJs8Nhu4BRBogROiobHQ8TgUY"
-  },
-  {
     "name": "Simple Cremation of Wisconsin",
     "city": "Madison",
     "state": "Wisconsin",
@@ -12208,39 +9722,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJbVL82CqvB4gRJI0FQQaFG_8"
-  },
-  {
-    "name": "Allenton Veteran's Memorial Park",
-    "city": "Allenton",
-    "state": "Wisconsin",
-    "address": "T1_034300B, Allenton, WI 53002",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 74,
-    "place_id": "ChIJU0G9p2xDBIgRuu0L1gDGx0k"
-  },
-  {
-    "name": "chapel of the chimes",
-    "city": "Brookfield",
-    "state": "Wisconsin",
-    "address": "13235 W Capitol Dr, Brookfield, WI 53005",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 32,
-    "place_id": "ChIJK9o9PiEDBYgRTmhNAtHmQhM"
-  },
-  {
-    "name": "Family Center - Wisconsin Memorial Park",
-    "city": "Brookfield",
-    "state": "Wisconsin",
-    "address": "13037 W Capitol Dr, Brookfield, WI 53005",
-    "phone": "",
-    "website": "https://www.dignitymemorial.com/funeral-homes/brookfield-wi/wisconsin-memorial-park-inc/9704",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJSeRjoYkDBYgR8GkwrZOYDIw"
   },
   {
     "name": "Funeral Service Foundation",
@@ -12276,50 +9757,6 @@
     "place_id": "ChIJ__8_ddsFBYgRcIBgGPokJ44"
   },
   {
-    "name": "Cedar Grove Cemetery",
-    "city": "Cedar Grove",
-    "state": "Wisconsin",
-    "address": "Cedar Grove, WI 53013",
-    "phone": "",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJAQAAx6-9BIgRyC3klOITeC4"
-  },
-  {
-    "name": "Holland Fest Memorial Park",
-    "city": "Cedar Grove",
-    "state": "Wisconsin",
-    "address": "21 Van Altena Ave, Cedar Grove, WI 53013",
-    "phone": "",
-    "website": "",
-    "rating": 4.4,
-    "reviews": 54,
-    "place_id": "ChIJObiIZ669BIgRLAuwUzwGxUQ"
-  },
-  {
-    "name": "Walvoord Cemetery",
-    "city": "Cedar Grove",
-    "state": "Wisconsin",
-    "address": "729 S Main St, Cedar Grove, WI 53013",
-    "phone": "",
-    "website": "http://walvoordhistory.com/walvoord-cemetery/%231",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJW1PIRLG9BIgRG-qK2gAUzrQ"
-  },
-  {
-    "name": "Greenlawn Memorial Park",
-    "city": "Kohler",
-    "state": "Wisconsin",
-    "address": "6706 Superior Ave, Kohler, WI 53044",
-    "phone": "+1 920-888-9402",
-    "website": "https://www.greenlawnmempark.com/",
-    "rating": 4.9,
-    "reviews": 9,
-    "place_id": "ChIJHex0-6KgBIgREalsoBL7Hu0"
-  },
-  {
     "name": "Stoltenberg Funeral Chapel",
     "city": "Cleveland",
     "state": "Wisconsin",
@@ -12329,83 +9766,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJecBqxTFbA4gR1YBVZVIUTow"
-  },
-  {
-    "name": "Archie Monument & Stone Inc",
-    "city": "Watertown",
-    "state": "Wisconsin",
-    "address": "100 Granite Ln, Watertown, WI 53094",
-    "phone": "+1 800-242-9519",
-    "website": "http://www.archiemonumentsandstone.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJH1tna8LUBYgR6PWIOQB2nLg"
-  },
-  {
-    "name": "All Saints Chapel",
-    "city": "Elkhart Lake",
-    "state": "Wisconsin",
-    "address": "N7902 Co Rd P, Elkhart Lake, WI 53020",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 9,
-    "place_id": "ChIJxTvX-PF8A4gRdUUYKsrsvbQ"
-  },
-  {
-    "name": "Kathrina Cemetery",
-    "city": "Fredonia",
-    "state": "Wisconsin",
-    "address": "Katarina Cemetery, 4484 WI-57, Fredonia, WI 53021",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJO3iRPfTtBIgR8HiFlXjfe2o"
-  },
-  {
-    "name": "Last Home Cemetery",
-    "city": "Germantown",
-    "state": "Wisconsin",
-    "address": "W156N11365 Pilgrim Rd, Germantown, WI 53022",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJR5e2srv-BIgR_9oyyzM9k3c"
-  },
-  {
-    "name": "Unity Casket Co",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "7802 W Florist Ave, Milwaukee, WI 53218",
-    "phone": "+1 414-332-1160",
-    "website": "http://www.unitycasket.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJS_eroy0dBYgRfSn4QZASphU"
-  },
-  {
-    "name": "Pinelawn Memorial Park",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "10700 W Capitol Dr, Milwaukee, WI 53222",
-    "phone": "+1 414-461-4612",
-    "website": "http://pinelawn.net/",
-    "rating": 4.0,
-    "reviews": 48,
-    "place_id": "ChIJt42nxXYDBYgR0GVRWXIJ32s"
-  },
-  {
-    "name": "Greenbush Cemetery",
-    "city": "Greenbush",
-    "state": "Wisconsin",
-    "address": "W7578 Center St, Greenbush, WI 53026",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJOaD6BwCDBIgR6OVJMm02j9U"
   },
   {
     "name": "Phillip Funeral Home | Slinger",
@@ -12419,17 +9779,6 @@
     "place_id": "ChIJXbTb7IpaBIgR48TGBKgH7Vo"
   },
   {
-    "name": "Miller Monument Co Inc",
-    "city": "West Bend",
-    "state": "Wisconsin",
-    "address": "3712 W Washington St, West Bend, WI 53095",
-    "phone": "+1 262-338-6800",
-    "website": "https://www.millermonument.com/",
-    "rating": 4.2,
-    "reviews": 6,
-    "place_id": "ChIJ4SMJJoleBIgRhXbX-aMbM94"
-  },
-  {
     "name": "Floyd E Swayze Memorial Center (Lions Club)",
     "city": "Big Bend",
     "state": "Wisconsin",
@@ -12439,17 +9788,6 @@
     "rating": 4.5,
     "reviews": 57,
     "place_id": "ChIJx5TcMLKhBYgR_bbZtme2H50"
-  },
-  {
-    "name": "Vernon Reformed Presbyterian Cemetery",
-    "city": "Big Bend",
-    "state": "Wisconsin",
-    "address": "W234S7110 Big Bend Dr, Big Bend, WI 53103",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qqFzuhBYgR5W6MpZ5rfbU"
   },
   {
     "name": "Alternative Funeral-Cremation",
@@ -12463,61 +9801,6 @@
     "place_id": "ChIJ5RQUaCdeBYgRWl8IIh9gWHM"
   },
   {
-    "name": "Caledonia Memorial Park",
-    "city": "Caledonia",
-    "state": "Wisconsin",
-    "address": "Caledonia, WI 53108",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAQAAUABrBYgRr-Y1BpnPjxc"
-  },
-  {
-    "name": "Darien Cemetery",
-    "city": "Darien",
-    "state": "Wisconsin",
-    "address": "500 N Walworth St, Darien, WI 53114",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJJTtCD7f-BYgR9pspRpNPW-4"
-  },
-  {
-    "name": "Ketterhagen Memorials",
-    "city": "Elkhorn",
-    "state": "Wisconsin",
-    "address": "5506 WI-11, Elkhorn, WI 53121",
-    "phone": "+1 262-723-3291",
-    "website": "http://www.ketterhagenmemorials.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJh2pZ_5vxBYgRCHZwB7Ih6Yk"
-  },
-  {
-    "name": "McPherson Cemetery",
-    "city": "Franksville",
-    "state": "Wisconsin",
-    "address": "7033 County Rd K, Franksville, WI 53126",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJAQAAifNtBYgR9QhRZ_wuW1Y"
-  },
-  {
-    "name": "Caledonia - Mt. Pleasant Memorial Park",
-    "city": "Franksville",
-    "state": "Wisconsin",
-    "address": "9700 Northwestern Ave, Franksville, WI 53126",
-    "phone": "+1 262-835-4451",
-    "website": "http://www.caledoniawi.com/parks2.aspx",
-    "rating": 4.5,
-    "reviews": 0,
-    "place_id": "ChIJs2VpDXBpBYgRVSbhQI9eTDE"
-  },
-  {
     "name": "Lighthouse Crematory",
     "city": "Racine",
     "state": "Wisconsin",
@@ -12529,28 +9812,6 @@
     "place_id": "ChIJIwl6jGNBBYgRWZxOSZMiwrI"
   },
   {
-    "name": "Graceland Cemetery",
-    "city": "Racine",
-    "state": "Wisconsin",
-    "address": "Osborne Blvd, Racine, WI 53405",
-    "phone": "+1 262-636-9188",
-    "website": "https://cityofracine.org/cemetery/",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJRcPdH1hCBYgRFbrWTgrmySs"
-  },
-  {
-    "name": "Mound Cemetery",
-    "city": "Racine",
-    "state": "Wisconsin",
-    "address": "1147 West Blvd, Racine, WI 53405",
-    "phone": "+1 262-636-9188",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 13,
-    "place_id": "ChIJU2Xc2wNDBYgRbRma_wxGZPE"
-  },
-  {
     "name": "Caring Cremations",
     "city": "North Prairie",
     "state": "Wisconsin",
@@ -12560,17 +9821,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJB-a9BgG7BYgRI_fXh5lxZds"
-  },
-  {
-    "name": "Brown Wilbert Vault Co",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "3900 South 13th Street, Milwaukee, WI 53221",
-    "phone": "+1 414-483-6600",
-    "website": "https://brownwilbert.com/",
-    "rating": 4.4,
-    "reviews": 10,
-    "place_id": "ChIJfSW5jzEXBYgR6BwBmLUECjE"
   },
   {
     "name": "Simple Cremation of Wisconsin",
@@ -12595,237 +9845,6 @@
     "place_id": "ChIJ6a6_gocOBYgRbUfBTHOk1ng"
   },
   {
-    "name": "Honey Creek Cemetery ~ West Allis, Wisconsin",
-    "city": "West Allis",
-    "state": "Wisconsin",
-    "address": "1965 S 84th St, West Allis, WI 53227",
-    "phone": "+1 414-541-6970",
-    "website": "https://www.facebook.com/groups/603719667760967",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJjfymy9EFBYgRyOqfG4Owo5M"
-  },
-  {
-    "name": "Honey Creek Cemetery",
-    "city": "Burlington",
-    "state": "Wisconsin",
-    "address": "Washington Ave, Burlington, WI 53105",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVlGmaBYgRXc17sYIXvB8"
-  },
-  {
-    "name": "Highland Memorial Park",
-    "city": "New Berlin",
-    "state": "Wisconsin",
-    "address": "14875 W Greenfield Ave, New Berlin, WI 53151",
-    "phone": "+1 262-786-6450",
-    "website": "https://www.highlandmemorial.com/",
-    "rating": 4.5,
-    "reviews": 28,
-    "place_id": "ChIJRfUNWAUGBYgRwlC9swJf5Kc"
-  },
-  {
-    "name": "Sunnyside Cemetery",
-    "city": "New Berlin",
-    "state": "Wisconsin",
-    "address": "6005 S Racine Ct, New Berlin, WI 53146",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVdvAJBYgRoK9GldY75cs"
-  },
-  {
-    "name": "New Berlin Cemetery",
-    "city": "New Berlin",
-    "state": "Wisconsin",
-    "address": "18001 W National Ave, New Berlin, WI 53146",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6qq268JBYgRkMXKQY9pAks"
-  },
-  {
-    "name": "Scandinavia Memorial Park",
-    "city": "Scandinavia",
-    "state": "Wisconsin",
-    "address": "110 Industrial Park Dr, Scandinavia, WI 54977",
-    "phone": "",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 40,
-    "place_id": "ChIJ0WEqfl2hAYgR3zp3voHLGeM"
-  },
-  {
-    "name": "Bayfield County Memorial Hospital",
-    "city": "Washburn",
-    "state": "Wisconsin",
-    "address": "320 N Superior Ave, Washburn, WI 54891",
-    "phone": "+1 651-675-6273",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJKciQgfYZqVIR29BJTlsIT5I"
-  },
-  {
-    "name": "Town of Drummond Cemetery",
-    "city": "Drummond",
-    "state": "Wisconsin",
-    "address": "52530 Old 63 N, Drummond, WI 54832",
-    "phone": "",
-    "website": "https://www.drummondwi.com/cemetery",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJgQDSDeZTqVIRJaQ6H3LcN00"
-  },
-  {
-    "name": "Knollwood Memorial Park",
-    "city": "Manitowoc",
-    "state": "Wisconsin",
-    "address": "1500 WI-310, Manitowoc, WI 54220",
-    "phone": "+1 920-888-9599",
-    "website": "https://www.knollwoodmempark.com/",
-    "rating": 3.3,
-    "reviews": 20,
-    "place_id": "ChIJG7zV-X8zA4gRcaPdV-j9XbM"
-  },
-  {
-    "name": "Gjerpen Cemetery",
-    "city": "Manitowoc",
-    "state": "Wisconsin",
-    "address": "Manitowoc, WI 54220",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVzoY_A4gRNqI9mvgFyAE"
-  },
-  {
-    "name": "Ucker Road Cemetery",
-    "city": "Kiel",
-    "state": "Wisconsin",
-    "address": "10918 Greendale Rd, Kiel, WI 53042",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJq6rqe9duA4gRFpjN0-kowIM"
-  },
-  {
-    "name": "OLD St Mary's Catholic Cemetery",
-    "city": "Manitowoc",
-    "state": "Wisconsin",
-    "address": "Ellis St, Manitowoc, WI 54220",
-    "phone": "",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJc6GgEUY5A4gRImGycl_fXiA"
-  },
-  {
-    "name": "Valders Cemetery",
-    "city": "Valders",
-    "state": "Wisconsin",
-    "address": "4010 Marken Rd, Valders, WI 54245",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJTXdk5_lrA4gRXJAeBiduOiY"
-  },
-  {
-    "name": "Fort Howard Memorial Park",
-    "city": "Green Bay",
-    "state": "Wisconsin",
-    "address": "1350 N Military Ave, Green Bay, WI 54303",
-    "phone": "+1 920-494-5465",
-    "website": "http://www.forthoward.net/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJC7g9HGPwAogRJ4Ve146miC0"
-  },
-  {
-    "name": "Allouez Catholic Cemetery",
-    "city": "Green Bay",
-    "state": "Wisconsin",
-    "address": "2121 Riverside Dr, Green Bay, WI 54301",
-    "phone": "+1 920-432-7585",
-    "website": "https://www.allouezcatholiccemetery.com/",
-    "rating": 4.3,
-    "reviews": 12,
-    "place_id": "ChIJVS0Nsjv7AogRN9Bc8hr50ik"
-  },
-  {
-    "name": "Good Shepherd Mausoleum",
-    "city": "Green Bay",
-    "state": "Wisconsin",
-    "address": "2770 Bay Settlement Rd, Green Bay, WI 54311",
-    "phone": "+1 920-468-0382",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 20,
-    "place_id": "ChIJhboPJ4roAogROSDA3rsylN4"
-  },
-  {
-    "name": "Norde Memorials",
-    "city": "Wausau",
-    "state": "Wisconsin",
-    "address": "101 S 3rd Ave, Wausau, WI 54401",
-    "phone": "+1 715-842-3545",
-    "website": "https://www.nordememorials.com/",
-    "rating": 4.3,
-    "reviews": 6,
-    "place_id": "ChIJTwkZrtggAIgRJc-8rNOSqAQ"
-  },
-  {
-    "name": "Pine Grove Cemetery",
-    "city": "Wausau",
-    "state": "Wisconsin",
-    "address": "1501 Grand Ave, Wausau, WI 54403",
-    "phone": "+1 715-842-4560",
-    "website": "http://pinegrovecemetery.com/",
-    "rating": 3.7,
-    "reviews": 12,
-    "place_id": "ChIJnymLFLcmAIgR1_q2QPa0XJA"
-  },
-  {
-    "name": "Wausau Monument Inc",
-    "city": "Wausau",
-    "state": "Wisconsin",
-    "address": "1602 Grand Ave, Wausau, WI 54403",
-    "phone": "+1 715-842-4696",
-    "website": "http://www.wausaumonument.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJjXv6X7YmAIgRFWF-2NUXEhU"
-  },
-  {
-    "name": "Riverview Monuments LLC",
-    "city": "Wausau",
-    "state": "Wisconsin",
-    "address": "4012 N 6th St, Wausau, WI 54403",
-    "phone": "+1 715-675-3553",
-    "website": "https://riverviewmonuments.com/",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJB3JYQ1YnAIgRPElGW44swMU"
-  },
-  {
-    "name": "Tollakson - Emery Memorials",
-    "city": "Argyle",
-    "state": "Wisconsin",
-    "address": "Hwy 78 N, 509 N State St, Argyle, WI 53504",
-    "phone": "+1 608-543-3233",
-    "website": "https://www.tollakson-emerymemorials.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJnRRxq6H6B4gRV2XwLu7VCGM"
-  },
-  {
     "name": "First Wisconsin Cremation",
     "city": "Beloit",
     "state": "Wisconsin",
@@ -12835,72 +9854,6 @@
     "rating": 4.9,
     "reviews": 178,
     "place_id": "ChIJD_-_hJ2hCIgRvzkL2HK0UHQ"
-  },
-  {
-    "name": "Gramke Monument Works, Inc.",
-    "city": "Janesville",
-    "state": "Wisconsin",
-    "address": "1620 N Washington St, Janesville, WI 53548",
-    "phone": "+1 608-754-6290",
-    "website": "http://gramkemonument.com/",
-    "rating": 4.4,
-    "reviews": 14,
-    "place_id": "ChIJpdtOXN4ZBogRnWe0H35-BrM"
-  },
-  {
-    "name": "Dillenbeck Cemetery",
-    "city": "Janesville",
-    "state": "Wisconsin",
-    "address": "1701 Humes Rd, Janesville, WI 53545",
-    "phone": "",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 1,
-    "place_id": "ChIJTcZwDgQRBogRVttKsBtJIQY"
-  },
-  {
-    "name": "Gratiot Cemetery",
-    "city": "Gratiot",
-    "state": "Wisconsin",
-    "address": "Gratiot, WI 53541",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVViWpV_YcRrwurWaxGNaM"
-  },
-  {
-    "name": "Pilgrims Rest Cemetery",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "3110 W Forest Home Ave, Milwaukee, WI 53215",
-    "phone": "+1 414-541-3178",
-    "website": "http://goodhopecemetery.com/",
-    "rating": 2.9,
-    "reviews": 9,
-    "place_id": "ChIJmxV3n58QBYgRwfwR1pj-l0E"
-  },
-  {
-    "name": "Arlington Park Cemetery",
-    "city": "Greenfield",
-    "state": "Wisconsin",
-    "address": "4141 S 27th St, Greenfield, WI 53221",
-    "phone": "+1 414-282-6600",
-    "website": "https://www.dignitymemorial.com/funeral-homes/wisconsin/greenfield/arlington-park-cemetery/8155%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 112,
-    "place_id": "ChIJjdbHctwQBYgR7p52J4sxz-o"
-  },
-  {
-    "name": "Glen Oaks Cemetery",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "4530 N Green Bay Ave, Milwaukee, WI 53209",
-    "phone": "+1 414-372-1990",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 9,
-    "place_id": "ChIJq7S1I9gfBYgRxPY-IbTXBTs"
   },
   {
     "name": "Boehnlein Joseph A Funeral Dir",
@@ -12914,28 +9867,6 @@
     "place_id": "ChIJA0tqh1MbBYgRZPjQ9Uz-O28"
   },
   {
-    "name": "Good Hope Cemetery",
-    "city": "Greenfield",
-    "state": "Wisconsin",
-    "address": "4141 S 43rd St, Greenfield, WI 53220",
-    "phone": "+1 414-541-3178",
-    "website": "http://www.goodhopecemetery.com/",
-    "rating": 3.5,
-    "reviews": 24,
-    "place_id": "ChIJid8KwPgQBYgRL-91GcX2m1A"
-  },
-  {
-    "name": "Holy Cross Cemetery (Milwaukee)",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "7301 W Nash St, Milwaukee, WI 53216",
-    "phone": "+1 414-438-4420",
-    "website": "http://www.cemeteries.org/Our-Cemeteries/Holy-Cross-Cemetery-Mausoleum.htm",
-    "rating": 4.1,
-    "reviews": 36,
-    "place_id": "ChIJnyHj_KccBYgRO9mW_ru12GU"
-  },
-  {
     "name": "Good Shepherd Funeral & Crmtn",
     "city": "Glendale",
     "state": "Wisconsin",
@@ -12945,28 +9876,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJrxd9W2AeBYgRkUkmU9RfZbg"
-  },
-  {
-    "name": "Art In Stone Monuments",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "5320 W Woolworth Ave, Milwaukee, WI 53218",
-    "phone": "+1 414-536-7764",
-    "website": "https://www.art-in-stone.com/",
-    "rating": 4.3,
-    "reviews": 14,
-    "place_id": "ChIJbQzTZ8cdBYgRSTv9T4fWdkA"
-  },
-  {
-    "name": "Wenta Monuments Co",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "3552 South 13th Street, Milwaukee, WI 53221",
-    "phone": "+1 414-744-3834",
-    "website": "http://wentamonuments.com/",
-    "rating": 4.6,
-    "reviews": 0,
-    "place_id": "ChIJa3ys3jUXBYgRuHib0N0alPw"
   },
   {
     "name": "Church and Chapel Funeral Planning Center",
@@ -12991,39 +9900,6 @@
     "place_id": "ChIJf0Dun7YRBYgRzFA2rVfn1Yk"
   },
   {
-    "name": "Mount Olivet Cemetery and Mausoleum",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "3801 W Morgan Ave, Milwaukee, WI 53221",
-    "phone": "+1 414-645-0611",
-    "website": "http://www.cemeteries.org/",
-    "rating": 3.7,
-    "reviews": 15,
-    "place_id": "ChIJs6qyve0QBYgRX_EvDqKXlQA"
-  },
-  {
-    "name": "St Adalbert Cemetery",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "3801 S 6th St, Milwaukee, WI 53221",
-    "phone": "+1 414-483-3663",
-    "website": "http://cemeteries.org/",
-    "rating": 3.9,
-    "reviews": 19,
-    "place_id": "ChIJT6A--zsXBYgRiSf5iO8cI0s"
-  },
-  {
-    "name": "Valhalla Memorial Park",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "5402 N 91st St, Milwaukee, WI 53225",
-    "phone": "+1 414-812-5095",
-    "website": "https://www.valhallamemorial.com/",
-    "rating": 2.9,
-    "reviews": 27,
-    "place_id": "ChIJNVfAbCgDBYgRlXujbNVInvc"
-  },
-  {
     "name": "Wisconsin Funeral Directors Association",
     "city": "Milwaukee",
     "state": "Wisconsin",
@@ -13033,72 +9909,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJATbhVUdTBogRlbG2IhdNFDs"
-  },
-  {
-    "name": "Milwaukee Memorials-North",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "6401 W Appleton Ave, Milwaukee, WI 53210",
-    "phone": "+1 414-445-6900",
-    "website": "http://www.milwaukeememorials.com/",
-    "rating": 4.8,
-    "reviews": 4,
-    "place_id": "ChIJ7QPZqmAbBYgR4bnQI939PHc"
-  },
-  {
-    "name": "Lincoln Memorial Cemetery",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "6400 W Burleigh St, Milwaukee, WI 53210",
-    "phone": "+1 414-279-8036",
-    "website": "https://www.lincolnmemorialwi.com/",
-    "rating": 3.3,
-    "reviews": 11,
-    "place_id": "ChIJx9vzRmAbBYgRTS6FYPKrTVY"
-  },
-  {
-    "name": "Milwaukee Memorials -South",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "3703 South 13th Street, Milwaukee, WI 53221",
-    "phone": "+1 414-645-0249",
-    "website": "http://www.milwaukeememorials.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJb52gETQXBYgR2Ii4C9og2u0"
-  },
-  {
-    "name": "Holy Sepulcher Cemetery",
-    "city": "Cudahy",
-    "state": "Wisconsin",
-    "address": "3800 E College Ave, Cudahy, WI 53110",
-    "phone": "+1 414-762-2860",
-    "website": "https://sites.google.com/view/holy-sepulcher-cemetery/home",
-    "rating": 4.1,
-    "reviews": 29,
-    "place_id": "ChIJRa7id_c9BYgRj5IFs65KPiE"
-  },
-  {
-    "name": "Greenwood Cemetery",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "2615 W Cleveland Ave, Milwaukee, WI 53215",
-    "phone": "+1 414-645-1390",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJY2M4dqgQBYgRXQS4AHH-B7Q"
-  },
-  {
-    "name": "Holy Trinity Cemetery",
-    "city": "Milwaukee",
-    "state": "Wisconsin",
-    "address": "3564 South 13th Street, Milwaukee, WI 53221",
-    "phone": "+1 414-483-3663",
-    "website": "http://cemeteries.org/",
-    "rating": 3.3,
-    "reviews": 3,
-    "place_id": "ChIJg4OiMTcXBYgR4hTYr7qrEwM"
   },
   {
     "name": "Martin Schwartz Funeral Homes & Crematory",

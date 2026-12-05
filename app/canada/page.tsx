@@ -9,8 +9,8 @@ export async function generateMetadata(): Promise<Metadata> {
   const stats = getCanadaNationwideStats();
   const total = stats.totalFacilities.toLocaleString();
   const provinces = stats.provinceCount.toLocaleString();
-  const title = `Funeral Homes in Canada | ${total} verified listings | Funeral Home Directories`;
-  const description = `Browse ${total} verified funeral homes across ${provinces} provinces and territories—maps, contact info, and Google ratings. Every listing rated 3 stars or higher on Google Maps.`;
+  const title = `Funeral Homes in Canada | ${total} listings | Funeral Home Directories`;
+  const description = `Browse ${total} funeral homes across ${provinces} provinces and territories, with maps, contact info and Google ratings.`;
 
   return {
     title,
@@ -52,7 +52,7 @@ export default async function CanadaLandingPage() {
               Funeral Homes in Canada — Province by Province
             </h1>
             <p className="max-w-2xl text-balance text-sm sm:text-base text-white/90">
-              Verified funeral homes across provinces and territories.
+              Funeral homes across provinces and territories.
               Every listing rated 3★ or higher on Google Maps.
             </p>
           </div>
@@ -61,7 +61,7 @@ export default async function CanadaLandingPage() {
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               <div className="rounded-xl border-2 border-teal/30 bg-surface p-4 text-center shadow-sm">
                 <p className="text-xs font-semibold uppercase tracking-wide text-teal">
-                  Verified funeral homes
+                  Funeral homes listed
                 </p>
                 <p className="mt-2 text-2xl font-semibold text-navy">
                   {stats.totalFacilities.toLocaleString()}
@@ -101,7 +101,7 @@ export default async function CanadaLandingPage() {
               Choose a province
             </h2>
             <p className="mt-2 text-sm text-foreground/90">
-              Browse verified funeral homes by province, then drill down
+              Browse funeral homes by province, then drill down
               by city to compare services and contact details.
             </p>
             <p className="mt-2 text-sm font-medium text-foreground">

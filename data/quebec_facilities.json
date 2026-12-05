@@ -1,16 +1,5 @@
 [
   {
-    "name": "Monuments Beaudoin Enr",
-    "city": "Richmond",
-    "state": "Quebec",
-    "address": "198 Rue Adam, Richmond, Quebec J0B 2H0",
-    "phone": "+1 819-826-3747",
-    "website": "https://www.centrefuneraireyveshoule.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJKxtpdIvct0wRsfVMGmPa2KM"
-  },
-  {
     "name": "Maison funéraire Racine, Robert & Gauthier Beauchamp Funeral Home",
     "city": "Gatineau",
     "state": "Quebec",
@@ -132,17 +121,6 @@
     "place_id": "ChIJI8vlt_ABzkwR8dkafiMF-CI"
   },
   {
-    "name": "Delisle Monuments Inc",
-    "city": "Québec City",
-    "state": "Quebec",
-    "address": "355 Rue du Marais #120, Québec City, Quebec G1M 3N8",
-    "phone": "+1 418-527-0494",
-    "website": "http://www.delislemonuments.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJjZIDgV6WuEwRl6DJHUd8ZXA"
-  },
-  {
     "name": "FUNERAL HOME LEBLANC",
     "city": "Cap-aux-Meules",
     "state": "Quebec",
@@ -174,28 +152,6 @@
     "rating": 4.6,
     "reviews": 85,
     "place_id": "ChIJs1gBHi48yUwRbbs-Pi7cSlM"
-  },
-  {
-    "name": "St Patrick's Cemetery",
-    "city": "Québec City",
-    "state": "Quebec",
-    "address": "Québec City, Quebec G1S 1G4",
-    "phone": "+1 418-527-1045",
-    "website": "https://stpatricksquebec.com/cemetery/",
-    "rating": 3.8,
-    "reviews": 6,
-    "place_id": "ChIJfeAu2ZiWuEwRZfMA746SNcQ"
-  },
-  {
-    "name": "Mount Hermon Cemetery",
-    "city": "Québec City",
-    "state": "Quebec",
-    "address": "1801 Chem. Saint-Louis, Québec, QC G1S 1H6",
-    "phone": "+1 418-527-3513",
-    "website": "https://www.mounthermoncemetery.com/",
-    "rating": 4.7,
-    "reviews": 15,
-    "place_id": "ChIJAR7kWaKWuEwRXK2l4GE32Lw"
   },
   {
     "name": "Résidences funéraires Collins Clarke MacGillivray White Funeral Homes",
@@ -275,17 +231,6 @@
     "place_id": "ChIJ6a9RC5QdyUwR4W3tjj7Lfno"
   },
   {
-    "name": "ANG YANG MEMORIAL",
-    "city": "Laval",
-    "state": "Quebec",
-    "address": "2500 Av. des Perron, Laval, QC H7J 1G5",
-    "phone": "",
-    "website": "https://www.urgelbourgie.com/en/funeral-announcements/75333-%23/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJOy2XpH8hyUwROH-2h8Jt-Tw"
-  },
-  {
     "name": "Magnus Poirier Funeral Home",
     "city": "Montréal-Nord",
     "state": "Quebec",
@@ -363,28 +308,6 @@
     "place_id": "ChIJfWjgwJIWyUwRyxPh4Gb3DJg"
   },
   {
-    "name": "Lakeview Memorial Gardens",
-    "city": "Pointe-Claire",
-    "state": "Quebec",
-    "address": "701 Ave Donegani, Pointe-Claire, Quebec H9R 5G6",
-    "phone": "+1 514-694-9294",
-    "website": "https://www.arbormemorial.ca/en/lakeview.html%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3D0381_lakeview_google-my-business",
-    "rating": 3.6,
-    "reviews": 25,
-    "place_id": "ChIJ5-lpJB48yUwRaw18TSwx1qU"
-  },
-  {
-    "name": "Monuments Charles Vincent et fils inc",
-    "city": "Lachine",
-    "state": "Quebec",
-    "address": "515 24e Avenue, Lachine, QC H8S 3X3",
-    "phone": "+1 514-637-7732",
-    "website": "http://www.monumentsvincent.com/",
-    "rating": 4.5,
-    "reviews": 13,
-    "place_id": "ChIJj6YUbuwWyUwReEJRfc4jh4Q"
-  },
-  {
     "name": "Funeral 365",
     "city": "Verdun",
     "state": "Quebec",
@@ -407,17 +330,6 @@
     "place_id": "ChIJxx7oQosbyUwRLAa8gb04akE"
   },
   {
-    "name": "Memorial Essentials",
-    "city": "Montreal",
-    "state": "Quebec",
-    "address": "906 Rue Agnès, Montréal, QC H4C 1B7",
-    "phone": "+1 514-222-8160",
-    "website": "http://memorialessentials.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJh1qvjXUayUwRv-5chUA_klY"
-  },
-  {
     "name": "Mozart Desforges Funeral complex inc.",
     "city": "Lachute",
     "state": "Quebec",
@@ -427,17 +339,6 @@
     "rating": 5.0,
     "reviews": 23,
     "place_id": "ChIJlZRLRsnbzkwRPMSYQlEth-c"
-  },
-  {
-    "name": "Monuments Vanier J-H & Fils Inc",
-    "city": "Sainte-Agathe-des-Monts",
-    "state": "Quebec",
-    "address": "36 Rue Saint-Bruno, Sainte-Agathe-des-Monts, QC J8C 2H5",
-    "phone": "+1 819-326-3322",
-    "website": "https://coopfbrunet.com/",
-    "rating": 4.3,
-    "reviews": 11,
-    "place_id": "ChIJZaZt-8pqz0wRNjPsV1TWZfs"
   },
   {
     "name": "Groulx Funeral Home",
@@ -460,17 +361,6 @@
     "rating": 4.9,
     "reviews": 15,
     "place_id": "ChIJlRLV9fzlzkwR6o2RgJWFN20"
-  },
-  {
-    "name": "Monuments Parent Inc",
-    "city": "Saint-Jérôme",
-    "state": "Quebec",
-    "address": "349 Rue de Montigny, Saint-Jérôme, QC J7Z 5R2",
-    "phone": "+1 450-438-3703",
-    "website": "http://www.monumentsparent.com/",
-    "rating": 5.0,
-    "reviews": 24,
-    "place_id": "ChIJy9UzIlErz0wR3Y6lnNTC66A"
   },
   {
     "name": "Service De Cremation Prestige Inc",
@@ -528,28 +418,6 @@
     "place_id": "ChIJD8QuWgAZyUwRcLNSqmofzvY"
   },
   {
-    "name": "Mount Royal Cemetery",
-    "city": "Outremont",
-    "state": "Quebec",
-    "address": "1297 Foret Rd, Outremont, Quebec H2V 2P9",
-    "phone": "+1 514-279-7358",
-    "website": "https://mountroyalcem.com/",
-    "rating": 4.4,
-    "reviews": 187,
-    "place_id": "ChIJ8-6VViYayUwRGx6tcNm523Q"
-  },
-  {
-    "name": "Notre-Dame-des-Neiges Cemetery",
-    "city": "Montreal",
-    "state": "Quebec",
-    "address": "4601 Chem. de la Côte-des-Neiges, Montréal, QC H3V 1E7",
-    "phone": "+1 514-735-1361",
-    "website": "https://www.cimetierenotredamedesneiges.ca/",
-    "rating": 2.3,
-    "reviews": 547,
-    "place_id": "ChIJiZuN-h8ayUwRzvCsfw-xjdc"
-  },
-  {
     "name": "Funeral Home Marie-Soleil Phaneuf",
     "city": "Sainte-Martine",
     "state": "Quebec",
@@ -559,28 +427,6 @@
     "rating": 4.3,
     "reviews": 11,
     "place_id": "ChIJxXbacQRpyUwRae3uCg7DWkA"
-  },
-  {
-    "name": "Montreal Irish Monument",
-    "city": "Montreal",
-    "state": "Quebec",
-    "address": "Rue Bridge, Montréal, QC H3K 1X8",
-    "phone": "+1 514-949-2710",
-    "website": "http://montrealirishmonument.com/",
-    "rating": 4.1,
-    "reviews": 54,
-    "place_id": "ChIJo8nDv5EayUwRTosySUc58YU"
-  },
-  {
-    "name": "Berson & Paperman Monuments",
-    "city": "Montreal",
-    "state": "Quebec",
-    "address": "5198 Rue de la Savane, Montréal, QC H4P 2M8",
-    "phone": "+1 514-845-7700",
-    "website": "http://www.berson-papermanmonuments.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJYbVHGtoZyUwRf8iomNOB2Wo"
   },
   {
     "name": "Cremation Economique",
@@ -594,28 +440,6 @@
     "place_id": "ChIJAQDAt78eyUwR1l4YzME_RAc"
   },
   {
-    "name": "Sainte-Rose-de-Lima Cemetery",
-    "city": "Laval",
-    "state": "Quebec",
-    "address": "Rue des Patriotes, Laval, QC H7L 2N7",
-    "phone": "",
-    "website": "https://www.paroissesainterose.org/services/funerailles-cimetiere/",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJyw5Bzu8nyUwRRyJ5mLV6w1o"
-  },
-  {
-    "name": "Monuments Beaudoin Enr",
-    "city": "Richmond",
-    "state": "Quebec",
-    "address": "198 Rue Adam, Richmond, Quebec J0B 2H0",
-    "phone": "+1 819-826-3747",
-    "website": "https://www.centrefuneraireyveshoule.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJKxtpdIvct0wRsfVMGmPa2KM"
-  },
-  {
     "name": "Cass Funeral Home",
     "city": "Sherbrooke",
     "state": "Quebec",
@@ -627,39 +451,6 @@
     "place_id": "ChIJE_rtpbKyt0wRaOSWubL0H2I"
   },
   {
-    "name": "Monuments Chabot inc.",
-    "city": "Scott",
-    "state": "Quebec",
-    "address": "163 Rue Drouin, Scott, QC G0S 3G0",
-    "phone": "+1 418-387-2425",
-    "website": "https://monumentschabot.com/",
-    "rating": 4.8,
-    "reviews": 9,
-    "place_id": "ChIJcV1ixRb4uEwRY5SpH4OtOmc"
-  },
-  {
-    "name": "Saint-Charles-Borromée Cemetery",
-    "city": "Québec City",
-    "state": "Quebec",
-    "address": "648 Boul. Louis-XIV, Québec, QC G1H 4M8",
-    "phone": "",
-    "website": "http://pscb.ca/services-du-deuil/cimetiere/",
-    "rating": 4.5,
-    "reviews": 2,
-    "place_id": "ChIJcWP50UK9uEwR1xjqnI6XFWA"
-  },
-  {
-    "name": "General Hospital of Quebec Cemetery",
-    "city": "Québec",
-    "state": "Quebec",
-    "address": "Québec, QC G1K 0E6",
-    "phone": "",
-    "website": "https://www.pc.gc.ca/apps/dfhd/page_nhs_fra.aspx%3Fid%3D1866",
-    "rating": 4.5,
-    "reviews": 4,
-    "place_id": "ChIJ__8_ZG6WuEwRP9_RnoRl52g"
-  },
-  {
     "name": "Nos Copains Svc De Cremation",
     "city": "Vaudreuil-Dorion",
     "state": "Quebec",
@@ -669,39 +460,6 @@
     "rating": 4.9,
     "reviews": 68,
     "place_id": "ChIJpfFU5R5IyUwRI1Th6AkKXBc"
-  },
-  {
-    "name": "Kehal Israel Memorial Park",
-    "city": "Dollard-Des Ormeaux",
-    "state": "Quebec",
-    "address": "4189 Sources Blvd, Dollard-Des Ormeaux, Quebec H9B 2A6",
-    "phone": "+1 514-684-3441",
-    "website": "https://jgs-montreal.org/ki.html",
-    "rating": 3.9,
-    "reviews": 18,
-    "place_id": "ChIJZ0RL4rw8yUwRu5RLrpWGHO8"
-  },
-  {
-    "name": "Park Cemetery Maintenance",
-    "city": "Dollard-Des Ormeaux",
-    "state": "Quebec",
-    "address": "4189 Sources Blvd, Dollard-Des Ormeaux, Quebec H9B 2A6",
-    "phone": "+1 514-421-2272",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJZ0RL4rw8yUwRbP4uegQWCOc"
-  },
-  {
-    "name": "South Durham Caskets Ltd",
-    "city": "Drummondville",
-    "state": "Quebec",
-    "address": "510 Rue Haggerty, Drummondville, QC J2C 3G6",
-    "phone": "+1 819-477-5177",
-    "website": "https://www.southdurhamcasket.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJE54pc9sTyEwRFVRZ1WvynhQ"
   },
   {
     "name": "Ledoux funeral complex",
@@ -737,17 +495,6 @@
     "place_id": "ChIJV3iYBEobzkwRwqKacHdliyU"
   },
   {
-    "name": "Saint Andrew's United Cemetery",
-    "city": "Val-des-Monts",
-    "state": "Quebec",
-    "address": "2735 Rte Principale, Val-des-Monts, QC J8N 2J4",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJRSU4ZEXX0UwR69v4csGGh94"
-  },
-  {
     "name": "Heritage Funeral Hm Chapel",
     "city": "Wakefield",
     "state": "Quebec",
@@ -757,50 +504,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJH-Dcmu7n0UwROoHG43Pwis4"
-  },
-  {
-    "name": "Chapelles De La Famille Mc",
-    "city": "Wakefield",
-    "state": "Quebec",
-    "address": "139 Chem. Valley, Wakefield, QC J0X 3G0",
-    "phone": "+1 819-459-1800",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJH-Dcmu7n0UwR66ofIR67G5k"
-  },
-  {
-    "name": "Notre-Dame Cemetery",
-    "city": "Gatineau",
-    "state": "Quebec",
-    "address": "75 Bd Fournier, Gatineau, QC J8X 3P5",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 4,
-    "place_id": "ChIJ7eQVMU8FzkwRdnvjcmKxsXU"
-  },
-  {
-    "name": "Pink Cemetery Mountain View",
-    "city": "Gatineau",
-    "state": "Quebec",
-    "address": "1521 Chem. Vanier, Gatineau, QC J9J 3R3",
-    "phone": "",
-    "website": "https://www.facebook.com/pinkcemetery1864",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJe4NcoKICzkwRa6ZZhwBerYE"
-  },
-  {
-    "name": "Saint Redempteur Cemetery",
-    "city": "Gatineau",
-    "state": "Quebec",
-    "address": "25 Boulevard de la Cité-des-Jeunes, Gatineau, Quebec J8Y 6X3",
-    "phone": "",
-    "website": "http://www.lesjardinsdusouvenir.com/",
-    "rating": 4.0,
-    "reviews": 4,
-    "place_id": "ChIJSftCEZUDzkwRn3e9l7uqLoQ"
   },
   {
     "name": "Kitigan Zibi Funeral Home",
@@ -847,50 +550,6 @@
     "place_id": "ChIJ5XOsGbi9yEwRvtdD62Zh68k"
   },
   {
-    "name": "Chateauguay Protestant Cemetery",
-    "city": "Châteauguay",
-    "state": "Quebec",
-    "address": "18 A Boulevard d'Anjou, Châteauguay, Quebec J6K 1B7",
-    "phone": "+1 450-699-3767",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJHwGxaCcVyUwRPBD7DGAgOLU"
-  },
-  {
-    "name": "Monument M Gosselin Inc",
-    "city": "Salaberry-de-Valleyfield",
-    "state": "Quebec",
-    "address": "15 Rue Dion, Salaberry-de-Valleyfield, QC J6S 3C6",
-    "phone": "+1 450-373-6191",
-    "website": "http://www.monumentsgosselin.com/",
-    "rating": 4.2,
-    "reviews": 9,
-    "place_id": "ChIJd20O7zxOyUwRwWl-A-2mo2M"
-  },
-  {
-    "name": "Elmwood Cemetery",
-    "city": "Sherbrooke",
-    "state": "Quebec",
-    "address": "1101 Rue Hyatt, Sherbrooke, QC J1J 4N5",
-    "phone": "+1 819-562-4555",
-    "website": "http://elmwoodcemeterysherbrooke.com/",
-    "rating": 4.8,
-    "reviews": 10,
-    "place_id": "ChIJefD9F52zt0wRd_j6RqWpsi4"
-  },
-  {
-    "name": "Cimetière Malvern Cemetery",
-    "city": "Sherbrooke",
-    "state": "Quebec",
-    "address": "75 Chem. Moulton Hill, Sherbrooke, QC J1M 0A7",
-    "phone": "",
-    "website": "http://malverncemetery.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJbacu3aiyt0wRKUA2racWSZ0"
-  },
-  {
     "name": "Funeral Parlor Desourdy",
     "city": "Sutton",
     "state": "Quebec",
@@ -913,39 +572,6 @@
     "place_id": "ChIJxRdDckMRtkwRdmKdE4-Kg7Y"
   },
   {
-    "name": "Saint Peter Cemetery",
-    "city": "Sherbrooke",
-    "state": "Quebec",
-    "address": "Rue Prospect, Sherbrooke, QC J1H 1B3",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ_yFGOdSzt0wR5jdmpZFxh8s"
-  },
-  {
-    "name": "E Provost Monuments Inc",
-    "city": "Sherbrooke",
-    "state": "Quebec",
-    "address": "615 Rue Saint-Michel, Sherbrooke, QC J1E 2L2",
-    "phone": "+1 819-569-1700",
-    "website": "https://www.monumentsfuneraires.com/",
-    "rating": 4.3,
-    "reviews": 6,
-    "place_id": "ChIJrW4O5aSzt0wRtVJGYCC4zSs"
-  },
-  {
-    "name": "Sault-au-Recollet Cemetery",
-    "city": "Montreal",
-    "state": "Quebec",
-    "address": "1847 Boul. Gouin E, Montréal, QC H2C 1C8",
-    "phone": "+1 514-388-4050",
-    "website": "https://www.eglisedelavisitation.org/la-paroisse/cimetiere-sault-au-recollet",
-    "rating": 3.3,
-    "reviews": 4,
-    "place_id": "ChIJ64URzbIYyUwRpM4vKZawb7g"
-  },
-  {
     "name": "McGerrigle Funeral Home",
     "city": "Ormstown",
     "state": "Quebec",
@@ -957,28 +583,6 @@
     "place_id": "ChIJx6cT3_ZeyUwRJCvFa5S3ezA"
   },
   {
-    "name": "Cemetery",
-    "city": "Saint-Laurent",
-    "state": "Quebec",
-    "address": "631 Sainte Croix Ave, Saint-Laurent, Quebec H4L 3X7",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJ____y0YYyUwRRNOT2QTmYvM"
-  },
-  {
-    "name": "Phoenix Memorial Portraits",
-    "city": "Montreal",
-    "state": "Quebec",
-    "address": "8400 Boul. Saint-Laurent #207, Montreal, Quebec H2P 2M4",
-    "phone": "+1 514-737-0905",
-    "website": "http://www.phoenixmemorial.com/",
-    "rating": 4.8,
-    "reviews": 29,
-    "place_id": "ChIJiRg7aVcayUwR2YikOvUmUiA"
-  },
-  {
     "name": "YUNUS FUNERAL FUND",
     "city": "Montreal",
     "state": "Quebec",
@@ -988,17 +592,6 @@
     "rating": 1.0,
     "reviews": 1,
     "place_id": "ChIJuwh6HckeyUwR1uJasTTkM-k"
-  },
-  {
-    "name": "Congregation Shaar Hashomayim Cemetery",
-    "city": "Outremont",
-    "state": "Quebec",
-    "address": "1250 Foret Rd, Outremont, Quebec H2V 4T6",
-    "phone": "",
-    "website": "https://www.shaarhashomayim.org/cemetery",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJRfNNnmYbyUwRLMZHU902kJI"
   },
   {
     "name": "Haute-Côte-Nord-Manicouagan Funeral Cooperative",
@@ -1034,17 +627,6 @@
     "place_id": "ChIJcSC-Fp_ZlUwR5BJnLt9yw78"
   },
   {
-    "name": "Chaudière-Appalaches Memorial Park",
-    "city": "Saint-Georges",
-    "state": "Quebec",
-    "address": "2455 25e Rue, Saint-Georges, QC G5Z 1S6",
-    "phone": "+1 418-227-6444",
-    "website": "http://www.parccommemoratifca.com/",
-    "rating": 3.7,
-    "reviews": 7,
-    "place_id": "ChIJV4cvKwnAuUwRbNlPqAJzDy4"
-  },
-  {
     "name": "Cremation La Sentinelle",
     "city": "Deschambault",
     "state": "Quebec",
@@ -1054,17 +636,6 @@
     "rating": 4.0,
     "reviews": 46,
     "place_id": "ChIJl1aLX6GfuEwR8FuYTzQrtaY"
-  },
-  {
-    "name": "Monuments Funéraires Artisans du Granit",
-    "city": "Rivière-à-Pierre",
-    "state": "Quebec",
-    "address": "835 Rue Principale, Rivière-à-Pierre, QC G0A 3A0",
-    "phone": "+1 418-323-2925",
-    "website": "http://www.artisandugranit.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJmY_eWIIix0wRDln9ASpsZ_Y"
   },
   {
     "name": "INCINERATION D'ANIMAUX CREMATION LA SENTINELLE A QUEBEC (Depuis 2005)",
@@ -1166,17 +737,6 @@
     "place_id": "ChIJqwl7e_vnyUwR73mJO4rlX4g"
   },
   {
-    "name": "Monuments Universels",
-    "city": "Vaudreuil-Dorion",
-    "state": "Quebec",
-    "address": "18 Av. Saint-Charles, Vaudreuil-Dorion, QC J7V 2K4",
-    "phone": "+1 450-424-4255",
-    "website": "http://www.maisonfuneraireroussin.com/fr/monuments-funeraires",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJywys4RxIyUwRrnO-NF05uTk"
-  },
-  {
     "name": "Gibeau Gendron Funeral Home",
     "city": "Saint-Chrysostome",
     "state": "Quebec",
@@ -1199,17 +759,6 @@
     "place_id": "ChIJNwv_10Mw0UwR0SsY22m_aqo"
   },
   {
-    "name": "R A Champagne Monuments",
-    "city": "Victoriaville",
-    "state": "Quebec",
-    "address": "43 Rue Lavoie, Victoriaville, QC G6T 1M8",
-    "phone": "+1 819-752-4874",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ36SxI_gAuEwRljgT4Bt8ZZM"
-  },
-  {
     "name": "Crematorium Chapelle & Salle",
     "city": "Chicoutimi",
     "state": "Quebec",
@@ -1219,38 +768,5 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJA6kNUDMnwEwR-rpfJUsAqMQ"
-  },
-  {
-    "name": "Bellevue Cemetery",
-    "city": "Gatineau",
-    "state": "Quebec",
-    "address": "1030 Chem. d'Aylmer, Gatineau, QC J9H 5V2",
-    "phone": "+1 819-431-4503",
-    "website": "http://www.bellevuecemetery.ca/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJW-7hqIQBzkwRtBm3Wd6snUo"
-  },
-  {
-    "name": "Saint-Paul Cemetery",
-    "city": "Gatineau",
-    "state": "Quebec",
-    "address": "Chem. d'Aylmer, Gatineau, QC J9H 1A3",
-    "phone": "+1 819-778-1515",
-    "website": "http://www.lesjardinsdusouvenir.com/fr/cimetieres/trouvez-un-cimetiere/st-paul/",
-    "rating": 4.0,
-    "reviews": 3,
-    "place_id": "ChIJnaocFokBzkwRxjI9t_xDNTk"
-  },
-  {
-    "name": "Monuments Gibson",
-    "city": "Rouyn-Noranda",
-    "state": "Quebec",
-    "address": "621 Av. Murdoch, Rouyn-Noranda, QC J9X 1H4",
-    "phone": "+1 819-797-6591",
-    "website": "https://www.monumentsgibson.com/produits/monuments-personnalises-2/",
-    "rating": 4.5,
-    "reviews": 17,
-    "place_id": "ChIJN4md3Hc0IU0RjWGlHd8OgzY"
   }
 ]

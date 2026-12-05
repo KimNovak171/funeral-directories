@@ -33,17 +33,6 @@
     "place_id": "ChIJeziO7SaJWUsRES31k7RuBr4"
   },
   {
-    "name": "Oakridge Memorial Gardens",
-    "city": "Middle Sackville",
-    "state": "Nova Scotia",
-    "address": "1078 Old Sackville Rd, Middle Sackville, NS B4E 3A6",
-    "phone": "+1 902-832-1313",
-    "website": "https://www.arbormemorial.ca/en/oakridge.html%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3D0061_oakridge_google-my-business",
-    "rating": 3.8,
-    "reviews": 19,
-    "place_id": "ChIJJbORrUqPWUsROXo-okLficE"
-  },
-  {
     "name": "TK Barnard Funeral Homes",
     "city": "Bedford",
     "state": "Nova Scotia",
@@ -231,17 +220,6 @@
     "place_id": "ChIJVzheDprhZ0sRKIRm7ahuLbM"
   },
   {
-    "name": "Forest Haven Memorial Gardens",
-    "city": "Sydney",
-    "state": "Nova Scotia",
-    "address": "1510 Grand Lake Rd, Sydney, NS B1M 1A1",
-    "phone": "+1 902-562-2005",
-    "website": "http://www.foresthaven.ca/",
-    "rating": 4.3,
-    "reviews": 13,
-    "place_id": "ChIJbUpkKOvjZ0sRNSuIaOawMAc"
-  },
-  {
     "name": "Jobes J M Funeral Home Ltd",
     "city": "Sydney Mines",
     "state": "Nova Scotia",
@@ -396,17 +374,6 @@
     "place_id": "ChIJNQLnOzTYXEsR5P7C_jk5VQ0"
   },
   {
-    "name": "Dignity Memorial",
-    "city": "Glace Bay",
-    "state": "Nova Scotia",
-    "address": "71 Union St, Glace Bay, NS B1A 2P3",
-    "phone": "+1 902-849-7520",
-    "website": "https://www.dignitymemorial.com/en-ca/funeral-homes/nova-scotia/glace-bay/patten-funeral-home/3180",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVWFmM_hZ0sRAnF76e86BDQ"
-  },
-  {
     "name": "Giffin G W Funeral Home Ltd",
     "city": "Cross Roads Country Harbour",
     "state": "Nova Scotia",
@@ -438,17 +405,6 @@
     "rating": 4.7,
     "reviews": 12,
     "place_id": "ChIJQYFqMRKpWUsRYI6KaJ6pDUY"
-  },
-  {
-    "name": "East Coast Memorial - Coldbrook",
-    "city": "Coldbrook",
-    "state": "Nova Scotia",
-    "address": "34 Coldbrook Village Park Dr, Coldbrook, NS B4R 1B9",
-    "phone": "+1 902-679-1793",
-    "website": "https://www.eastcoastmemorial.ca/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJTbub3E1bWEsR4FANECaFCTs"
   },
   {
     "name": "Eastern Passage Community Funeral Home",
@@ -570,17 +526,6 @@
     "rating": 4.4,
     "reviews": 22,
     "place_id": "ChIJ96BxsDNJX0sRjr1xcmBP_bo"
-  },
-  {
-    "name": "Classic Memorials",
-    "city": "Amherst",
-    "state": "Nova Scotia",
-    "address": "70 Church St, Amherst, NS B4H 3B3",
-    "phone": "+1 902-667-8777",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJLVsNsDNJX0sRE-6MUBGpzFw"
   },
   {
     "name": "White Family Funeral Home and Cremation Services",
@@ -759,17 +704,6 @@
     "place_id": "ChIJSYgxuRIkWksRNBW9uxWJcZQ"
   },
   {
-    "name": "Dartmouth Memorial Gardens Property Management",
-    "city": "Lake Loon",
-    "state": "Nova Scotia",
-    "address": "59 Montague Rd, Lake Loon, NS B2W 3V5",
-    "phone": "+1 902-435-1888",
-    "website": "https://www.arbormemorial.ca/en/dartmouth.html",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJk1sBsVEkWksRXV-n-NreqG4"
-  },
-  {
     "name": "Rowlings Funeral Home",
     "city": "Musquodoboit Harbour",
     "state": "Nova Scotia",
@@ -801,17 +735,6 @@
     "rating": 4.3,
     "reviews": 6,
     "place_id": "ChIJFbC8ZR2mWUsRL_uWuypzjbw"
-  },
-  {
-    "name": "Rebirth Pet Cremations Inc.",
-    "city": "Bedford",
-    "state": "Nova Scotia",
-    "address": "306 Bluewater Rd Unit 1, Bedford, NS B4B 1J6",
-    "phone": "+1 902-990-0157",
-    "website": "https://www.rebirthpetcremations.ca/",
-    "rating": 4.8,
-    "reviews": 33,
-    "place_id": "ChIJnRqQzgiLWUsRX3P-JoOsk-g"
   },
   {
     "name": "Arimathea Funeral Co-op Ltd",
@@ -1021,17 +944,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJi7iOGdm_VksR_conostn3tc"
-  },
-  {
-    "name": "Peaceful Acres Pet Cemetery & Crematorium",
-    "city": "Ellershouse",
-    "state": "Nova Scotia",
-    "address": "250 Collier Rd W, Ellershouse, NS B0N 1L0",
-    "phone": "+1 902-499-9289",
-    "website": "http://peacefulacres.ca/",
-    "rating": 4.7,
-    "reviews": 24,
-    "place_id": "ChIJAQAAADAuXUsRjx4m35nikyw"
   },
   {
     "name": "West Pubnico Funeral Service",

@@ -352,17 +352,6 @@
     "place_id": "ChIJF8L6wvfrMIYR5IDt_5A7VLk"
   },
   {
-    "name": "Thomas Chapel",
-    "city": "Mansfield",
-    "state": "Louisiana",
-    "address": "Mansfield, LA 71052",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJmxLseKPOMIYRBMBvG6gp8fQ"
-  },
-  {
     "name": "Guidry Funeral Home Inc",
     "city": "Church Point",
     "state": "Louisiana",
@@ -515,28 +504,6 @@
     "rating": 4.2,
     "reviews": 52,
     "place_id": "ChIJh1tgL6owLoYRgDnM4-k4Grs"
-  },
-  {
-    "name": "Golden Monument Company",
-    "city": "Bastrop",
-    "state": "Louisiana",
-    "address": "2016 E Madison Ave, Bastrop, LA 71220",
-    "phone": "+1 318-281-3171",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJN8vA9GlhLoYRu1xWnN024ho"
-  },
-  {
-    "name": "B&S Memorials, Inc.",
-    "city": "Bastrop",
-    "state": "Louisiana",
-    "address": "303 N Franklin St, Bastrop, LA 71220",
-    "phone": "+1 318-239-2404",
-    "website": "http://www.bandsmemorials.com/",
-    "rating": 5.0,
-    "reviews": 13,
-    "place_id": "ChIJBZKo2cNnLoYRoRiA3BaSs50"
   },
   {
     "name": "Memorial Funeral Home",
@@ -748,17 +715,6 @@
     "place_id": "ChIJv-de68C1JoYRTlSawTJnuz8"
   },
   {
-    "name": "Pinecrest Memorial Gardens",
-    "city": "Covington",
-    "state": "Louisiana",
-    "address": "2260 W 21st Ave, Covington, LA 70433",
-    "phone": "+1 985-892-9222",
-    "website": "http://www.pinecrestmemorialgardens.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJ4f2vuBtdJ4YRX9rjAfegzpg"
-  },
-  {
     "name": "Kramer Funeral Home",
     "city": "Colfax",
     "state": "Louisiana",
@@ -790,17 +746,6 @@
     "rating": 4.4,
     "reviews": 20,
     "place_id": "ChIJm7Nam1ymIIYRcM8E_4TgQig"
-  },
-  {
-    "name": "Garden of Memories Cemetery - KFL",
-    "city": "Metairie",
-    "state": "Louisiana",
-    "address": "3445 N Causeway Blvd STE 500, Metairie, LA 70002",
-    "phone": "+1 850-769-7210",
-    "website": "https://kentforestlawn.com/",
-    "rating": 3.7,
-    "reviews": 3,
-    "place_id": "ChIJZxjduouBk4gR0sXB6N46ols"
   },
   {
     "name": "Glenwood Funeral Home",
@@ -1177,17 +1122,6 @@
     "place_id": "ChIJtZ6YQ9ClIIYRahqbyQ53aHY"
   },
   {
-    "name": "We Casket",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "3035 Jackson Ave Suite 200, New Orleans, LA 70125",
-    "phone": "+1 504-475-4049",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJfZn_t7qlIIYR5gmM9F52JZ0"
-  },
-  {
     "name": "The Mortuary Haunted Mansion",
     "city": "New Orleans",
     "state": "Louisiana",
@@ -1287,17 +1221,6 @@
     "place_id": "ChIJtaynTycdnogRcF55acE0TH8"
   },
   {
-    "name": "Resthaven Memorial Park",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "10400 Old Gentilly Rd, New Orleans, LA 70127",
-    "phone": "+1 504-242-1367",
-    "website": "",
-    "rating": 2.2,
-    "reviews": 16,
-    "place_id": "ChIJn6eXiP4CnogRZPaL2lOsPm0"
-  },
-  {
     "name": "Tharp Funeral Home",
     "city": "Metairie",
     "state": "Louisiana",
@@ -1320,17 +1243,6 @@
     "place_id": "ChIJQ8nyJB_nnYgR24ajj1xMDM0"
   },
   {
-    "name": "Mount Olivet Cemetery",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "2050 Caton St, New Orleans, LA 70122",
-    "phone": "+1 504-335-2200",
-    "website": "https://www.dignitymemorial.com/funeral-homes/louisiana/new-orleans/mount-olivet-cemetery/9781%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 95,
-    "place_id": "ChIJDYtou8eoIIYRo0CRb2PPJjA"
-  },
-  {
     "name": "Jazz Funeral",
     "city": "New Orleans",
     "state": "Louisiana",
@@ -1351,28 +1263,6 @@
     "rating": 5.0,
     "reviews": 26,
     "place_id": "ChIJv_vsgafPIIYRCLqN6xsF0-A"
-  },
-  {
-    "name": "St. Louis Cemetery No. 2",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "300 N Claiborne Ave, New Orleans, LA 70112",
-    "phone": "+1 504-482-5065",
-    "website": "https://nolacatholiccemeteries.org/st-louis-cemetery-2",
-    "rating": 4.0,
-    "reviews": 194,
-    "place_id": "ChIJr9DeDY6lIIYRXpOkOTHUHco"
-  },
-  {
-    "name": "Lafayette Cemetery No. 2",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "2110 Washington Ave, New Orleans, LA 70113",
-    "phone": "+1 504-658-3781",
-    "website": "https://nola.gov/cemeteries/",
-    "rating": 4.7,
-    "reviews": 54,
-    "place_id": "ChIJvwyIZ82lIIYRSkQdeaViEqk"
   },
   {
     "name": "Baloney Funeral Home",
@@ -1417,39 +1307,6 @@
     "rating": 5.0,
     "reviews": 6,
     "place_id": "ChIJw3VbIB_knYgRakaUI9pIhhE"
-  },
-  {
-    "name": "St Roch Cemetery No. 1 ~ Campo Santo",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "1725 St Roch Ave, New Orleans, LA 70117",
-    "phone": "+1 504-596-3050",
-    "website": "https://nolacatholiccemeteries.org/st-roch-cemetery-1",
-    "rating": 4.6,
-    "reviews": 29,
-    "place_id": "ChIJPQLQEp6oIIYR_pQIaBdpjSY"
-  },
-  {
-    "name": "Hope Mausoleum",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "4841 Canal St, New Orleans, LA 70119",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJm4WUPwCvIIYRqzcA7soYKIo"
-  },
-  {
-    "name": "Metairie Cemetery",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "5100 Pontchartrain Blvd, New Orleans, LA 70124",
-    "phone": "",
-    "website": "https://www.dignitymemorial.com/funeral-homes/louisiana/new-orleans/lake-lawn-metairie-funeral-home/9785%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.7,
-    "reviews": 40,
-    "place_id": "ChIJMyx6MnuvIIYRM62RNW4wrC8"
   },
   {
     "name": "Williams Funeral Home",
@@ -1505,149 +1362,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJbxPZObC6IIYRAc75vVMzZCc"
-  },
-  {
-    "name": "Weeping Angel In The Chapman H Hyams Memorial",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "5510 Pontchartrain Blvd, New Orleans, LA 70124",
-    "phone": "",
-    "website": "",
-    "rating": 4.6,
-    "reviews": 130,
-    "place_id": "ChIJ44vPeaGvIIYRBrbq_84CiMA"
-  },
-  {
-    "name": "St Vincent De Paul Cemetery",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "1401 Louisa St, New Orleans, LA 70117",
-    "phone": "+1 504-945-9012",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 16,
-    "place_id": "ChIJXXk8vyumIIYRxO-KKm7mwcw"
-  },
-  {
-    "name": "Hebrew Rest Cemetery #3",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "2101 Pelopidas St, New Orleans, LA 70122",
-    "phone": "+1 504-615-7207",
-    "website": "https://www.hebrewrest.org/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJEXTM0saoIIYR4d0lTE8OlhU"
-  },
-  {
-    "name": "St. Patrick Cemetery No. 2",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "5000 Canal St, New Orleans, LA 70119",
-    "phone": "+1 504-488-4989",
-    "website": "https://nolacatholiccemeteries.org/st-patrick-cemetery-2",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJeXoO33ivIIYRQWnQT4CCiKg"
-  },
-  {
-    "name": "St. Patrick Cemetery No.2 1",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "5000 Canal St, New Orleans, LA 70119",
-    "phone": "+1 504-488-5200",
-    "website": "http://nolacatholiccemeteries.org/cemeteries/st-patrick-cemetery-1/",
-    "rating": 4.3,
-    "reviews": 7,
-    "place_id": "ChIJ0cZfJn-vIIYR0BqJLTjsEkc"
-  },
-  {
-    "name": "St. Louis Cemetery No. 3",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "3421 Esplanade Ave, New Orleans, LA 70119",
-    "phone": "+1 504-482-5065",
-    "website": "https://nolacatholiccemeteries.org/st-louis-cemetery-3",
-    "rating": 4.6,
-    "reviews": 122,
-    "place_id": "ChIJ8cF71VqvIIYR_SliUHh6BjY"
-  },
-  {
-    "name": "Oak and Laurel Cemetery Preservation, LLC",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "4416 Painters St, New Orleans, LA 70122",
-    "phone": "+1 504-602-9718",
-    "website": "http://www.oakandlaurel.com/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJ1fnolCukIIYRYguqKXiQ5wo"
-  },
-  {
-    "name": "Chevra Thilim Memorial Pk Cemetery",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "5000 Iberville St, New Orleans, LA 70119",
-    "phone": "+1 504-889-1144",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 2,
-    "place_id": "ChIJDVcHFHmvIIYRdA1NytjenEI"
-  },
-  {
-    "name": "St Roch Cemetery No. 2",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "1725 Music St, New Orleans, LA 70117",
-    "phone": "+1 504-304-0576",
-    "website": "https://nolacatholiccemeteries.org/st-roch-cemetery-2",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJxZS0Cp6oIIYRzIinIxfma1Q"
-  },
-  {
-    "name": "Greenwood Cemetery",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "5190 Canal Blvd #200, New Orleans, LA 70124",
-    "phone": "+1 504-482-8983",
-    "website": "http://www.greenwoodnola.com/",
-    "rating": 4.6,
-    "reviews": 58,
-    "place_id": "ChIJf_tKt4KvIIYRcQH1QlDoATY"
-  },
-  {
-    "name": "NOLA Cemetery Renewal LLC",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "5190 Canal Blvd #200, New Orleans, LA 70124",
-    "phone": "",
-    "website": "http://www.cemeteryrenewal.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJpXbd4-2lIIYRPssiBWdUNwI"
-  },
-  {
-    "name": "Dispersed of Judah Cemetery",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "4937 Canal St, New Orleans, LA 70119",
-    "phone": "+1 504-861-3693",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJu7MfMHmvIIYRKyaw3kvN9zo"
-  },
-  {
-    "name": "Cypress Grove Cemetery",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "120 City Park Ave, New Orleans, LA 70124",
-    "phone": "+1 504-482-0233",
-    "website": "http://www.greenwoodnola.com/",
-    "rating": 4.9,
-    "reviews": 11,
-    "place_id": "ChIJLc4AVH-vIIYRWY2t8hoEHaA"
   },
   {
     "name": "Landry's Funeral Home Inc",
@@ -2200,17 +1914,6 @@
     "place_id": "ChIJr-rouzAVJIYRtnObm0rc-CE"
   },
   {
-    "name": "Southall Monuments",
-    "city": "Belle Rose",
-    "state": "Louisiana",
-    "address": "131 College Point Ln, Belle Rose, LA 70341",
-    "phone": "+1 225-431-9848",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ74yZcJdPIYYRcoYiwEA4kvs"
-  },
-  {
     "name": "David's Funeral Home",
     "city": "Jeanerette",
     "state": "Louisiana",
@@ -2288,17 +1991,6 @@
     "place_id": "ChIJd5E1LZMuIYYR5lPDc5HMkOY"
   },
   {
-    "name": "Bergeron Memorial Inc",
-    "city": "Morgan City",
-    "state": "Louisiana",
-    "address": "318 Federal Ave, Morgan City, LA 70380",
-    "phone": "+1 985-385-2672",
-    "website": "",
-    "rating": 3.3,
-    "reviews": 3,
-    "place_id": "ChIJxXGoSfhhIYYRX0Li3Gv_V8Y"
-  },
-  {
     "name": "Wesley Funeral Home of Plaquemine",
     "city": "Plaquemine",
     "state": "Louisiana",
@@ -2374,28 +2066,6 @@
     "rating": 4.8,
     "reviews": 20,
     "place_id": "ChIJcwAVPkxMJYYRP3GjJ6Wv-ms"
-  },
-  {
-    "name": "Oubre Memorials and Burial Vaults",
-    "city": "New Iberia",
-    "state": "Louisiana",
-    "address": "806 W Washington St, New Iberia, LA 70560",
-    "phone": "+1 337-367-9260",
-    "website": "https://oubrememorials.net/",
-    "rating": 4.6,
-    "reviews": 9,
-    "place_id": "ChIJ85gxpX6CI4YR33bDDU0-cLE"
-  },
-  {
-    "name": "Newton Vault LLC",
-    "city": "Houma",
-    "state": "Louisiana",
-    "address": "142 Smith Ln, Houma, LA 70360",
-    "phone": "+1 985-381-6784",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJUyXjkDUFIYYRiym7WhMaZNk"
   },
   {
     "name": "Fall Creek Funeral Home of Louisiana",
@@ -2585,17 +2255,6 @@
     "place_id": "ChIJeUZAl10CJIYRhdJRS1NorEg"
   },
   {
-    "name": "Jefferson Memorial Gardens",
-    "city": "St Rose",
-    "state": "Louisiana",
-    "address": "11316 River Rd, St Rose, LA 70087",
-    "phone": "+1 504-464-0571",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 10,
-    "place_id": "ChIJmxJKPevHIIYRf0HofRPOJsU"
-  },
-  {
     "name": "Hambrick's Family Mortuary",
     "city": "Gonzales",
     "state": "Louisiana",
@@ -2651,28 +2310,6 @@
     "place_id": "ChIJm1HI4iYeJIYR1c7WuffjtsQ"
   },
   {
-    "name": "Berwick Memorial Cemetery",
-    "city": "Berwick",
-    "state": "Louisiana",
-    "address": "Fourth St, Berwick, LA 70342",
-    "phone": "+1 985-384-8858",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 6,
-    "place_id": "ChIJvfYOwazYI4YRa9dkOm_UUns"
-  },
-  {
-    "name": "Bayou Paws Cremations",
-    "city": "Bourg",
-    "state": "Louisiana",
-    "address": "130 Bourg Larose Hwy, Bourg, LA 70343",
-    "phone": "+1 985-594-9832",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 17,
-    "place_id": "ChIJlR45Jp_9IIYR7dKkJTb8FZE"
-  },
-  {
     "name": "Affordable Funeral Home, LLC",
     "city": "Lacombe",
     "state": "Louisiana",
@@ -2682,17 +2319,6 @@
     "rating": 5.0,
     "reviews": 47,
     "place_id": "ChIJ_ZGkean5nYgR7r-7SI4VwAM"
-  },
-  {
-    "name": "Mark Rodrique's Burial Vaults",
-    "city": "Donaldsonville",
-    "state": "Louisiana",
-    "address": "2001 LA-308, Donaldsonville, LA 70346",
-    "phone": "+1 225-473-1015",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJ5-GlPLFNIYYR3Kr8bDE6ATM"
   },
   {
     "name": "Greene Funeral Home and Cremation Service, LLC",
@@ -2761,17 +2387,6 @@
     "place_id": "ChIJJxLFnVxeMYYRbnwjFcJ6hZk"
   },
   {
-    "name": "Pet Angel Memorial Center - Louisiana",
-    "city": "Harvey",
-    "state": "Louisiana",
-    "address": "2317 Washington Ave, Harvey, LA 70058",
-    "phone": "+1 504-362-3311",
-    "website": "https://www.petangelmemorialcenter.com/",
-    "rating": 4.2,
-    "reviews": 38,
-    "place_id": "ChIJgdiPUUmhIIYRou2uGrAwo-Q"
-  },
-  {
     "name": "LN Hughes Funeral Services",
     "city": "Ponchatoula",
     "state": "Louisiana",
@@ -2781,17 +2396,6 @@
     "rating": 5.0,
     "reviews": 30,
     "place_id": "ChIJGcEDpuE_J4YRVEgs3ilM2hU"
-  },
-  {
-    "name": "Saint Louis Chapel",
-    "city": "Houma",
-    "state": "Louisiana",
-    "address": "2226 Bayou Blue Rd, Houma, LA 70364",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ4fHgZqIbIYYRXbzp-UVJ45o"
   },
   {
     "name": "Rush Funeral Home Inc",
@@ -2825,17 +2429,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJyUxY71JbO4YRMJ3aW6gIUXg"
-  },
-  {
-    "name": "E & L Granite Monument Inc",
-    "city": "Houma",
-    "state": "Louisiana",
-    "address": "7394 W Park Ave, Houma, LA 70364",
-    "phone": "+1 985-879-2351",
-    "website": "",
-    "rating": 3.6,
-    "reviews": 0,
-    "place_id": "ChIJgbTGQjIFIYYR7xs-r4T4oT8"
   },
   {
     "name": "MJR Friendly Services Funeral Home",
@@ -2959,17 +2552,6 @@
     "place_id": "ChIJVVVR5-YEIYYRItRn32UsFMk"
   },
   {
-    "name": "Morgan City Cemetery",
-    "city": "Morgan City",
-    "state": "Louisiana",
-    "address": "450 Myrtle St, Morgan City, LA 70380",
-    "phone": "+1 985-380-4660",
-    "website": "",
-    "rating": 4.1,
-    "reviews": 8,
-    "place_id": "ChIJ_eX4cSdiIYYRHZFnmFvtqG0"
-  },
-  {
     "name": "Guidry Funeral Home Inc",
     "city": "Church Point",
     "state": "Louisiana",
@@ -3012,28 +2594,6 @@
     "rating": 5.0,
     "reviews": 3,
     "place_id": "ChIJcT6TEoX0IIYR18NIxxCXors"
-  },
-  {
-    "name": "Our Lady of the Isle Catholic Cemetery",
-    "city": "Grand Isle",
-    "state": "Louisiana",
-    "address": "179 Landry Ln, Grand Isle, LA 70358",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJfX3CagDXn4gRfr85TA4BZ04"
-  },
-  {
-    "name": "Cheniere Cemetery",
-    "city": "Grand Isle",
-    "state": "Louisiana",
-    "address": "Grand Isle, LA 70358",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJAQAA8z53IIYRDd8RmJAnxIg"
   },
   {
     "name": "Miguez Funeral Home & Cremation Services",
@@ -3267,17 +2827,6 @@
     "place_id": "ChIJqYbsINNmJ4YRXXciHM5B-Kg"
   },
   {
-    "name": "St. James Catholic Chapel",
-    "city": "Thibodaux",
-    "state": "Louisiana",
-    "address": "1278 Choctaw Rd, Thibodaux, LA 70301",
-    "phone": "+1 985-633-9431",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJWZG2DewjIYYRUdT3dIWsiEI"
-  },
-  {
     "name": "King's Funeral Home",
     "city": "Homer",
     "state": "Louisiana",
@@ -3474,17 +3023,6 @@
     "rating": 5.0,
     "reviews": 62,
     "place_id": "ChIJ97lica2UJIYRmRSu-3XUP1o"
-  },
-  {
-    "name": "Bourgeois Casket Company, Inc.",
-    "city": "Lawtell",
-    "state": "Louisiana",
-    "address": "10341 Lawler Hwy, Lawtell, LA 70550",
-    "phone": "+1 337-543-6407",
-    "website": "http://bourgeoiscasket.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJwSFe35yeJIYR7QwN2rzF3MM"
   },
   {
     "name": "Melancon Funeral Home Inc",
@@ -3751,17 +3289,6 @@
     "place_id": "ChIJS-TNHu4xJIYRRZsOrCyQUVY"
   },
   {
-    "name": "Elmo Simmons & Son Burial Vaults and Cemetery Services",
-    "city": "Morganza",
-    "state": "Louisiana",
-    "address": "8861 Callegan Ln, Morganza, LA 70759",
-    "phone": "+1 225-694-2153",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 31,
-    "place_id": "ChIJpUV0TrlIJIYRjBYqCVx0aUg"
-  },
-  {
     "name": "Melancon Funeral Home Inc",
     "city": "Arnaudville",
     "state": "Louisiana",
@@ -3872,17 +3399,6 @@
     "place_id": "ChIJk23DFolLJYYReyD-SVplu2s"
   },
   {
-    "name": "Greenwood Memorials",
-    "city": "Pineville",
-    "state": "Louisiana",
-    "address": "3105 Frontage Rd, Pineville, LA 71360",
-    "phone": "",
-    "website": "https://greenwoodmemorials.com/",
-    "rating": 3.7,
-    "reviews": 0,
-    "place_id": "ChIJVVWlxF5MJYYR09MptV5O_40"
-  },
-  {
     "name": "Hixson Brothers Funeral Homes",
     "city": "Alexandria",
     "state": "Louisiana",
@@ -3892,17 +3408,6 @@
     "rating": 5.0,
     "reviews": 108,
     "place_id": "ChIJDTmrqEdLJYYRbh3eCrJ7Dss"
-  },
-  {
-    "name": "Greenwood Memorial Park Cemetery",
-    "city": "Pineville",
-    "state": "Louisiana",
-    "address": "2202 Military Hwy, Pineville, LA 71360",
-    "phone": "+1 318-640-1400",
-    "website": "http://www.greenwoodmemorials.com/",
-    "rating": 4.4,
-    "reviews": 0,
-    "place_id": "ChIJ7dPHoYdMJYYRL2G6-31BgXY"
   },
   {
     "name": "Miller & Hill Funeral Directors",
@@ -4136,17 +3641,6 @@
     "place_id": "ChIJM_VndDZLJYYR0aS9oqe6nb0"
   },
   {
-    "name": "Dauzat Vaults, LLC",
-    "city": "Marksville",
-    "state": "Louisiana",
-    "address": "751 LA-453, Marksville, LA 71351",
-    "phone": "+1 318-264-3480",
-    "website": "http://www.dauzatvaults.com/",
-    "rating": 4.2,
-    "reviews": 10,
-    "place_id": "ChIJZdGd9MUVJYYR2T3FsU5gFWs"
-  },
-  {
     "name": "Magnolia Funeral Home",
     "city": "Alexandria",
     "state": "Louisiana",
@@ -4211,17 +3705,6 @@
     "rating": 4.6,
     "reviews": 9,
     "place_id": "ChIJeaXfIrSJJoYRHCmReNxAZrU"
-  },
-  {
-    "name": "Manny's Vault's & Monument's",
-    "city": "Alexandria",
-    "state": "Louisiana",
-    "address": "2624 Main St, Alexandria, LA 71302",
-    "phone": "+1 318-481-5044",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJz14j6sVLJYYRSxqw7U2oAuM"
   },
   {
     "name": "Crain Funeral Home Inc",
@@ -4290,17 +3773,6 @@
     "place_id": "ChIJbyPGHoJLKYYRdvvOtZbw834"
   },
   {
-    "name": "Casket Planet",
-    "city": "Tallulah",
-    "state": "Louisiana",
-    "address": "613 E Green St, Tallulah, LA 71282",
-    "phone": "+1 318-341-6287",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ1cZIYxArKYYR72TA6YVaQsE"
-  },
-  {
     "name": "Brown-Holley Funeral Home",
     "city": "Rayville",
     "state": "Louisiana",
@@ -4310,17 +3782,6 @@
     "rating": 4.9,
     "reviews": 7,
     "place_id": "ChIJO9X1DXz5LoYRnWWBUn07xHQ"
-  },
-  {
-    "name": "Thomas Chapel",
-    "city": "Tallulah",
-    "state": "Louisiana",
-    "address": "Tallulah, LA 71282",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJZdkOw3zYKIYRcF5GxvdIjbo"
   },
   {
     "name": "McFarland Funeral Companies",
@@ -4442,17 +3903,6 @@
     "rating": 4.3,
     "reviews": 18,
     "place_id": "ChIJUThQdSpaO4YRcuF9TQXG_aM"
-  },
-  {
-    "name": "Forest Lawn Memorial Park",
-    "city": "Ball",
-    "state": "Louisiana",
-    "address": "4000 Monroe Hwy, Ball, LA 71405",
-    "phone": "+1 318-641-3000",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 17,
-    "place_id": "ChIJx_QEjktMJYYRMkM17pMqVPg"
   },
   {
     "name": "Jenkins Funeral Home",
@@ -4719,17 +4169,6 @@
     "place_id": "ChIJ7_0e6FkmO4YRJTRwe9ONIKo"
   },
   {
-    "name": "Sumbler Vault Services",
-    "city": "Glenmora",
-    "state": "Louisiana",
-    "address": "601 Pecan Ave, Glenmora, LA 71433",
-    "phone": "+1 318-748-4811",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJ3d0BncTQOoYR6BPRJx3mezs"
-  },
-  {
     "name": "Heritage Funeral Home | Moss Bluff",
     "city": "Lake Charles",
     "state": "Louisiana",
@@ -4796,39 +4235,6 @@
     "place_id": "ChIJHeJooVFrO4YRap-qtzsXCf0"
   },
   {
-    "name": "Matthews Memorial Health Care",
-    "city": "Alexandria",
-    "state": "Louisiana",
-    "address": "5100 Jackson St Ext, Alexandria, LA 71303",
-    "phone": "+1 318-445-5215",
-    "website": "https://www.matthewsmemorialnursing.com/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJ5d8q3hm1OoYR7JKlJqYOfnE"
-  },
-  {
-    "name": "Olla Monument",
-    "city": "Olla",
-    "state": "Louisiana",
-    "address": "3207 Central Ave, Olla, LA 71465",
-    "phone": "+1 318-495-5146",
-    "website": "",
-    "rating": 3.1,
-    "reviews": 22,
-    "place_id": "ChIJwRiGZxXpL4YREo-A9tSMqiQ"
-  },
-  {
-    "name": "Campbell Monument Co",
-    "city": "Provencal",
-    "state": "Louisiana",
-    "address": "1788 LA-117, Provencal, LA 71468",
-    "phone": "+1 318-472-6160",
-    "website": "http://www.campbellmonuments.com/",
-    "rating": 4.8,
-    "reviews": 27,
-    "place_id": "ChIJb-ColJWDMIYRcaA2_SjmImY"
-  },
-  {
     "name": "Community Funeral Home",
     "city": "Jonesboro",
     "state": "Louisiana",
@@ -4838,17 +4244,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJoQfnqho0MIYRfGc5CymU7YI"
-  },
-  {
-    "name": "Speciality Caskets & Urns LLC",
-    "city": "Jonesboro",
-    "state": "Louisiana",
-    "address": "800 Pershing Hwy, Jonesboro, LA 71251",
-    "phone": "+1 318-259-3305",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJQ8wqsj40MIYRXIvwE_aD1Io"
   },
   {
     "name": "Griffin Funeral Home",
@@ -4950,17 +4345,6 @@
     "place_id": "ChIJvcW-57lmLoYRtVV_ce7eei4"
   },
   {
-    "name": "Z & R Monuments",
-    "city": "Baskin",
-    "state": "Louisiana",
-    "address": "1158 LA-15, Baskin, LA 71219",
-    "phone": "+1 318-439-8571",
-    "website": "http://zandrsolutions.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJf8KlM8ud0iQRefX119oZybg"
-  },
-  {
     "name": "Cox Funeral Home",
     "city": "Bastrop",
     "state": "Louisiana",
@@ -4981,28 +4365,6 @@
     "rating": 5.0,
     "reviews": 11,
     "place_id": "ChIJUcSrm6XSNoYRGVGWXfjhGbI"
-  },
-  {
-    "name": "Alexandria Memorial Gardens",
-    "city": "Woodworth",
-    "state": "Louisiana",
-    "address": "8855 US-165, Woodworth, LA 71485",
-    "phone": "+1 318-487-4278",
-    "website": "https://www.alexandriamemorialgardens.com/",
-    "rating": 4.5,
-    "reviews": 10,
-    "place_id": "ChIJd9dkYKnLOoYRqivv1Tpetog"
-  },
-  {
-    "name": "Wale cemetery",
-    "city": "Woodworth",
-    "state": "Louisiana",
-    "address": "Kitsatchie, Forestry Rd #208, Woodworth, LA",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJB6UCUADLOoYRXvs93j1kd-k"
   },
   {
     "name": "W A White Funeral Home",
@@ -5170,28 +4532,6 @@
     "place_id": "ChIJHTtt42dILoYRQzpZ89h92Ak"
   },
   {
-    "name": "Mulhearn Memorial Park Cemetery",
-    "city": "Monroe",
-    "state": "Louisiana",
-    "address": "623 US-80, Monroe, LA 71203",
-    "phone": "+1 318-343-1511",
-    "website": "http://mulhearnmemorialpark.com/",
-    "rating": 4.0,
-    "reviews": 5,
-    "place_id": "ChIJhXSninBFLoYR3lr28r1vxDQ"
-  },
-  {
-    "name": "Resting Legacy Memorials",
-    "city": "West Monroe",
-    "state": "Louisiana",
-    "address": "410 N 6th St Suite #4, West Monroe, LA 71291",
-    "phone": "+1 318-439-5193",
-    "website": "http://www.restinglegacy.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJl7KGE3RJLoYRi0VogybcOA8"
-  },
-  {
     "name": "Baker Funeral Home",
     "city": "Baker",
     "state": "Louisiana",
@@ -5302,17 +4642,6 @@
     "place_id": "ChIJ9_cX9Pe6LoYR95sRFAJn-v0"
   },
   {
-    "name": "B&S Memorials, Inc.",
-    "city": "Ruston",
-    "state": "Louisiana",
-    "address": "123 Pelican Blvd, Ruston, LA 71270",
-    "phone": "+1 318-319-2331",
-    "website": "https://www.bandsmemorials.com/",
-    "rating": 5.0,
-    "reviews": 26,
-    "place_id": "ChIJkYeTvSzFMYYRUmcsrz8zAJ8"
-  },
-  {
     "name": "Kilpatrick Funeral Home",
     "city": "Ruston",
     "state": "Louisiana",
@@ -5357,17 +4686,6 @@
     "place_id": "ChIJcVtVSxDFMYYRlBiTOc0PLyM"
   },
   {
-    "name": "Thornburg Monuments",
-    "city": "Choudrant",
-    "state": "Louisiana",
-    "address": "197 Par Rd 48, Choudrant, LA 71227",
-    "phone": "+1 318-768-4551",
-    "website": "",
-    "rating": 3.3,
-    "reviews": 4,
-    "place_id": "ChIJtegzpdgnLoYRG9LBYZ5NG_U"
-  },
-  {
     "name": "Farrar Funeral Home",
     "city": "Farmerville",
     "state": "Louisiana",
@@ -5379,61 +4697,6 @@
     "place_id": "ChIJXb62SpYeLoYRBace2e84HWM"
   },
   {
-    "name": "Paradise Westside Chapel",
-    "city": "Arcadia",
-    "state": "Louisiana",
-    "address": "3201 6th St, Arcadia, LA 71001",
-    "phone": "+1 318-263-9438",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJwSGtlC-7MYYRPS6-GMOLLlU"
-  },
-  {
-    "name": "Memorial Monuments of Louisiana",
-    "city": "Sterlington",
-    "state": "Louisiana",
-    "address": "9850 US-165, Sterlington, LA 71280",
-    "phone": "+1 318-366-3612",
-    "website": "https://monumentsofla.godaddysites.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJSW1ggENDLoYRykZRBPmM27w"
-  },
-  {
-    "name": "Boudreaux Monument Co",
-    "city": "West Monroe",
-    "state": "Louisiana",
-    "address": "502 Washington St, West Monroe, LA 71292",
-    "phone": "+1 318-388-1697",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 56,
-    "place_id": "ChIJlV7Kd643LoYRgUtG2Cn7Wk8"
-  },
-  {
-    "name": "Forever Friends Pet Crematory",
-    "city": "Dubach",
-    "state": "Louisiana",
-    "address": "3942 LA-822, Dubach, LA 71235",
-    "phone": "+1 318-265-9563",
-    "website": "http://www.foreverfriendspetcrematory.com/",
-    "rating": 3.4,
-    "reviews": 10,
-    "place_id": "ChIJS1u0z1JGLoYRVjcNSlhVBCw"
-  },
-  {
-    "name": "William Chapel",
-    "city": "Collinston",
-    "state": "Louisiana",
-    "address": "Collinston, LA 71229",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ5Y-WuQleLoYRfeuGw9Zquhk"
-  },
-  {
     "name": "Brannum Funeral Home",
     "city": "Oak Grove",
     "state": "Louisiana",
@@ -5443,17 +4706,6 @@
     "rating": 2.0,
     "reviews": 1,
     "place_id": "ChIJ6UeYP_K6LoYR_DiP8n2Dt0c"
-  },
-  {
-    "name": "Grant Burial & Vault Service",
-    "city": "Downsville",
-    "state": "Louisiana",
-    "address": "12420 LA-15, Downsville, LA 71234",
-    "phone": "+1 318-982-9150",
-    "website": "http://grantburialandvaultservice.com/about_us",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVcm8STAiLoYRG5xsV91nqZQ"
   },
   {
     "name": "Kilpatrick's Rose-Neath Funeral Homes",
@@ -5489,28 +4741,6 @@
     "place_id": "ChIJB3xfPw8zMYYRNUZGfTzb8Bg"
   },
   {
-    "name": "Frantom Chapel Church",
-    "city": "Eros",
-    "state": "Louisiana",
-    "address": "1560 Par Rd 281, Eros, LA 71238",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJcUJH96ErLoYRSa1Unnas4WM"
-  },
-  {
-    "name": "Roselawn Memorial Gardens",
-    "city": "Calhoun",
-    "state": "Louisiana",
-    "address": "451 LA-151 N, Calhoun, LA 71225",
-    "phone": "+1 318-644-5212",
-    "website": "http://www.roselawncalhoun.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJU1ral_YlLoYRufzIEn2SLQU"
-  },
-  {
     "name": "Forest Park Funeral Home",
     "city": "Shreveport",
     "state": "Louisiana",
@@ -5520,17 +4750,6 @@
     "rating": 4.9,
     "reviews": 47,
     "place_id": "ChIJqf83OUvNNoYRirAf_q4Hv_Y"
-  },
-  {
-    "name": "Grambling Memorial Gardens",
-    "city": "Grambling",
-    "state": "Louisiana",
-    "address": "US-80, Grambling, LA 71245",
-    "phone": "+1 318-247-6912",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 0,
-    "place_id": "ChIJuTHK6Sl-hIgRIn6qPX5C72s"
   },
   {
     "name": "Miguez Funeral Home & Cremation Services",
@@ -5553,17 +4772,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJJ0Lx43ZLJYYRaFPzKjYr5Ns"
-  },
-  {
-    "name": "St. Peter Catholic Church & Cemetery",
-    "city": "Bordelonville",
-    "state": "Louisiana",
-    "address": "4702 LA-451, Bordelonville, LA 71320",
-    "phone": "+1 318-997-2151",
-    "website": "https://www.diocesealex.org/church/st-peter-church/",
-    "rating": 4.7,
-    "reviews": 22,
-    "place_id": "ChIJ_____z-hJYYRYRDXetDCqWw"
   },
   {
     "name": "Magnolia Funeral Home",
@@ -5599,17 +4807,6 @@
     "place_id": "ChIJVUn2v5jFJIYRK0s-C6hGbyo"
   },
   {
-    "name": "Fort Beauregard Veteran's Memorial Park",
-    "city": "Harrisonburg",
-    "state": "Louisiana",
-    "address": "Old Columbia Rd, Harrisonburg, LA 71340",
-    "phone": "",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 6,
-    "place_id": "ChIJZ9mqaJ-CL4YRzU09iPRXq-U"
-  },
-  {
     "name": "Martin & Castille Funeral Home",
     "city": "Lafayette",
     "state": "Louisiana",
@@ -5619,28 +4816,6 @@
     "rating": 4.8,
     "reviews": 165,
     "place_id": "ChIJKVXyz4edJIYR3i6mgFlXk4E"
-  },
-  {
-    "name": "Memorials Unlimited",
-    "city": "Oakdale",
-    "state": "Louisiana",
-    "address": "1531 LA-10, Oakdale, LA 71463",
-    "phone": "+1 318-335-2612",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJDdscnScnO4YRk8w8qVNMBHM"
-  },
-  {
-    "name": "Alexandria National Cemetery",
-    "city": "Pineville",
-    "state": "Louisiana",
-    "address": "209 E Shamrock St, Pineville, LA 71360",
-    "phone": "+1 318-449-1793",
-    "website": "https://www.cem.va.gov/cems/nchp/AlexandriaLA.asp",
-    "rating": 4.6,
-    "reviews": 7,
-    "place_id": "ChIJJ2WDG2VLJYYRcUIJHzcSffE"
   },
   {
     "name": "Boone Funeral Home",
@@ -5676,17 +4851,6 @@
     "place_id": "ChIJ9Y2Bt2kdMYYROXOTSku0WhY"
   },
   {
-    "name": "Central Monument",
-    "city": "Haughton",
-    "state": "Louisiana",
-    "address": "4600 US-80, Haughton, LA 71037",
-    "phone": "+1 318-949-2854",
-    "website": "http://centralmonument.com/",
-    "rating": 4.9,
-    "reviews": 85,
-    "place_id": "ChIJwSiiVw06MYYRA-1casEWF2c"
-  },
-  {
     "name": "Choice Funeral Home",
     "city": "Shreveport",
     "state": "Louisiana",
@@ -5720,17 +4884,6 @@
     "place_id": "ChIJk5mKbwATMYYRdhP0J5g7WUo"
   },
   {
-    "name": "Hill Crest Memorial Park",
-    "city": "Haughton",
-    "state": "Louisiana",
-    "address": "601 US-80, Haughton, LA 71037",
-    "phone": "+1 318-949-9415",
-    "website": "https://www.dignitymemorial.com/funeral-homes/louisiana/haughton/hill-crest-memorial-funeral-home/4039%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJdb-NgiAxMYYRAA5dGgH2Wig"
-  },
-  {
     "name": "Rest Assured Memorial Funeral home",
     "city": "Bossier City",
     "state": "Louisiana",
@@ -5740,39 +4893,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJkzsR3iQzMYYRvOVHvLSWD_k"
-  },
-  {
-    "name": "Batesville Casket Co",
-    "city": "Bossier City",
-    "state": "Louisiana",
-    "address": "4905 Shed Rd, Bossier City, LA 71111",
-    "phone": "+1 318-752-9400",
-    "website": "https://www.batesville.com/",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJ_cqk_t4zMYYROKX5xIys1a4"
-  },
-  {
-    "name": "Rose-Neath Cemetery",
-    "city": "Bossier City",
-    "state": "Louisiana",
-    "address": "5185 Swan Lake Spur, Bossier City, LA 71111",
-    "phone": "+1 318-746-9344",
-    "website": "https://www.roseneathcemetery.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJwRfRwSQ0MYYRhFz4iEDv2wA"
-  },
-  {
-    "name": "Edmonds Monument Company",
-    "city": "Jonesboro",
-    "state": "Louisiana",
-    "address": "129 Allen Ave, Jonesboro, LA 71251",
-    "phone": "+1 318-259-6402",
-    "website": "http://www.edmondsmonument.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJy0KmVRg0MIYRBvFBsbnFxfE"
   },
   {
     "name": "Kilpatrick's Rose-Neath Funeral Homes",
@@ -5817,28 +4937,6 @@
     "rating": 4.5,
     "reviews": 10,
     "place_id": "ChIJcw0gMEDNNoYRFf7WlmS7eHU"
-  },
-  {
-    "name": "Orleans Casket Co",
-    "city": "Shreveport",
-    "state": "Louisiana",
-    "address": "1126 Hawn Ave, Shreveport, LA 71107",
-    "phone": "+1 318-425-4258",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJa-Gm9NvMNoYRiKrPXW_vOhk"
-  },
-  {
-    "name": "Thomas Chapel",
-    "city": "Mansfield",
-    "state": "Louisiana",
-    "address": "Mansfield, LA 71052",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJmxLseKPOMIYRBMBvG6gp8fQ"
   },
   {
     "name": "Bailey Funeral Home",
@@ -5907,17 +5005,6 @@
     "place_id": "ChIJeWbVaELSNoYR9f6fu9P-fFQ"
   },
   {
-    "name": "Forest Park Cemetery West",
-    "city": "Shreveport",
-    "state": "Louisiana",
-    "address": "4000 Meriwether Rd, Shreveport, LA 71109",
-    "phone": "+1 318-686-1461",
-    "website": "http://www.forestparkwestcemetery.com/",
-    "rating": 4.1,
-    "reviews": 98,
-    "place_id": "ChIJBSigkdXTNoYR_BcVjfDir3w"
-  },
-  {
     "name": "Agape Funeral Home Inc",
     "city": "Shreveport",
     "state": "Louisiana",
@@ -5938,17 +5025,6 @@
     "rating": 4.5,
     "reviews": 24,
     "place_id": "ChIJwYU9xHHNNoYRZvSeMOdz2Fk"
-  },
-  {
-    "name": "Noel Memorial UMC",
-    "city": "Shreveport",
-    "state": "Louisiana",
-    "address": "520 Herndon St, Shreveport, LA 71101",
-    "phone": "+1 318-221-5207",
-    "website": "http://www.noelumc.org/",
-    "rating": 4.6,
-    "reviews": 81,
-    "place_id": "ChIJC_Ect7MyMYYRN5cH1MlMqvw"
   },
   {
     "name": "First Family Funeral Home",
@@ -5973,17 +5049,6 @@
     "place_id": "ChIJhw9gWvfSNoYRhjhtPqyfAeY"
   },
   {
-    "name": "Forest Park Cemetery",
-    "city": "Shreveport",
-    "state": "Louisiana",
-    "address": "3700 St Vincent Ave, Shreveport, LA 71103",
-    "phone": "+1 318-861-3544",
-    "website": "http://www.forestparkcemetery.com/",
-    "rating": 4.0,
-    "reviews": 74,
-    "place_id": "ChIJcS7FkKPSNoYRWP8CMflOhEI"
-  },
-  {
     "name": "A&D mortuary",
     "city": "Shreveport",
     "state": "Louisiana",
@@ -5993,61 +5058,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ0cI0uSnNNoYRiGmxhDCd5FA"
-  },
-  {
-    "name": "Lincoln Memorial Park",
-    "city": "Shreveport",
-    "state": "Louisiana",
-    "address": "6915 W 70th St, Shreveport, LA 71129",
-    "phone": "+1 318-603-3120",
-    "website": "http://www.shreveportcemetery.com/",
-    "rating": 4.3,
-    "reviews": 12,
-    "place_id": "ChIJf-H16d_WNoYRjCEq1CyKooM"
-  },
-  {
-    "name": "Monuments of the South",
-    "city": "Shreveport",
-    "state": "Louisiana",
-    "address": "5122 Hollywood Ave, Shreveport, LA 71109",
-    "phone": "+1 318-674-7500",
-    "website": "https://monumentsofthesouth.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJtXN90IXRNoYRBzLHhOhr0W8"
-  },
-  {
-    "name": "Magnolia Trail Memorials",
-    "city": "Shreveport",
-    "state": "Louisiana",
-    "address": "399 Watts Rd, Shreveport, LA 71106",
-    "phone": "+1 318-610-5629",
-    "website": "https://magnoliatrailmemorialsllc.com/%3Futm_campaign%3DGMB",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJi_xSfqjTNoYRPkKqkMqbUsk"
-  },
-  {
-    "name": "Chapel 2",
-    "city": "Barksdale AFB",
-    "state": "Louisiana",
-    "address": "Douhet Dr, Barksdale AFB, LA 71110",
-    "phone": "+1 318-456-2111",
-    "website": "",
-    "rating": 4.1,
-    "reviews": 11,
-    "place_id": "ChIJ1VFvrBIyMYYR04uCm0kh-hE"
-  },
-  {
-    "name": "Chapel 1",
-    "city": "Barksdale AFB",
-    "state": "Louisiana",
-    "address": "Barksdale AFB, LA 71110",
-    "phone": "+1 318-456-2111",
-    "website": "https://www.barksdale.af.mil/",
-    "rating": 4.2,
-    "reviews": 5,
-    "place_id": "ChIJjdkvlBQyMYYROjgspfXQ6BQ"
   },
   {
     "name": "Funeral Directors on Call",
@@ -6061,17 +5071,6 @@
     "place_id": "ChIJKWcPV-QyMYYR1BDQnSowcaM"
   },
   {
-    "name": "Magnolia Trail Memorials",
-    "city": "Bossier City",
-    "state": "Louisiana",
-    "address": "2154 Airline Dr, Bossier City, LA 71111",
-    "phone": "+1 318-708-1909",
-    "website": "https://magnoliatrailmemorialsllc.com/%3Futm_campaign%3Dgmb",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJF2bnA0QSMYYRysXGcfjexjs"
-  },
-  {
     "name": "braxton funeral home",
     "city": "DeRidder",
     "state": "Louisiana",
@@ -6081,17 +5080,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ44Mu3M2yO4YRUR7BfJhdfOY"
-  },
-  {
-    "name": "LUKENS MEMORIALS Monuments and Vaults",
-    "city": "DeRidder",
-    "state": "Louisiana",
-    "address": "5638 US-190, DeRidder, LA 70634",
-    "phone": "+1 337-462-1800",
-    "website": "http://lukens-memorials.com/",
-    "rating": 4.3,
-    "reviews": 9,
-    "place_id": "ChIJNXMpnaW0O4YRfFGO2Cc_NKs"
   },
   {
     "name": "DeRidder Funeral Home",
@@ -6391,17 +5379,6 @@
     "place_id": "ChIJm_ZTPQCpJIYR8xp6-4gGYq0"
   },
   {
-    "name": "Carver Memorial Cemetery",
-    "city": "Shreveport",
-    "state": "Louisiana",
-    "address": "498 Kennie Rd, Shreveport, LA 71106",
-    "phone": "+1 318-686-1168",
-    "website": "",
-    "rating": 1.9,
-    "reviews": 21,
-    "place_id": "ChIJWWMsNW7TNoYRWLd06SfRwp8"
-  },
-  {
     "name": "Brandon G. Thompson Funeral Home",
     "city": "Denham Springs",
     "state": "Louisiana",
@@ -6488,28 +5465,6 @@
     "rating": 4.6,
     "reviews": 16,
     "place_id": "ChIJ06Yu4oCfJoYRFN9mb1vk24M"
-  },
-  {
-    "name": "Seale Monument Co",
-    "city": "Denham Springs",
-    "state": "Louisiana",
-    "address": "1720 S Range Ave, Denham Springs, LA 70726",
-    "phone": "+1 225-664-3341",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJCeWPR-6-JoYRozko0ZlTbwI"
-  },
-  {
-    "name": "Dagney Memorials",
-    "city": "Denham Springs",
-    "state": "Louisiana",
-    "address": "30900 Burgess Rd, Denham Springs, LA 70726",
-    "phone": "+1 225-369-0949",
-    "website": "http://dagneymemorials.com/",
-    "rating": 5.0,
-    "reviews": 6,
-    "place_id": "ChIJdfEXFTmjJoYRDCshWaSWWY4"
   },
   {
     "name": "Charlet Funeral Home",
@@ -6600,28 +5555,6 @@
     "place_id": "ChIJBcOWAEChJoYRR7Puep3WiSU"
   },
   {
-    "name": "Resting Place Memorial Garden",
-    "city": "Baton Rouge",
-    "state": "Louisiana",
-    "address": "14040 Locust St, Baton Rouge, LA 70819",
-    "phone": "+1 225-447-8222",
-    "website": "http://restingplacefuneralhome.com/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJb2iQp1u9JoYR2FA937mx4Es"
-  },
-  {
-    "name": "Southern Memorial Gardens Cemetery",
-    "city": "Baton Rouge",
-    "state": "Louisiana",
-    "address": "3012 Blount Rd, Baton Rouge, LA 70807",
-    "phone": "+1 225-775-0727",
-    "website": "https://www.southernmemorialgardens.net/",
-    "rating": 4.6,
-    "reviews": 57,
-    "place_id": "ChIJA6zWDW2fJoYRwrdVez2Q024"
-  },
-  {
     "name": "Memorial Chapel of God",
     "city": "Baton Rouge",
     "state": "Louisiana",
@@ -6653,50 +5586,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ190T5KCgJoYRLs8FiXtd9es"
-  },
-  {
-    "name": "Roselawn Monuments",
-    "city": "Baton Rouge",
-    "state": "Louisiana",
-    "address": "4042 North St, Baton Rouge, LA 70806",
-    "phone": "+1 225-344-5506",
-    "website": "http://www.roselawnmonument.com/",
-    "rating": 3.5,
-    "reviews": 11,
-    "place_id": "ChIJi0RUc0KhJoYR_fJFIxX2wTY"
-  },
-  {
-    "name": "Heavenly Gates Mausoleum",
-    "city": "Baton Rouge",
-    "state": "Louisiana",
-    "address": "10633 Veterans Memorial Blvd, Baton Rouge, LA 70807",
-    "phone": "+1 225-778-1615",
-    "website": "http://www.halldavis.net/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJK3ZtC2-fJoYRE5w5jM4kGnM"
-  },
-  {
-    "name": "Ttc Memorial Headstones",
-    "city": "Baton Rouge",
-    "state": "Louisiana",
-    "address": "12921 Canterbury Dr, Baton Rouge, LA 70814",
-    "phone": "+1 225-255-1313",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJpX9kdkShJoYRnzvBmBfLIlU"
-  },
-  {
-    "name": "Sahih Memorials",
-    "city": "Baton Rouge",
-    "state": "Louisiana",
-    "address": "1054 Executive Park Ave, Baton Rouge, LA 70806",
-    "phone": "+1 225-678-5948",
-    "website": "https://www.sahihmemorials.com/sahihmemorials-2",
-    "rating": 1.0,
-    "reviews": 1,
-    "place_id": "ChIJ__-joMSjJoYRgEbWLSCx6MY"
   },
   {
     "name": "Charlet Funeral Home",
@@ -6743,72 +5632,6 @@
     "place_id": "ChIJJV8-eX5MKYYRcaA5O0Zrpn8"
   },
   {
-    "name": "B&S Memorials, Inc.",
-    "city": "Bastrop",
-    "state": "Louisiana",
-    "address": "303 N Franklin St, Bastrop, LA 71220",
-    "phone": "+1 318-239-2404",
-    "website": "http://www.bandsmemorials.com/",
-    "rating": 5.0,
-    "reviews": 13,
-    "place_id": "ChIJBZKo2cNnLoYRoRiA3BaSs50"
-  },
-  {
-    "name": "Gate Of Heaven Mausoleum",
-    "city": "Westwego",
-    "state": "Louisiana",
-    "address": "596 Ave A, Westwego, LA 70094",
-    "phone": "+1 504-341-9522",
-    "website": "https://olpsw.org/cemetery",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJRfcLtcukIIYR0y7Tsmb5z4U"
-  },
-  {
-    "name": "Restlawn Park Cemetery and Mausoleum",
-    "city": "Avondale",
-    "state": "Louisiana",
-    "address": "3540 US-90, Avondale, LA 70094",
-    "phone": "+1 504-368-6722",
-    "website": "http://restlawnpark.com/",
-    "rating": 4.9,
-    "reviews": 18,
-    "place_id": "ChIJiy0dTqO7IIYRNj9tHYnAECE"
-  },
-  {
-    "name": "Woodlawn Park Memorial Cemetery",
-    "city": "Westwego",
-    "state": "Louisiana",
-    "address": "9820 9 Mile Point Rd, Westwego, LA 70094",
-    "phone": "+1 504-362-3091",
-    "website": "https://woodlawnparkcemetery.com/",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJX_5TgiK7IIYRZrFZxwF4XB8"
-  },
-  {
-    "name": "Anne and Stan Rice Family Mausoleum",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "XVMJ+HW, New Orleans, LA 70119",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 8,
-    "place_id": "ChIJMakXuHuvIIYR5DsP26t9HI0"
-  },
-  {
-    "name": "Dignity Memorial",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "1333 S Clearview Pkwy, New Orleans, LA 70121",
-    "phone": "+1 800-343-4464",
-    "website": "https://www.dignitymemorial.com/",
-    "rating": 4.2,
-    "reviews": 5,
-    "place_id": "ChIJ95EXHIu7IIYRWXh2hK-Jgg4"
-  },
-  {
     "name": "Lawless Memorial Chapel",
     "city": "New Orleans",
     "state": "Louisiana",
@@ -6818,17 +5641,6 @@
     "rating": 5.0,
     "reviews": 9,
     "place_id": "ChIJy4WMp7eoIIYR0STzATbBYr0"
-  },
-  {
-    "name": "St. Joseph Cemetery",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "2220 Washington Ave, New Orleans, LA 70113",
-    "phone": "+1 504-488-5200",
-    "website": "http://nolacatholiccemeteries.org/st-joseph-cemetery-1",
-    "rating": 4.6,
-    "reviews": 16,
-    "place_id": "ChIJ6XVMBMmlIIYRIJQyCTZGP8w"
   },
   {
     "name": "Jazz Funeral",
@@ -6842,28 +5654,6 @@
     "place_id": "ChIJc_YDKwymIIYRas4APekmN0I"
   },
   {
-    "name": "Hebrew Rest Cemetery #2",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "4100 Frenchmen St, New Orleans, LA 70122",
-    "phone": "",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 1,
-    "place_id": "ChIJBwOIuKGpIIYRL9GzXQumhIk"
-  },
-  {
-    "name": "Holt Cemetery",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "527 City Park Ave, New Orleans, LA 70119",
-    "phone": "+1 504-658-3781",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 23,
-    "place_id": "ChIJP9l5W3qvIIYRrRuSbXFDJ3U"
-  },
-  {
     "name": "Grace Funeral Home & St. Lazarus of Bethany Memorial Garden",
     "city": "Covington",
     "state": "Louisiana",
@@ -6873,28 +5663,6 @@
     "rating": 4.9,
     "reviews": 71,
     "place_id": "ChIJ4xzGavFZJ4YR_rjHIGTLksE"
-  },
-  {
-    "name": "Hurricane Katrina Memorial",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "5056 Canal St, New Orleans, LA 70119",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJTfvgmnivIIYRku9pmOtF8Ao"
-  },
-  {
-    "name": "Tulane Memorial Baptist",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "3601 Paris Ave, New Orleans, LA 70122",
-    "phone": "+1 504-283-5401",
-    "website": "http://tulanembc.com/contact.html",
-    "rating": 4.8,
-    "reviews": 8,
-    "place_id": "ChIJR69v4rSoIIYR-yL5iQCV4kc"
   },
   {
     "name": "Memorial Home Health",
@@ -6908,17 +5676,6 @@
     "place_id": "ChIJ4x9_rFoCnogRvuqx0VKXAd0"
   },
   {
-    "name": "Milton H. Latter Memorial Library",
-    "city": "New Orleans",
-    "state": "Louisiana",
-    "address": "5120 St Charles Ave, New Orleans, LA 70115",
-    "phone": "+1 504-596-2625",
-    "website": "http://nolalibrary.org/",
-    "rating": 4.7,
-    "reviews": 0,
-    "place_id": "ChIJsVe8Pk2lIIYR2FNYViMfRn8"
-  },
-  {
     "name": "Charbonnet Funerals & Cremations",
     "city": "Violet",
     "state": "Louisiana",
@@ -6930,28 +5687,6 @@
     "place_id": "ChIJ48c1MaIbnogRfEs2_6B59ow"
   },
   {
-    "name": "Reeves Memorial Medical Center",
-    "city": "Bernice",
-    "state": "Louisiana",
-    "address": "409 1st St, Bernice, LA 71222",
-    "phone": "+1 318-285-9066",
-    "website": "https://reevesmemorial.com/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJfa86CP_uMYYRtKcJXyx2Yxk"
-  },
-  {
-    "name": "Providence Memorial Park & Mausoleum",
-    "city": "Metairie",
-    "state": "Louisiana",
-    "address": "8200 Airline Dr, Metairie, LA 70003",
-    "phone": "+1 504-464-0541",
-    "website": "http://www.providenceparknola.com/",
-    "rating": 3.3,
-    "reviews": 25,
-    "place_id": "ChIJ95g1NVS3IIYRk3epjt-Pdi0"
-  },
-  {
     "name": "Cross Memorial Funeral Home, LLC",
     "city": "Amite City",
     "state": "Louisiana",
@@ -6961,50 +5696,6 @@
     "rating": 4.5,
     "reviews": 15,
     "place_id": "ChIJcReQtkQDJ4YRJSMTO14XEkU"
-  },
-  {
-    "name": "Restlawn Park Cemetery & Mausoleum Inc - Office",
-    "city": "Gretna",
-    "state": "Louisiana",
-    "address": "1708 Hancock St, Gretna, LA 70053",
-    "phone": "+1 504-368-6722",
-    "website": "http://restlawnpark.com/",
-    "rating": 4.0,
-    "reviews": 8,
-    "place_id": "ChIJH90wNfemIIYRHWr7SvQZPcE"
-  },
-  {
-    "name": "Our Lady of Good Harbor Cemetery",
-    "city": "Buras",
-    "state": "Louisiana",
-    "address": "35736-35748 Hwy 11, Buras, LA 70041",
-    "phone": "+1 504-393-1741",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJhaJtcLmtn4gRohUHAcq1Tm0"
-  },
-  {
-    "name": "Alfortish Memorials-Mausoleums",
-    "city": "Terrytown",
-    "state": "Louisiana",
-    "address": "1100 Wright Ave #5125, Terrytown, LA 70056",
-    "phone": "+1 504-393-2026",
-    "website": "http://www.alfortishenterprises.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJRQFiZtimIIYRlW4mupD4Ufw"
-  },
-  {
-    "name": "Westlawn Memorial Park",
-    "city": "Terrytown",
-    "state": "Louisiana",
-    "address": "1225 Whitney Ave., Terrytown, LA 70056",
-    "phone": "+1 504-393-6963",
-    "website": "http://www.mothefunerals.com/mothe-funerals/cemetery-property",
-    "rating": 4.4,
-    "reviews": 40,
-    "place_id": "ChIJY56Okt2mIIYR-T2D3z2KdyQ"
   },
   {
     "name": "Brandon G. Thompson Funeral Home",
@@ -7062,17 +5753,6 @@
     "place_id": "ChIJ3czTHMv5JoYRzbNZUo55z8o"
   },
   {
-    "name": "Mount Mariah Baptist Church Cemetery",
-    "city": "Batchelor",
-    "state": "Louisiana",
-    "address": "LA-417, Batchelor, LA 70715",
-    "phone": "",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 9,
-    "place_id": "ChIJUZoF-ABTJIYRw8xftPpVDPs"
-  },
-  {
     "name": "Mercy Funeral Homes LLC",
     "city": "Clinton",
     "state": "Louisiana",
@@ -7106,50 +5786,6 @@
     "place_id": "ChIJNTmWHyceJIYRiouMnAKjquY"
   },
   {
-    "name": "Grant Memorials",
-    "city": "Port Allen",
-    "state": "Louisiana",
-    "address": "1927 Court St, Port Allen, LA 70767",
-    "phone": "+1 225-302-7515",
-    "website": "http://www.grantmemorials.com/",
-    "rating": 4.8,
-    "reviews": 0,
-    "place_id": "ChIJvdShHyceJIYRrSg9aQ4yoAY"
-  },
-  {
-    "name": "Saint Ann Chapel",
-    "city": "Sorrento",
-    "state": "Louisiana",
-    "address": "Sorrento, LA 70778",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJr2T82yHLJoYRzmlibpAaYuo"
-  },
-  {
-    "name": "Memorial Cemetery",
-    "city": "Denham Springs",
-    "state": "Louisiana",
-    "address": "Denham Springs, LA 70726",
-    "phone": "",
-    "website": "",
-    "rating": 4.3,
-    "reviews": 3,
-    "place_id": "ChIJvz9JW0e-JoYRc3C5FMxHoTA"
-  },
-  {
-    "name": "Port Hudson National Cemetery",
-    "city": "Zachary",
-    "state": "Louisiana",
-    "address": "20978 Port Hickey Rd, Zachary, LA 70791",
-    "phone": "+1 225-654-1988",
-    "website": "https://www.cem.va.gov/cems/nchp/porthudson.asp",
-    "rating": 4.6,
-    "reviews": 33,
-    "place_id": "ChIJZ9FDlhAmJIYRCwhOfgGo3V4"
-  },
-  {
     "name": "Lafayette Crematory",
     "city": "Lafayette",
     "state": "Louisiana",
@@ -7159,17 +5795,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJF2fa4zSaJIYRoVVcZN9mcnM"
-  },
-  {
-    "name": "Lutheran Cemetery",
-    "city": "Baton Rouge",
-    "state": "Louisiana",
-    "address": "1735 Eddie Robinson Sr Dr, Baton Rouge, LA 70802",
-    "phone": "+1 225-338-9914",
-    "website": "",
-    "rating": 4.7,
-    "reviews": 3,
-    "place_id": "ChIJB6tWlSqhJoYRG60I6Jz2rbg"
   },
   {
     "name": "Frioux-David Funeral Home",
@@ -7192,28 +5817,6 @@
     "rating": 3.2,
     "reviews": 5,
     "place_id": "ChIJoR1iE1KdJIYR7jGBQcS9euk"
-  },
-  {
-    "name": "Pet Memorial Gardens",
-    "city": "Prairieville",
-    "state": "Louisiana",
-    "address": "17096 E Swamp Rd, Prairieville, LA 70769",
-    "phone": "+1 225-673-8991",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJHanUjcmwJoYRFZhLYhg_4pI"
-  },
-  {
-    "name": "Oak Lane Memorial Park",
-    "city": "Prairieville",
-    "state": "Louisiana",
-    "address": "15304 LA-73, Prairieville, LA 70769",
-    "phone": "+1 225-744-8788",
-    "website": "",
-    "rating": 3.3,
-    "reviews": 0,
-    "place_id": "ChIJszVTJda2JoYR-b673Eoei0A"
   },
   {
     "name": "Cook-Richmond & Sons Funeral Home",
@@ -7249,17 +5852,6 @@
     "place_id": "ChIJmTJoMeqEnYgRBAKkSg_aqm4"
   },
   {
-    "name": "Batesville Casket Co",
-    "city": "Hammond",
-    "state": "Louisiana",
-    "address": "43236 S Airport Rd, Hammond, LA 70403",
-    "phone": "+1 985-542-5550",
-    "website": "https://www.batesville.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJeSGwHe4iJ4YRlS5vISyHRZc"
-  },
-  {
     "name": "Affordable Funeral Home, LLC",
     "city": "Covington",
     "state": "Louisiana",
@@ -7280,17 +5872,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJ7bSwkEiFnYgR3MPkpVcGHsY"
-  },
-  {
-    "name": "Pinecrest Memorial Gardens",
-    "city": "Covington",
-    "state": "Louisiana",
-    "address": "2260 W 21st Ave, Covington, LA 70433",
-    "phone": "+1 985-892-9222",
-    "website": "http://www.pinecrestmemorialgardens.com/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJ4f2vuBtdJ4YRX9rjAfegzpg"
   },
   {
     "name": "Poole Ritchie Funeral Home",
@@ -7315,39 +5896,6 @@
     "place_id": "ChIJCeToI8uEnYgRmPt0VPH0Bv8"
   },
   {
-    "name": "Rest Haven Memorial Gardens",
-    "city": "Covington",
-    "state": "Louisiana",
-    "address": "20105 A W Galloway Rd, Covington, LA 70435",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJO8xAxiphJ4YRGkNd44ssZ5A"
-  },
-  {
-    "name": "Fluker Chapel AME Church",
-    "city": "Fluker",
-    "state": "Louisiana",
-    "address": "12710 Joynton Rd, Fluker, LA 70436",
-    "phone": "+1 985-748-7244",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJNfFrFaQGJ4YRiLEu4jxaOfQ"
-  },
-  {
-    "name": "Cross Memorial",
-    "city": "Kentwood",
-    "state": "Louisiana",
-    "address": "713 Ave G, Kentwood, LA 70444",
-    "phone": "",
-    "website": "https://www.crossmemorialfuneralhome.com/m/obituaries/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJJ-zhD4OpJ4YRrO8HplaX5uk"
-  },
-  {
     "name": "Cook Richmond Funeral Home",
     "city": "Franklinton",
     "state": "Louisiana",
@@ -7370,61 +5918,6 @@
     "place_id": "ChIJMTsZtkQDJ4YR3JsWh3RsmNU"
   },
   {
-    "name": "Fluker Baptist Cemetery",
-    "city": "Fluker",
-    "state": "Louisiana",
-    "address": "12673 Joynton Rd, Fluker, LA 70436",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJz_VStG4HJ4YRaFR-y27o6Vs"
-  },
-  {
-    "name": "Ard Chapel",
-    "city": "Amite City",
-    "state": "Louisiana",
-    "address": "Amite City, LA 70422",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ1VAa_T0DJ4YRzKMkmNgKsTE"
-  },
-  {
-    "name": "Camp Moore Confederate Cemetery",
-    "city": "Tangipahoa",
-    "state": "Louisiana",
-    "address": "70465 US-51, Tangipahoa, LA 70465",
-    "phone": "+1 985-229-2438",
-    "website": "http://www.nps.gov/nr/travel/louisiana/CAM.HTM",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJYy4sHF0HJ4YRRrG6JZw6zOc"
-  },
-  {
-    "name": "Morgan Chapel AME",
-    "city": "Amite City",
-    "state": "Louisiana",
-    "address": "37456 LA-16, Amite City, LA 70422",
-    "phone": "+1 225-777-4635",
-    "website": "",
-    "rating": 3.5,
-    "reviews": 2,
-    "place_id": "ChIJg_xw1AHwJoYRKLosvGSpMi8"
-  },
-  {
-    "name": "Greater Payne Chapel AME Church",
-    "city": "Folsom",
-    "state": "Louisiana",
-    "address": "84053 LA-25, Folsom, LA 70437",
-    "phone": "+1 985-796-5791",
-    "website": "",
-    "rating": 3.6,
-    "reviews": 5,
-    "place_id": "ChIJNRUinvNuJ4YRNTDpyPbo5Fs"
-  },
-  {
     "name": "Fountain Memorial Funeral Home & Cemetery",
     "city": "Lafayette",
     "state": "Louisiana",
@@ -7436,17 +5929,6 @@
     "place_id": "ChIJrbvDP52eJIYRvX0XWAZGWBQ"
   },
   {
-    "name": "Lafayette Memorial Park Cemetery & Mausoleum",
-    "city": "Lafayette",
-    "state": "Louisiana",
-    "address": "2111 W Pinhook Rd a, Lafayette, LA 70508",
-    "phone": "+1 337-235-3062",
-    "website": "https://lafayettememorialparkcemetery.com/%3Futm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_campaign%3Dgbp-w-pinhook-rd%26utm_id%3Dlocal%26utm_content%3Dw-pinhook-rd",
-    "rating": 4.6,
-    "reviews": 11,
-    "place_id": "ChIJeep6vB-dJIYR1MNqdZN4yhI"
-  },
-  {
     "name": "Delhomme Funeral Home - Broussard",
     "city": "Broussard",
     "state": "Louisiana",
@@ -7456,39 +5938,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJH43KQ5yCJIYRk-uh3u-FJf8"
-  },
-  {
-    "name": "Ledee's Burial Vaults",
-    "city": "Lafayette",
-    "state": "Louisiana",
-    "address": "1918 Carmel Dr, Lafayette, LA 70501",
-    "phone": "+1 337-234-7956",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJ5X0qrViDJIYRTqNlCKGgfoY"
-  },
-  {
-    "name": "White Bridge Pet Crematory",
-    "city": "Lafayette",
-    "state": "Louisiana",
-    "address": "1706 E Milton Ave, Lafayette, LA 70508",
-    "phone": "+1 337-450-8516",
-    "website": "http://www.whitebridgecrematory.com/",
-    "rating": 4.9,
-    "reviews": 62,
-    "place_id": "ChIJG8sJ-pRjI4YRz9QcXGXRqWc"
-  },
-  {
-    "name": "Greenlawn Memorial Gardens",
-    "city": "Lafayette",
-    "state": "Louisiana",
-    "address": "2300 N University Ave, Lafayette, LA 70507",
-    "phone": "+1 337-232-0879",
-    "website": "http://www.greenlawnlafayette.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJtWh037ubJIYRF9dZ7neGb3E"
   },
   {
     "name": "Evins Larry Perry Family Funeral Home",
@@ -7535,17 +5984,6 @@
     "place_id": "ChIJkaNrIu5nI4YRApZrjD8POTk"
   },
   {
-    "name": "Dugas Vaults & Monuments",
-    "city": "Lafayette",
-    "state": "Louisiana",
-    "address": "202 Kyle St, Lafayette, LA 70507",
-    "phone": "+1 337-234-9119",
-    "website": "http://dugasvaults.com/",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJc5SEF5WbJIYR2V3DruwIYRM"
-  },
-  {
     "name": "Pellerin Funeral Home",
     "city": "Breaux Bridge",
     "state": "Louisiana",
@@ -7590,39 +6028,6 @@
     "place_id": "ChIJFS7NCmN4I4YRzaGE50Oin-A"
   },
   {
-    "name": "Dejean Vaults & Monuments",
-    "city": "Rayne",
-    "state": "Louisiana",
-    "address": "805 E Texas Ave, Rayne, LA 70578",
-    "phone": "+1 337-581-0914",
-    "website": "",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJg4k8GSukJIYRcnDYj9hWb24"
-  },
-  {
-    "name": "Evangeline Memorial Gardens Cemetery",
-    "city": "Carencro",
-    "state": "Louisiana",
-    "address": "4113 N University Ave, Carencro, LA 70520",
-    "phone": "+1 337-896-3232",
-    "website": "https://www.melanconfuneralhome.net/evangeline-memorial-cemetery/evangeline-memorial-gardens",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJGVk0QXKbJIYR_gBqVdjG6ag"
-  },
-  {
-    "name": "burial",
-    "city": "St Martinville",
-    "state": "Louisiana",
-    "address": "103 E East Claiborne Street, 640 Resweber St, St Martinville, LA 70582",
-    "phone": "+1 337-256-1736",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJZ5jYqhiBI4YROPJjQRYq2ZA"
-  },
-  {
     "name": "David's Funeral Home Youngsville",
     "city": "Youngsville",
     "state": "Louisiana",
@@ -7632,17 +6037,6 @@
     "rating": 1.0,
     "reviews": 1,
     "place_id": "ChIJ32YEodViI4YRibmQNR8QLtk"
-  },
-  {
-    "name": "Bourque Smith Woodard Memorials",
-    "city": "Lake Charles",
-    "state": "Louisiana",
-    "address": "1818 Broad St, Lake Charles, LA 70601",
-    "phone": "+1 337-439-4431",
-    "website": "http://bswmemorials.com/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJjTJc-RaEO4YRr5ni56NMcBc"
   },
   {
     "name": "Acadian funeral service",
@@ -7656,50 +6050,6 @@
     "place_id": "ChIJR7C3lGGHO4YRMbQhSCyjz4Y"
   },
   {
-    "name": "Lake Charles Memorial Hospital",
-    "city": "Lake Charles",
-    "state": "Louisiana",
-    "address": "1701 Oak Park Blvd, Lake Charles, LA 70601",
-    "phone": "+1 337-494-3000",
-    "website": "https://www.lcmh.com/",
-    "rating": 2.7,
-    "reviews": 0,
-    "place_id": "ChIJ76fvbaKGO4YRPAuyJA84ZHg"
-  },
-  {
-    "name": "Prien Memorial Park",
-    "city": "Lake Charles",
-    "state": "Louisiana",
-    "address": "2220 Country Club Rd, Lake Charles, LA 70605",
-    "phone": "+1 337-477-4078",
-    "website": "https://www.dignitymemorial.com/funeral-homes/louisiana/lake-charles/prien-memorial-park/5969%3Futm_source%3Dgoogle_my_business%26utm_medium%3Dorganic",
-    "rating": 4.8,
-    "reviews": 8,
-    "place_id": "ChIJ7TiDzCuGO4YR8DSyOu5ABhY"
-  },
-  {
-    "name": "Combre Memorial Park",
-    "city": "Lake Charles",
-    "state": "Louisiana",
-    "address": "2701 Opelousas St, Lake Charles, LA 70615",
-    "phone": "+1 337-436-0514",
-    "website": "https://combrememorialpark.com/",
-    "rating": 3.3,
-    "reviews": 3,
-    "place_id": "ChIJ42bJwomDO4YRi6sKvfyWTd4"
-  },
-  {
-    "name": "Pet Angels Crematory",
-    "city": "Lake Charles",
-    "state": "Louisiana",
-    "address": "4321 Lake St, Lake Charles, LA 70605",
-    "phone": "+1 337-426-8006",
-    "website": "https://www.petangelscrematory.com/",
-    "rating": 4.2,
-    "reviews": 5,
-    "place_id": "ChIJz-36AM-HO4YRAShQVSI3dj4"
-  },
-  {
     "name": "Johnson And Brown Funeral Home",
     "city": "Lake Charles",
     "state": "Louisiana",
@@ -7709,138 +6059,6 @@
     "rating": null,
     "reviews": 0,
     "place_id": "ChIJVVWJujOEO4YRPoGw4t_SOgs"
-  },
-  {
-    "name": "Ford's Vault & Monument",
-    "city": "Opelousas",
-    "state": "Louisiana",
-    "address": "218 Ford Rd, Opelousas, LA 70570",
-    "phone": "+1 337-948-1764",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJbVLYoabrJIYR1ihMgBXVXqg"
-  },
-  {
-    "name": "St. Landry Parish Veterans Memorial",
-    "city": "Opelousas",
-    "state": "Louisiana",
-    "address": "5348 LA-182, Opelousas, LA 70570",
-    "phone": "+1 337-948-8093",
-    "website": "http://slpveteransmemorial.org/",
-    "rating": 4.8,
-    "reviews": 21,
-    "place_id": "ChIJg6i2c3rrJIYRIl75MHshG50"
-  },
-  {
-    "name": "Bellevue Memorial Park",
-    "city": "Opelousas",
-    "state": "Louisiana",
-    "address": "4833 LA-182, Opelousas, LA 70570",
-    "phone": "+1 337-942-7055",
-    "website": "https://www.bellevuememorialparkcemetery.com/",
-    "rating": 5.0,
-    "reviews": 4,
-    "place_id": "ChIJ1W_wgWrrJIYRBPEZ7ex_gD4"
-  },
-  {
-    "name": "South Cameron Memorial Hospital Medical Clinic",
-    "city": "Cameron",
-    "state": "Louisiana",
-    "address": "114 Leboeuf Road, Cameron, LA 70631",
-    "phone": "+1 337-480-7425",
-    "website": "https://www.lcmh.com/locations/south-cameron-memorial-hospital-medical-clinic/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJH4-sJyVhPIYR5Y9XHA5R900"
-  },
-  {
-    "name": "Head of the Hollow Cemetery",
-    "city": "Cameron",
-    "state": "Louisiana",
-    "address": "Cameron, LA 70631",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJVVVVAhMfPIYRP0u3Ots4hMk"
-  },
-  {
-    "name": "Four Paws Pet Cremation Service",
-    "city": "Prairieville",
-    "state": "Louisiana",
-    "address": "38316 LA-929, Prairieville, LA 70769",
-    "phone": "+1 504-905-1737",
-    "website": "http://fourpawspetcremation.com/",
-    "rating": 5.0,
-    "reviews": 77,
-    "place_id": "ChIJAcMQhSG3JoYRvmtPo3oDpzQ"
-  },
-  {
-    "name": "Serenity Oaks Memorial Park",
-    "city": "Prairieville",
-    "state": "Louisiana",
-    "address": "15304 LA-73, Prairieville, LA 70769",
-    "phone": "+1 225-673-8080",
-    "website": "http://serenityoaks.com/",
-    "rating": 3.0,
-    "reviews": 2,
-    "place_id": "ChIJQbQkMta2JoYRLHLmGJEusXE"
-  },
-  {
-    "name": "Wilson Cemetery",
-    "city": "Gibsland",
-    "state": "Louisiana",
-    "address": "HW8R+RJ, Gibsland, LA 71028",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ94HaFQCnMYYRS86LIdwxgAA"
-  },
-  {
-    "name": "Faith Memorial Baptist Church",
-    "city": "Gibsland",
-    "state": "Louisiana",
-    "address": "2520 Mt Lebanon, Gibsland, LA 71028",
-    "phone": "+1 318-843-9910",
-    "website": "",
-    "rating": 4.0,
-    "reviews": 2,
-    "place_id": "ChIJcScSEf-mMYYRa5wS2dESkSg"
-  },
-  {
-    "name": "Faith Memorial Baptist Church",
-    "city": "Gibsland",
-    "state": "Louisiana",
-    "address": "1428 Main St, Gibsland, LA 71028",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJAYpW1oGnMYYRDCQ9nxe672E"
-  },
-  {
-    "name": "Central Monument Co",
-    "city": "Keithville",
-    "state": "Louisiana",
-    "address": "12360 Mansfield Rd, Keithville, LA 71047",
-    "phone": "+1 318-925-9695",
-    "website": "https://centralmonument.com/",
-    "rating": 4.8,
-    "reviews": 190,
-    "place_id": "ChIJx3IrDXPWNoYRrQdtnzDkJxA"
-  },
-  {
-    "name": "Northwest Louisiana Veterans Cemetery",
-    "city": "Keithville",
-    "state": "Louisiana",
-    "address": "7970 Mike Clark Rd, Keithville, LA 71047",
-    "phone": "",
-    "website": "https://vetaffairs.la.gov/northwest-louisiana-veterans-cemetery/",
-    "rating": 3.9,
-    "reviews": 10,
-    "place_id": "ChIJAQAAkLsnN4YRsFCelLeJNmc"
   },
   {
     "name": "Kilpatrick's Rose-Neath Funeral Homes",
@@ -7854,204 +6072,6 @@
     "place_id": "ChIJCyEijic_N4YRQ7IuvW0L2R0"
   },
   {
-    "name": "Living Word Chapel",
-    "city": "Oil City",
-    "state": "Louisiana",
-    "address": "639 N Kerley Ave, Oil City, LA 71061",
-    "phone": "+1 318-995-7285",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJK_6gjuG7NoYRdBc_Hjni8mQ"
-  },
-  {
-    "name": "Lakeview Memorial Gardens",
-    "city": "Oil City",
-    "state": "Louisiana",
-    "address": "220 Hamill St, Oil City, LA 71061",
-    "phone": "+1 318-995-6681",
-    "website": "",
-    "rating": 4.9,
-    "reviews": 7,
-    "place_id": "ChIJFTs6rFO5NoYRwHhfMd55rJY"
-  },
-  {
-    "name": "Shreve Memorial Library - Oil City Branch",
-    "city": "Oil City",
-    "state": "Louisiana",
-    "address": "102 Allen St, Oil City, LA 71061",
-    "phone": "+1 318-995-7975",
-    "website": "http://www.shreve-lib.org/",
-    "rating": 5.0,
-    "reviews": 3,
-    "place_id": "ChIJxx2b1eK7NoYR7-OyyYpZG-4"
-  },
-  {
-    "name": "Colfax Memorial",
-    "city": "Colfax",
-    "state": "Louisiana",
-    "address": "G7CR+5XM, Colfax, LA 71417",
-    "phone": "+1 713-516-6942",
-    "website": "https://www.colfaxmemorial.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJbVw_dAChOoYRkAnCzytnl2c"
-  },
-  {
-    "name": "Converse Cemetery",
-    "city": "Converse",
-    "state": "Louisiana",
-    "address": "R846+X8, Converse, LA 71419",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ8YVlRQCzMIYRZvWiBwesWNc"
-  },
-  {
-    "name": "Jennings Chapel",
-    "city": "Marthaville",
-    "state": "Louisiana",
-    "address": "Marthaville, LA 71450",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJrR4eCV-9MIYR_BGH6ub-Opo"
-  },
-  {
-    "name": "Affordable Memorial of LA",
-    "city": "Harvey",
-    "state": "Louisiana",
-    "address": "2300 Brooklyn Ave, Harvey, LA 70058",
-    "phone": "+1 504-368-5728",
-    "website": "",
-    "rating": 2.2,
-    "reviews": 0,
-    "place_id": "ChIJ__9P50uhIIYRlRXYbvtRblg"
-  },
-  {
-    "name": "Shell Beach Katrina Memorial",
-    "city": "St Bernard",
-    "state": "Louisiana",
-    "address": "1320 Yscloskey Hwy, St Bernard, LA 70085",
-    "phone": "",
-    "website": "",
-    "rating": 4.5,
-    "reviews": 81,
-    "place_id": "ChIJQ_TwWBRrnogRxKOOyhQ4a6Q"
-  },
-  {
-    "name": "Covington Monument Company",
-    "city": "Covington",
-    "state": "Louisiana",
-    "address": "2280-b W 21st Ave, Covington, LA 70433",
-    "phone": "+1 985-892-5050",
-    "website": "http://www.covingtonmonuments.com/",
-    "rating": 3.7,
-    "reviews": 0,
-    "place_id": "ChIJeeT_rBldJ4YRrELCAerNnVM"
-  },
-  {
-    "name": "Louisiana Monuments & Signs",
-    "city": "Walker",
-    "state": "Louisiana",
-    "address": "9535 Florida Blvd, Walker, LA 70785",
-    "phone": "+1 225-664-5206",
-    "website": "http://www.lamonuments.com/",
-    "rating": 4.3,
-    "reviews": 0,
-    "place_id": "ChIJJ6KYdZC-JoYRt0YWv1CKkQs"
-  },
-  {
-    "name": "Hammond Memorial Design",
-    "city": "Hammond",
-    "state": "Louisiana",
-    "address": "43216 S Airport Rd, Hammond, LA 70403",
-    "phone": "+1 985-956-7105",
-    "website": "http://www.hammondmemorialdesign.com/",
-    "rating": 5.0,
-    "reviews": 0,
-    "place_id": "ChIJycykl2s9J4YROa0l1Q4WtMQ"
-  },
-  {
-    "name": "Saint Joseph Abbey Cemetery",
-    "city": "Covington",
-    "state": "Louisiana",
-    "address": "Covington, LA 70435",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 2,
-    "place_id": "ChIJz_ByyYBdJ4YRBxwwLBvZNEE"
-  },
-  {
-    "name": "Saint Joseph Abbey Caskets",
-    "city": "Covington",
-    "state": "Louisiana",
-    "address": "75376 River Rd, Covington, LA 70435",
-    "phone": "+1 985-867-5161",
-    "website": "http://saintjosephabbey.com/caskets",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJfdsw_ppnJ4YR9RT9lpr2mHI"
-  },
-  {
-    "name": "Southeast Louisiana Veterans Cemetery",
-    "city": "Slidell",
-    "state": "Louisiana",
-    "address": "34888 Grantham College Dr, Slidell, LA 70460",
-    "phone": "+1 985-646-6458",
-    "website": "https://www.vetaffairs.la.gov/southeast-louisiana-veterans-cemetery/",
-    "rating": 4.9,
-    "reviews": 0,
-    "place_id": "ChIJY23fCKXlnYgRM5DPi-mKgJE"
-  },
-  {
-    "name": "Brown's Chapel Missionary Baptist Church",
-    "city": "Tangipahoa",
-    "state": "Louisiana",
-    "address": "70427 Martin Luther King Dr, Tangipahoa, LA 70465",
-    "phone": "+1 323-712-1975",
-    "website": "",
-    "rating": 4.8,
-    "reviews": 11,
-    "place_id": "ChIJPQ7-YU8HJ4YRlN9KxS_a6PY"
-  },
-  {
-    "name": "Parklawn Memorial Garden",
-    "city": "Hammond",
-    "state": "Louisiana",
-    "address": "41372 Thompson Dr, Hammond, LA 70403",
-    "phone": "+1 985-345-6190",
-    "website": "",
-    "rating": 1.0,
-    "reviews": 5,
-    "place_id": "ChIJb42MSBQjJ4YRRN5rlyV4FEk"
-  },
-  {
-    "name": "Lucille Nesom Memorial School",
-    "city": "Tickfaw",
-    "state": "Louisiana",
-    "address": "14417 LA-442 W, Tickfaw, LA 70466",
-    "phone": "+1 985-345-2166",
-    "website": "https://lnm.tangischools.org/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJY-yRaqoZJ4YRkud-M-xo7Bw"
-  },
-  {
-    "name": "Nesom Memorial United Methodist Church",
-    "city": "Tickfaw",
-    "state": "Louisiana",
-    "address": "50231 US-51, Tickfaw, LA 70466",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJd-PVpvIZJ4YRsRMDTg8MlAY"
-  },
-  {
     "name": "SimpleCremationOnline",
     "city": "Covington",
     "state": "Louisiana",
@@ -8061,61 +6081,6 @@
     "rating": 5.0,
     "reviews": 1,
     "place_id": "ChIJq6q6chtdJ4YRCOumciUy3ms"
-  },
-  {
-    "name": "Louisiana Memorials & Signs",
-    "city": "Hammond",
-    "state": "Louisiana",
-    "address": "728 SW Railroad Ave, Hammond, LA 70403",
-    "phone": "+1 985-345-1351",
-    "website": "http://www.lamonuments.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJy3fTVs8iJ4YR7NTQlPdrttQ"
-  },
-  {
-    "name": "Mandeville Cemetery",
-    "city": "Mandeville",
-    "state": "Louisiana",
-    "address": "Mandeville, LA 70448",
-    "phone": "+1 985-626-3144",
-    "website": "https://www.cityofmandeville.com/community/page/mandeville-cemetery",
-    "rating": 4.8,
-    "reviews": 5,
-    "place_id": "ChIJD9sR0ulZJ4YRl0vv6kmpiU8"
-  },
-  {
-    "name": "North Chapel",
-    "city": "Jennings",
-    "state": "Louisiana",
-    "address": "114 E Shankland Ave, Jennings, LA 70546",
-    "phone": "+1 337-824-1970",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ95ebuCxaO4YR-9iuTIhpyF4"
-  },
-  {
-    "name": "Hebert Vaults & Monuments",
-    "city": "Crowley",
-    "state": "Louisiana",
-    "address": "19347 US-90, Crowley, LA 70526",
-    "phone": "+1 337-783-0852",
-    "website": "",
-    "rating": 4.1,
-    "reviews": 0,
-    "place_id": "ChIJySKNErCrJIYRMGs5x2pewrE"
-  },
-  {
-    "name": "Aurora Casket Co",
-    "city": "Grand Coteau",
-    "state": "Louisiana",
-    "address": "1496 St Charles College Service Entrance, Grand Coteau, LA 70541",
-    "phone": "+1 337-662-6962",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJy8kC72GRJIYR_ZzzIBTagGM"
   },
   {
     "name": "David Funeral Home.",
@@ -8272,17 +6237,6 @@
     "place_id": "ChIJw3VbIB_knYgRakaUI9pIhhE"
   },
   {
-    "name": "Thomas Chapel",
-    "city": "Tallulah",
-    "state": "Louisiana",
-    "address": "Tallulah, LA 71282",
-    "phone": "",
-    "website": "",
-    "rating": 5.0,
-    "reviews": 1,
-    "place_id": "ChIJZdkOw3zYKIYRcF5GxvdIjbo"
-  },
-  {
     "name": "Young's Funeral Home & Cremation Services",
     "city": "Ferriday",
     "state": "Louisiana",
@@ -8314,17 +6268,6 @@
     "rating": 5.0,
     "reviews": 2,
     "place_id": "ChIJ4_qAF9xNKYYRWZ6V_-NG5Xk"
-  },
-  {
-    "name": "Casket Planet",
-    "city": "Tallulah",
-    "state": "Louisiana",
-    "address": "613 E Green St, Tallulah, LA 71282",
-    "phone": "+1 318-341-6287",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ1cZIYxArKYYR72TA6YVaQsE"
   },
   {
     "name": "Glenwood Funeral Home",
@@ -8646,17 +6589,6 @@
     "place_id": "ChIJfYk_JYQiJ4YRxLFMiwsFFyU"
   },
   {
-    "name": "Cross Memorial",
-    "city": "Kentwood",
-    "state": "Louisiana",
-    "address": "713 Ave G, Kentwood, LA 70444",
-    "phone": "",
-    "website": "https://www.crossmemorialfuneralhome.com/m/obituaries/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJJ-zhD4OpJ4YRrO8HplaX5uk"
-  },
-  {
     "name": "Brandon G. Thompson Funeral Home",
     "city": "Denham Springs",
     "state": "Louisiana",
@@ -8712,17 +6644,6 @@
     "place_id": "ChIJa_bsbWJeJ4YRABg6edANFN8"
   },
   {
-    "name": "Batesville Casket Co",
-    "city": "Hammond",
-    "state": "Louisiana",
-    "address": "43236 S Airport Rd, Hammond, LA 70403",
-    "phone": "+1 985-542-5550",
-    "website": "https://www.batesville.com/",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJeSGwHe4iJ4YRlS5vISyHRZc"
-  },
-  {
     "name": "E.J. Fielding Funeral Home & Cremation Services",
     "city": "Covington",
     "state": "Louisiana",
@@ -8732,17 +6653,6 @@
     "rating": 4.7,
     "reviews": 97,
     "place_id": "ChIJsZ7YsANdJ4YRaQ0jx9pdmrw"
-  },
-  {
-    "name": "Ard Chapel",
-    "city": "Amite City",
-    "state": "Louisiana",
-    "address": "Amite City, LA 70422",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJ1VAa_T0DJ4YRzKMkmNgKsTE"
   },
   {
     "name": "Bagnell & Son Funeral Home",
@@ -8888,17 +6798,6 @@
     "place_id": "ChIJNWBIt86lIIYRMc6SdAw_7wk"
   },
   {
-    "name": "Audubon Memorial Gardens Cemetery",
-    "city": "Slidell",
-    "state": "Louisiana",
-    "address": "61101 US-11, Slidell, LA 70458",
-    "phone": "+1 985-645-0600",
-    "website": "https://www.audubonfuneralhome.com/about/audubon-memorial-gardens",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJRZOGjx_nnYgRa9Kq-UzMrZA"
-  },
-  {
     "name": "Boyd-Brooks Funeral & Cremation Service",
     "city": "New Orleans",
     "state": "Louisiana",
@@ -8919,28 +6818,6 @@
     "rating": 4.1,
     "reviews": 46,
     "place_id": "ChIJQWX1d6CoIIYR6ZxEg4G2IP0"
-  },
-  {
-    "name": "Early Learning Center of Grace Memorial Baptist Church",
-    "city": "Slidell",
-    "state": "Louisiana",
-    "address": "58516 Pearl Acres Rd, Slidell, LA 70461",
-    "phone": "+1 985-649-0956",
-    "website": "https://discovergrace.us/early-learning-center-2/",
-    "rating": 5.0,
-    "reviews": 5,
-    "place_id": "ChIJteh93xznnYgRk7RI3OytNMQ"
-  },
-  {
-    "name": "Slidell Memorial Hospital Home Health",
-    "city": "Slidell",
-    "state": "Louisiana",
-    "address": "2990 Gause Blvd E # B, Slidell, LA 70461",
-    "phone": "+1 985-649-4990",
-    "website": "http://lhcgroup.com/locations/slidell-memorial-hospital-home-health",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJdaeTeAznnYgR2qwpwk5gJzQ"
   },
   {
     "name": "Brandon G. Thompson Funeral Home",
@@ -9513,17 +7390,6 @@
     "rating": 3.4,
     "reviews": 5,
     "place_id": "ChIJF8L6wvfrMIYR5IDt_5A7VLk"
-  },
-  {
-    "name": "Thomas Chapel",
-    "city": "Mansfield",
-    "state": "Louisiana",
-    "address": "Mansfield, LA 71052",
-    "phone": "",
-    "website": "",
-    "rating": null,
-    "reviews": 0,
-    "place_id": "ChIJmxLseKPOMIYRBMBvG6gp8fQ"
   },
   {
     "name": "Professional Funeral Services",
