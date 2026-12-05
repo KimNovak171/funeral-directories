@@ -115,7 +115,7 @@ export default async function CanadaLandingPage() {
                   className="rounded-xl border-2 border-gold bg-surface-muted px-5 py-4 text-left text-navy transition hover:bg-surface-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 focus-visible:ring-offset-background"
                 >
                   <p className="text-lg font-semibold">{item.provinceName}</p>
-                  <p className="mt-1 text-sm text-gold-soft">
+                  <p className="mt-1 text-sm text-navy">
                     {item.provinceName} — {item.totalFacilities.toLocaleString()} funeral homes
                   </p>
                 </Link>

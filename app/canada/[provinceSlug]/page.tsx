@@ -192,7 +192,7 @@ export default async function ProvincePage({ params }: ProvincePageProps) {
         Get your funeral home featured — view pricing &amp; benefits →
       </Link>
       <section className="rounded-2xl bg-surface-muted px-5 py-6 text-foreground shadow-lg shadow-navy/10 ring-1 ring-gold/40 sm:px-8 sm:py-8">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold-soft">
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-navy">
           Province overview
         </p>
         <h1 className="mt-2 text-3xl font-semibold sm:text-4xl">
@@ -206,7 +206,7 @@ export default async function ProvincePage({ params }: ProvincePageProps) {
 
         <div className="mt-5 grid gap-4 text-sm sm:grid-cols-3">
           <div className="rounded-xl bg-surface p-4 ring-1 ring-navy/10">
-            <p className="text-xs font-semibold uppercase tracking-wide text-gold-soft">
+            <p className="text-xs font-semibold uppercase tracking-wide text-navy">
               Funeral homes listed
             </p>
             <p className="mt-1 text-2xl font-semibold">
@@ -214,19 +214,19 @@ export default async function ProvincePage({ params }: ProvincePageProps) {
             </p>
           </div>
           <div className="rounded-xl bg-surface p-4 ring-1 ring-navy/10">
-            <p className="text-xs font-semibold uppercase tracking-wide text-gold-soft">
+            <p className="text-xs font-semibold uppercase tracking-wide text-navy">
               Cities covered
             </p>
             <p className="mt-1 text-2xl font-semibold">{cities.length}</p>
           </div>
           <div className="rounded-xl bg-surface p-4 ring-1 ring-navy/10">
-            <p className="text-xs font-semibold uppercase tracking-wide text-gold-soft">
+            <p className="text-xs font-semibold uppercase tracking-wide text-navy">
               Average rating
             </p>
             <p className="mt-1 flex items-baseline gap-2 text-2xl font-semibold">
               {hasRating ? averageRating?.toFixed(1) : "—"}
               {hasRating && (
-                <span className="text-xs font-medium text-gold-soft">
+                <span className="text-xs font-medium text-navy">
                   / 5 stars
                 </span>
               )}
