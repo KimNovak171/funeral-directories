@@ -34,7 +34,7 @@ export async function generateMetadata({
   const descriptor = `Browse ${totalFacilities.toLocaleString()} funeral homes across ${cities.length.toLocaleString()} ${stateName} cities. Compare mortuaries, crematories and chapels, with contact details and Google ratings.`;
 
   return {
-    title,
+    title: { absolute: title },
     description: descriptor,
     alternates: {
       canonical: canonicalPath,
