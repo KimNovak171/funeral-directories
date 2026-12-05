@@ -52,8 +52,8 @@ export default async function CanadaLandingPage() {
               Funeral Homes in Canada — Province by Province
             </h1>
             <p className="max-w-2xl text-balance text-sm sm:text-base text-white/90">
-              Funeral homes across provinces and territories.
-              Every listing rated 3★ or higher on Google Maps.
+              Funeral homes across provinces and territories, with contact
+              details and Google ratings.
             </p>
           </div>
 

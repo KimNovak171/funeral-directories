@@ -72,7 +72,7 @@ export default async function ProvincePage({ params }: ProvincePageProps) {
   } = await getProvinceSummary(provinceSlug ?? "");
 
   const funeralFocusText =
-    "funeral homes, mortuaries, crematories, memorial chapels, and cemeteries";
+    "funeral homes, mortuaries, crematories, and memorial chapels";
   const majorCities = [...cities]
     .sort((a, b) => b.facilityCount - a.facilityCount)
     .slice(0, 6)

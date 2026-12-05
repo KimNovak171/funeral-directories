@@ -78,7 +78,7 @@ export function formatCareTypesClause(
     if (phrases.length >= maxItems) break;
   }
   if (phrases.length === 0) {
-    return "including funeral homes, mortuaries, crematories, memorial chapels, and cemeteries";
+    return "including funeral homes, mortuaries, crematories, and memorial chapels";
   }
   return `including ${oxfordJoin(phrases)}`;
 }
@@ -93,10 +93,9 @@ export function funeralCategorySchemaThings(): Array<{
     { "@type": "FuneralHome", name: "Mortuary" },
     { "@type": "Crematory", name: "Crematory" },
     { "@type": "FuneralHome", name: "Memorial Chapel" },
-    { "@type": "Cemetery", name: "Cemetery" },
   ];
 }
 
 /** Default sentence when no care-type stats exist (FAQ answers, etc.). */
 export const DEFAULT_FUNERAL_CARE_TYPES_SENTENCE =
-  "Funeral Home, Mortuary, Crematory, Memorial Chapel, Cemetery";
+  "Funeral Home, Mortuary, Crematory, Memorial Chapel";

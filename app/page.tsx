@@ -78,8 +78,8 @@ export default async function Home() {
             </h1>
             <p className="max-w-2xl text-balance text-sm sm:text-base text-surface/80">
               Funeral homes, mortuaries, and cremation providers
-              across the US and Canada. Every listing rated 3★ or higher
-              on Google Maps.
+              across the US and Canada, with contact details and Google
+              ratings.
             </p>
           </div>
 
@@ -113,14 +113,14 @@ export default async function Home() {
               </div>
               <div className="rounded-xl border-2 border-teal/30 bg-surface p-4 text-center shadow-sm">
                 <p className="text-xs font-semibold uppercase tracking-wide text-teal">
-                  Quality Standard
+                  Listing Type
                 </p>
-                <p className="mt-2 text-2xl font-semibold text-navy">3★ Minimum</p>
+                <p className="mt-2 text-2xl font-semibold text-navy">Funeral Homes Only</p>
               </div>
             </div>
-            <p className="mx-auto mt-4 max-w-3xl text-center text-sm text-slate-600">
+            <p className="mx-auto mt-4 max-w-3xl text-center text-sm text-white/85">
               Canada adds{" "}
-              <span className="font-semibold text-navy">
+              <span className="font-semibold text-gold-soft">
                 {canadaNationwideStats.totalFacilities.toLocaleString()}
               </span>{" "}
               listings across{" "}

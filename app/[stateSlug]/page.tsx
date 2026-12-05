@@ -77,7 +77,7 @@ export default async function StatePage({ params }: StatePageProps) {
     careTypes,
   } = await getStateSummary(stateSlug ?? "");
   const funeralFocusText =
-    "funeral homes, mortuaries, crematories, memorial chapels, and cemeteries";
+    "funeral homes, mortuaries, crematories, and memorial chapels";
   const majorCities = [...cities]
     .sort((a, b) => b.facilityCount - a.facilityCount)
     .slice(0, 6)
