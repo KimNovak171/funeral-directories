@@ -119,11 +119,11 @@ export default async function Home() {
               </div>
             </div>
             <p className="mx-auto mt-4 max-w-3xl text-center text-sm text-white/85">
-              Canada adds{" "}
+              Includes{" "}
               <span className="font-semibold text-gold-soft">
                 {canadaNationwideStats.totalFacilities.toLocaleString()}
               </span>{" "}
-              listings across{" "}
+              Canadian listings across{" "}
               {canadaNationwideStats.provinceCount.toLocaleString()}{" "}
               provinces and territories and{" "}
               {canadaNationwideStats.totalCities.toLocaleString()} cities
